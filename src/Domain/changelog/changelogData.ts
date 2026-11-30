@@ -31,6 +31,15 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.47.3",
+    date: "2026-11-30",
+    time: "16:00",
+    items: [],
+    fixes: [
+      { tab: "match", pt: "No modo Só os lances, a partida não para mais esperando o próximo lance: o relógio segue e o jogo anda normalmente até ele. Ao pular um trecho, aparece no campo \"Sem lances do 40' ao 76'\".", en: "In highlights-only mode the match no longer stops while it waits for the next highlight: the clock keeps running until it comes. When a stretch is skipped, the pitch shows \"No highlights from 40' to 76'\"." },
+    ],
+  },
+  {
     version: "12.47.2",
     date: "2026-11-30",
     time: "14:20",

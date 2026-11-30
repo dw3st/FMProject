@@ -1721,8 +1721,8 @@
         "full": "Completos"
       },
       "next": "Próximo lance",
-      "waiting": "Simulando os próximos lances",
-      "skipped": "{{from}}' a {{to}}'",
+      "waiting": "Procurando o próximo lance",
+      "skipped": "Sem lances do {{from}}' ao {{to}}'",
       "timeline": "Lances da partida",
       "count_one": "{{count}} lance",
       "count_other": "{{count}} lances"

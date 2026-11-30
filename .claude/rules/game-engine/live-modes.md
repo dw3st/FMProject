@@ -38,6 +38,14 @@ minutes for the 90. The goal celebration and the replay keep the label speed (`P
 - Same result: a match played in mode B (any jumps, any orders) equals the straight run from the same seed and the same
   orders (`LiveSnapshot.test.ts`), so the `PlayedMatchRecording` is the one of mode A.
 
+## Nothing forecast yet (12.47.3)
+
+User report (the clock stopped from 40' to 76', then jumped). `HighlightPlayback.step` never returns `freeze`: with no
+window and no frontier known yet (a slow Worker, a Worker that failed, a long stretch with no lance of the level) the
+page plays live at the label speed and still jumps to the next window once the forecast finds it (the generator is in
+the state, so both give the same match; tests in `LiveSnapshot.test.ts`). `view().waiting` still says the forecast is
+looking ("Procurando o próximo lance"). A jump shows "Sem lances do X' ao Y'" in the middle of the pitch for 4 s.
+
 ## Screens
 
 - Preview: chips PARTIDA (Inteira / Só os lances), `fm.match.mode`; level `fm.match.highlightLevel` (default

@@ -204,6 +204,67 @@ function playWithPlayback(seed: number, level: "main" | "extended", order?: { at
   return { s, jumps, played, ordered, orderClock };
 }
 
+describe("highlights playback without an answer (12.47.3)", () => {
+  /** A forecast that answers only when told (a slow Worker), or never (a Worker that failed). */
+  function latePort() {
+    let pending: (() => void) | null = null;
+    const port: ForecastPort & { deliver(): void } = {
+      onChunk: null,
+      start(gen, snap, opts) {
+        pending = () => {
+          const keep = structuredClone(snap);
+          const fc = createForecast(structuredClone(snap), opts);
+          const chunks = [];
+          while (!fc.done) chunks.push(fc.run(1000));
+          fc.dispose();
+          restore(keep);
+          for (const c of chunks) port.onChunk?.(gen, c);
+        };
+      },
+      stop() { pending = null; },
+      deliver() { const p = pending; pending = null; p?.(); },
+    };
+    return port;
+  }
+
+  function playLate(seed: number, deliverAt: number | null) {
+    let s = fresh(seed);
+    const port = latePort();
+    const pb = new HighlightPlayback(port, "main", { humanTeams: ["A"], ui: () => undefined });
+    let jumps = 0;
+    let waitedPlaying = 0;
+    pb.onJump(() => { jumps++; });
+    pb.invalidate(s);
+    for (let guard = 0; guard < 200_000 && s.matchPhase !== "matchEnd"; guard++) {
+      if (deliverAt !== null && getHighlightLiveSeconds() >= deliverAt) port.deliver();
+      const act = pb.step(s);
+      expect(act.kind).not.toBe("freeze");
+      if (act.kind === "jump") { s = restore(structuredClone(act.point.snap)); continue; }
+      if (pb.view().waiting) waitedPlaying++;
+      s = tickState(s, SIM_STEP).state;
+    }
+    pb.dispose();
+    return { s, jumps, waitedPlaying };
+  }
+
+  test("a forecast that never answers: the clock keeps running and the match ends as the straight run", () => {
+    const straight = result(run(fresh(6262)));
+    const r = playLate(6262, null);
+    expect(r.jumps).toBe(0);
+    expect(r.waitedPlaying).toBeGreaterThan(100);
+    expect(r.s.matchPhase).toBe("matchEnd");
+    expect(result(r.s)).toEqual(straight);
+  });
+
+  test("a late forecast: the page plays live while it waits, then jumps, same match", () => {
+    const straight = result(run(fresh(6363)));
+    const r = playLate(6363, 120);
+    expect(r.waitedPlaying).toBeGreaterThan(0);
+    expect(r.s.matchPhase).toBe("matchEnd");
+    expect(result(r.s)).toEqual(straight);
+  });
+});
+
 describe("highlights playback (stage 19)", () => {
   test("the rule: play the lance, jump to the next, the frontier last, wait otherwise", () => {
     const point = (clock: number) => ({ clock, snap: {} as never, ui: {} as never });

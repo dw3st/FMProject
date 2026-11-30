@@ -1721,8 +1721,8 @@
         "full": "Full"
       },
       "next": "Next highlight",
-      "waiting": "Simulating the next highlights",
-      "skipped": "{{from}}' to {{to}}'",
+      "waiting": "Looking for the next highlight",
+      "skipped": "No highlights from {{from}}' to {{to}}'",
       "timeline": "Match highlights",
       "count_one": "{{count}} highlight",
       "count_other": "{{count}} highlights"

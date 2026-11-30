@@ -1353,7 +1353,7 @@ export function MatchScreen() {
   }, [h2hMode, h2h.onJump, t]);
   useEffect(() => {
     if (!skipNote) return;
-    const id = setTimeout(() => setSkipNote(null), 2200);
+    const id = setTimeout(() => setSkipNote(null), 4000);
     return () => clearTimeout(id);
   }, [skipNote]);
 
@@ -2690,7 +2690,7 @@ export function MatchScreen() {
                   </div>
                 )}
                 {skipNote && !playbackView?.waiting && (
-                  <div key={skipNote.key} className="absolute top-4 right-4 z-10 pointer-events-none flex items-center gap-2 rounded-md bg-background/90 border border-border px-3 py-1.5 font-display font-bold tabular-nums text-sm text-foreground">
+                  <div key={skipNote.key} role="status" className="absolute top-14 left-1/2 -translate-x-1/2 z-10 pointer-events-none flex items-center gap-2 rounded-md bg-card/95 border border-primary/60 px-4 py-2 font-display font-bold uppercase tracking-[0.08em] tabular-nums text-base text-foreground">
                     <Icon name="fast-forward" size={16} className="text-primary" />
                     {t("match.highlights.skipped", { from: skipNote.from, to: skipNote.to })}
                   </div>

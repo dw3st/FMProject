@@ -155,7 +155,7 @@ export class HighlightPlayback {
     this.skipId = cur?.id ?? null;
   }
 
-  /** Called by the pitch at every pump that has time to spend (never while paused). */
+  /** Called by the pitch at every pump that has time to spend (never while paused). Never returns `freeze`. */
   step(state: GameState): PlaybackAction {
     // Past a frontier the manager had to decide (a penalty kicked, an injured player replaced or left out): forecast on.
     if ((this.live === 'penalty' && !state.pendingPenalty && state.matchPhase !== 'penalties')
@@ -177,7 +177,10 @@ export class HighlightPlayback {
       for (const l of this.jumpListeners) l({ from, to, point: act.point, events });
     }
     if (act.kind === 'freeze' !== this.waiting) { this.waiting = act.kind === 'freeze'; this.emit(); }
-    return act;
+    // Nothing forecast yet (a slow or failed Worker, a long stretch with no lance): the match goes on live instead of
+    // freezing the clock; the next lance found is still jumped to (the generator is in the state, so playing live and
+    // the forecast give the same match).
+    return act.kind === 'freeze' ? { kind: 'play' } : act;
   }
 
   /**
