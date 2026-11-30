@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { ReturnLoanButton } from "@/GameInterface/Negotiation/ReturnLoanButton";
+import { useTransferWindows } from "@/GameInterface/Transfers/transferWindow";
 import { formatEuros } from "@/Domain/money";
 import { formatGameDate } from "@/GameInterface/formatDate";
 import type { RosterPlayer } from "@/types/playerTypes";
@@ -16,6 +17,7 @@ export function LoanedInCard({ player, canPreContract, saveId, onReturned }: {
   onReturned?: () => void;
 }) {
   const { t, i18n } = useTranslation();
+  const windows = useTransferWindows();
   const loan = player.loan;
   if (!loan) return null;
   const day = (d: string) => formatGameDate(d, i18n.language);
@@ -35,7 +37,8 @@ export function LoanedInCard({ player, canPreContract, saveId, onReturned }: {
         {canPreContract ? t("loanedIn.optionsPre", { club: loan.fromClubName }) : t("loanedIn.options", { club: loan.fromClubName })}
       </p>
       {saveId && onReturned && (
-        <ReturnLoanButton saveId={saveId} playerId={player.id} playerName={player.name} fromClubName={loan.fromClubName} onReturned={onReturned} />
+        <ReturnLoanButton saveId={saveId} playerId={player.id} playerName={player.name} fromClubName={loan.fromClubName} onReturned={onReturned}
+          windowOpensOn={windows && !windows.player.open ? windows.player.opensOn ?? "" : null} />
       )}
     </section>
   );

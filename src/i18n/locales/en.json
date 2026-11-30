@@ -9008,6 +9008,9 @@
     "returnTitle": "Send {{name}} back?",
     "returnBody": "The loan ends today and {{name}} goes back to {{club}}. The fee paid is not refunded.",
     "returnConfirm": "Send back",
+    "windowClosedTitle": "Transfer window closed",
+    "windowClosedBody": "A player on loan only goes back to his club with your transfer window open. It opens on {{date}}.",
+    "windowClosedOk": "Got it",
     "returnErrors": {
       "windowClosed": "Your transfer window is closed.",
       "seatLoan": "He was lent by another manager: agree on his return between you.",

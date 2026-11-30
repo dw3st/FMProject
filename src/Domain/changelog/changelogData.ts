@@ -31,6 +31,15 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.47.2",
+    date: "2026-11-30",
+    time: "14:20",
+    items: [],
+    fixes: [
+      { tab: "squad", pt: "Devolver um jogador emprestado com a janela de transferências fechada agora mostra um aviso com a data em que ela abre. Se a devolução falhar, o motivo aparece na janela.", en: "Sending back a loaned player with the transfer window closed now shows a notice with the date it opens. If the return fails, the reason shows in the dialog." },
+    ],
+  },
+  {
     version: "12.47.1",
     date: "2026-11-26",
     time: "18:50",

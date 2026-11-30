@@ -9002,6 +9002,9 @@
     "returnTitle": "Devolver {{name}}?",
     "returnBody": "O empréstimo acaba hoje e {{name}} volta ao {{club}}. A taxa paga não é devolvida.",
     "returnConfirm": "Devolver",
+    "windowClosedTitle": "Janela de transferências fechada",
+    "windowClosedBody": "Um jogador emprestado só volta ao clube dele com a sua janela de transferências aberta. Ela abre em {{date}}.",
+    "windowClosedOk": "Entendi",
     "returnErrors": {
       "windowClosed": "Sua janela de transferências está fechada.",
       "seatLoan": "Ele foi emprestado por outro técnico: combinem a volta entre vocês.",

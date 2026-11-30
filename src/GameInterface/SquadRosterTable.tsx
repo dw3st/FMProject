@@ -41,6 +41,7 @@ import { TalkModal } from "@/GameInterface/Morale/TalkModal";
 import { navigate } from "@/GameInterface/router/navigation";
 import { TerminateButton } from "@/GameInterface/Contracts/TerminateButton";
 import { ReturnLoanButton } from "@/GameInterface/Negotiation/ReturnLoanButton";
+import { useTransferWindows } from "@/GameInterface/Transfers/transferWindow";
 
 type RosterRow = DisplayPlayer & { morale: number; flagCode?: string; flagCode2?: string; renewDue: boolean; renewBlock: RenewBlock | null };
 /** Why the renew slot is dimmed on a row of the own squad (tester report: every row shows the same slots). */
@@ -81,6 +82,8 @@ export function SquadRosterTable({
 }) {
   const { t, i18n } = useTranslation();
   const { currentDate, session, refresh } = useGameSave();
+  const windows = useTransferWindows();
+  const loanWindowOpensOn = windows && !windows.player.open ? windows.player.opensOn ?? "" : null;
   const [talkWith, setTalkWith] = useState<DisplayPlayer | null>(null);
   const [selling, setSelling] = useState<DisplayPlayer | null>(null);
   // Renewal opened right here (tester report, 8.8.9): no trip to the player page.
@@ -383,7 +386,7 @@ export function SquadRosterTable({
                 <UnavailableAction icon="close" reason={t("dashboard.squadRosterTable.unavailable.loanedIn")} />
               )}
               {showMorale && session && player.loan && (
-                <ReturnLoanButton compact saveId={session.saveId} playerId={player.id} playerName={player.name} fromClubName={player.loan.fromClubName} onReturned={() => void refresh({ background: true })} />
+                <ReturnLoanButton compact saveId={session.saveId} playerId={player.id} playerName={player.name} fromClubName={player.loan.fromClubName} windowOpensOn={loanWindowOpensOn} onReturned={() => void refresh({ background: true })} />
               )}
               {showMorale && !session && !player.loan && (
                 <UnavailableAction icon="close" reason={t("dashboard.squadRosterTable.unavailable.loanedIn")} />
