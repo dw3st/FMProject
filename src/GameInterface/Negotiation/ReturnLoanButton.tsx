@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { Button } from "@/GameInterface/ui/Button";
 import { Icon } from "@/GameInterface/Icons";
 import { ConfirmDialog } from "@/GameInterface/Components/ConfirmDialog";
+import { windowClosedText } from "@/GameInterface/Transfers/transferWindow";
 
 const KNOWN_ERRORS = ["windowClosed", "seatLoan", "notLoanedIn", "lobby"];
 
@@ -18,7 +19,7 @@ export function ReturnLoanButton({ saveId, playerId, playerName, fromClubName, o
   onReturned: () => void;
   compact?: boolean;
 }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [asking, setAsking] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -27,12 +28,16 @@ export function ReturnLoanButton({ saveId, playerId, playerName, fromClubName, o
     setBusy(true);
     try {
       const res = await fetch(`/api/saves/${encodeURIComponent(saveId)}/loans/${encodeURIComponent(playerId)}/return`, { method: "POST" });
-      const body = (await res.json().catch(() => ({}))) as { error?: string };
-      setAsking(false);
+      const body = (await res.json().catch(() => ({}))) as { error?: string; opensOn?: string };
       if (!res.ok) {
-        setError(t(`loanedIn.returnErrors.${KNOWN_ERRORS.includes(body.error ?? "") ? body.error : "generic"}`));
+        // The dialog stays open with the reason: on the squad row the icon has no room for it (user report).
+        const known = KNOWN_ERRORS.includes(body.error ?? "") ? body.error! : "generic";
+        setError(known === "windowClosed" && body.opensOn
+          ? windowClosedText(t, i18n.language, body.opensOn)
+          : t(`loanedIn.returnErrors.${known}`));
         return;
       }
+      setAsking(false);
       onReturned();
     } finally {
       setBusy(false);
@@ -60,7 +65,7 @@ export function ReturnLoanButton({ saveId, playerId, playerName, fromClubName, o
             <Icon name="arrow-left" size={16} />
             {label}
           </Button>
-          {error && <span role="alert" className="text-sm text-destructive">{error}</span>}
+          {error && !asking && <span role="alert" className="text-sm text-destructive">{error}</span>}
         </div>
       )}
       <ConfirmDialog
@@ -71,6 +76,7 @@ export function ReturnLoanButton({ saveId, playerId, playerName, fromClubName, o
         onConfirm={() => void sendBack()}
         onClose={() => setAsking(false)}
         busy={busy}
+        error={error}
       />
     </>
   );

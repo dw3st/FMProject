@@ -11,6 +11,8 @@ interface ConfirmDialogProps {
   onConfirm: () => void;
   onClose: () => void;
   busy?: boolean;
+  /** Shown in red under the body (the action failed; the dialog stays open). */
+  error?: string | null;
 }
 
 /**
@@ -26,6 +28,7 @@ export function ConfirmDialog({
   onConfirm,
   onClose,
   busy = false,
+  error = null,
 }: ConfirmDialogProps) {
   const { t } = useTranslation();
 
@@ -41,6 +44,7 @@ export function ConfirmDialog({
           </DialogTitle>
         </div>
         <p className="text-sm text-muted-foreground m-0">{body}</p>
+        {error && <p role="alert" className="text-sm text-destructive m-0">{error}</p>}
         <div className="flex justify-end gap-2 mt-2">
           <button
             type="button"
