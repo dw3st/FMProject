@@ -19,6 +19,9 @@ import { FACILITIES } from "@/Domain/facilities/facilityConfig";
 import { wageFactorOf, weeklyWage } from "@/Domain/finance/wages";
 import { preContractEligible } from "@/Domain/negotiation/preContract";
 import { askingPricesOf } from "@/Domain/scout/askingPrices";
+import { freeAgentDisputed, freeSigningProfileIds, freeSigningRivals } from "@/Domain/negotiation/freeSigning";
+import { topIdsOf } from "@/backend/starLimitWorld";
+import type { FreeAgent } from "@/types/playerTypes";
 import type { Squad } from "@/types/playerTypes";
 import type { SellCandidate } from "@/types/transferMarketTypes";
 import type { ScoutGrade } from "@/types/scoutingTypes";
@@ -70,6 +73,7 @@ async function buildScoutIndex(saveId: string, seatId: string, key: string): Pro
   // Interest and "fits the budget" (#123): computed here, on what the user sees of each player.
   const preContractIds = buyer ? await preContractIdsOf(saveId, squads) : new Set<string>();
   const loanableIds = buyer ? await loanableIdsOf(saveId, squads, market, viewer?.ownClubId ?? "") : new Map<string, number>();
+  const disputedIds = buyer ? await disputedFreeAgentsOf(saveId, squads, freeAgents) : new Set<string>();
   const scouting = await saveService.getScouting(saveId, seatId);
   // The world's stars (public): the kind-of-player filters (9.0).
   const stars = computeStars(squads);
@@ -84,6 +88,7 @@ async function buildScoutIndex(saveId: string, seatId: string, key: string): Pro
       const extras = scoutRowExtras(r, buyer, weeklyWage);
       if (extras) row = { ...row, ...extras };
       if (preContractIds.has(r.id)) row = { ...row, preContract: true };
+      if (disputedIds.has(r.id)) row = { ...row, disputed: true };
       if (loanableIds.has(r.id)) row = { ...row, loanable: true, loanShare: loanableIds.get(r.id)! };
     }
     const star = stars?.[r.id];
@@ -127,6 +132,35 @@ async function otherSeatLists(saveId: string, seatId: string): Promise<{ clubId:
     if (other === seatId || !seat.clubId || seat.unemployed) continue;
     const m = await saveService.getSeatMarket(saveId, other);
     if (m?.playerSellList?.length) out.push({ clubId: seat.clubId, list: m.playerSellList });
+  }
+  return out;
+}
+
+/**
+ * Free agents with AI clubs after them this week (tester report, 12.50): the same rivals the sign route meets
+ * (`freeSigningRivals`, real players), so the mark never lies.
+ */
+async function disputedFreeAgentsOf(saveId: string, squads: Squad[], agents: FreeAgent[]): Promise<Set<string>> {
+  const [meta, humans, world, top] = await Promise.all([
+    saveService.getMeta(saveId), saveService.humanClubIds(saveId), saveService.getWorldMarket(saveId), topIdsOf(saveId),
+  ]);
+  const date = meta?.currentDate ?? "";
+  const profiles = world?.profiles ?? {};
+  const byId = new Map(squads.map((s) => [s.id, s]));
+  const out = new Set<string>();
+  for (const a of agents) {
+    if (!freeAgentDisputed(a.player.id, "free", date)) continue;
+    const ids = freeSigningProfileIds(a.player, profiles);
+    if (ids.length === 0) continue;
+    const mine: typeof profiles = {};
+    for (const id of ids) mine[id] = profiles[id]!;
+    const history = a.player.history ?? [];
+    const fromId = [...history].reverse().find((h) => h.squadId)?.squadId ?? null;
+    const rivals = freeSigningRivals({
+      player: a.player, kind: "free", date, since: a.since, fromId, humanIds: humans, profiles: mine,
+      squadOf: (id) => byId.get(id), top,
+    });
+    if (rivals.length > 0) out.add(a.player.id);
   }
   return out;
 }
@@ -280,6 +314,7 @@ export function parseScoutQuery(body: unknown): ScoutQuery {
       onlyAwarded: f.onlyAwarded === true,
       onlyAffordable: f.onlyAffordable === true,
       onlyPreContract: f.onlyPreContract === true,
+      onlyDisputed: f.onlyDisputed === true,
       onlyLoanable: f.onlyLoanable === true,
       ...(LOAN_SHARES.includes(f.loanMaxShare as number) ? { loanMaxShare: f.loanMaxShare as number } : {}),
       onlyTop25: f.onlyTop25 === true,

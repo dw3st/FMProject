@@ -4242,7 +4242,9 @@
       "legends": "Lendas",
       "loanShareLabel": "Pagando do salário no máximo",
       "loanShareAny": "Qualquer",
-      "loanShareHint": "Só quem o clube empresta sem taxa, com você pagando até essa parte do salário."
+      "loanShareHint": "Só quem o clube empresta sem taxa, com você pagando até essa parte do salário.",
+      "disputedOnly": "Livres em disputa",
+      "disputedHint": "Jogadores livres que outros clubes querem nesta semana"
     },
     "attributeFilters": {
       "attributes": "Filtros de atributos",
@@ -4332,7 +4334,9 @@
       "saleHint": "Está na lista de venda do clube",
       "loanHint": "O clube o emprestaria hoje",
       "preContractHint": "Contrato acaba em menos de 6 meses: dá para assinar um pré-contrato",
-      "freeHint": "Sem clube: contrata sem taxa"
+      "freeHint": "Sem clube: contrata sem taxa",
+      "disputed": "Em disputa",
+      "disputedHint": "Clubes da IA querem contratá-lo nesta semana: pede mais para assinar"
     }
   },
   "fastForward": {
@@ -4563,7 +4567,9 @@
       "searchPlaceholder": "Buscar",
       "nation": "País",
       "allNations": "Todos os países",
-      "emptyFiltered": "Nenhum aposentado com esses filtros."
+      "emptyFiltered": "Nenhum aposentado com esses filtros.",
+      "year": "Ano de aposentadoria",
+      "allYears": "Todos os anos"
     },
     "managers": {
       "detail": {

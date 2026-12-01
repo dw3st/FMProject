@@ -214,6 +214,7 @@ export function ScoutFilters({
         <ChipGroup label={t("scout.filters.groups.availability")} hint={t("scout.filters.availabilityHint")}>
           <Toggle on={!!filters.onlyForSale} icon="tag" tone="text-chart-1" onClick={() => setFilters({ ...filters, onlyForSale: !filters.onlyForSale })}>{t("scout.filters.forSaleOnly")}</Toggle>
           <Toggle on={!!filters.onlyFree} icon="user-plus" tone="text-chart-2" onClick={() => setFilters({ ...filters, onlyFree: !filters.onlyFree })}>{t("scout.filters.freeAgentsOnly")}</Toggle>
+          <Toggle on={!!filters.onlyDisputed} icon="users" tone="text-destructive" title={t("scout.filters.disputedHint")} onClick={() => setFilters({ ...filters, onlyDisputed: !filters.onlyDisputed })}>{t("scout.filters.disputedOnly")}</Toggle>
           <Toggle on={!!filters.onlyPreContract} icon="calendar" tone="text-chart-3" title={t("scout.filters.preContractHint")} onClick={() => setFilters({ ...filters, onlyPreContract: !filters.onlyPreContract })}>{t("scout.filters.preContractOnly")}</Toggle>
           <Toggle on={!!filters.onlyLoanable} icon="handshake" tone="text-chart-4" title={t("scout.filters.loanableHint")} onClick={() => setFilters({ ...filters, onlyLoanable: !filters.onlyLoanable })}>{t("scout.filters.loanableOnly")}</Toggle>
           <Toggle on={!!filters.onlyAffordable} icon="wallet" tone="text-chart-5" title={t("scout.filters.affordableHint")} onClick={() => setFilters({ ...filters, onlyAffordable: !filters.onlyAffordable })}>{t("scout.filters.affordableOnly")}</Toggle>

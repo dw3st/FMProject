@@ -120,3 +120,8 @@ Report de tester (um zagueiro de nota 50, 33 jogos e nenhum título era lenda). 
 ## Nome da lenda renascida (8.8.36)
 
 Report de tester, opção B do mock. Todo jogador com `reborn` (renascido aceito, lenda da loja ou trazida com dinheiro) aparece com o nome dourado e uma coroa de louros (`LegendLaurel`, pintada no FLUX, `medals/legend-laurel.png`) no Elenco, na Base e na ficha.
+
+
+## Qualquer lenda livre com dinheiro (12.50)
+
+Report de tester. Trazer uma lenda com dinheiro (Estatísticas → Aposentados → Lendas) vale para qualquer lenda ainda fora do jogo (`legendAvailable`), uma por temporada; a lista da temporada (`legendOffer`) fica só para a roleta de pontos. `GET /retired` aceita `year` (ano de aposentadoria, `filterRetired`) e devolve `years`; a tela tem o seletor "Ano de aposentadoria".

@@ -227,6 +227,7 @@ export function ScoutTable({
                     inline
                     value={{
                       ...(player.free ? { free: true as const } : {}),
+                      ...(player.disputed ? { disputed: true as const } : {}),
                       ...(sellListedIds.has(player.id) ? { sale: true as const } : {}),
                       ...(player.loanable ? { loan: true as const } : {}),
                       ...(player.preContract ? { preContract: true as const } : {}),

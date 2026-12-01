@@ -169,4 +169,6 @@ export interface PlayerAvailability {
   loan?: true;
   preContract?: true;
   free?: true;
+  /** Free agent with AI clubs after him this week (tester report, 12.50). */
+  disputed?: true;
 }

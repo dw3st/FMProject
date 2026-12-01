@@ -179,6 +179,8 @@ export function RetiredList({ saveId, leagues, legendsOnly = false }: { saveId: 
   const [nation, setNation] = useState("");
   const [notable, setNotable] = useState(true);
   const [nations, setNations] = useState<string[]>([]);
+  const [year, setYear] = useState("");
+  const [years, setYears] = useState<number[]>([]);
   useEffect(() => {
     const id = setTimeout(() => setSearch(searchText.trim()), 300);
     return () => clearTimeout(id);
@@ -203,9 +205,9 @@ export function RetiredList({ saveId, leagues, legendsOnly = false }: { saveId: 
 
   const fetchPage = (offset: number) =>
     fetch(`/api/saves/${saveId}/retired?offset=${offset}&limit=${RETIRED_PAGE}${mine ? "&mine=1" : ""}${legends ? "&legends=1" : ""}${filter === "favorites" ? "&favorites=1" : ""}`
-      + `${notable && !legends ? "&notable=1" : ""}${search ? `&q=${encodeURIComponent(search)}` : ""}${nation ? `&nation=${encodeURIComponent(nation)}` : ""}`)
+      + `${notable && !legends ? "&notable=1" : ""}${search ? `&q=${encodeURIComponent(search)}` : ""}${nation ? `&nation=${encodeURIComponent(nation)}` : ""}${year ? `&year=${year}` : ""}`)
       .then((r) => (r.ok
-        ? (r.json() as Promise<{ total: number; items: RetiredRow[]; nations: string[]; legendHire: { thisSeason: boolean } }>)
+        ? (r.json() as Promise<{ total: number; items: RetiredRow[]; nations: string[]; years?: number[]; legendHire: { thisSeason: boolean } }>)
         : Promise.reject(new Error(String(r.status)))));
 
   useEffect(() => {
@@ -217,11 +219,11 @@ export function RetiredList({ saveId, leagues, legendsOnly = false }: { saveId: 
     setLoadingMore(false);
     setMoreFailed(false);
     fetchPage(0)
-      .then((d) => { if (!cancelled) { setRows(d.items); setTotal(d.total); setNations(d.nations ?? []); setHiredThisSeason(d.legendHire.thisSeason); } })
+      .then((d) => { if (!cancelled) { setRows(d.items); setTotal(d.total); setNations(d.nations ?? []); setYears(d.years ?? []); setHiredThisSeason(d.legendHire.thisSeason); } })
       .catch(() => { if (!cancelled) setError(true); });
     return () => { cancelled = true; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [saveId, filter, reload, notable, search, nation]);
+  }, [saveId, filter, reload, notable, search, nation, year]);
 
   const toggleFavorite = async (id: string, on: boolean) => {
     const res = await fetch(`/api/saves/${saveId}/retired/${encodeURIComponent(id)}/favorite`, {
@@ -312,6 +314,15 @@ export function RetiredList({ saveId, leagues, legendsOnly = false }: { saveId: 
           placeholder={t("statsScreen.retired.searchPlaceholder")}
           className="w-64"
         />
+        <SelectCombobox
+          label={t("statsScreen.retired.year")}
+          labelId="retired-year"
+          value={year}
+          onChange={setYear}
+          options={[{ value: "", label: t("statsScreen.retired.allYears") }, ...years.map((y) => ({ value: String(y), label: String(y) }))]}
+          placeholder={t("statsScreen.retired.searchPlaceholder")}
+          className="w-44"
+        />
       </div>
     </div>
   );
@@ -344,7 +355,7 @@ export function RetiredList({ saveId, leagues, legendsOnly = false }: { saveId: 
   if (error) return <>{filters}<p className="text-sm text-muted-foreground">{t("statsScreen.loadFailed")}</p></>;
   if (!rows) return <>{filters}<p className="text-sm text-muted-foreground">{t("statsScreen.loading")}</p></>;
   if (rows.length === 0) {
-    return <>{filters}<p className="text-sm text-muted-foreground">{t(search || nation ? "statsScreen.retired.emptyFiltered" : mine ? "statsScreen.retired.emptyMine" : legends ? "statsScreen.retired.emptyLegends" : filter === "favorites" ? "statsScreen.retired.emptyFavorites" : "statsScreen.retired.empty")}</p></>;
+    return <>{filters}<p className="text-sm text-muted-foreground">{t(search || nation || year ? "statsScreen.retired.emptyFiltered" : mine ? "statsScreen.retired.emptyMine" : legends ? "statsScreen.retired.emptyLegends" : filter === "favorites" ? "statsScreen.retired.emptyFavorites" : "statsScreen.retired.empty")}</p></>;
   }
   return (
     <div className={legends ? "max-w-6xl" : "max-w-4xl"}>

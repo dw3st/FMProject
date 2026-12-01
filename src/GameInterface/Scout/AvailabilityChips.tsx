@@ -6,8 +6,9 @@ const TONE: Record<keyof PlayerAvailability, string> = {
   loan: "border-chart-2/50 text-chart-2",
   preContract: "border-chart-4/50 text-chart-4",
   free: "border-star-green/50 text-star-green",
+  disputed: "border-destructive/50 text-destructive",
 };
-const ORDER: (keyof PlayerAvailability)[] = ["free", "sale", "loan", "preContract"];
+const ORDER: (keyof PlayerAvailability)[] = ["free", "disputed", "sale", "loan", "preContract"];
 
 /** What can be tried with a player today (tester report, 9.8): small labels under his name. */
 export function AvailabilityChips({ value, inline = false }: { value: PlayerAvailability | undefined; inline?: boolean }) {

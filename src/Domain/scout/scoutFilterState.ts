@@ -44,6 +44,8 @@ export interface ScoutFilterState {
   onlyAffordable?: boolean;
   /** Only players who can sign a pre-contract with the user's club now (`preContractEligible`, on the server). */
   onlyPreContract?: boolean;
+  /** Free agents with AI clubs after them this week (12.50). */
+  onlyDisputed?: boolean;
   /** Only AI clubs' players their club would loan out (`loanAvailability`, on the server; tester report, 4.47.12). */
   onlyLoanable?: boolean;
   /** With "accept a loan": only who goes paying at most this % of the wage (0, 25, 50, 75, 100); absent = any. */
@@ -133,6 +135,7 @@ export function createDefaultScoutFilters(): ScoutFilterState {
     onlyAwarded: false,
     onlyAffordable: false,
     onlyPreContract: false,
+    onlyDisputed: false,
     onlyLoanable: false,
     onlyTop25: false,
     onlyInForm: false,

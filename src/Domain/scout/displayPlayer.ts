@@ -115,6 +115,8 @@ export interface DisplayPlayer {
   affordable?: boolean;
   /** Can sign a pre-contract with the user's club now (set on the server). */
   preContract?: boolean;
+  /** Free agent with AI clubs after him this week (12.50). */
+  disputed?: boolean;
   /** His AI club would loan him out (`loanAvailability`, scout search only). */
   loanable?: boolean;
   /** The least share of the wage (0..1) his club lends him for with no fee; above 1 = only with a fee. */

@@ -304,3 +304,8 @@ Pedido do usuário. Pedir emprestado (`POST /loans { ..., seasons: 1 | 2 }`, `pa
 ## Empréstimo segue o calendário de quem recebe (12.36.1)
 
 Report de tester (98afd1e0: emprestados de clubes europeus voltavam em maio, no meio da Série C). O empréstimo era cortado no fim do contrato com o clube dono, que segue o calendário da liga dele. Agora, quando o dono é da IA, ele renova o contrato do jogador até cobrir o empréstimo (`contractCoveringLoan`, `loans.ts`: o fim anda em temporadas inteiras, o salário fica): ao pedir emprestado (`startLoan(..., { extendContract })`, a data é o fim da temporada de quem recebe) e na renovação do empréstimo vinda do dono (`renewedUntil(..., parentRenews)`, `acceptLoanRenewal`). Com o dono humano (proposta da IA, entre técnicos) o corte no fim do contrato continua: quem renova é o técnico.
+
+
+## Metade dos livres sem disputa (12.50)
+
+Report de tester (todo livre tinha rival). `freeAgentDisputed` (`freeSigning.ts`): por jogador e semana, só `FREE_DISPUTED_SHARE` (0,5) dos livres sorteiam rivais; os outros assinam pelo pedido. Pré-contrato não muda. O olheiro marca quem tem rival nesta semana (`DisplayPlayer.disputed`, os mesmos `freeSigningRivals` da rota, `disputedFreeAgentsOf` em `scoutSearch.ts`): selo Em disputa e filtro "Livres em disputa" (`onlyDisputed`, no grupo de disponibilidade).

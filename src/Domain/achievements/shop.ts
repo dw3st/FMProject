@@ -166,13 +166,14 @@ export function isNotableRetiree(r: RetiredPlayer): boolean {
 /** The retired list filters: name (accents and case ignored), nationality, and only the notable ones. */
 export function filterRetired(
   list: RetiredPlayer[],
-  f: { q?: string; nation?: string; notable?: boolean },
+  f: { q?: string; nation?: string; notable?: boolean; year?: number },
 ): RetiredPlayer[] {
   const q = normalizeForSearch((f.q ?? "").trim());
   return list.filter((r) =>
     (!q || normalizeForSearch(r.name).includes(q))
     && (!f.nation || r.nationality === f.nation)
-    && (!f.notable || isNotableRetiree(r)));
+    && (!f.notable || isNotableRetiree(r))
+    && (f.year === undefined || r.retiredOn.startsWith(`${f.year}-`)));
 }
 
 /** Still out of the game: never brought back as a reborn or a legend, by anyone. */

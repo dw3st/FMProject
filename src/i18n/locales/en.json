@@ -4245,7 +4245,9 @@
       "legends": "Legends",
       "loanShareLabel": "Paying of the wage at most",
       "loanShareAny": "Any",
-      "loanShareHint": "Only players their club lends with no fee, with you paying up to this share of the wage."
+      "loanShareHint": "Only players their club lends with no fee, with you paying up to this share of the wage.",
+      "disputedOnly": "Wanted free agents",
+      "disputedHint": "Free agents other clubs want this week"
     },
     "attributeFilters": {
       "attributes": "Attribute filters",
@@ -4335,7 +4337,9 @@
       "saleHint": "On his club's sale list",
       "loanHint": "His club would loan him out today",
       "preContractHint": "Contract ends in under 6 months: a pre-contract is possible",
-      "freeHint": "No club: signs without a fee"
+      "freeHint": "No club: signs without a fee",
+      "disputed": "Wanted",
+      "disputedHint": "AI clubs want to sign him this week: he asks more to sign"
     }
   },
   "fastForward": {
@@ -4569,7 +4573,9 @@
       "searchPlaceholder": "Search",
       "nation": "Country",
       "allNations": "All countries",
-      "emptyFiltered": "No retired player with these filters."
+      "emptyFiltered": "No retired player with these filters.",
+      "year": "Year retired",
+      "allYears": "All years"
     },
     "managers": {
       "detail": {

@@ -61,6 +61,12 @@ function weekKey(date: string): string {
   return d.toISOString().slice(0, 10);
 }
 
+/** A free agent is in demand this week (`FREE_DISPUTED_SHARE` of them, drawn by player and week); a pre-contract always is. */
+export function freeAgentDisputed(playerId: string, kind: FreeSigningKind, date: string): boolean {
+  if (kind === "pre") return true;
+  return mulberry32(seedFrom(`free-disputed:${playerId}:${weekKey(date)}`))() < F.FREE_DISPUTED_SHARE;
+}
+
 /**
  * The AI clubs competing for him this week: a need in his line and rating band, room in the squad and in the wage cap,
  * transfer budget for the bonus, under the world top-25 limit. Each enters with `RIVAL_CHANCE × urgency`, at most
@@ -80,6 +86,7 @@ export function freeSigningRivals(args: {
   top?: ReadonlySet<string>;
 }): FreeSigningRival[] {
   const { player, kind } = args;
+  if (!freeAgentDisputed(player.id, kind, args.date)) return [];
   const rating = playerOverallRating(player);
   const rng = mulberry32(seedFrom(`free-signing:${player.id}:${kind}:${weekKey(args.date)}`));
   const baseAsk = signingBonusAsk(player, kind, 0);

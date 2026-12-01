@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test";
 import type { RosterPlayer, Squad } from "@/types/playerTypes";
-import { freeArrivalCtx, freeSigningRivals, freeSigningScore, preferredRival, signingBonusAsk } from "@/Domain/negotiation/freeSigning";
+import { freeAgentDisputed, freeArrivalCtx, freeSigningRivals, freeSigningScore, preferredRival, signingBonusAsk } from "@/Domain/negotiation/freeSigning";
 import { playerMarketValue } from "@/Domain/negotiation/askingPrice";
 import { contractDemand, demandBreakdown, freeWaitMult } from "@/Domain/contracts/contracts";
 import { NEGOTIATION } from "@/Domain/negotiation/negotiationConfig";
@@ -78,6 +78,17 @@ describe("rivals", () => {
 
   test("a free agent's rivals offer no bonus", () => {
     for (const r of freeSigningRivals({ ...args, kind: "free" })) expect(r.bonus).toBe(0);
+  });
+
+  test("about half the free agents are in demand in a week; the rest have no rival (12.50)", () => {
+    let disputed = 0;
+    for (let i = 0; i < 2000; i++) if (freeAgentDisputed(`p${i}`, "free", "2026-10-07")) disputed++;
+    expect(disputed / 2000).toBeGreaterThan(0.45);
+    expect(disputed / 2000).toBeLessThan(0.55);
+    expect(freeAgentDisputed("x", "pre", "2026-10-07")).toBe(true);
+    let calm = 0;
+    while (freeAgentDisputed(`calm${calm}`, "free", "2026-10-07")) calm++;
+    expect(freeSigningRivals({ ...args, kind: "free", player: { ...target, id: `calm${calm}` } })).toEqual([]);
   });
 
   test("no need for him, no rival", () => {

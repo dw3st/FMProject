@@ -3,7 +3,7 @@ import { requireSeat } from "@/backend/auth/middleware";
 import { withSaveLock } from "@/backend/saveLock";
 import { humanClub, nextSeasonEndOf } from "@/backend/achievementRoutes";
 import { recordMoney } from "@/backend/FinancialService";
-import { filterRetired, isLegend, legendAvailable, legendHireFee, legendOffer, legendPlayer } from "@/Domain/achievements/shop";
+import { filterRetired, isLegend, legendAvailable, legendHireFee, legendPlayer } from "@/Domain/achievements/shop";
 import { generateReborn } from "@/Domain/retirement/retirement";
 import { YOUTH } from "@/Domain/youth/youthConfig";
 import type { RetiredPlayer, RosterPlayer, Squad } from "@/types/playerTypes";
@@ -39,23 +39,25 @@ export const rebornRoutes = {
     }
     const allRetired = await saveService.getRetired(saveId);
     let retired = [...allRetired].reverse();
-    // Only the legends of this manager's list for the season can come back (the shop's rotation, tester report).
-    const { season, start: seasonStart } = await nextSeasonEndOf(saveId, auth.seatId);
-    const offered = new Set(legendOffer(allRetired, { saveId, seatId: auth.seatId, season, seasonStart }).map((r) => r.id));
+    // Any legend still out of the game can come back for money, one per season (tester report, 12.50).
+    const { season } = await nextSeasonEndOf(saveId, auth.seatId);
     if (q.get("mine") === "1") {
       const meta = await saveService.getSeatMeta(saveId, auth.seatId);
       retired = retired.filter((r) => r.squadId === meta?.clubId);
     }
     if (q.get("legends") === "1") {
       retired = retired.filter(isLegend);
-      retired.sort((a, b) => Number(offered.has(b.id) && legendAvailable(b)) - Number(offered.has(a.id) && legendAvailable(a)));
+      retired.sort((a, b) => Number(legendAvailable(b)) - Number(legendAvailable(a)));
     }
     const favorites = new Set((await saveService.getSeat(saveId, auth.seatId))?.retiredFavorites ?? []);
     if (q.get("favorites") === "1") retired = retired.filter((r) => favorites.has(r.id));
     // Name search, nationality and "highlights only" (tester reports); the nations offered are the list's before them.
     const nations = [...new Set(retired.map((r) => r.nationality).filter((n): n is string => !!n))].sort();
+    const years = [...new Set(retired.map((r) => Number(r.retiredOn.slice(0, 4))).filter((y) => Number.isInteger(y)))].sort((a, b) => b - a);
     const search = (q.get("q") ?? "").slice(0, 60);
-    retired = filterRetired(retired, { q: search, nation: q.get("nation") ?? "", notable: q.get("notable") === "1" });
+    const yearParam = q.get("year");
+    const year = yearParam && /^\d{4}$/.test(yearParam) ? Number(yearParam) : undefined;
+    retired = filterRetired(retired, { q: search, nation: q.get("nation") ?? "", notable: q.get("notable") === "1", year });
     const index = await saveService.getSquadIndex(saveId);
     const managers = retired.some((r) => r.legendBy) ? await saveService.getManagers(saveId) : [];
     const managerName = (seatId: string) => managers.find((m) => m.seatId === seatId)?.name ?? null;
@@ -63,7 +65,7 @@ export const rebornRoutes = {
       const { statsAtRetirement: _, ...r } = full;
       // A legend of the list: who brought him back, or the fee to bring him back (tester report).
       const legend = isLegend(full) ? {
-        fee: legendAvailable(full) && offered.has(full.id) ? legendHireFee(full) : null,
+        fee: legendAvailable(full) ? legendHireFee(full) : null,
         back: full.legendBy
           ? { via: full.legendVia ?? "points", mine: full.legendBy === auth.seatId, manager: managerName(full.legendBy), on: full.legendOn ?? null }
           : full.rebornOffer === "accepted"
@@ -73,12 +75,12 @@ export const rebornRoutes = {
       return { ...r, clubName: index.byId(r.squadId)?.name ?? r.history?.at(-1)?.clubName ?? null, legend, favorite: favorites.has(r.id) };
     });
     const thisSeason = (await saveService.getAchievements(saveId, auth.seatId)).bought.legendMoneySeason === season;
-    return Response.json({ total: retired.length, items, nations, legendHire: { thisSeason } });
+    return Response.json({ total: retired.length, items, nations, years, legendHire: { thisSeason } });
   },
 
   /**
    * `POST` - brings a retired legend back to the academy for money, no points (tester report): one per season per
-   * manager, each legend once in the world, only from this manager's list of the season (`legendOffer`). 409 `noClub` / `alreadyBought` / `noMoney` / `offerClosed`, 400 `youthFull`.
+   * manager, each legend once in the world, any legend still out of the game (12.50). 409 `noClub` / `alreadyBought` / `noMoney` / `offerClosed`, 400 `youthFull`.
    */
   "/api/saves/:saveId/legends/:retiredId/hire": async (req: Req) => {
     const saveId = req.params.saveId!;
@@ -95,8 +97,6 @@ export const rebornRoutes = {
       const all = await saveService.getRetired(saveId);
       const rec = all.find((r) => r.id === retiredId);
       if (!rec || !legendAvailable(rec)) return Response.json({ error: "offerClosed" }, { status: 409 });
-      const offer = legendOffer(all, { saveId, seatId: auth.seatId, season: season.season, seasonStart: season.start });
-      if (!offer.some((r) => r.id === retiredId)) return Response.json({ error: "offerClosed" }, { status: 409 });
       if ((club.squad.youth ?? []).length >= YOUTH.MAX_SIZE) return Response.json({ error: "youthFull" }, { status: 400 });
       const fee = legendHireFee(rec);
       if ((club.squad.finances?.budget ?? 0) < fee) return Response.json({ error: "noMoney", fee }, { status: 409 });

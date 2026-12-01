@@ -31,6 +31,15 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.50",
+    date: "2026-12-01",
+    time: "23:55",
+    items: [
+      { tab: "market", pt: "Jogadores livres: só cerca de metade tem outros clubes interessados na semana. Os outros assinam pelo salário que pedem. No olheiro, o selo Em disputa e o filtro Livres em disputa mostram quem está sendo disputado.", en: "Free agents: only about half have other clubs after them in a week. The rest sign for the wage they ask. In the scout, the Wanted label and the Wanted free agents filter show who is in demand." },
+      { tab: "stats", pt: "Lendas do clube: dá para trazer qualquer lenda que ainda não voltou, não só as da lista da temporada (continua uma por temporada). Novo filtro por ano de aposentadoria.", en: "Club legends: any legend not yet back can be brought in, not only the season's list (still one per season). New filter by year retired." },
+    ],
+  },
+  {
     version: "12.49",
     date: "2026-12-01",
     time: "23:50",

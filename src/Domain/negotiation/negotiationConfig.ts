@@ -88,6 +88,8 @@ export const NEGOTIATION = {
     BONUS_WEIGHT: 0.2,
     /** Each fitting AI club enters with this chance × need urgency; at most MAX_RIVALS. */
     RIVAL_CHANCE: 0.6,
+    /** Share of the free agents with clubs after them in a given week; the rest sign for their demand (tester report, 12.50). Pre-contracts always draw rivals. */
+    FREE_DISPUTED_SHARE: 0.5,
     MAX_RIVALS: 2,
     /** A rival offers wage = its own demand × (1 + rng × WAGE_SPREAD) and bonus = ask × (BONUS_MIN + rng × BONUS_SPREAD). */
     WAGE_SPREAD: 0.12,
