@@ -9541,7 +9541,8 @@
       "wood": "Madeira",
       "grass": "Rolos de grama",
       "fabric": "Tecido",
-      "electronics": "Eletrônicos"
+      "electronics": "Eletrônicos",
+      "plastic": "Plástico"
     },
     "recipe": {
       "title": "Componentes",

@@ -41,7 +41,7 @@ export function maxOrderQty(component: ComponentId, stock: { materials: Partial<
 export type EnqueueError = "locked" | "invalidQty" | "queueFull" | "missingMaterials";
 
 export function enqueue(c: ClubCraft, req: { component: ComponentId; qty: number; goodShare?: number }, ctx: WorkshopCtx): { craft: ClubCraft } | { error: EnqueueError } {
-  if (!Number.isInteger(req.qty) || req.qty < 1 || req.qty > 500) return { error: "invalidQty" };
+  if (!Number.isInteger(req.qty) || req.qty < 1 || req.qty > CRAFT.MAX_ORDER) return { error: "invalidQty" };
   if (CRAFT.RECIPES[req.component].minLevel > c.workshop) return { error: "locked" };
   if (c.queue.length >= CRAFT.MAX_QUEUE) return { error: "queueFull" };
   if (req.goodShare !== undefined && !(req.goodShare >= 0 && req.goodShare <= 1)) return { error: "invalidQty" };

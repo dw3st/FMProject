@@ -171,7 +171,7 @@ function StandExpansion({ data, stand, seats, onSeats, nf, onOpen }: {
     const n = FACILITIES.SEATS_MIN + i * FACILITIES.SEATS_STEP;
     return { key: String(n), label: `+${n / 1000}K` };
   });
-  const build = standBuild(data, Math.round(seats * data.seatCost));
+  const build = standBuild(data, Math.round(seats * data.seatCost), seats);
   const parts = (Object.keys(build.recipe) as (keyof typeof build.recipe)[]).map((id) => t(`craft.component.${id}`).toLowerCase()).join(", ");
   const running = runningWorksOf(data.facilities.projects, "stadium");
   return (

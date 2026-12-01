@@ -1,6 +1,6 @@
 import { allowanceShare, materialsWorth } from "@/Domain/craft/allowance";
 import { CRAFT } from "@/Domain/craft/craftConfig";
-import { addMaterials } from "@/Domain/craft/stock";
+import { addMaterials, normalizeStock } from "@/Domain/craft/stock";
 import { advanceQueue, newCraft } from "@/Domain/craft/workshop";
 import { wageRevenueBasisOf } from "@/Domain/finance/wages";
 import { foremanSpeedOf, foremanStarsOf } from "@/Domain/staff/staff";
@@ -10,7 +10,10 @@ import type { Squad } from "@/types/playerTypes";
 
 /** The facilities with a craft state: a new one (workshop 1 and a stock worth `INITIAL_STOCK_SHARE` of the revenue). */
 export function ensureCraft(f: ClubFacilities, squad: Squad): ClubFacilities {
-  if (f.craft) return f;
+  if (f.craft) {
+    const stock = normalizeStock(f.craft.stock);
+    return stock === f.craft.stock ? f : { ...f, craft: { ...f.craft, stock } };
+  }
   const revenue = wageRevenueBasisOf(squad);
   const c = newCraft();
   const stock = addMaterials(c.stock, "standard", materialsWorth(revenue * CRAFT.INITIAL_STOCK_SHARE, revenue));

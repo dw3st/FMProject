@@ -1,6 +1,6 @@
 // src/types/craftTypes.ts
 /** Craft of the club's facilities (`docs/superpowers/specs/2026-11-18-club-craft-design.md`). Human club only. */
-export type MaterialId = "concrete" | "steel" | "wood" | "grass" | "fabric" | "electronics";
+export type MaterialId = "concrete" | "steel" | "wood" | "grass" | "fabric" | "electronics" | "plastic";
 export type ComponentId = "beam" | "slab" | "turfPanel" | "seat" | "floodlight" | "gymKit" | "medKit" | "furniture";
 export type Supplier = "standard" | "good";
 export type CraftQuality = "common" | "good" | "excellent";

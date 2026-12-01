@@ -9556,7 +9556,8 @@
       "wood": "Wood",
       "grass": "Turf rolls",
       "fabric": "Fabric",
-      "electronics": "Electronics"
+      "electronics": "Electronics",
+      "plastic": "Plastic"
     },
     "recipe": {
       "title": "Components",

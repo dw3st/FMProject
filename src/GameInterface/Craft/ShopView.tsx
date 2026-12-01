@@ -1,3 +1,4 @@
+import { CRAFT, MATERIALS } from "@/Domain/craft/craftConfig";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Button } from "@/GameInterface/ui/Button";
@@ -13,12 +14,12 @@ import { materialTotal } from "@/Domain/craft/shortfall";
 import { formatEuros } from "@/Domain/money";
 import type { MaterialCounts, MaterialId, Supplier } from "@/types/craftTypes";
 
-const MAX_LINE = 10_000;
+const MAX_LINE = CRAFT.MAX_BUY;
 type Qty = Record<MaterialId, Record<Supplier, number>>;
 
 const qtyFrom = (cart: MaterialCounts | null): Qty => {
   const out = {} as Qty;
-  for (const m of ["concrete", "steel", "wood", "grass", "fabric", "electronics"] as MaterialId[]) {
+  for (const m of MATERIALS) {
     out[m] = { standard: Math.min(MAX_LINE, cart?.[m] ?? 0), good: 0 };
   }
   return out;

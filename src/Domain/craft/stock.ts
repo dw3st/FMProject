@@ -9,6 +9,13 @@ export function emptyStock(): CraftStock {
   };
 }
 
+/** A stock saved before a material or component existed gets it at zero (old saves, 12.49 plastic). */
+export function normalizeStock(s: CraftStock): CraftStock {
+  if (MATERIALS.every((m) => s.materials[m]) && COMPONENTS.every((c) => s.components[c])) return s;
+  const e = emptyStock();
+  return { materials: { ...e.materials, ...s.materials }, components: { ...e.components, ...s.components } };
+}
+
 export function addMaterials(s: CraftStock, supplier: Supplier, add: MaterialCounts): CraftStock {
   const materials = { ...s.materials };
   for (const [m, n] of Object.entries(add) as [keyof MaterialCounts, number][]) {

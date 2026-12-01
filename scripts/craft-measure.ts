@@ -7,7 +7,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { CRAFT } from "@/Domain/craft/craftConfig";
-import { componentValue, recipeFor, recipeValue } from "@/Domain/craft/recipes";
+import { componentValue, recipeFor, recipeValue, worksRecipe } from "@/Domain/craft/recipes";
 import { allowanceShare } from "@/Domain/craft/allowance";
 import { benchCount, jobDays } from "@/Domain/craft/workshop";
 import { initialFacilities, quoteProject, seatCost, type ProjectQuote } from "@/Domain/facilities/facilities";
@@ -76,11 +76,12 @@ for (const { slug, weight } of LEAGUES) {
       { type: "workshop 2", f, req: "workshop" },
     ];
     for (const { type, f: ff, req } of reqs) {
-      let q: Pick<ProjectQuote, "kind" | "cost" | "weeks" | "item"> | null;
+      let q: Pick<ProjectQuote, "kind" | "cost" | "weeks" | "item" | "seats" | "to"> | null;
       if (req === "workshop") q = { kind: "workshop" as never, cost: Math.round(revenue * CRAFT.WORKSHOP_COST[2]!), weeks: 0 };
       else q = quoteProject(ff, req, ctx);
       if (!q || q.cost <= 0) continue;
-      const recipe = recipeFor({ kind: q.kind, ...(q.item ? { item: q.item } : {}) }, q.cost, revenue);
+      const recipe = req === "workshop" ? recipeFor({ kind: "workshop" }, q.cost, revenue)
+        : worksRecipe({ kind: q.kind, ...(q.item ? { item: q.item } : {}), ...(q.seats ? { seats: q.seats } : {}), ...(q.to !== undefined ? { to: q.to } : {}) }, q.cost, revenue, ff);
       const units = Object.values(recipe).reduce((s, n) => s + (n ?? 0), 0);
       add(type, {
         label: `${squad.name}${q.item ? ` ${q.item}` : ""}`, cost: q.cost, value: recipeValue(recipe, revenue), units,

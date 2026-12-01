@@ -316,7 +316,7 @@ function JobPanel({
         ...base, label: `${t("clubTabs.area.stadium")} · ${t(`facilities.stand.${stand}`)}`,
         title: t("clubTabs.job.stand", { seats: nf(seats) }),
         about: t("clubTabs.job.standAbout", { now: nf(current), capacity: nf(data.capacity + seats) }),
-        weeks: standWeeks(seats), build: standBuild(data, cost), request: { kind: "stand", stand, seats },
+        weeks: standWeeks(seats), build: standBuild(data, cost, seats), request: { kind: "stand", stand, seats },
       };
     }
     if (job.kind === "turf") {

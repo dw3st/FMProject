@@ -1,5 +1,5 @@
 import { CRAFT } from "@/Domain/craft/craftConfig";
-import { recipeFor } from "@/Domain/craft/recipes";
+import { worksRecipe } from "@/Domain/craft/recipes";
 import { missingComponents } from "@/Domain/craft/stock";
 import type { AcademyEffects, TrainingGroundEffects } from "@/Domain/facilities/facilities";
 import type { ComponentId } from "@/types/craftTypes";
@@ -9,9 +9,9 @@ import { formatSigned } from "@/GameInterface/formatDate";
 
 type TFn = (key: string, opts?: Record<string, unknown>) => string;
 
-/** What a stand expansion takes from the stock: priced like the server's quote (seats × seat cost), its mix. */
-export function standBuild(data: FacilitiesViewData, cost: number): RecipeBuild {
-  const recipe = recipeFor({ kind: "stand" }, cost, data.revenue);
+/** What a stand expansion takes from the stock: one seat per seat added and the structure for the rest of the cost (as the server). */
+export function standBuild(data: FacilitiesViewData, cost: number, seats: number): RecipeBuild {
+  const recipe = worksRecipe({ kind: "stand", seats }, cost, data.revenue, data.facilities);
   const missing = data.stock ? missingComponents(data.stock, recipe) : recipe;
   const workshop = data.facilities.craft?.workshop ?? 1;
   const locked = (Object.keys(recipe) as ComponentId[]).filter((id) => CRAFT.RECIPES[id].minLevel > workshop);

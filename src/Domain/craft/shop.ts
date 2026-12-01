@@ -2,6 +2,7 @@
 import { CRAFT } from "@/Domain/craft/craftConfig";
 import { addDays } from "@/Domain/dates";
 import { mulberry32, seedFrom } from "@/Domain/rng";
+import { materialBasePrice } from "@/Domain/craft/recipes";
 import type { MaterialId, Supplier } from "@/types/craftTypes";
 
 /** The Monday on or before `date` (YYYY-MM-DD). */
@@ -13,7 +14,7 @@ export function mondayOf(date: string): string {
 /** Price of one unit this week (before supplier and discount). */
 export function weekPrice(saveId: string, material: MaterialId, date: string, revenue: number): number {
   const u = mulberry32(seedFrom(`craft:${saveId}:${material}:${mondayOf(date)}`))() * 2 - 1;
-  return Math.max(1, Math.round(Math.max(0, revenue) * CRAFT.MATERIAL_SHARE[material] * (1 + CRAFT.PRICE_NOISE * u)));
+  return Math.max(1, Math.round(materialBasePrice(material, revenue) * (1 + CRAFT.PRICE_NOISE * u)));
 }
 
 export function unitPrice(week: number, supplier: Supplier, board: number): number {

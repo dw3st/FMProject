@@ -1,3 +1,4 @@
+import { CRAFT } from "@/Domain/craft/craftConfig";
 import { useContext, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Button } from "@/GameInterface/ui/Button";
@@ -18,7 +19,7 @@ import { componentUses, orderShort } from "@/Domain/craft/craftHelp";
 import type { ComponentId, MaterialId } from "@/types/craftTypes";
 
 const LABEL = "font-display font-bold uppercase tracking-[0.08em] text-[13px] text-muted-foreground";
-const MAX_QTY = 500;
+const MAX_QTY = CRAFT.MAX_ORDER;
 /** A bordered secondary button (same as the club tabs' "Make", "Buy"). */
 const OUTLINE = "!border !border-solid !border-border !bg-card !text-foreground hover:!border-primary";
 type SupplierPick = "auto" | "standard" | "good";

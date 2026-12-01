@@ -2,7 +2,9 @@
 import type { ComponentId, CraftQuality, MaterialId, MaterialCounts } from "@/types/craftTypes";
 import type { FacilityItemId } from "@/types/facilityTypes";
 
-export const MATERIALS: readonly MaterialId[] = ["concrete", "steel", "wood", "grass", "fabric", "electronics"];
+export const MATERIALS: readonly MaterialId[] = ["concrete", "steel", "wood", "grass", "fabric", "electronics", "plastic"];
+/** Materials the board sends and a new workshop starts with (plastic is bought: it has a fixed price). */
+export const GIFT_MATERIALS: readonly MaterialId[] = ["concrete", "steel", "wood", "grass", "fabric", "electronics"];
 export const COMPONENTS: readonly ComponentId[] = ["beam", "slab", "turfPanel", "seat", "floodlight", "gymKit", "medKit", "furniture"];
 export const QUALITIES: readonly CraftQuality[] = ["common", "good", "excellent"];
 
@@ -13,8 +15,13 @@ export const CRAFT = {
    * level-3 workshop, and the small repairs still cost within ±5% of the old quote.
    */
   MATERIAL_SHARE: {
-    concrete: 4.5e-05, steel: 0.00012, wood: 4.5e-05, grass: 9e-05, fabric: 4.5e-05, electronics: 0.00015,
+    concrete: 4.5e-05, steel: 0.00012, wood: 4.5e-05, grass: 9e-05, fabric: 4.5e-05, electronics: 0.00015, plastic: 0,
   } as Record<MaterialId, number>,
+  /**
+   * Materials with a price in EUR, the same for every club (12.49, user request: a seat costs the same everywhere, so
+   * +2000 seats asks 2000 seats).
+   */
+  FIXED_PRICE: { plastic: 30 } as Partial<Record<MaterialId, number>>,
   /** Weekly price noise: base × (1 + NOISE × u), u in [−1, 1]. */
   PRICE_NOISE: 0.1,
   GOOD_SUPPLIER_MULT: 1.15,
@@ -24,8 +31,9 @@ export const CRAFT = {
   RECIPES: {
     beam: { materials: { steel: 3, concrete: 1 }, days: 2, minLevel: 1 },
     slab: { materials: { concrete: 4 }, days: 2, minLevel: 1 },
-    turfPanel: { materials: { grass: 3 }, days: 1, minLevel: 1 },
-    seat: { materials: { wood: 2, fabric: 1 }, days: 1, minLevel: 1 },
+    turfPanel: { materials: { grass: 1 }, days: 0.5, minLevel: 1 },
+    /** One plastic seat; a bench makes about 200 a day (5 per 0.025 days). */
+    seat: { materials: { plastic: 1 }, days: 0.025, minLevel: 1 },
     floodlight: { materials: { steel: 2, electronics: 2 }, days: 3, minLevel: 2 },
     gymKit: { materials: { steel: 2, electronics: 1 }, days: 2, minLevel: 3 },
     medKit: { materials: { fabric: 1, electronics: 2 }, days: 2, minLevel: 3 },
@@ -42,7 +50,7 @@ export const CRAFT = {
   WORKSHOP_MIX: { beam: 2, slab: 1, furniture: 1 } as Partial<Record<ComponentId, number>>,
   ITEM_MIX: {
     stadiumPitch: { turfPanel: 1 },
-    seats: { seat: 3, furniture: 1 },
+    seats: { seat: 3, slab: 1 },
     stadiumStructure: { beam: 2, floodlight: 2 },
     trainingPitches: { turfPanel: 1 },
     gym: { gymKit: 2, beam: 1 },
@@ -52,6 +60,23 @@ export const CRAFT = {
     academyPitches: { turfPanel: 1 },
     academyLodging: { furniture: 2, slab: 1 },
   } as Record<FacilityItemId, Partial<Record<ComponentId, number>>>,
+  /**
+   * Countable parts of each item (12.49): a works asks these whole (a repair the share it restores), and the mix's
+   * other components fill the rest of the cost. The seats item and the comfort works ask one seat per stadium seat.
+   */
+  ITEM_UNITS: {
+    stadiumPitch: { turfPanel: 72 },
+    trainingPitches: { turfPanel: 90 },
+    academyPitches: { turfPanel: 72 },
+    stadiumStructure: { floodlight: 40 },
+    gym: { gymKit: 20 },
+    physio: { medKit: 15 },
+    canteen: { furniture: 30 },
+    academyLodging: { furniture: 40 },
+  } as Partial<Record<FacilityItemId, Partial<Record<ComponentId, number>>>>,
+  /** Largest workshop order and shop line. */
+  MAX_ORDER: 20_000,
+  MAX_BUY: 50_000,
   /** Workshop upgrade cost as a share of the annual revenue, by the level reached (2..5). */
   WORKSHOP_COST: [0, 0, 0.004, 0.008, 0.014, 0.022],
   /** Quality draw: excellent = EXC_BASE + score, good = GOOD, the rest common. */

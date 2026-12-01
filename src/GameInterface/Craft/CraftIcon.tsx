@@ -11,6 +11,7 @@ const TONE: Record<MaterialId | ComponentId, string> = {
   grass: "bg-primary/25 text-primary",
   fabric: "bg-chart-5/25 text-chart-5",
   electronics: "bg-chart-2/25 text-chart-2",
+  plastic: "bg-chart-3/25 text-chart-3",
   beam: "bg-chart-1/25 text-chart-1",
   slab: "bg-muted-foreground/25 text-foreground",
   turfPanel: "bg-primary/25 text-primary",

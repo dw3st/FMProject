@@ -33,7 +33,7 @@ describe("craft help", () => {
   });
 
   test("material uses list the components that take it", () => {
-    expect(materialUses("grass")).toEqual([{ component: "turfPanel", per: 3 }]);
+    expect(materialUses("grass")).toEqual([{ component: "turfPanel", per: 1 }]);
     expect(materialUses("electronics").map((u) => u.component)).toEqual(["floodlight", "gymKit", "medKit"]);
   });
 

@@ -31,6 +31,15 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.49",
+    date: "2026-12-01",
+    time: "23:50",
+    items: [
+      { tab: "club", pt: "Obras pedem peças de verdade: ampliar 2.000 lugares pede 2.000 cadeiras, trocar o conforto pede uma cadeira por lugar do estádio, um gramado pede as placas de grama do campo inteiro, e o mesmo com refletores, aparelhos da academia, kits médicos e móveis. Concreto e aço completam o resto da obra.", en: "Works ask real parts: adding 2,000 seats asks 2,000 seats, new comfort asks one seat per stadium seat, a pitch asks the turf panels of the whole pitch, and the same for floodlights, gym machines, medical kits and furniture. Concrete and steel make up the rest of the works." },
+      { tab: "club", pt: "Material novo na loja: plástico, com o mesmo preço para todos os clubes. Cada cadeira leva um, e a bancada faz cerca de 200 por dia. Pedidos da oficina vão até 20.000 unidades.", en: "New material in the shop: plastic, at the same price for every club. Each seat takes one, and a bench makes about 200 a day. Workshop orders go up to 20,000 units." },
+    ],
+  },
+  {
     version: "12.48",
     date: "2026-12-01",
     time: "23:25",

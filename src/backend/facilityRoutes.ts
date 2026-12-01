@@ -12,7 +12,7 @@ import {
   validSeats, weeklyUpkeep, withFacilities, type ProjectQuote,
 } from "@/Domain/facilities/facilities";
 import { CRAFT } from "@/Domain/craft/craftConfig";
-import { recipeFor } from "@/Domain/craft/recipes";
+import { worksRecipe } from "@/Domain/craft/recipes";
 import { shareOf } from "@/Domain/craft/recycle";
 import { addComponents, missingComponents, takeComponents, worksQuality } from "@/Domain/craft/stock";
 import type { ComponentCounts, ComponentId } from "@/types/craftTypes";
@@ -55,7 +55,7 @@ async function loadHuman(saveId: string, seatId: string, service: SaveService = 
   // A save from before the items (Etapa 34) has facilities without `items`: set up again (no migration).
   if (!squad.facilities?.items) squad = await withInitialFacilities(squad, entry.leagueSlug);
   // The workshop and its stock (craft, spec 2026-11-18): created on first read, written by the first write.
-  if (!squad.facilities!.craft) squad = { ...squad, facilities: ensureCraft(squad.facilities!, squad) };
+  squad = { ...squad, facilities: ensureCraft(squad.facilities!, squad) };
   return {
     meta, squad, ref: { leagueSlug: entry.leagueSlug, clubSlug: entry.stem },
     date: meta.currentDate ?? new Date().toISOString().slice(0, 10),
@@ -105,7 +105,10 @@ interface Build {
 }
 
 function buildOf(quote: ProjectQuote, f: ClubFacilities, revenue: number): Build {
-  const recipe = recipeFor({ kind: quote.kind, ...(quote.item ? { item: quote.item } : {}) }, quote.cost, revenue);
+  const recipe = worksRecipe({
+    kind: quote.kind, ...(quote.item ? { item: quote.item } : {}), ...(quote.seats ? { seats: quote.seats } : {}),
+    ...(quote.to !== undefined ? { to: quote.to } : {}),
+  }, quote.cost, revenue, f);
   const missing = missingComponents(f.craft!.stock, recipe);
   const locked = (Object.keys(recipe) as ComponentId[]).filter((id) => CRAFT.RECIPES[id].minLevel > f.craft!.workshop);
   return { recipe, missing, locked, canBuild: Object.keys(missing).length === 0 };

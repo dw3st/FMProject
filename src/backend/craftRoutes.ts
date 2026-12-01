@@ -10,7 +10,7 @@ import { isPresident } from "@/Domain/ownClub/ownClub";
 import { FOUNDED } from "@/Domain/ownClub/ownClubConfig";
 import { allowanceShare } from "@/Domain/craft/allowance";
 import { COMPONENTS, CRAFT, MATERIALS } from "@/Domain/craft/craftConfig";
-import { recipeFor } from "@/Domain/craft/recipes";
+import { recipeFor, worksRecipe } from "@/Domain/craft/recipes";
 import { shareOf } from "@/Domain/craft/recycle";
 import { orderTotal, unitPrice, weekPrice, type OrderLine } from "@/Domain/craft/shop";
 import { addComponents, addMaterials, takeComponents } from "@/Domain/craft/stock";
@@ -67,7 +67,7 @@ function recycleBack(squad: Squad, item: Parameters<typeof itemValue>[1]) {
   const revenue = wageRevenueBasisOf(squad);
   const level = squad.facilities!.items[item].level;
   const value = itemValue(revenue, item, level) * FACILITIES.REPAIR.COST_SHARE * worksSizeFactor(level);
-  return shareOf(recipeFor({ kind: "upgrade", item }, value, revenue), CRAFT.RECYCLE_RETURN);
+  return shareOf(worksRecipe({ kind: "upgrade", item }, value, revenue, squad.facilities!), CRAFT.RECYCLE_RETURN);
 }
 
 function view(saveId: string, c: Club) {
@@ -124,7 +124,7 @@ function route(method: "GET" | "POST", fn: (req: Req, saveId: string, seatId: st
 
 const isMaterial = (v: unknown): v is MaterialId => typeof v === "string" && (MATERIALS as readonly string[]).includes(v);
 const isComponent = (v: unknown): v is ComponentId => typeof v === "string" && (COMPONENTS as readonly string[]).includes(v);
-const MAX_BUY = 10_000;
+const MAX_BUY = CRAFT.MAX_BUY;
 const MAX_ORDER_LINES = 12;
 
 /**
