@@ -3489,6 +3489,11 @@
     "note": "triado antes de 16/11",
     "on": "2026-11-17"
   },
+  "f08f306d": {
+    "status": "done",
+    "note": "12.50",
+    "on": "2026-12-01"
+  },
   "f1070b94": {
     "status": "done",
     "note": "triado antes de 16/11",
@@ -3598,6 +3603,11 @@
     "status": "done",
     "note": "triado antes de 16/11",
     "on": "2026-11-17"
+  },
+  "fbe035a5": {
+    "status": "done",
+    "note": "12.50",
+    "on": "2026-12-01"
   },
   "fc0f1124": {
     "status": "done",
