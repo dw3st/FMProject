@@ -16,6 +16,10 @@ import type { SeatMeta } from "@/backend/SaveService";
 import { goalStatus, parseGoal, promotionPicks } from "@/Domain/youth/youthGoals";
 import { memberStars } from "@/Domain/staff/staff";
 import { coursePriceOf } from "@/Domain/staff/trustedStaff";
+import { isGraduateAction, withoutGraduating } from "@/Domain/youth/graduates";
+import { initMarketState } from "@/Domain/transfer/marketRotation";
+import { emptySeatMarket } from "@/Domain/market/seatMarket";
+import type { MarketState } from "@/types/transferMarketTypes";
 
 type Req = Request & { params: Record<string, string> };
 
@@ -31,7 +35,7 @@ function parseIds(body: unknown): string[] | null {
 /** An academy player in the first team: first professional wage (`firstProWage`), the base contract's end, arrival from the academy. */
 function promotedPlayer(squad: Squad, player: RosterPlayer & { contract: NonNullable<RosterPlayer["contract"]> }, date: string): RosterPlayer {
   return {
-    ...player,
+    ...withoutGraduating(player),
     contract: { until: player.contract.until, wage: firstProWage(squad, player) },
     arrival: { squadId: squad.id, kind: "academy", on: date },
   };
@@ -214,7 +218,7 @@ export const youthRoutes = {
       await saveService.saveSquad(saveId, found.ref.leagueSlug, found.ref.clubSlug, next);
       if (leaving.length > 0) {
         const date = meta.currentDate ?? new Date().toISOString().slice(0, 10);
-        await saveService.writeFreeAgents(saveId, [...(await saveService.getFreeAgents(saveId)), ...leaving.map((p) => toFreeAgent(p, date))]);
+        await saveService.writeFreeAgents(saveId, [...(await saveService.getFreeAgents(saveId)), ...leaving.map((p) => toFreeAgent(withoutGraduating(p), date))]);
       }
       return Response.json({ released: leaving.map((p) => p.name), ...youthView(next, meta) });
     });
@@ -236,7 +240,7 @@ export const youthRoutes = {
       const next: Squad = { ...squad, youth: (squad.youth ?? []).filter((p) => !chosen.has(p.id)) };
       await saveService.saveSquad(saveId, found.ref.leagueSlug, found.ref.clubSlug, next);
       const date = meta.currentDate ?? new Date().toISOString().slice(0, 10);
-      await saveService.writeFreeAgents(saveId, [...(await saveService.getFreeAgents(saveId)), ...leaving.map((p) => toFreeAgent(p, date))]);
+      await saveService.writeFreeAgents(saveId, [...(await saveService.getFreeAgents(saveId)), ...leaving.map((p) => toFreeAgent(withoutGraduating(p), date))]);
       return Response.json(youthView(next, found.meta));
     });
   },
@@ -315,6 +319,50 @@ export const youthRoutes = {
     });
   },
 
+  /**
+   * `POST { action: "promote" | "sell" | "loan" | "release" }` - the manager's call on an academy graduate
+   * (`youth.md` → "Formandos"). Sell / loan promote him and put him on the sale or loan list. 400 `squadFull`,
+   * `invalidAction`; 404 not a graduate; 409 `noContract`.
+   */
+  "/api/saves/:saveId/youth/:playerId/graduate": async (req: Req) => {
+    const saveId = req.params.saveId!;
+    const playerId = req.params.playerId!;
+    const auth = requireSeat(req, saveId);
+    if (auth instanceof Response) return auth;
+    if (req.method !== "POST") return Response.json({ error: "method not allowed" }, { status: 405 });
+    const action = ((await req.json().catch(() => null)) as { action?: unknown } | null)?.action;
+    if (!isGraduateAction(action)) return Response.json({ error: "invalidAction" }, { status: 400 });
+    return withSaveLock(saveId, async () => {
+      const found = await loadHumanSquad(saveId, auth.seatId);
+      if (!found) return Response.json({ error: "squad not found" }, { status: 404 });
+      const { squad, meta } = found;
+      const date = meta.currentDate ?? "";
+      const player = squad.youth?.find((p) => p.id === playerId && p.graduating);
+      if (!player) return Response.json({ error: "player not found" }, { status: 404 });
+      const youth = (squad.youth ?? []).filter((p) => p.id !== playerId);
+      if (action === "release") {
+        const next: Squad = { ...squad, youth };
+        await saveService.saveSquad(saveId, found.ref.leagueSlug, found.ref.clubSlug, next);
+        await saveService.writeFreeAgents(saveId, [...(await saveService.getFreeAgents(saveId)), toFreeAgent(withoutGraduating(player), date)]);
+        return Response.json(youthView(next, meta));
+      }
+      if ((await humanRosterSize(saveService, saveId, auth.seatId, squad)) >= HUMAN_MAX_SQUAD) return Response.json({ error: "squadFull" }, { status: 400 });
+      if (!player.contract) return Response.json({ error: "noContract" }, { status: 409 });
+      const next: Squad = { ...squad, players: [...squad.players, promotedPlayer(squad, { ...player, contract: player.contract }, date)], youth };
+      await saveService.saveSquad(saveId, found.ref.leagueSlug, found.ref.clubSlug, next);
+      await saveService.writeAchievements(saveId, recordPromotion(await saveService.getAchievements(saveId, auth.seatId), playerId), auth.seatId);
+      if (action === "sell" || action === "loan") {
+        const market: MarketState = (await saveService.getMarket(saveId, auth.seatId))
+          ?? { ...initMarketState(await saveService.getAllSquads(saveId)), ...emptySeatMarket() };
+        const listed: MarketState = action === "sell"
+          ? { ...market, playerSellList: [...(market.playerSellList ?? []).filter((c) => c.playerId !== playerId), { playerId, priority: 1.0 }] }
+          : { ...market, playerLoanList: [...(market.playerLoanList ?? []).filter((id) => id !== playerId), playerId] };
+        await saveService.saveMarket(saveId, listed, auth.seatId);
+      }
+      return Response.json(youthView(next, meta));
+    });
+  },
+
   /** `POST` - dismiss an academy player; he joins the free-agent pool. */
   "/api/saves/:saveId/youth/:playerId/release": async (req: Req) => {
     const saveId = req.params.saveId!;
@@ -332,7 +380,7 @@ export const youthRoutes = {
       await saveService.saveSquad(saveId, found.ref.leagueSlug, found.ref.clubSlug, next);
       const date = meta.currentDate ?? new Date().toISOString().slice(0, 10);
       const pool = await saveService.getFreeAgents(saveId);
-      await saveService.writeFreeAgents(saveId, [...pool, toFreeAgent(player, date)]);
+      await saveService.writeFreeAgents(saveId, [...pool, toFreeAgent(withoutGraduating(player), date)]);
       return Response.json(youthView(next, found.meta));
     });
   },

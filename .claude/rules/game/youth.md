@@ -214,3 +214,7 @@ Report de tester 107866d4, spec `docs/superpowers/specs/2026-11-24-youth-trials-
 | Grande | 60 | 0,19 / 0,28 / 0,35 | 30 | 49 |
 
 Testes: `bun test src/Domain/youth src/backend/youthTrial.routes.test.ts`.
+
+## Fim da base (12.48)
+
+Pedido do usuário (o jovem sumia sem aviso). Só o clube humano. Na virada do país, quem chega ao limite de idade da base (`RELEASE_AGE`, o renascido aos 23) fica na base com `RosterPlayer.graduating { until }` = hoje + `YOUTH.GRADUATE_DAYS` (30) (`markGraduating`, `src/Domain/youth/graduates.ts`, com teste) e a caixa de entrada recebe `youth` / `graduating`. Quem a regra de dispensa automática pega sai na hora, como antes. Todo dia, quem passou do `until` vai aos livres (`dueGraduates`, mensagem `released`). `POST /api/saves/:id/youth/:playerId/graduate { action }` (guarda de lobby): `promote`, `sell` (promove e põe na lista de venda), `loan` (promove e põe na lista de empréstimo), `release` (aos livres); 400 `invalidAction` / `squadFull`, 404, 409 `noContract`. Tela: `GraduatesPopup` (`Squad/GraduatesPopup.tsx`) no Painel, uma vez por sessão do navegador enquanto houver formando, com os quatro botões por jovem; i18n `graduates.*`. A IA não muda (promove ou descarta na virada). Teste: `src/backend/youthGraduate.routes.test.ts`.

@@ -31,6 +31,19 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.48",
+    date: "2026-12-01",
+    time: "23:25",
+    items: [
+      { tab: "squad", pt: "Jovem que chega ao limite de idade da base não some mais: aparece uma janela para promover, promover e pôr à venda, promover e pôr para empréstimo, ou dispensar. Você tem 30 dias para decidir; sem decisão, ele sai livre.", en: "A youngster who reaches the academy age limit no longer just disappears: a window lets you promote him, promote and list him for sale or loan, or release him. You have 30 days to decide; undecided, he leaves free." },
+      { tab: "club", pt: "Oficina: botão Máx no pedido novo, com a maior quantidade que o estoque de materiais permite.", en: "Workshop: a Max button on a new order, with the largest quantity your material stock allows." },
+    ],
+    fixes: [
+      { tab: "squad", pt: "A resposta a um pedido de naturalização não passa mais para o pedido do jogador seguinte na caixa de entrada.", en: "Answering a naturalization request no longer carries over to the next player's request in the inbox." },
+      { tab: "squad", pt: "A mensagem da peneira conta as possíveis joias que você vê na lista, não as de verdade.", en: "The trial message counts the possible gems you see in the list, not the real ones." },
+    ],
+  },
+  {
     version: "12.47.3",
     date: "2026-11-30",
     time: "16:00",

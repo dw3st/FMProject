@@ -1,6 +1,7 @@
 import { describe, expect, test } from "bun:test";
 import { addMaterials } from "@/Domain/craft/stock";
-import { advanceQueue, benchCount, cancelJob, enqueue, jobDays, moveJob, newCraft, rollQuality } from "@/Domain/craft/workshop";
+import { advanceQueue, benchCount, cancelJob, enqueue, jobDays, maxOrderQty, moveJob, newCraft, rollQuality } from "@/Domain/craft/workshop";
+import { CRAFT as CRAFT_MAX } from "@/Domain/craft/craftConfig";
 
 const ctx = { saveId: "s1", clubId: "c1", foremanStars: 3, foremanSpeed: 1 };
 function withSteel(n: number) {
@@ -72,5 +73,20 @@ describe("workshop", () => {
       if (rollQuality(`k${i}`, 1, { foremanStars: 5, level: 5 }) === "excellent") exc5++;
     }
     expect(exc5).toBeGreaterThan(exc3);
+  });
+});
+
+
+describe("maxOrderQty", () => {
+  test("the scarcest material decides, by supplier", () => {
+    const [m, n] = (Object.entries(CRAFT_MAX.RECIPES.seat.materials) as [string, number][])[0]!;
+    const materials: Record<string, { standard: number; good: number }> = {};
+    for (const [k, per] of Object.entries(CRAFT_MAX.RECIPES.seat.materials)) materials[k] = { standard: per * 50, good: per * 50 };
+    materials[m] = { standard: n * 3, good: n * 4 };
+    expect(maxOrderQty("seat", { materials }, "auto", 500)).toBe(7);
+    expect(maxOrderQty("seat", { materials }, "standard", 500)).toBe(3);
+    expect(maxOrderQty("seat", { materials }, "good", 500)).toBe(4);
+    expect(maxOrderQty("seat", { materials }, "auto", 5)).toBe(5);
+    expect(maxOrderQty("seat", { materials: {} }, "auto", 500)).toBe(0);
   });
 });

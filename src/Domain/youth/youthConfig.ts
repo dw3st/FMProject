@@ -29,6 +29,8 @@ export const YOUTH = {
   MAX_SIZE: 18,
   /** A youth player not promoted by this age is released at the rollover. */
   RELEASE_AGE: 19,
+  /** Days the manager has to decide about an academy player who reached the age limit, then he leaves free. */
+  GRADUATE_DAYS: 30,
   /** Training sessions simulated per season for the academy (no matches). */
   SESSIONS_PER_SEASON: 240,
   /** AI clubs promote this many of the intake (the best), within the squad limit. */

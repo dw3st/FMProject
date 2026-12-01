@@ -206,7 +206,7 @@ export interface ContractInboxMessage extends InboxMessageBase {
  */
 export interface YouthInboxMessage extends InboxMessageBase {
   category: "youth";
-  kind:     "intake" | "released" | "goal" | "trial" | "trial_revealed";
+  kind:     "intake" | "released" | "graduating" | "goal" | "trial" | "trial_revealed";
   /** Trial only: youngsters seen and gems among them (seen). */
   trial?:   { count: number; gems: number; expires: string };
   /** Trial revealed only. */
@@ -218,8 +218,10 @@ export interface YouthInboxMessage extends InboxMessageBase {
   count?:   number;
   /** Intake only: the standout of the class. */
   best?:    { id: string; name: string; position: string };
-  /** Released only. */
+  /** Released / graduating only. */
   players?: { id: string; name: string }[];
+  /** Graduating only: the last day to decide. */
+  until?:   string;
 }
 
 /**

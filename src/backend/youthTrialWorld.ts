@@ -2,7 +2,14 @@ import { applyPressEffect } from "@/Domain/boardFans/boardFans";
 import { addDays } from "@/Domain/dates";
 import { effectiveStars } from "@/Domain/staff/staff";
 import { YOUTH_TRIAL as T } from "@/Domain/youth/trialConfig";
-import { emptyTrials, fameMult, generateTrialPlayers, revealOf } from "@/Domain/youth/trials";
+import { emptyTrials, fameMult, generateTrialPlayers, revealOf, trialGemSeen, trialKnowledge } from "@/Domain/youth/trials";
+import { overallAvg } from "@/Domain/playerRating";
+import { getMainRole } from "@/Domain/roles";
+import { uncertaintyOf } from "@/Domain/scouting/knowledge";
+import { seenOverallRange } from "@/Domain/scouting/seen";
+import { obscureForViewer } from "@/Domain/staff/staff";
+import { potentialBand } from "@/Domain/youth/potential";
+import type { TrialPlayerView } from "@/types/youthTrialTypes";
 import type { BoardState } from "@/types/boardTypes";
 import type { RosterPlayer, Squad } from "@/types/playerTypes";
 import type { SeatState } from "@/types/seatTypes";
@@ -15,7 +22,7 @@ import type { TrialReveal, YouthTrialsState } from "@/types/youthTrialTypes";
 
 export interface TrialDayOut {
   state: YouthTrialsState;
-  /** Youngsters seen and gems among them, when the trial ran today. */
+  /** Youngsters seen and the ones tagged "possible gem" among them, when the trial ran today. */
   ran?: { count: number; gems: number; expires: string };
 }
 
@@ -40,7 +47,10 @@ export function runTrialDay(args: {
     const expires = addDays(date, T.RESULTS_DAYS);
     const { scheduled: _s, ...rest } = next;
     next = { ...rest, results: { id: trial.id, date, expires, age: trial.age, players } };
-    ran = { count: players.length, gems: players.filter((p) => p.profile?.archetype === "Wonderkid").length, expires };
+    // The gems the youth coach tags in the list (the same blur the trial screen shows), not the real ones.
+    const knowledge = trialKnowledge(effectiveStars(squad, "youthCoach"));
+    const gems = players.filter((p) => trialPlayerView(p, squad, saveId, knowledge).gem).length;
+    ran = { count: players.length, gems, expires };
   }
   return next === state ? null : { state: next, ran };
 }
@@ -94,3 +104,15 @@ export function seatRevealReward(
 }
 
 export { emptyTrials };
+
+/** A trial youngster as the club sees him: blurred by the youth coach's knowledge, ranges, a gem tag. */
+export function trialPlayerView(p: RosterPlayer, squad: Squad, saveId: string, knowledge: number): TrialPlayerView {
+  const noise = uncertaintyOf(knowledge);
+  const seen = obscureForViewer(p, { knowledge, noise }, saveId);
+  const ovr = overallAvg(seen);
+  const overall = seenOverallRange(ovr, noise) ?? [ovr, ovr];
+  const [lo, hi] = potentialBand(seen);
+  const potential: [number, number] = [Math.max(0, lo - noise), Math.min(10, hi + noise)];
+  const gem = trialGemSeen(ovr, p.age, squad, getMainRole(p.positions[0] ?? "CM"));
+  return { player: seen, overall, potential, gem };
+}

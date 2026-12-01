@@ -2721,7 +2721,8 @@
         "first_team": "{{player}}, revelado na sua peneira, virou titular no {{club}}.",
         "world_top": "{{player}}, revelado na sua peneira, está entre os 100 melhores do mundo.",
         "sold": "{{player}}, revelado na sua peneira, foi vendido por uma taxa grande ao {{club}}."
-      }
+      },
+      "graduating": "{{players}} chegaram ao limite de idade da base. Promova, ponha à venda ou para empréstimo, ou dispense até {{date}}; sem decisão, saem livres."
     },
     "retirement": {
       "retired": "{{player}} ({{age}}) se aposentou do futebol. Na última temporada: {{games}} jogos, {{goals}} gols.",
@@ -2958,7 +2959,8 @@
         "goal": "Metas da base",
         "trial": "Peneira: {{count}} jovens observados",
         "trialGem": "Pode haver uma joia entre eles",
-        "trialRevealed": "{{player}}, da sua peneira, se revelou"
+        "trialRevealed": "{{player}}, da sua peneira, se revelou",
+        "graduating": "Jovens no fim da base"
       },
       "retirement": {
         "retired": "{{player}} se aposenta",
@@ -9590,6 +9592,8 @@
       "cancel": "Cancelar pedido",
       "make": "Fabricar",
       "newOrder": "Novo pedido",
+      "maxHint_one": "O estoque dá para {{count}} unidade",
+      "maxHint_other": "O estoque dá para {{count}} unidades",
       "uses": "Gasta",
       "supplier": "Materiais",
       "supplierAuto": "Bons primeiro",
@@ -10090,5 +10094,26 @@
       "error": "Não deu para enviar a resposta. Tente de novo.",
       "done": "{{player}} agora também tem a nacionalidade: {{country}}. Ele conta como jogador da casa e pode ser convocado por essa seleção até jogar por uma delas."
     }
+  },
+  "graduates": {
+    "title": "Fim da base",
+    "body": "Estes jovens chegaram ao limite de idade da base. Decida até {{date}}; quem ficar sem decisão sai como jogador livre.",
+    "age": "{{age}} anos",
+    "later": "Decidir depois",
+    "error": "Não deu para fazer isso agora. Tente de novo.",
+    "squadFull": "O elenco está cheio (36). Libere uma vaga antes.",
+    "action": {
+      "promote": "Promover",
+      "sell": "Promover e vender",
+      "loan": "Promover e emprestar",
+      "release": "Dispensar"
+    },
+    "done": {
+      "promote": "Promovido ao elenco",
+      "sell": "No elenco, à venda",
+      "loan": "No elenco, para empréstimo",
+      "release": "Dispensado"
+    },
+    "badge": "Fim da base até {{date}}"
   }
 }

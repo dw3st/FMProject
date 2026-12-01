@@ -280,6 +280,11 @@ export interface RosterPlayer {
    * the academy, an accepted reborn). Counts as formed at the club (`.claude/rules/game/registration.md`).
    */
   academyOf?: string;
+  /**
+   * Human academy only: he reached the age limit at the rollover and waits for the manager's call (promote, list for
+   * sale or loan, release) until `until`; then he leaves as a free agent (`.claude/rules/game/youth.md` → "Formandos").
+   */
+  graduating?: { until: string };
   /** Human club only: OVR every Monday, the last 26 weeks (`src/Domain/development/devHistory.ts`). */
   devHistory?: DevHistoryPoint[];
   /** Human club only: the last 30 attribute changes with their source (`devHistory.ts`). */

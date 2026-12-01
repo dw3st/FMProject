@@ -4,21 +4,17 @@ import { withSaveLock } from "@/backend/saveLock";
 import { recordMoney } from "@/backend/FinancialService";
 import { renewalContract } from "@/Domain/contracts/contracts";
 import { wageRevenueBasisOf } from "@/Domain/finance/wages";
-import { overallAvg } from "@/Domain/playerRating";
-import { getMainRole } from "@/Domain/roles";
-import { uncertaintyOf } from "@/Domain/scouting/knowledge";
-import { seenOverallRange } from "@/Domain/scouting/seen";
-import { effectiveStars, obscureForViewer } from "@/Domain/staff/staff";
-import { potentialBand } from "@/Domain/youth/potential";
+import { effectiveStars } from "@/Domain/staff/staff";
 import { YOUTH_TRIAL as T } from "@/Domain/youth/trialConfig";
 import {
   checkTrialRequest, emptyTrials, fameMult, parseTrialRequest, seasonCount, trialCost, trialCount, trialKnowledge,
-  TRIAL_SIZES, trialGemSeen, trialWindow, withScheduled,
+  TRIAL_SIZES, trialWindow, withScheduled,
 } from "@/Domain/youth/trials";
 import { YOUTH } from "@/Domain/youth/youthConfig";
+import { trialPlayerView } from "@/backend/youthTrialWorld";
 import { seedFrom } from "@/Domain/rng";
 import type { RosterPlayer, Squad } from "@/types/playerTypes";
-import type { TrialPlayerView, TrialSize, YouthTrialsState, YouthTrialsView } from "@/types/youthTrialTypes";
+import type { TrialSize, YouthTrialsState, YouthTrialsView } from "@/types/youthTrialTypes";
 
 type Req = Request & { params: Record<string, string> };
 
@@ -38,18 +34,6 @@ async function readJson(req: Request): Promise<unknown> {
 
 async function seasonOf(saveId: string, leagueSlug: string, date: string): Promise<number> {
   return (await saveService.getLeagueMeta(saveId, leagueSlug))?.year ?? parseInt(date.slice(0, 4), 10);
-}
-
-/** A trial youngster as the club sees him: blurred by the youth coach's knowledge, ranges, a gem tag. */
-export function trialPlayerView(p: RosterPlayer, squad: Squad, saveId: string, knowledge: number): TrialPlayerView {
-  const noise = uncertaintyOf(knowledge);
-  const seen = obscureForViewer(p, { knowledge, noise }, saveId);
-  const ovr = overallAvg(seen);
-  const overall = seenOverallRange(ovr, noise) ?? [ovr, ovr];
-  const [lo, hi] = potentialBand(seen);
-  const potential: [number, number] = [Math.max(0, lo - noise), Math.min(10, hi + noise)];
-  const gem = trialGemSeen(ovr, p.age, squad, getMainRole(p.positions[0] ?? "CM"));
-  return { player: seen, overall, potential, gem };
 }
 
 export function trialsView(saveId: string, meta: SeatMeta, squad: Squad, season: number): YouthTrialsView {

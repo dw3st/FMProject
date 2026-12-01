@@ -408,8 +408,16 @@ export function buildYouthMessage(args: {
   goals?:   YouthInboxMessage["goals"];
   trial?:   YouthInboxMessage["trial"];
   revealed?: YouthInboxMessage["revealed"];
+  until?:   string;
 }): YouthInboxMessage {
-  const { date, kind, year, count, best, players, goals, trial, revealed } = args;
+  const { date, kind, year, count, best, players, goals, trial, revealed, until } = args;
+  if (kind === "graduating") {
+    return {
+      id: `youth-${date}-graduating-${randomUUID()}`, date, createdAt: date, read: false, category: "youth",
+      subject: "Academy players finished their time", preview: (players ?? []).map((p) => p.name).join(", ").slice(0, 120),
+      kind, players: players ?? [], ...(until ? { until } : {}),
+    };
+  }
   if (kind === "trial" && trial) {
     return {
       id: `youth-${date}-trial-${randomUUID()}`, date, createdAt: date, read: false, category: "youth",

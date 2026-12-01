@@ -11,7 +11,7 @@ import { CraftLinksContext, RecipeLine } from "@/GameInterface/Craft/RecipeLine"
 import { ComponentHelp, MaterialHelp, useCraftUseLabel } from "@/GameInterface/Craft/CraftHelp";
 import { craftErrorKey, queueAction, queueComponent, upgradeWorkshop, type CraftView } from "@/GameInterface/Craft/craftApi";
 import { useCraft } from "@/GameInterface/Craft/useCraft";
-import { jobDays, materialsFor } from "@/Domain/craft/workshop";
+import { jobDays, materialsFor, maxOrderQty } from "@/Domain/craft/workshop";
 import { materialTotal } from "@/Domain/craft/shortfall";
 import { missingComponents } from "@/Domain/craft/stock";
 import { componentUses, orderShort } from "@/Domain/craft/craftHelp";
@@ -201,6 +201,7 @@ export function NewOrder({ view, busy, onMake, initial, id }: {
   const [qty, setQty] = useState(5);
   const [supplier, setSupplier] = useState<SupplierPick>("auto");
   const need = materialsFor(component, qty);
+  const maxQty = maxOrderQty(component, view.stock, supplier, MAX_QTY);
   const days = jobDays(component, qty, view.workshop, view.foremanSpeed);
   const enough = (Object.entries(need) as [MaterialId, number][]).every(([m, n]) => {
     const s = view.stock.materials[m];
@@ -233,6 +234,10 @@ export function NewOrder({ view, busy, onMake, initial, id }: {
           <span className={LABEL}>{t("craft.workshop.qty")}</span>
           <StepperField value={qty} onChange={setQty} min={1} max={MAX_QTY} step={(v, d) => v + d}
             downLabel={t("common.decrease")} upLabel={t("common.increase")} ariaLabel={t("craft.workshop.qty")} />
+          <Button variant="secondary" disabled={maxQty < 1} onClick={() => setQty(maxQty)}
+            title={t("craft.workshop.maxHint", { count: maxQty })}>
+            {t("common.max")}{maxQty > 0 ? ` · ${maxQty}` : ""}
+          </Button>
         </div>
         <div className="flex flex-col gap-2 min-w-0">
           <span className={LABEL}>{t("craft.workshop.supplier")}</span>

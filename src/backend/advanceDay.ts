@@ -42,6 +42,7 @@ import type { FreeAgent, LeagueData, LeagueTeam, LeagueZone, Squad, StandingRow 
 import { CONTRACT_CONFIG } from "@/Domain/contracts/contractConfig";
 import { processContractExpiries } from "@/Domain/contracts/expiry";
 import { processYouthRollover, setAcademyNameBook } from "@/Domain/youth/youth";
+import { dueGraduates, markGraduating, withoutGraduating } from "@/Domain/youth/graduates";
 import { autoReleased } from "@/Domain/youth/autoRelease";
 import { getStaffNameBook } from "@/backend/staffNameBook";
 import { buildWorldLevels, expireOffers, processRetirements, retireFreeAgents } from "@/Domain/retirement/retirement";
@@ -1026,6 +1027,21 @@ export async function advanceOneDay(
         }
         if (withGoals) squadWrites.set(ds.clubId, { league: ds.entry.leagueSlug, club: ds.entry.stem, squad: withGoals });
       }
+    }
+    // Academy graduates the manager did not decide about leave free after their last day (`youth.md` → "Formandos").
+    const graduatesFreed: FreeAgent[] = [];
+    for (const ds of daySeats) {
+      if (!ds.clubId || !ds.entry) continue;
+      const sq = squadWrites.get(ds.clubId)?.squad ?? (await saveService.getSquadById(saveId, ds.clubId));
+      if (!sq?.youth?.some((p) => p.graduating)) continue;
+      const { kept, due } = dueGraduates(sq.youth, currentDate);
+      if (due.length === 0) continue;
+      squadWrites.set(ds.clubId, { league: ds.entry.leagueSlug, club: ds.entry.stem, squad: { ...sq, youth: kept } });
+      for (const p of due) graduatesFreed.push(toFreeAgent(withoutGraduating(p), currentDate));
+      ds.deferred.youth.push({ date: currentDate, kind: "released", players: due.map((p) => ({ id: p.id, name: p.name })) });
+    }
+    if (graduatesFreed.length > 0) {
+      await saveService.writeFreeAgents(saveId, [...(await saveService.getFreeAgents(saveId)), ...graduatesFreed]);
     }
     // Youth trials (`youth.md` → "Peneira de jovens"): the trial of today runs, old results expire.
     for (const ds of daySeats) {
@@ -3061,13 +3077,22 @@ export async function advanceOneDay(
           // The manager's release rule: who is below it leaves with the ones who turned 19.
           const ruled = ds ? autoReleased(rolled.squad.youth ?? [], rolled.squad.youthAutoRelease) : [];
           const ruledIds = new Set(ruled.map((p) => p.id));
-          const res = ruled.length === 0 ? rolled : {
+          // A human club's players at the age limit stay marked for the manager's call (`youth.md` → "Formandos");
+          // only the release rule's ones leave now.
+          const graduates = ds ? markGraduating(rolled.autoReleased, currentDate) : [];
+          const res = !ds ? rolled : {
             ...rolled,
-            squad: { ...rolled.squad, youth: (rolled.squad.youth ?? []).filter((p) => !ruledIds.has(p.id)) },
-            autoReleased: [...rolled.autoReleased, ...ruled],
+            squad: { ...rolled.squad, youth: [...(rolled.squad.youth ?? []).filter((p) => !ruledIds.has(p.id)), ...graduates] },
+            autoReleased: ruled,
           };
           await saveService.saveSquadById(saveId, res.squad);
           if (!ds) continue;
+          if (graduates.length > 0) {
+            ds.deferred.youth.push({
+              date: currentDate, kind: "graduating", players: graduates.map((p) => ({ id: p.id, name: p.name })),
+              until: graduates[0]!.graduating!.until,
+            });
+          }
           youthReleased = youthReleased.concat(res.autoReleased.map((p) => toFreeAgent(p, currentDate)));
           if (res.autoReleased.length > 0) {
             ds.deferred.youth.push({

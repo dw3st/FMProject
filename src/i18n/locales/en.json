@@ -2724,7 +2724,8 @@
         "first_team": "{{player}}, found at your trial, became a starter at {{club}}.",
         "world_top": "{{player}}, found at your trial, is among the 100 best in the world.",
         "sold": "{{player}}, found at your trial, was sold for a big fee to {{club}}."
-      }
+      },
+      "graduating": "{{players}} reached the academy age limit. Promote them, list them for sale or loan, or release them by {{date}}; undecided, they leave free."
     },
     "retirement": {
       "retired": "{{player}} ({{age}}) has retired from football. Last season: {{games}} games, {{goals}} goals.",
@@ -2961,7 +2962,8 @@
         "goal": "Academy goals",
         "trial": "Trial: {{count}} youngsters seen",
         "trialGem": "There may be a gem among them",
-        "trialRevealed": "{{player}}, from your trial, made it"
+        "trialRevealed": "{{player}}, from your trial, made it",
+        "graduating": "Academy players at the age limit"
       },
       "retirement": {
         "retired": "{{player}} retires",
@@ -9605,6 +9607,8 @@
       "cancel": "Cancel order",
       "make": "Make",
       "newOrder": "New order",
+      "maxHint_one": "Your stock pays for {{count}} unit",
+      "maxHint_other": "Your stock pays for {{count}} units",
       "uses": "Uses",
       "supplier": "Materials",
       "supplierAuto": "Good first",
@@ -10105,5 +10109,26 @@
       "error": "Could not send the answer. Try again.",
       "done": "{{player}} now also has {{country}} nationality. He counts as a home player and can be called up by {{country}} until he plays for one national team."
     }
+  },
+  "graduates": {
+    "title": "Leaving the academy",
+    "body": "These youngsters reached the academy age limit. Decide by {{date}}; anyone left undecided leaves as a free agent.",
+    "age": "age {{age}}",
+    "later": "Decide later",
+    "error": "That did not work right now. Try again.",
+    "squadFull": "The squad is full (36). Free a place first.",
+    "action": {
+      "promote": "Promote",
+      "sell": "Promote and sell",
+      "loan": "Promote and loan",
+      "release": "Release"
+    },
+    "done": {
+      "promote": "Promoted to the squad",
+      "sell": "In the squad, for sale",
+      "loan": "In the squad, for loan",
+      "release": "Released"
+    },
+    "badge": "Leaves the academy by {{date}}"
   }
 }

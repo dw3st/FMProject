@@ -633,6 +633,7 @@ function newsTexts(
     case "youth":
       if (message.kind === "goal") return { subject: t("inbox.subjects.youth.goal"), preview: (message.goals ?? []).map((g) => g.name).join(", ") };
       if (message.kind === "trial") return { subject: t("inbox.subjects.youth.trial", { count: message.trial?.count ?? 0 }), preview: (message.trial?.gems ?? 0) > 0 ? t("inbox.subjects.youth.trialGem") : "" };
+      if (message.kind === "graduating") return { subject: t("inbox.subjects.youth.graduating"), preview: (message.players ?? []).map((p) => p.name).join(", ") };
       if (message.kind === "trial_revealed") return { subject: t("inbox.subjects.youth.trialRevealed", { player: message.revealed?.name ?? "" }), preview: message.revealed?.clubName ?? "" };
       return message.kind === "intake"
         ? {
@@ -981,7 +982,18 @@ export function InboxMessageBody({ message, leagues }: { message: InboxMessage; 
         />
       </p>
     )}
-    {message.category === "youth" && message.kind !== "goal" && message.kind !== "trial" && message.kind !== "trial_revealed" && (
+    {message.category === "youth" && message.kind === "graduating" && (
+      <div className="flex flex-col gap-2">
+        <p className="text-sm text-foreground m-0">
+          <PlayerNameText
+            text={t("inbox.youth.graduating", { players: (message.players ?? []).map((p) => p.name).join(", "), date: formatInboxDate(message.until ?? "") })}
+            players={message.players ?? []}
+          />
+        </p>
+        <TrialAcademyLink />
+      </div>
+    )}
+    {message.category === "youth" && message.kind !== "goal" && message.kind !== "trial" && message.kind !== "trial_revealed" && message.kind !== "graduating" && (
       <p className="text-sm text-foreground m-0">
         {message.kind === "intake"
           ? t("inbox.youth.intake", {
@@ -996,7 +1008,7 @@ export function InboxMessageBody({ message, leagues }: { message: InboxMessage; 
     {message.category === "sponsor" && <SponsorInboxBody message={message} />}
     {message.category === "job" && <JobBody message={message} leagues={leagues} />}
     {message.category === "transfer" && <TransferNegotiationBody message={message} />}
-    {message.category === "player" && <PlayerTalkBody message={message} />}
+    {message.category === "player" && <PlayerTalkBody key={message.id} message={message} />}
     {message.category === "press" && <PressInboxBody message={message} />}
     {message.category === "manager_news" && <ManagerNewsBody message={message} />}
     {message.category === "scouting" && <ScoutingInboxBody message={message} leagues={leagues} />}

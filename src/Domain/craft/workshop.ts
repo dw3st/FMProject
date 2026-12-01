@@ -22,6 +22,22 @@ export function materialsFor(component: ComponentId, qty: number): MaterialCount
   return out;
 }
 
+/**
+ * The most units of a component the stock pays for (`supplier`: "standard" or "good" read only that grade, else both),
+ * capped at `cap`; 0 when one material is missing.
+ */
+export function maxOrderQty(component: ComponentId, stock: { materials: Partial<Record<MaterialId, { standard?: number; good?: number }>> },
+  supplier: "auto" | "standard" | "good", cap: number): number {
+  let best = cap;
+  for (const [m, n] of Object.entries(CRAFT.RECIPES[component].materials) as [MaterialId, number][]) {
+    if (n <= 0) continue;
+    const s = stock.materials[m];
+    const have = supplier === "standard" ? s?.standard ?? 0 : supplier === "good" ? s?.good ?? 0 : (s?.standard ?? 0) + (s?.good ?? 0);
+    best = Math.min(best, Math.floor(have / n));
+  }
+  return Math.max(0, best);
+}
+
 export type EnqueueError = "locked" | "invalidQty" | "queueFull" | "missingMaterials";
 
 export function enqueue(c: ClubCraft, req: { component: ComponentId; qty: number; goodShare?: number }, ctx: WorkshopCtx): { craft: ClubCraft } | { error: EnqueueError } {
