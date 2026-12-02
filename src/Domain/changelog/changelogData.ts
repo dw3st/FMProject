@@ -31,6 +31,15 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.52",
+    date: "2026-12-02",
+    time: "01:00",
+    items: [
+      { tab: "general", pt: "Pare o mouse em cima de uma coluna ou de um número para ver o que ele quer dizer. Começa pelo Elenco, pela Base e pelo Olheiro.", en: "Rest the mouse on a column or a number to see what it means. It starts with the Squad, the Academy and the Scout." },
+      { tab: "squad", pt: "A tabela da Base mostra também o OVR de cada jovem.", en: "The Academy table also shows each youngster's OVR." },
+    ],
+  },
+  {
     version: "12.51",
     date: "2026-12-02",
     time: "00:45",
@@ -7194,6 +7203,6 @@ export const CURRENT_VERSION = latest.version;
  */
 export const upcoming: ChangelogText[] = [
   { pt: "Estilo de jogo próprio para os clubes de cada país (a Bundesliga mais pressão e jogo direto)", en: "A playing style of their own for each country's clubs (the Bundesliga pressing more and playing more direct)" },
-  { pt: "Dicas ao parar o mouse em cima do que aparece nas telas (nível, potencial, fôlego, moral)", en: "Tips when you rest the mouse on what the screens show (level, potential, fitness, morale)" },
+  { pt: "Dicas ao parar o mouse em mais telas: ficha do jogador, Formação, Finanças e Clube", en: "Mouse-over tips on more screens: player page, Formation, Finances and Club" },
   { pt: "Correções e ajustes pedidos pelos testers", en: "Fixes and tweaks asked for by testers" },
 ];

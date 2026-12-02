@@ -10,6 +10,7 @@ import { initAnalytics } from "@/analytics";
 import { loadPaintedFaces } from "@/Domain/art/paintedFaces";
 import { readNewVisual } from "@/GameInterface/artPrefs";
 import { installAppHead } from "@/GameInterface/pwa/appInstall";
+import { HintLayer } from "@/GameInterface/ui/HintLayer";
 
 export interface CreatePageOptions {
   /** Skip the auth gate + GameSaveProvider. Used for landing & login. */
@@ -45,6 +46,7 @@ export function createPage(Component: React.ComponentType, options: CreatePageOp
     createRoot(document.getElementById("root")!).render(
       <LanguageProvider>
         {options.responsive ? inner : <ScreenSizeGate>{inner}</ScreenSizeGate>}
+        <HintLayer />
       </LanguageProvider>,
     );
   }

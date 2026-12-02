@@ -10137,5 +10137,25 @@
       "release": "Released"
     },
     "badge": "Leaves the academy by {{date}}"
+  },
+  "hints": {
+    "ovr": "The player's level in his position, from 0 to 100.",
+    "ovrRange": "Level as the scout sees it. The better he knows the player, the narrower the range.",
+    "level": "Level today, from 0 to 10.",
+    "potential": "How far he should get by 23, if he plays and trains well. An estimate.",
+    "trend": "How much the level changed in the last 4 weeks.",
+    "goal": "The level you want him to reach, and by when.",
+    "focus": "The area he trains most. With no focus he follows the group.",
+    "trainPos": "The position he trains in. It changes which attributes grow.",
+    "youthApps": "Under-21 and under-19 games this season.",
+    "youthGoals": "Under-21 and under-19 goals this season.",
+    "age": "Age.",
+    "club": "The club he plays for.",
+    "interest": "Whether he would join your club, as far as the scout knows.",
+    "knowledge": "How well the scout knows the player. Below 60 the numbers are rough.",
+    "phase": "Form: the average rating of his last games.",
+    "salary": "Weekly wage.",
+    "value": "Market value.",
+    "ovrHeader": "OVR"
   }
 }

@@ -282,3 +282,7 @@ Tudo some ao abrir a aba (12.7.2, report do usuário: o "1" do lesionado ficaria
 ## Faixa do Elenco (12.12)
 
 Report de tester. `SquadAttentionStrip` explica o número da aba Elenco (`badgeGroups`, `src/Domain/navBadges/navBadges.ts`, mesmo vistos), com o nome de cada jogador como link.
+
+## Dicas ao parar o mouse (12.52)
+
+Pedido do usuário. `HintLayer` (`ui/HintLayer.tsx`, montado uma vez pelo `createPage`): todo `title` (ou `data-hint`) vira um balão do jogo depois de `HINT_DELAY_MS` (450 ms) parado, acima do elemento (abaixo quando está colado na barra de cima, `hintPosition`); o `title` é guardado enquanto o mouse está em cima, para o balão do navegador não aparecer junto. Textos em `hints.*` (en, pt-BR): uma frase curta, sem jargão. Coberto: o selo de OVR (`AvgBadge`), as colunas da Base e do Olheiro. Coluna ou número novo que não se explica sozinho leva um `title`.

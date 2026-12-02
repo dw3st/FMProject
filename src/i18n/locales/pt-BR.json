@@ -10122,5 +10122,25 @@
       "release": "Dispensado"
     },
     "badge": "Fim da base até {{date}}"
+  },
+  "hints": {
+    "ovr": "Nível do jogador na posição dele, de 0 a 100.",
+    "ovrRange": "Nível estimado pelo olheiro. Quanto mais ele conhece o jogador, menor a faixa.",
+    "level": "Nível de hoje, de 0 a 10.",
+    "potential": "Até onde ele deve chegar aos 23 anos, se jogar e treinar bem. É uma estimativa.",
+    "trend": "Quanto o nível mudou nas últimas 4 semanas.",
+    "goal": "Nível que você quer que ele alcance, e até quando.",
+    "focus": "Área que ele treina mais. Sem foco, segue o treino do grupo.",
+    "trainPos": "Posição em que ele treina. Muda os atributos que crescem.",
+    "youthApps": "Jogos pelo sub-21 e sub-19 nesta temporada.",
+    "youthGoals": "Gols pelo sub-21 e sub-19 nesta temporada.",
+    "age": "Idade.",
+    "club": "Clube em que ele joga.",
+    "interest": "Se ele toparia vir para o seu clube, pelo que o olheiro sabe.",
+    "knowledge": "Quanto o olheiro conhece o jogador. Abaixo de 60 os números são aproximados.",
+    "phase": "Forma: a nota média dos últimos jogos.",
+    "salary": "Salário semanal.",
+    "value": "Valor de mercado.",
+    "ovrHeader": "OVR"
   }
 }

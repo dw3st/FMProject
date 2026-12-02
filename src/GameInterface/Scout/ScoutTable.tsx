@@ -127,11 +127,12 @@ export function ScoutTable({
 
       <div style={{ gridTemplateColumns: GRID_COLUMNS }} className="grid items-center bg-muted/30 border-b border-border text-[13px] font-bold text-muted-foreground uppercase tracking-[0.08em] font-display overflow-y-hidden [scrollbar-gutter:stable]">
         {columns.map((col) => col.sortable === false ? (
-          <div key={col.key} className="px-3 py-3 text-left">{t(`scout.table.${col.key}`)}</div>
+          <div key={col.key} className="px-3 py-3 text-left" title={scoutHint(col.key, t)}>{t(`scout.table.${col.key}`)}</div>
         ) : (
           <button
             key={col.key}
             onClick={() => onSort(col.key)}
+            title={scoutHint(col.key, t)}
             className={`px-3 py-3 text-left hover:text-primary transition-colors flex items-center gap-1 cursor-pointer bg-transparent border-0 uppercase font-display font-bold tracking-[0.08em] text-[13px] ${sortKey === col.key ? "text-primary" : "text-muted-foreground"}`}
           >
             {col.key === "knowledge" ? t("scouting.knowledge") : t(`scout.table.columns.${col.key}`)}
@@ -335,6 +336,14 @@ const statusColors: Record<StatusLevel, string> = {
   4: "bg-chart-3/20 text-chart-3 border-chart-3/40",
   5: "bg-primary/20 text-primary border-primary/40",
 };
+
+const SCOUT_HINTS: Record<string, string> = {
+  age: "age", club: "club", interest: "interest", avg: "ovrRange", knowledge: "knowledge", phase: "phase",
+  salary: "salary", valueMillions: "value",
+};
+function scoutHint(key: string, t: (k: string) => string): string | undefined {
+  return SCOUT_HINTS[key] ? t(`hints.${SCOUT_HINTS[key]}`) : undefined;
+}
 
 function StatusBadge({ level, label }: { level: StatusLevel; label: string }) {
   return (

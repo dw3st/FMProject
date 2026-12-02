@@ -1,3 +1,4 @@
+import { AvgBadge } from "@/GameInterface/Components/AvgBadge";
 import { positionIndex } from "@/Domain/positions/positionSort";
 import { useCallback, useEffect, useState, type ReactNode } from "react";
 import { useTranslation } from "react-i18next";
@@ -255,16 +256,22 @@ export function YouthTable({ callUps, clubColors }: { callUps?: ReactNode; clubC
         </span>
       ),
     },
-    { key: "age", header: t("youth.age"), sortValue: (r) => r.player.age, cell: (r) => <span className="tabular-nums">{r.player.age}</span> },
+    { key: "age", header: <span title={t("hints.age")}>{t("youth.age")}</span>, sortValue: (r) => r.player.age, cell: (r) => <span className="tabular-nums">{r.player.age}</span> },
+    {
+      key: "ovr",
+      header: <span title={t("hints.ovr")}>{t("hints.ovrHeader")}</span>,
+      sortValue: (r) => r.overall,
+      cell: (r) => <AvgBadge value={r.overall} />,
+    },
     {
       key: "level",
-      header: t("youth.level"),
+      header: <span title={t("hints.level")}>{t("youth.level")}</span>,
       sortValue: (r) => r.overall,
       cell: (r) => <span className="font-display font-bold tabular-nums">{r.overall.toFixed(1)}</span>,
     },
     {
       key: "potential",
-      header: t("youth.potential"),
+      header: <span title={t("hints.potential")}>{t("youth.potential")}</span>,
       sortValue: (r) => r.potential.high,
       cell: (r) => (
         <span className="tabular-nums text-muted-foreground">
@@ -274,7 +281,7 @@ export function YouthTable({ callUps, clubColors }: { callUps?: ReactNode; clubC
     },
     {
       key: "trend",
-      header: t("youth.training.trend"),
+      header: <span title={t("hints.trend")}>{t("youth.training.trend")}</span>,
       sortValue: (r) => r.trend,
       cell: (r) => r.trend === null
         ? <span className="text-muted-foreground">—</span>
@@ -284,13 +291,13 @@ export function YouthTable({ callUps, clubColors }: { callUps?: ReactNode; clubC
     },
     {
       key: "goal",
-      header: t("youthGoal.header"),
+      header: <span title={t("hints.goal")}>{t("youthGoal.header")}</span>,
       sortValue: (r) => r.goal?.level ?? null,
       cell: (r) => <YouthGoalCell overall={r.overall} goal={r.goal} onSave={(g) => saveGoal(r.player.id, g)} />,
     },
     {
       key: "focus",
-      header: t("youth.training.focus"),
+      header: <span title={t("hints.focus")}>{t("youth.training.focus")}</span>,
       cell: (r) => (
         <span className="inline-flex flex-col gap-1">
           <SelectCombobox<string>
@@ -309,7 +316,7 @@ export function YouthTable({ callUps, clubColors }: { callUps?: ReactNode; clubC
     },
     {
       key: "trainPos",
-      header: t("youth.training.position"),
+      header: <span title={t("hints.trainPos")}>{t("youth.training.position")}</span>,
       cell: (r) => (
         <SelectCombobox<string>
           labelId={`yt-pos-${r.player.id}`}
@@ -323,13 +330,13 @@ export function YouthTable({ callUps, clubColors }: { callUps?: ReactNode; clubC
     },
     {
       key: "youthApps",
-      header: t("youthComps.cols.apps"),
+      header: <span title={t("hints.youthApps")}>{t("youthComps.cols.apps")}</span>,
       sortValue: (r) => r.player.seasonLog?.youthCup?.appearances ?? 0,
       cell: (r) => <span className="tabular-nums text-muted-foreground">{r.player.seasonLog?.youthCup?.appearances ?? 0}</span>,
     },
     {
       key: "youthGoals",
-      header: t("youthComps.cols.goals"),
+      header: <span title={t("hints.youthGoals")}>{t("youthComps.cols.goals")}</span>,
       sortValue: (r) => r.player.seasonLog?.youthCup?.goals ?? 0,
       cell: (r) => <span className="tabular-nums text-muted-foreground">{r.player.seasonLog?.youthCup?.goals ?? 0}</span>,
     },
