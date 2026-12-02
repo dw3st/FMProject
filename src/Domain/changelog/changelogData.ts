@@ -31,6 +31,15 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.53.2",
+    date: "2026-12-02",
+    time: "17:00",
+    items: [],
+    fixes: [
+      { tab: "staff", pt: "Na Equipe técnica, uma função com 3 ou mais profissionais (como o auxiliar com as vagas extras da diretoria) ocupa a linha toda: os cartões não ficam mais espremidos um em cima do outro.", en: "On the Coaching staff screen, a role with 3 or more professionals (like the assistant with the board's extra places) takes the whole row: the cards no longer squeeze on top of each other." },
+    ],
+  },
+  {
     version: "12.53.1",
     date: "2026-12-02",
     time: "12:45",

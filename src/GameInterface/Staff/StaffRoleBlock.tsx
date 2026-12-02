@@ -59,7 +59,7 @@ export function StaffRoleBlock({ role, tone, limit, busy, onAsk, wide, children 
             <span className="text-sm text-muted-foreground">{t("staff.slotRequest.maxReached")}</span>
           )}
       </div>
-      <div className={`grid gap-3 ${wide ? "sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5" : ""}`}>{children}</div>
+      <div className={`grid gap-3 ${wide ? "grid-cols-[repeat(auto-fill,minmax(14rem,1fr))]" : ""}`}>{children}</div>
     </section>
   );
 }

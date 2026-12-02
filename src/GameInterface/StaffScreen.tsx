@@ -222,9 +222,9 @@ export function StaffScreen() {
               const narrow = blocks.filter((b) => !b.wide);
               const wide = blocks.filter((b) => b.wide);
               return [
-                <section key={group.key} className={`flex flex-col gap-3 ${GROUP_SPAN[group.key] ?? "xl:col-span-6"}`}>
+                <section key={group.key} className={`flex flex-col gap-3 ${narrow.length === 0 ? "xl:col-span-6" : GROUP_SPAN[group.key] ?? "xl:col-span-6"}`}>
                   <SectionTitle>{t(`staff.groups.${group.key}`)}</SectionTitle>
-                  <div className={`grid gap-3 lg:grid-cols-2 ${GROUP_COLS[narrow.length] ?? ""}`}>
+                  <div className={`grid gap-3 ${narrow.length === 0 ? "" : `lg:grid-cols-2 ${GROUP_COLS[narrow.length] ?? ""}`}`}>
                     {narrow.map((b) => b.node(false))}
                     {narrow.length === 0 && wide.map((b) => b.node(true))}
                   </div>
