@@ -133,7 +133,7 @@ function ItemCard({ item, selected, onSelect }: { item: FacilityItemView; select
           <span className={LABEL}>{t("facilities.items.level")}</span>
           <span className="flex items-center gap-2">
             <ItemLevelMarks level={item.level} />
-            <span className="text-sm tabular-nums text-muted-foreground">{t("facilities.items.levelOf", { level: item.level })}</span>
+            <span className="text-sm tabular-nums text-muted-foreground" title={t("hints.facilityLevel")}>{t("facilities.items.levelOf", { level: item.level })}</span>
           </span>
         </span>
       </span>

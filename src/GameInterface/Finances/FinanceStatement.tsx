@@ -79,10 +79,10 @@ function Amount({ value, className = "" }: { value: number; className?: string }
   return <td className={`${CELL} ${value < 0 ? "text-destructive" : ""} ${className}`}>{formatAccounting(value, i18n.language)}</td>;
 }
 
-function TotalRow({ label, value, share }: { label: string; value: number; share?: string }) {
+function TotalRow({ label, value, share, hint }: { label: string; value: number; share?: string; hint?: string }) {
   return (
     <tr className="bg-secondary/40 border-y border-border">
-      <td className={`${CELL} ${BIG}`}>{label}</td>
+      <td className={`${CELL} ${BIG}`} title={hint}>{label}</td>
       <Amount value={value} className={BIG} />
       <td className={`${CELL} ${BIG}`}>{share}</td>
     </tr>
@@ -105,13 +105,13 @@ export function StatementCard({ statement, month }: { statement: Statement; mont
             <tr>
               <th className={HEAD_CELL}>{t("financesScreen.statement.account")}</th>
               <th className={HEAD_CELL}>{t(month ? "financesScreen.statement.month" : "financesScreen.statement.season")}</th>
-              <th className={HEAD_CELL}>{t("financesScreen.statement.pctRevenue")}</th>
+              <th className={HEAD_CELL} title={t("hints.pctRevenue")}>{t("financesScreen.statement.pctRevenue")}</th>
             </tr>
           </thead>
           <tbody>
             {statement.groups.map((group) => (
               <Fragment key={group.id}>
-                {group.id === "market" && <TotalRow label={t("financesScreen.statement.operating")} value={statement.operating} share={share(statement.operating)} />}
+                {group.id === "market" && <TotalRow label={t("financesScreen.statement.operating")} value={statement.operating} share={share(statement.operating)} hint={t("hints.operating")} />}
                 {group.accounts.length > 0 && (
                   <>
                     <tr><td colSpan={3} className={`${LABEL} pl-4 pt-3 pb-1`}>{t(`financesScreen.statement.groups.${group.id}`)}</td></tr>
@@ -131,8 +131,8 @@ export function StatementCard({ statement, month }: { statement: Statement; mont
                 )}
               </Fragment>
             ))}
-            <TotalRow label={t("financesScreen.statement.result")} value={statement.net} share={share(statement.net)} />
-            <TotalRow label={t("financesScreen.statement.closing")} value={statement.closing} />
+            <TotalRow label={t("financesScreen.statement.result")} value={statement.net} share={share(statement.net)} hint={t("hints.result")} />
+            <TotalRow label={t("financesScreen.statement.closing")} value={statement.closing} hint={t("hints.closing")} />
           </tbody>
         </table>
       </div>

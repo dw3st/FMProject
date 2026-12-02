@@ -10156,6 +10156,15 @@
     "phase": "Form: the average rating of his last games.",
     "salary": "Weekly wage.",
     "value": "Market value.",
-    "ovrHeader": "OVR"
+    "ovrHeader": "OVR",
+    "monthlySalary": "Monthly wage, from the contract.",
+    "contractEnd": "Last day of the contract. After that he leaves for free.",
+    "fitness": "Today's fitness. Below 75 he plays worse and gets injured more.",
+    "familiarity": "How used the team is to the style. Train the style focus to raise it; above 50 the team plays it better.",
+    "facilityLevel": "Item level, from 1 to 10. The higher, the bigger the effect.",
+    "pctRevenue": "How much the account weighs on the period's revenue.",
+    "operating": "Revenue minus wages and running costs, without player buys and sales.",
+    "result": "Everything that came in minus everything that went out in the period.",
+    "closing": "Cash at the end of the period."
   }
 }

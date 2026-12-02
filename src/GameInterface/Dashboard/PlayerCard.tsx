@@ -235,7 +235,7 @@ export function PlayerCard({
             {player.status === "suspended" && <SuspendedBadge matches={player.suspendedMatches} className="mt-2" />}
           </div>
 
-          <div className="flex flex-col items-center gap-1">
+          <div className="flex flex-col items-center gap-1" title={t("hints.ovr")}>
             <AvgRing value={player.avg} size="lg" />
             {player.avgRange && (
               <span className="text-sm text-muted-foreground tabular-nums" title={t("scouting.rangeTitle")}>
@@ -250,19 +250,19 @@ export function PlayerCard({
           <div className="p-6 md:p-8 space-y-6 border-b lg:border-b-0 lg:border-r border-border/50">
             <div className="grid grid-cols-2 xl:grid-cols-4 gap-4">
               <div className="card-arcade rounded-md p-4 text-center border border-border/50">
-                <p className={tileLabel}>{t("dashboard.playerCard.marketValue")}</p>
+                <p className={tileLabel} title={t("hints.value")}>{t("dashboard.playerCard.marketValue")}</p>
                 <p className={`${tileValue} ${ratingTextClass10(player.avg)}`}>{valueText(player.value, player.valueRange)}</p>
               </div>
               <div className="card-arcade rounded-md p-4 text-center border border-border/50">
-                <p className={tileLabel}>{t("dashboard.playerCard.monthlySalary")}</p>
+                <p className={tileLabel} title={t("hints.monthlySalary")}>{t("dashboard.playerCard.monthlySalary")}</p>
                 <p className={`${tileValue} text-foreground`}>{monthly}</p>
               </div>
               <div className="card-arcade rounded-md p-4 text-center border border-border/50">
-                <p className={tileLabel}>{t("dashboard.playerCard.contractEnd")}</p>
+                <p className={tileLabel} title={t("hints.contractEnd")}>{t("dashboard.playerCard.contractEnd")}</p>
                 <p className={`${tileValue} text-foreground`}>{contractEnd ?? "—"}</p>
               </div>
               <div className="card-arcade rounded-md p-4 text-center border border-border/50">
-                <p className={`${tileLabel} inline-flex items-center gap-1 justify-center w-full`}>
+                <p className={`${tileLabel} inline-flex items-center gap-1 justify-center w-full`} title={t("hints.fitness")}>
                   {t("dashboard.playerCard.energy")}
                   <LoadIndicator load={player.load} size={16} />
                 </p>

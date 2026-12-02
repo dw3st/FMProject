@@ -10141,6 +10141,15 @@
     "phase": "Forma: a nota média dos últimos jogos.",
     "salary": "Salário semanal.",
     "value": "Valor de mercado.",
-    "ovrHeader": "OVR"
+    "ovrHeader": "OVR",
+    "monthlySalary": "Salário por mês, pelo contrato.",
+    "contractEnd": "Último dia do contrato. Depois disso ele sai de graça.",
+    "fitness": "Fôlego de hoje. Abaixo de 75 ele rende menos e se machuca mais.",
+    "familiarity": "Entrosamento do time com o estilo. Treine o foco de estilo para subir; acima de 50 o time joga melhor nele.",
+    "facilityLevel": "Nível do item, de 1 a 10. Quanto mais alto, maior o efeito.",
+    "pctRevenue": "Quanto a conta pesa na receita do período.",
+    "operating": "Receitas menos salários e custos do dia a dia, sem compras e vendas de jogadores.",
+    "result": "Tudo o que entrou menos tudo o que saiu no período.",
+    "closing": "Dinheiro em caixa no fim do período."
   }
 }

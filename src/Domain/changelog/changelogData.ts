@@ -31,6 +31,14 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.53",
+    date: "2026-12-02",
+    time: "02:00",
+    items: [
+      { tab: "general", pt: "Dicas ao parar o mouse também na ficha do jogador (nível, valor, salário, contrato, fôlego), no entrosamento da Formação, no nível das instalações do Clube e no demonstrativo das Finanças.", en: "Mouse-over tips also on the player page (level, value, wage, contract, fitness), on the Formation familiarity, on the Club facility levels and on the Finances statement." },
+    ],
+  },
+  {
     version: "12.52",
     date: "2026-12-02",
     time: "01:00",
@@ -7203,6 +7211,5 @@ export const CURRENT_VERSION = latest.version;
  */
 export const upcoming: ChangelogText[] = [
   { pt: "Estilo de jogo próprio para os clubes de cada país (a Bundesliga mais pressão e jogo direto)", en: "A playing style of their own for each country's clubs (the Bundesliga pressing more and playing more direct)" },
-  { pt: "Dicas ao parar o mouse em mais telas: ficha do jogador, Formação, Finanças e Clube", en: "Mouse-over tips on more screens: player page, Formation, Finances and Club" },
   { pt: "Correções e ajustes pedidos pelos testers", en: "Fixes and tweaks asked for by testers" },
 ];

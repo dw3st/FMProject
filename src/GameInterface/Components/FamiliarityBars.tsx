@@ -29,7 +29,7 @@ export function FamiliarityBars({
           const value = familiarity?.[key] ?? FAMILIARITY.INITIAL;
           const inUse = key === current;
           return (
-            <div key={key} className="flex items-center gap-3">
+            <div key={key} className="flex items-center gap-3" title={t("hints.familiarity")}>
               <span className={`w-40 sm:w-48 shrink-0 text-sm ${inUse ? "text-primary font-semibold" : "text-foreground"}`}>
                 {familiarityKeyLabel(key, t)}
                 {inUse && <span className="ml-2 text-muted-foreground font-normal">· {t("familiarity.current")}</span>}
