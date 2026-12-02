@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { aiRefresh, automaticList, ensureList, humanDay, manualList, type CompInfo } from "@/Domain/registration/lists";
+import { aiRefresh, automaticList, currentHumanSquad, ensureList, humanDay, manualList, type CompInfo } from "@/Domain/registration/lists";
 import { REGISTRATION_RULES as R } from "@/Domain/registration/registrationConfig";
 import type { RosterPlayer, Squad } from "@/types/playerTypes";
 
@@ -59,6 +59,13 @@ describe("lists", () => {
     expect(list.ids).not.toContain("p0");
     expect(r.notices).toEqual([]);
     expect(automaticList(r.squad, info(true), D).manual).toBeUndefined();
+  });
+  test("a signing after the morning step is on the current list at once (deadline open), not when closed", () => {
+    const s = ensureList(squadOf(20), info(true), D).squad;
+    const signed = { ...s, players: [...s.players, mk("loan", 6)] };
+    expect(signed.registrations!.premier_league!.ids).not.toContain("loan");
+    expect(currentHumanSquad(signed, info(true), D).registrations!.premier_league!.ids).toContain("loan");
+    expect(currentHumanSquad(signed, info(false), D).registrations!.premier_league!.ids).not.toContain("loan");
   });
   test("human, deadline closed: waiting notice with the opening date", () => {
     const s = ensureList(squadOf(20), info(false), D).squad;

@@ -156,6 +156,15 @@ export function humanDay(squad: Squad, info: CompInfo, date: string): { squad: S
   return { squad: withList(squad, info.slug, final), changed: true, notices };
 }
 
+/**
+ * The human club's list as it stands right now: what the next morning step would store (arrivals of today included,
+ * with the deadline open), nothing stored and no notice. Read by the screens and the match of the day, so a player
+ * signed after the morning step plays and shows at once (report 2026-12-02).
+ */
+export function currentHumanSquad(squad: Squad, info: CompInfo, date: string): Squad {
+  return humanDay(squad, info, date).squad;
+}
+
 /** A hand-edited list (route): `manual` on, the players taken off go to `out`, re-added ones leave it. */
 export function manualList(squad: Squad, info: CompInfo, ids: string[], date: string): RegistrationList {
   const prev = squad.registrations?.[info.slug];

@@ -31,6 +31,15 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.53.1",
+    date: "2026-12-02",
+    time: "12:45",
+    items: [],
+    fixes: [
+      { tab: "formation", pt: "Um jogador contratado ou emprestado no meio do dia já entra inscrito: aparece no banco das substituições e fica na escalação salva na Formação (antes só no dia seguinte, e o Salvar parecia não gravar).", en: "A player signed or loaned in during the day is registered at once: he shows on the substitutes' bench and stays in the saved Formation line-up (before, only the next day, and Save looked like it did nothing)." },
+    ],
+  },
+  {
     version: "12.53",
     date: "2026-12-02",
     time: "02:00",

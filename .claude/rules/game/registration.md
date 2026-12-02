@@ -236,3 +236,7 @@ Report de tester. A aba Inscritos lista o elenco uma vez (`registrationTableRows
 ## Aviso do limite de estrangeiros por jogo (12.37)
 
 Report 119162b0 (Brasileirão B, banco só com brasileiros). `foreignMatchdayLimit` (`rules.ts`, com teste) diz quantos estrangeiros estão no XI, quantos cabem no banco e quem fica de fora. O `match-setup` devolve `foreignLimit` (nomes) e a janela de substituição mostra a linha acima do banco; a Formação calcula o mesmo com as linhas da inscrição da competição do próximo jogo (`foreign`, `rule.maxForeignMatchday`) e avisa abaixo do título do banco. Só aviso: a regra não mudou.
+
+## Chegada no meio do dia (12.53.1)
+
+Report do usuário (dois emprestados não apareciam no banco e saíam da escalação salva). O passo da manhã (`humanRegistrationDay`) grava as listas antes das contratações do dia, então quem chegava depois ficava fora até o dia seguinte: a partida filtrava o elenco pelos inscritos e a Formação escondia o titular (`withoutUnregisteredStarters`). Agora as telas (`compView`, rotas de inscrição) e a partida do clube humano (`matchRegistration`) leem a lista como ela está agora (`currentHumanSquad` = `humanDay` sem gravar nem avisar): com o prazo aberto, quem chegou hoje já está inscrito. A manhã seguinte grava como sempre. A IA não muda.

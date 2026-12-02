@@ -11,7 +11,7 @@ import { CONTINENTAL_SLUGS, inContinental, isContinentalSlug } from "@/Domain/co
 import { isYouthCompSlug } from "@/Domain/youthComps/youthCompIds";
 import { registrationStatus, type ContinentalGate } from "@/Domain/registration/deadlines";
 import { registeredSet, ruleFor } from "@/Domain/registration/rules";
-import { aiRefresh, ensureList, humanDay, type CompInfo } from "@/Domain/registration/lists";
+import { aiRefresh, currentHumanSquad, ensureList, humanDay, type CompInfo } from "@/Domain/registration/lists";
 import type { MatchRegistration } from "@/Domain/advanceDay/matchSimulationLineups";
 
 /**
@@ -131,7 +131,9 @@ export async function matchRegistration(
   const info = await dctx.infoFor(squad, leagueSlug, competition);
   if (!info) return null;
   const r = ensureList(squad, info, dctx.date);
-  const ids = registeredSet(r.squad, competition, info.rule, info.ctx, info.season) ?? new Set<string>();
+  // A human club plays with the list as it stands now: a player signed after today's morning step is in it.
+  const view = dctx.seatByClub.has(squad.id) ? currentHumanSquad(r.squad, info, dctx.date) : r.squad;
+  const ids = registeredSet(view, competition, info.rule, info.ctx, info.season) ?? new Set<string>();
   return {
     reg: { ids, rule: info.rule, country: info.ctx.country },
     squad: r.squad,

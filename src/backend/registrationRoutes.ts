@@ -7,7 +7,7 @@ import { requireSeat } from "@/backend/auth/middleware";
 import { withSaveLock } from "@/backend/saveLock";
 import { registrationDayCtx, type RegistrationDayCtx } from "@/backend/registrationWorld";
 import { seatWindowRef } from "@/backend/marketWindowWorld";
-import { automaticList, ensureList, manualList, withList, type CompInfo } from "@/Domain/registration/lists";
+import { automaticList, currentHumanSquad, manualList, withList, type CompInfo } from "@/Domain/registration/lists";
 import { canAdd, countsOf, validateList } from "@/Domain/registration/rules";
 import { clubTrained, domesticNations, foreignBasis, isForeign, isFree, isGreenCardHolder, nationTrained } from "@/Domain/registration/formed";
 import { preferredRole } from "@/Domain/positions/positionAptitude";
@@ -22,8 +22,7 @@ type Req = Request & { params: Record<string, string> };
 
 /** One competition as the screen shows it (the list as it would be today, nothing stored). */
 export function compView(squad: Squad, info: CompInfo, date: string): RegistrationCompView {
-  const withFirst = ensureList(squad, info, date).squad;
-  const list = withFirst.registrations![info.slug]!;
+  const list = currentHumanSquad(squad, info, date).registrations![info.slug]!;
   const listed = new Set(list.ids);
   const holder = { squadId: info.ctx.squadId, ctx: info.ctx };
   const rows: RegistrationRowView[] = squad.players.map((p) => {
@@ -105,7 +104,7 @@ export const registrationRoutes = {
     if (!player) return Response.json({ error: "notFound" }, { status: 404 });
     const info = await h.dctx.infoFor(h.squad, h.leagueSlug, h.leagueSlug);
     if (!info) return Response.json({ error: "notInCompetition" }, { status: 404 });
-    const ids = ensureList(h.squad, info, h.date).squad.registrations![info.slug]!.ids;
+    const ids = currentHumanSquad(h.squad, info, h.date).registrations![info.slug]!.ids;
     const holder = { squadId: info.ctx.squadId, ctx: info.ctx };
     const view: ForeignCheckView = {
       competition: info.slug,
@@ -160,7 +159,7 @@ export const registrationRoutes = {
       const roster = new Set(h.squad.players.map((p) => p.id));
       if (!(ids as string[]).every((id) => roster.has(id))) return Response.json({ error: "notYourPlayer" }, { status: 400 });
       // Against the list the screen showed (the first list when none is stored yet), so `out` is right.
-      const list = manualList(ensureList(h.squad, info, h.date).squad, info, ids as string[], h.date);
+      const list = manualList(currentHumanSquad(h.squad, info, h.date), info, ids as string[], h.date);
       const violations = validateList(list.ids, h.squad.players, info.rule, info.ctx);
       if (violations.length > 0) return Response.json({ error: "ruleViolation", kind: violations[0]!.kind }, { status: 400 });
       const next = withList(h.squad, info.slug, list);
