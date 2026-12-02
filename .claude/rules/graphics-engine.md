@@ -641,3 +641,7 @@ The server (and the solo broadcast) sends frames at a fixed real rate (`H2H.FRAM
 (up to ~52 at 4× in mode A). `remotePositions` blends the players with the jump limit × `steps` and the ball along the
 frame's `path` (`ballAlong`, the ball at every step in between); a `jump` frame (mode B skipped a stretch) is drawn as
 is. The blend step is the frame gap whatever the speed.
+
+## Movimentos de proteger, disputar, bloquear e comemorar (12.51)
+
+Pedido do usuário. Só com os Bonecos (`topDownMoves()`), só desenho. Poses novas em `people.py` (`more_moves`), atlas `player-atlas-5`, `player-real-atlas-5`, `keeper-atlas-5` (`build_moves_atlas.py`, sem `python -I`). Ações (`playerSprite.ts`): `shield` e `shieldTurn` (segurar ou girar com um adversário a até 3 jardas, o braço para o lado dele; `holderMove` shield, `holderStep` hold/turn), `aerialJump` e `headClear` (disputa aérea: quem perde e os outros que sobem saltam; o vencedor defendendo, ou num corte, corta de cabeça), `block` (`shotBlocked`, `shotDeflected`: a perna para o lado do chutador), `handsHead` ou `punchAir` (chute perdido com `danger` ≥ `MISS_REACT_DANGER` 0,3, 60% mãos na cabeça), `airplane` e `chestSlide` no gol (`goalCelebrationKind`: depois do joelho no chão, 20% e 15%), `hug` (os companheiros que chegam à comemoração). `SIDED_ACTIONS`: a ação que espelha pelo `side`. No pixel art cada ação cai num clipe existente (`ACTION_CLIPS`).

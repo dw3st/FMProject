@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { actionChain, finishKind, backpedals, actionDuration, addAction, liveActions, newMotion, PLAYER_SPRITE, poseOf, spriteLook, stepMotion, THROW_IN_HOLD, colorLuma, groundRingColor } from "@/GraficsEngine/playerSprite";
+import { actionChain, goalCelebrationKind, finishKind, backpedals, actionDuration, addAction, liveActions, newMotion, PLAYER_SPRITE, poseOf, spriteLook, stepMotion, THROW_IN_HOLD, colorLuma, groundRingColor } from "@/GraficsEngine/playerSprite";
 
 const run = (speed: number, seconds: number, dt = 1 / 60) => {
   let m = newMotion(0, 0);
@@ -72,7 +72,7 @@ describe("player sprite", () => {
 
 describe("set pieces and keeper extras (art phase 5)", () => {
   const atlas = (n: string) => JSON.parse(require("node:fs").readFileSync(require("node:path").join(import.meta.dir, "..", "example_data", "assets", n), "utf8")) as { frames: Record<string, unknown> };
-  const frames = { ...atlas("player/player-atlas-4.json").frames, ...atlas("keeper/keeper-atlas-4.json").frames };
+  const frames = { ...atlas("player/player-atlas-5.json").frames, ...atlas("keeper/keeper-atlas-5.json").frames };
   test("new chains use existing frames", () => {
     for (const k of ["punch", "throwGo", "kneeSlide"] as const) for (const [base] of actionChain(k)) expect(`${base}-shirt.png` in frames).toBe(true);
     expect(`${THROW_IN_HOLD}-shirt.png` in frames).toBe(true);
@@ -126,8 +126,8 @@ describe("ground ring colour (10.2)", () => {
 
 describe("richer moves of the top-down figures", () => {
   const read = (n: string) => JSON.parse(require("node:fs").readFileSync(require("node:path").join(import.meta.dir, "..", "example_data", "assets", n), "utf8")) as { frames: Record<string, unknown> };
-  const frames = { ...read("player/player-atlas-4.json").frames, ...read("keeper/keeper-atlas-4.json").frames };
-  const real = read("player/player-real-atlas-4.json").frames;
+  const frames = { ...read("player/player-atlas-5.json").frames, ...read("keeper/keeper-atlas-5.json").frames };
+  const real = read("player/player-real-atlas-5.json").frames;
   const KINDS = ["kick", "pass", "throw", "header", "tackle", "tackleStand", "fall", "appeal", "receive", "injured", "celebrate", "dive", "catch",
     "punch", "throwGo", "kneeSlide", "volley", "bicycle", "backheel", "roulette", "stepover", "chest", "armsUp", "smother", "tipOver", "collect", "goalKick"] as const;
 
@@ -171,5 +171,16 @@ describe("richer moves of the top-down figures", () => {
     expect(step(1, 0.05)).toBe("player-feint-right");
     expect(step(1, 0.25)).toBe("player-feint-left");
     expect(step(-1, 0.05)).toBe("player-feint-left");
+  });
+  test("goal celebrations by the shares; a shield and a block mirror by the side", () => {
+    const S = PLAYER_SPRITE;
+    expect(goalCelebrationKind(0, 0.9, true)).toBe("kneeSlide");
+    expect(goalCelebrationKind(0.99, 0, true)).toBe("airplane");
+    expect(goalCelebrationKind(0.99, S.AIRPLANE_SHARE + 0.001, true)).toBe("chestSlide");
+    expect(goalCelebrationKind(0.99, 0, false)).toBe("celebrate");
+    const pose = (kind: "shield" | "block", side: 1 | -1) => poseOf(newMotion(0, 0), { playerId: 1, kind, startedAt: 0, side }, 0.1, false).base;
+    expect(pose("shield", 1)).toBe("player-shield-r");
+    expect(pose("shield", -1)).toBe("player-shield");
+    expect(pose("block", 1)).toBe("player-block-r");
   });
 });

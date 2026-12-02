@@ -48,6 +48,13 @@ export const PLAYER_SPRITE = {
   BICYCLE_SHARE: 0.12,
   /** Share of the standing celebrations run with both arms up. */
   ARMS_UP_SHARE: 0.4,
+  /** Goal celebrations of 12.x: share of the scorers who fly the airplane, who slide on the chest. */
+  AIRPLANE_SHARE: 0.2,
+  CHEST_SLIDE_SHARE: 0.15,
+  /** A shot that missed with at least this danger (0..1) is a missed chance: the shooter reacts. */
+  MISS_REACT_DANGER: 0.3,
+  /** Share of the missed chances met with both hands on the head (the rest a punch in the air). */
+  HANDS_HEAD_SHARE: 0.6,
   /** Skin tones and hair colours (the crowd's), picked per player. */
   SKIN: [0xf1c9a5, 0xe0ac83, 0xc68b5e, 0x9b6a42, 0x6f4527, 0x4a2c17],
   HAIR: [0x1b1410, 0x3a2616, 0x6b4423, 0xa8742f, 0xd8c08a, 0x2b2b2b, 0x777777],
@@ -102,6 +109,18 @@ export function actionChain(kind: SpriteActionKind, side: "left" | "right" = "le
     case "chip": return [["player-kick-wind", 0.1], ["player-pass", 0.22], ["player-kick-follow", 0.26]];
     case "stumble": return [["player-foul-fall", 0.22], ["player-tackle-stand", 0.3]];
     case "spill": return [["keeper-catch", 0.25], ["keeper-ready", 0.35]];
+    // Moves of 12.x: shielding (side on, the arm against the marker) and turning out of it, the jump of an aerial duel
+    // and the headed clearance, the block, a missed chance, and three celebrations.
+    case "shield": return [[side === "left" ? "player-shield" : "player-shield-r", 0.9]];
+    case "shieldTurn": return [[side === "left" ? "player-shield" : "player-shield-r", 0.25], ["player-shield-turn", 0.35]];
+    case "aerialJump": return [["player-aerial-jump", 0.45], ["player-header-land", 0.2]];
+    case "headClear": return [["player-aerial-jump", 0.15], ["player-head-clear", 0.32], ["player-header-land", 0.2]];
+    case "block": return [[side === "left" ? "player-block" : "player-block-r", 0.45], ["player-tackle-stand", 0.2]];
+    case "handsHead": return [["player-hands-head", 1.4]];
+    case "punchAir": return [["player-fist", 0.5], ["player-tackle-stand", 0.15], ["player-fist", 0.45]];
+    case "airplane": return [["player-airplane", 0.6], ["player-airplane-r", 0.6], ["player-airplane", 0.5]];
+    case "chestSlide": return [["player-chest-slide", 1.2], ["player-celebrate", 0.4], ["player-fist", 0.4]];
+    case "hug": return [["player-hug", 1.6]];
   }
 }
 
@@ -110,7 +129,24 @@ export type SpriteActionKind =
   | "celebrate" | "dive" | "catch" | "punch" | "throwGo" | "kneeSlide"
   | "volley" | "bicycle" | "backheel" | "roulette" | "stepover" | "chest" | "armsUp"
   | "smother" | "tipOver" | "collect" | "goalKick"
-  | "chip" | "stumble" | "spill";
+  | "chip" | "stumble" | "spill"
+  | "shield" | "shieldTurn" | "aerialJump" | "headClear" | "block" | "handsHead" | "punchAir" | "airplane" | "chestSlide" | "hug";
+
+/** Actions whose `side` (+1 right, −1 left in the figure's own frame) picks the mirrored frames. */
+const SIDED_ACTIONS: ReadonlySet<SpriteActionKind> = new Set(["stepover", "shield", "shieldTurn", "block"]);
+
+/**
+ * How a goal is celebrated (figures): a knee slide, the airplane, a slide on the chest, both arms up or the plain
+ * celebration. `slide` / `roll` 0..1, stable per scorer and moment.
+ */
+export function goalCelebrationKind(slide: number, roll: number, moves: boolean): SpriteActionKind {
+  if (slide < KNEE_SLIDE_SHARE) return "kneeSlide";
+  if (!moves) return "celebrate";
+  const S = PLAYER_SPRITE;
+  if (roll < S.AIRPLANE_SHARE) return "airplane";
+  if (roll < S.AIRPLANE_SHARE + S.CHEST_SLIDE_SHARE) return "chestSlide";
+  return roll < S.AIRPLANE_SHARE + S.CHEST_SLIDE_SHARE + S.ARMS_UP_SHARE ? "armsUp" : "celebrate";
+}
 
 /** Frames drawn with the figure's back to where he faces (he strikes a bicycle kick with his back to goal). */
 const TURNED_FRAMES: ReadonlySet<string> = new Set(["player-bicycle-jump", "player-bicycle", "player-bicycle-land"]);
@@ -241,8 +277,8 @@ const cycleFrame = (phase: number) => String((Math.floor(phase * 8) % 8) + 1).pa
 export function poseOf(m: SpriteMotion, action: SpriteAction | null, now: number, keeper: boolean, diveSide: "left" | "right" = "left", hold?: string, jockey = false): SpritePose {
   if (action) {
     let t = now - action.startedAt;
-    // A step-over starts to the side the action carries; a dive to the drawn side.
-    const chain = actionChain(action.kind, action.kind === "stepover" ? (action.side > 0 ? "right" : "left") : diveSide);
+    // A step-over, a shield and a block go to the side the action carries; a dive to the drawn side.
+    const chain = actionChain(action.kind, SIDED_ACTIONS.has(action.kind) ? (action.side > 0 ? "right" : "left") : diveSide);
     for (const [base, s] of chain) {
       if (t < s) return poseFor(base);
       t -= s;

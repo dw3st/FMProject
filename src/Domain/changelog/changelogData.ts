@@ -31,6 +31,14 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.51",
+    date: "2026-12-02",
+    time: "00:45",
+    items: [
+      { tab: "match", pt: "Bonecos da partida com movimentos novos: protegem a bola do marcador e giram, saltam na disputa pelo alto, o zagueiro corta de cabeça, o defensor estica a perna para bloquear o chute e quem perde uma chance clara leva as mãos à cabeça. No gol, aviãozinho, peixinho e abraço dos companheiros.", en: "Match figures with new moves: they shield the ball from the marker and turn, jump for the high ball, a defender clears with his head, a defender stretches a leg to block the shot and a player who misses a clear chance puts his hands on his head. After a goal, the airplane, the dive on the chest and the team hug." },
+    ],
+  },
+  {
     version: "12.50",
     date: "2026-12-01",
     time: "23:55",
@@ -7186,6 +7194,6 @@ export const CURRENT_VERSION = latest.version;
  */
 export const upcoming: ChangelogText[] = [
   { pt: "Estilo de jogo próprio para os clubes de cada país (a Bundesliga mais pressão e jogo direto)", en: "A playing style of their own for each country's clubs (the Bundesliga pressing more and playing more direct)" },
-  { pt: "Mais movimentos e detalhes nos bonecos da partida", en: "More moves and detail for the match figures" },
+  { pt: "Dicas ao parar o mouse em cima do que aparece nas telas (nível, potencial, fôlego, moral)", en: "Tips when you rest the mouse on what the screens show (level, potential, fitness, morale)" },
   { pt: "Correções e ajustes pedidos pelos testers", en: "Fixes and tweaks asked for by testers" },
 ];

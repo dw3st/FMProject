@@ -1,5 +1,5 @@
 """Atlases of the top-down figures with the richer set of moves, in the slim body the user picked (option C,
-2026-11-13): player-atlas-4, player-real-atlas-4, keeper-atlas-4.
+2026-11-13): player-atlas-5, player-real-atlas-5, keeper-atlas-5 (12.x moves added).
 
 Only the three atlas sheets are written (no single-frame files): the old atlases stay as they are, because game art
 URLs are cached for good and a changed sheet needs a new name. Usage: python build_moves_atlas.py
@@ -38,18 +38,18 @@ def slim(specs, head=1.0):
 
 def player_specs():
     return (people.run_cycle() + people.walk_cycle() + people.action_poses()
-            + people.sprint_cycle() + people.jockey_cycle() + people.move_poses())
+            + people.sprint_cycle() + people.jockey_cycle() + people.move_poses() + people.more_moves())
 
 
 def main():
     meta = people._td_meta()
     cols = len(people.TD_LAYERS)
     frames, _ = people.layered_frames("player", slim(player_specs()))
-    save_atlas(OUT / "player", "player-atlas-4", frames, cols=cols, extra=meta, write_frames=False)
+    save_atlas(OUT / "player", "player-atlas-5", frames, cols=cols, extra=meta, write_frames=False)
     frames, _ = people.layered_frames("player-real", slim(player_specs(), REAL_HEAD))
-    save_atlas(OUT / "player", "player-real-atlas-4", frames, cols=cols, extra=meta, write_frames=False)
+    save_atlas(OUT / "player", "player-real-atlas-5", frames, cols=cols, extra=meta, write_frames=False)
     frames, _ = people.layered_frames("keeper", slim(people.keeper_poses() + people.keeper_move_poses()))
-    save_atlas(OUT / "keeper", "keeper-atlas-4", frames, cols=cols, extra=meta, write_frames=False)
+    save_atlas(OUT / "keeper", "keeper-atlas-5", frames, cols=cols, extra=meta, write_frames=False)
     print("ok")
 
 

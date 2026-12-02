@@ -90,6 +90,16 @@ const ACTION_CLIPS: Record<SpriteActionKind, readonly string[]> = {
   chip: ["pass", "kick"],
   stumble: ["fall"],
   spill: ["catch", "receive"],
+  shield: ["receive"],
+  shieldTurn: ["roulette", "receive"],
+  aerialJump: ["header"],
+  headClear: ["header"],
+  block: ["tackleStand"],
+  handsHead: ["appeal"],
+  punchAir: ["celebrate"],
+  airplane: ["celebrate"],
+  chestSlide: ["kneeSlide", "celebrate"],
+  hug: ["celebrate"],
 };
 
 /**

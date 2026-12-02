@@ -31,7 +31,7 @@ import { crowdScales, easeOffsets, easeScales, spreadOffsets } from "@/GraficsEn
 import { arrivedMates, celebrationPositions, planCelebration, walkBackPositions, type CelebrationPlan } from "@/GraficsEngine/goalCelebration";
 import { CAMERA, recordFrame, REPLAY, replayAt, replayClip, stepCamera, type CameraView, type ReplayFrame } from "@/GraficsEngine/matchCamera";
 import { assistantSideStep, OFFICIAL_SPRITE, officialPose, officialTints, type OfficialKind, type OfficialPoseState } from "@/GraficsEngine/officialSprite";
-import { KNEE_SLIDE_SHARE, THROW_IN_HOLD, addAction, backpedals, finishKind, liveActions, newMotion, PLAYER_SPRITE, poseOf, spriteLook, spriteScale, SPRITE_LAYERS, stepMotion, type SpriteAction, type SpriteAtlas, type SpriteMotion, groundRingColor } from "@/GraficsEngine/playerSprite";
+import { goalCelebrationKind, THROW_IN_HOLD, addAction, backpedals, finishKind, liveActions, newMotion, PLAYER_SPRITE, poseOf, spriteLook, spriteScale, SPRITE_LAYERS, stepMotion, type SpriteAction, type SpriteAtlas, type SpriteMotion, groundRingColor } from "@/GraficsEngine/playerSprite";
 import { STADIUM_ART, loadStadiumArt, type StadiumArt } from "@/GraficsEngine/stadiumArt";
 import { FX_ART, loadFxArt, type FxArt } from "@/GraficsEngine/fxArt";
 import { matchHasFog } from "@/Domain/matchday/matchFog";
@@ -109,7 +109,7 @@ import { addAnim, animOffset, contactJumpLift, isLongShot, liveAnims, STYLE, typ
 import { drawCoachArms, makeCoach, makeOfficial, setFlagRaised, showCard, type CoachSprite } from "@/GraficsEngine/touchlineRender";
 import { mulberry32, seedFrom } from "@/Domain/rng";
 import { lightLook, type StadiumLight } from "@/Domain/matchday/stadiumLight";
-import type { GameState, TeamId } from "@/GameEngine/types";
+import type { GamePlayer, GameState, TeamId } from "@/GameEngine/types";
 import { decide } from "@/GameEngine/Domain/DecisionTree";
 import { detectTeamIntent } from "@/GameEngine/Domain/IntentDetection";
 import { getExtraCarryLanes, getPassTargetBias } from "@/GameEngine/Configs/IntentConfig";
@@ -2277,8 +2277,8 @@ export function PixiPitch({
       }
       if (newVisualOn()) {
         void Promise.all([
-          Assets.load<Spritesheet>(gameArtUrl(realPlayers ? "player/player-real-atlas-4.json" : "player/player-atlas-4.json")),
-          Assets.load<Spritesheet>(gameArtUrl("keeper/keeper-atlas-4.json")),
+          Assets.load<Spritesheet>(gameArtUrl(realPlayers ? "player/player-real-atlas-5.json" : "player/player-atlas-5.json")),
+          Assets.load<Spritesheet>(gameArtUrl("keeper/keeper-atlas-5.json")),
         ]).then(([player, keeper]) => {
           if (facesDisposed || !player || !keeper) return;
           // The realistic atlas has the same frames named `player-real-…`: read them under the usual names.
@@ -2781,6 +2781,8 @@ export function PixiPitch({
         }
         contactJumpAt = effectNow;
         if (e.contestants.length === 1 && e.toucherId !== null && !e.keeper) act(e.toucherId, "header");
+        // Figures: the others who went up show the jump of the duel.
+        else if (topDownMoves()) for (const c of e.contestants) if (c.line !== "GK" && c.id !== e.toucherId) act(c.id, "aerialJump");
       });
       // A contested high ball: both go up together; the loser sometimes ends on the ground.
       const unsubAnimAerial = gameBus.on("aerialDuel", (e) => {
@@ -2792,9 +2794,12 @@ export function PixiPitch({
           anims = addAnim(anims, { playerId: w.id, kind: "jump", dir: { x: e.x - w.x, y: e.y - w.y }, side: 1 }, effectNow);
           anims = addAnim(anims, { playerId: l.id, kind: "jump", dir: { x: e.x - l.x, y: e.y - l.y }, side: 1 }, effectNow);
         }
-        act(w.id, "header");
+        // Figures: a defender who wins it clears with his head; the loser went up for it.
+        const defends = topDownMoves() && stateRef.current.ballHolderId !== null
+          && playerPos(stateRef.current.ballHolderId)?.team !== w.team;
+        act(w.id, defends || (topDownMoves() && e.kind === "clearance") ? "headClear" : "header");
         const falls = seedFrom(`duel:${e.winnerId}:${e.loserId}:${Math.round(e.x * 10)}`) % 4 === 0;
-        act(l.id, falls ? "fall" : "header");
+        act(l.id, falls ? "fall" : topDownMoves() ? "aerialJump" : "header");
         // The pixel figure of the one who lost the ball only jumps.
         if (!falls) pixelJumps.set(l.id, effectNow);
       });
@@ -2853,6 +2858,34 @@ export function PixiPitch({
       const topDownMoves = () => markersRef.current === "figures";
       /** A roll 0..1 for a player's move, stable for that player and moment. */
       const moveRoll = (id: number, salt: string) => mulberry32(seedFrom(`${salt}:${id}:${Math.floor(stateRef.current.matchTime)}`))();
+      /** The nearest opponent within this many yards of a player (the marker he holds off), or null. */
+      const markerOf = (id: number, within = 3) => {
+        const p = playerPos(id);
+        if (!p) return null;
+        let best: GamePlayer | null = null, bd = within;
+        for (const q of stateRef.current.players) {
+          if (q.team === p.team || q.role === "GK") continue;
+          const d = Math.hypot(q.x - p.x, q.y - p.y);
+          if (d < bd) { bd = d; best = q; }
+        }
+        return best;
+      };
+      const nearMarker = (id: number) => markerOf(id) !== null;
+      /** The side (figure's own frame, facing its attack) the marker is on: the arm goes back toward him. */
+      const sideOf = (p: GamePlayer, q: { x: number; y: number }): 1 | -1 => {
+        // Facing +x the figure's right is +y; facing −x it is −y.
+        const right = (q.y - p.y) * p.attackDir;
+        return right >= 0 ? 1 : -1;
+      };
+      const shieldSide = (id: number): 1 | -1 => {
+        const p = playerPos(id), q = markerOf(id);
+        return p && q ? sideOf(p, q) : 1;
+      };
+      /** A blocker stretches the leg toward the shooter's line: the side of the shooter from him. */
+      const blockSide = (blockerId: number, shooterId: number): 1 | -1 => {
+        const b = playerPos(blockerId), s = playerPos(shooterId);
+        return b && s ? (sideOf(b, s) > 0 ? -1 : 1) : 1;
+      };
       const unsubPoses = [
         // An attempt at goal: sometimes struck with a showy move (volley, backheel; a header as a bicycle kick).
         gameBus.on("shot", (e) => { act(e.player, topDownMoves() ? finishKind(false, moveRoll(e.player, "finish")) : "kick"); pixelShots.set(e.player, effectNow); }),
@@ -2874,14 +2907,15 @@ export function PixiPitch({
           act(e.player, topDownMoves() ? kind : "kick");
         }),
         // A shot blocked or deflected: the defender put his body in the way.
-        gameBus.on("shotBlocked", (e) => act(e.blockerId, topDownMoves() ? "chest" : "tackleStand")),
-        gameBus.on("shotDeflected", (e) => act(e.blockerId, topDownMoves() ? "chest" : "tackleStand")),
+        gameBus.on("shotBlocked", (e) => act(e.blockerId, topDownMoves() ? "block" : "tackleStand", blockSide(e.blockerId, e.player))),
+        gameBus.on("shotDeflected", (e) => act(e.blockerId, topDownMoves() ? "block" : "tackleStand", blockSide(e.blockerId, e.player))),
         // The holder's steps (holder-choice.md): holding or shielding at the flag he stands over the ball, a turn or a
         // spin is a turn; a sprint or a run to the byline show in his stride.
         gameBus.on("holderStep", (e) => {
           if (!topDownMoves()) return;
-          if (e.step === "hold" || e.step === "flag") act(e.playerId, "receive");
-          else if (e.step === "turn" || e.step === "spin") act(e.playerId, "roulette", e.playerId % 2 === 0 ? 1 : -1);
+          if (e.step === "hold" || e.step === "flag") act(e.playerId, nearMarker(e.playerId) ? "shield" : "receive", shieldSide(e.playerId));
+          else if (e.step === "spin") act(e.playerId, "roulette", e.playerId % 2 === 0 ? 1 : -1);
+          else if (e.step === "turn") act(e.playerId, nearMarker(e.playerId) ? "shieldTurn" : "roulette", shieldSide(e.playerId));
         }),
         // A won dribble leaves the beaten defender stumbling.
         gameBus.on("dribble", (e) => { if (e.success && topDownMoves()) act(e.targetId, "stumble"); }),
@@ -2893,7 +2927,8 @@ export function PixiPitch({
           if (e.move === "chip") { act(e.playerId, "chip"); return; }
           if (e.move === "round_keeper") { act(e.playerId, "stepover", e.playerId % 2 === 0 ? 1 : -1); return; }
           if (e.phase !== "start") return;
-          act(e.playerId, e.move === "shield" ? "receive" : e.move === "cut_inside" ? "roulette" : "pass");
+          if (e.move === "shield") { act(e.playerId, "shield", shieldSide(e.playerId)); return; }
+          act(e.playerId, e.move === "cut_inside" ? "roulette" : "pass");
         }),
         // A won dribble: the pixel figure plays one of its tricks (kept through a pose he is still in).
         gameBus.on("dribble", (e) => {
@@ -2935,10 +2970,14 @@ export function PixiPitch({
         gameBus.on("goalScored", (e) => {
           if (celebration) return;
           // Some goals are celebrated with a knee slide (stable per scorer and minute).
-          const slide = mulberry32(seedFrom(`slide:${e.scorerId}:${e.minute}`))() < KNEE_SLIDE_SHARE;
-          const armsUp = topDownMoves() && moveRoll(e.scorerId, "cheer") < PLAYER_SPRITE.ARMS_UP_SHARE;
-          act(e.scorerId, slide ? "kneeSlide" : armsUp ? "armsUp" : "celebrate");
+          const slide = mulberry32(seedFrom(`slide:${e.scorerId}:${e.minute}`))();
+          act(e.scorerId, goalCelebrationKind(slide, moveRoll(e.scorerId, "cheer"), topDownMoves()));
           act(e.assistId, "celebrate");
+        }),
+        // A big chance missed: the shooter's hands go to his head, or he punches the air.
+        gameBus.on("shotResolved", (e) => {
+          if (e.isGoal || !topDownMoves() || e.danger < PLAYER_SPRITE.MISS_REACT_DANGER) return;
+          act(e.player, moveRoll(e.player, "miss") < PLAYER_SPRITE.HANDS_HEAD_SHARE ? "handsHead" : "punchAir");
         }),
         gameBus.on("shotResolved", (e) => {
           // A physical shot: the keeperSave below picks his one pose (two used to play for the same save).
@@ -4730,7 +4769,7 @@ export function PixiPitch({
             for (const id of arrivedMates(c.plan, t)) {
               if (c.arrived.has(id)) continue;
               c.arrived.add(id);
-              act(id, "celebrate");
+              act(id, topDownMoves() ? "hug" : "celebrate");
             }
           } else {
             if (!c.walkFrom) {
