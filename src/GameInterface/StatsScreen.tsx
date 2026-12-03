@@ -5,6 +5,7 @@ import { useTableSort } from "@/GameInterface/ui/tableSort";
 import { useTranslation } from "react-i18next";
 import { ScreenTitle } from "@/GameInterface/ui/ScreenTitle";
 import { ChampionsTab } from "@/GameInterface/Champions/ChampionsTab";
+import { MembersTab } from "@/GameInterface/Members/MembersTab";
 import { FanbaseTab } from "@/GameInterface/Fanbase/FanbaseTab";
 import { ScreenContainer } from "@/GameInterface/ui/ScreenContainer";
 import { SelectCombobox } from "@/GameInterface/Components/SelectCombobox";
@@ -39,8 +40,8 @@ import { navigate } from "@/GameInterface/router/navigation";
 
 const COUNTRY_BY_NAME = new Map(Object.values(countriesRaw as Record<string, CountryEntry>).map((c) => [c.name, c]));
 
-type Tab = "rankings" | "team" | "retired" | "managers" | "awards" | "referees" | "champions" | "fanbase";
-const TABS: Tab[] = ["rankings", "team", "retired", "managers", "awards", "referees", "champions", "fanbase"];
+type Tab = "rankings" | "team" | "retired" | "managers" | "awards" | "referees" | "champions" | "fanbase" | "members";
+const TABS: Tab[] = ["rankings", "team", "retired", "managers", "awards", "referees", "champions", "fanbase", "members"];
 type TableKey = keyof CompetitionRankings;
 const TABLES: TableKey[] = ["scorers", "assists", "ratings", "appearances"];
 /** Column label of each ranking table's value. */
@@ -516,6 +517,7 @@ export function StatsScreen() {
             { key: "referees" as const, label: t("statsScreen.referees.tab") },
             { key: "champions" as const, label: t("champions.tab") },
             { key: "fanbase" as const, label: t("fanbase.tab") },
+            { key: "members" as const, label: t("clubMembers.ranking.tab") },
           ]}
           active={tab}
           onChange={setTab}
@@ -562,6 +564,8 @@ export function StatsScreen() {
           session?.saveId ? <ManagersTab saveId={session.saveId} leagues={leagues} refreshKey={currentDate ?? undefined} defaultLeague={session.leagueSlug ?? leagues[0]?.slug ?? ""} /> : null
         ) : tab === "champions" ? (
           session?.saveId ? <ChampionsTab saveId={session.saveId} leagues={leagues} countryByName={COUNTRY_BY_NAME} myClubId={session.clubId ?? ""} refreshKey={currentDate ?? undefined} /> : null
+        ) : tab === "members" ? (
+          session?.saveId ? <MembersTab saveId={session.saveId} leagues={leagues} refreshKey={currentDate ?? undefined} /> : null
         ) : tab === "fanbase" ? (
           session?.saveId ? <FanbaseTab saveId={session.saveId} leagues={leagues} refreshKey={currentDate ?? undefined} /> : null
         ) : tab === "referees" ? (
@@ -598,7 +602,7 @@ export function StatsScreen() {
           </div>
         )}
 
-        {tab !== "champions" && tab !== "fanbase" && (
+        {tab !== "champions" && tab !== "fanbase" && tab !== "members" && (
           <p className="text-sm text-muted-foreground m-0 flex flex-wrap items-center gap-x-4 gap-y-1">
             {(["gold", "blue", "green"] as const).map((k) => (
               <span key={k} className="inline-flex items-center gap-1">

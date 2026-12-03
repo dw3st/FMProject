@@ -418,3 +418,7 @@ Report do usuário (Ferroviária e Maringá presos em ~€28M de receita na Sér
 ## Teto da folha só avisa (12.54.1)
 
 Pedido do usuário (o empréstimo já passava por fora, então barrar a compra não fazia sentido). `payrollCapRefusal` não recusa mais nada: na compra, no livre e no pré-contrato acima de 85% da receita semanal a operação passa e a diretoria perde `BOARD_FANS.transfer.OVER_PAYROLL_BOARD` (2, `applyOverPayroll`), só quando o negócio fecha. A janela mostra o aviso de 70% (`contracts.payrollWarning`). A renovação nunca é conferida.
+
+## Sócios (12.55)
+
+Todo dia 1 o clube humano recebe as mensalidades dos sócios (`gate`, `ref.stage = "members"`), e nos jogos em casa os sócios pagam o ingresso com desconto (`gateWithMembers`). A bilheteria média do demonstrativo não conta as mensalidades. Ver `.claude/rules/game/members.md`.

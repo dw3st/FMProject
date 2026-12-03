@@ -45,6 +45,8 @@ export const LOBBY_GUARDED_PATHS = [
   "/api/saves/:saveId/craft/workshop",
   "/api/saves/:saveId/craft/recycle",
   "/api/saves/:saveId/bank-loan",
+  "/api/saves/:saveId/club-members",
+  "/api/saves/:saveId/club-members/campaign",
   "/api/saves/:saveId/sponsors/offers/:offerId",
   "/api/saves/:saveId/players/:playerId/mentoring",
   "/api/saves/:saveId/manager-assets",

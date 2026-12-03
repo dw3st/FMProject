@@ -3998,6 +3998,8 @@
       "staff": "Technical staff",
       "operational": "Operational costs",
       "gate": "Gate: {{competition}}",
+      "members": "Club members’ fees",
+      "membersCampaign": "Members campaign",
       "leaguePrize": "{{competition}} prize: position {{position}}",
       "cupStage": "{{competition}} prize: {{stage}}",
       "cupRunnerUp": "{{competition}} prize: runner-up",
@@ -10173,5 +10175,47 @@
     "body": "The error was sent to us. Reload the page to carry on.",
     "reload": "Reload",
     "home": "Go to the start"
+  },
+  "clubMembers": {
+    "title": "Club members",
+    "subtitle": "They pay a monthly fee and get a ticket discount.",
+    "count": "Members",
+    "ofStadium": "{{pct}}% of the stadium",
+    "target": "Heading for",
+    "targetHint": "How many members the club will have with this fee, this discount and today's fans. The count moves there a little every month.",
+    "monthly": "Fees per month",
+    "lastMonth": "Last month",
+    "fee": "Monthly fee",
+    "feeDown": "Lower the fee",
+    "feeUp": "Raise the fee",
+    "feeDefault": "Back to {{fee}}",
+    "discount": "Ticket discount",
+    "ticketLine": "Ticket: {{full}} for the public, {{member}} for members. Members come to every home game.",
+    "games": "Last home games",
+    "gameLine": "{{attendance}} in the stadium, {{members}} members",
+    "campaign": {
+      "button": "Members campaign · {{cost}}",
+      "hint": "Once a season: about +{{gain}} members at once.",
+      "used": "There was a campaign this season already, or the stadium is full of members.",
+      "done": "+{{gain}} members. It cost {{cost}}."
+    },
+    "errors": {
+      "invalidFee": "Fee out of range.",
+      "invalidDiscount": "Invalid discount.",
+      "alreadyDone": "There was a campaign this season already.",
+      "full": "No room for more members in the stadium.",
+      "noMoney": "The club cannot afford the campaign.",
+      "noClub": "You have no club.",
+      "noStadium": "The club has no stadium.",
+      "lobby": "The league has not started yet.",
+      "generic": "That did not work. Try again."
+    },
+    "ranking": {
+      "tab": "Members",
+      "scopeLabel": "Where",
+      "share": "Of stadium",
+      "shareLong": "Members over the stadium's seats",
+      "note": "Managers' clubs show the real count; the others (with ~) are an estimate from the stadium, the club's size and its followers."
+    }
   }
 }

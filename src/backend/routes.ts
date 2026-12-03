@@ -26,6 +26,7 @@ import { registrationRoutes } from "@/backend/registrationRoutes";
 import { facilityRoutes } from "@/backend/facilityRoutes";
 import { craftRoutes } from "@/backend/craftRoutes";
 import { bankLoanRoutes } from "@/backend/bankLoanRoutes";
+import { membersRoutes } from "@/backend/membersRoutes";
 import { managerAssetRoutes } from "@/backend/managerAssetRoutes";
 import { seatFriendlyRoutes } from "@/backend/seatFriendlyRoutes";
 import { betRoutes } from "@/backend/betRoutes";
@@ -136,6 +137,7 @@ export const apiRoutes = withJsonErrors(withLobbyGuard({
   ...facilityRoutes,
   ...craftRoutes,
   ...bankLoanRoutes,
+  ...membersRoutes,
   ...managerAssetRoutes,
   ...seatFriendlyRoutes,
   ...betRoutes,

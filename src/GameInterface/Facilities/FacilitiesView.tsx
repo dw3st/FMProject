@@ -1,5 +1,6 @@
 import { paintedStands, stadiumMapGeom, type MapRect } from "@/GameInterface/Facilities/stadiumMapGeom";
 import { TicketPriceControl } from "@/GameInterface/OwnClub/TicketPriceControl";
+import { MembersPanel } from "@/GameInterface/Members/MembersPanel";
 import { useMemo, useState, type ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 import { Icon } from "@/GameInterface/Icons";
@@ -139,6 +140,7 @@ export function FacilitiesView({
                 onChange={() => onJob({ kind: "turf" }, true)} onMowing={(m) => void setMowing(m)} />
             </div>
             <TicketPriceControl saveId={saveId} />
+            <MembersPanel saveId={saveId} />
             <AttendanceChart games={seasonGames} leagues={leagues} nf={nf}
               sub={avgAttendance === null ? null : t("clubTabs.stadium.chartSub", { avg: nf(avgAttendance), pct: Math.round(avgOcc * 100) })} />
             {sponsors}

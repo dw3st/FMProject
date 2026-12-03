@@ -217,6 +217,8 @@ export interface DemandInput {
   importance?: number;
   /** The president's ticket price multiplier of a founded club (`ticketDemandMult`); absent = 1. */
   priceMult?: number;
+  /** Club members: they always come, so the crowd is at least them (up to the seats). Absent = 0. */
+  members?: number;
 }
 
 /**
@@ -241,7 +243,7 @@ export function demandOf(f: ClubFacilities, input: DemandInput): number {
 export function attendanceOf(f: ClubFacilities, input: DemandInput): { attendance: number; capacity: number; demand: number } {
   const capacity = effectiveCapacity(f, input.date);
   const demand = demandOf(f, input);
-  return { attendance: Math.min(capacity, demand), capacity, demand };
+  return { attendance: Math.min(capacity, Math.max(demand, input.members ?? 0)), capacity, demand };
 }
 
 /** Gate of one home game of the human club. */
@@ -713,6 +715,7 @@ export function facilitiesMatchday(
       date, competition: g.competition, opponentId: g.opponentId,
       attendance: Math.round(a.attendance), capacity: a.capacity, demand: Math.round(a.demand),
       ...(g.importance !== undefined && g.importance !== 1 ? { importance: g.importance } : {}),
+      ...(input.members ? { members: Math.min(input.members, Math.round(a.attendance)) } : {}),
     });
     cur = r.facilities;
     if (r.recordBroken) recordBroken = { ...r.recordBroken, competition: g.competition, opponentId: g.opponentId };

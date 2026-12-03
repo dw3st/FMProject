@@ -69,6 +69,9 @@ export interface FanbaseClub {
   place: TablePlace | null;
   /** Run by a human manager. */
   human: boolean;
+  /** Seats and, for a human club, its own members record (`members.md`); read by the members ranking. */
+  capacity?: number;
+  members?: number;
 }
 
 export interface FanbaseRow {

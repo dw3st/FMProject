@@ -37,12 +37,14 @@ export function describeLedgerEntry(entry: Pick<LedgerEntry, "kind" | "ref">): L
       if (ref?.stage === "sponsor_bonus") return { key: "sponsorBonus", club: ref.clubName ?? "" };
       return { key: ref?.stage === "sponsors" ? "sponsors" : "commercial" };
     case "broadcasting":
-    case "operational":
       return { key: entry.kind };
+    case "operational":
+      return { key: ref?.stage === "members_campaign" ? "membersCampaign" : entry.kind };
     case "staff":
       // Coaching staff (`.claude/rules/game/staff.md`): wages, or the severance of a dismissal.
       return { key: ref?.stage === "severance" ? "staffSeverance" : "staff" };
     case "gate":
+      if (ref?.stage === "members") return { key: "members" };
       return ref?.competition ? { key: "gate", competition: ref.competition } : null;
     case "transfer_in":
     case "transfer_out":

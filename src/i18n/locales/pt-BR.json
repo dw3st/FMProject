@@ -3995,6 +3995,8 @@
       "staff": "Equipe técnica",
       "operational": "Custos operacionais",
       "gate": "Bilheteria: {{competition}}",
+      "members": "Mensalidades dos sócios",
+      "membersCampaign": "Campanha de sócios",
       "leaguePrize": "Prêmio {{competition}}: {{position}}º lugar",
       "cupStage": "Prêmio {{competition}}: {{stage}}",
       "cupRunnerUp": "Prêmio {{competition}}: vice-campeão",
@@ -10158,5 +10160,47 @@
     "body": "O erro foi enviado para nós. Recarregue a página para continuar.",
     "reload": "Recarregar",
     "home": "Ir para o início"
+  },
+  "clubMembers": {
+    "title": "Sócios",
+    "subtitle": "Pagam a mensalidade todo mês e entram com desconto no ingresso.",
+    "count": "Sócios",
+    "ofStadium": "{{pct}}% do estádio",
+    "target": "Para onde vai",
+    "targetHint": "Quantos sócios o clube terá com esta mensalidade, este desconto e a torcida de hoje. O número anda até lá aos poucos, todo mês.",
+    "monthly": "Mensalidades por mês",
+    "lastMonth": "No último mês",
+    "fee": "Mensalidade",
+    "feeDown": "Baixar a mensalidade",
+    "feeUp": "Subir a mensalidade",
+    "feeDefault": "Voltar a {{fee}}",
+    "discount": "Desconto no ingresso",
+    "ticketLine": "Ingresso: {{full}} para o público, {{member}} para o sócio. Sócio vai a todo jogo em casa.",
+    "games": "Últimos jogos em casa",
+    "gameLine": "{{attendance}} no estádio, {{members}} sócios",
+    "campaign": {
+      "button": "Campanha de sócios · {{cost}}",
+      "hint": "Uma vez por temporada: cerca de +{{gain}} sócios na hora.",
+      "used": "Já houve campanha nesta temporada, ou o estádio está cheio de sócios.",
+      "done": "+{{gain}} sócios. Custou {{cost}}."
+    },
+    "errors": {
+      "invalidFee": "Mensalidade fora da faixa.",
+      "invalidDiscount": "Desconto inválido.",
+      "alreadyDone": "Já houve campanha nesta temporada.",
+      "full": "Não cabem mais sócios no estádio.",
+      "noMoney": "O clube não tem saldo para a campanha.",
+      "noClub": "Você não tem clube.",
+      "noStadium": "O clube não tem estádio.",
+      "lobby": "A liga ainda não começou.",
+      "generic": "Não deu certo. Tente de novo."
+    },
+    "ranking": {
+      "tab": "Sócios",
+      "scopeLabel": "Onde",
+      "share": "Do estádio",
+      "shareLong": "Sócios sobre os lugares do estádio",
+      "note": "Clubes de outros técnicos e o seu mostram o número real; os demais (com ~) são uma estimativa pelo estádio, pelo tamanho do clube e pelos seguidores."
+    }
   }
 }

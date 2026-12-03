@@ -116,6 +116,7 @@ import { creditWeeklyPaid as creditSponsorWeek, expireOffers as expireSponsorOff
 import { buildSponsorMessage } from "@/Domain/sponsors/sponsorMessages";
 import { sponsorRollover } from "@/backend/sponsorWorld";
 import { withBankLoanPayment } from "@/Domain/finance/bankLoan";
+import { initialMembers, membersAfterSeason, monthlyMembers } from "@/Domain/members/members";
 import { advanceFacilities, comfortPriceMult, facilitiesMatchday, seasonFraction, withFacilities } from "@/Domain/facilities/facilities";
 import { wearDay } from "@/Domain/facilities/facilityItems";
 import { craftDay, ensureCraft } from "@/backend/craftWorld";
@@ -2312,6 +2313,27 @@ export async function advanceOneDay(
       const seatLeagueState = activeLeagues.find((l) => l.leagueSlug === ds.meta.leagueSlug);
       // Re-read the squad: it may have been updated by the match loop above (own fixture today).
       let playerSquad = await saveService.getSquad(saveId, seatEntry.leagueSlug, seatEntry.stem);
+      // Club members (`.claude/rules/game/members.md`): created at the first day, the month moves the count and
+      // brings the fees (day 1, once a month).
+      let memberFees = 0;
+      if (playerSquad && playerSquad.id === seatClubId) {
+        const capacity = playerSquad.venue?.capacity ?? 0;
+        const tier = naturalFinancialTier(playerSquad.finances);
+        const priceMult = (playerSquad.facilities?.items ? comfortPriceMult(playerSquad.facilities) : 1) * (playerSquad.ticketPriceMult ?? 1);
+        let members = playerSquad.members ?? (capacity > 0 ? initialMembers(capacity, tier, priceMult) : undefined);
+        let changed = !playerSquad.members && !!members;
+        if (members && currentDate.endsWith("-01")) {
+          const month = monthlyMembers(members, currentDate.slice(0, 7), {
+            capacity, tier, priceMult, fee: members.fee, discount: members.discount,
+            ...(ds.board ? { fans: ds.board.fans } : {}),
+          });
+          if (month.changed) { members = month.members; memberFees = month.fees; changed = true; }
+        }
+        if (changed && members) {
+          playerSquad = { ...playerSquad, members };
+          await saveService.saveSquad(saveId, seatEntry.leagueSlug, seatEntry.stem, playerSquad);
+        }
+      }
       // Facilities day: instalments / finished works, then today's home attendance.
       let facilityEntries: LedgerEntry[] = [];
       let attendanceToday: number[] | null = null;
@@ -2361,6 +2383,7 @@ export async function advanceOneDay(
             tier: await leagueTierOf(seatEntry.leagueSlug),
             ...(ds.board ? { fans: ds.board.fans } : {}),
             ...(playerSquad.ticketPriceMult ? { priceMult: playerSquad.ticketPriceMult } : {}),
+            ...(playerSquad.members ? { members: playerSquad.members.count } : {}),
             ...(seatLeagueState ? { fraction: seasonFraction(currentDate, seatLeagueState.start, seatLeagueState.end) } : {}),
           });
           next = md.facilities;
@@ -2397,13 +2420,14 @@ export async function advanceOneDay(
       const productivity = playerSquad
         ? productivityEntries(playerSquad, dayEvents.filter((e): e is MatchEvent => e.kind === "match"), currentDate)
         : [];
-      if (playerSquad && (isWeeklyTick || ds.homeFixtures.length > 0 || facilityEntries.length > 0 || scoutingEntries.length > 0 || productivity.length > 0)) {
+      if (playerSquad && (isWeeklyTick || memberFees > 0 || ds.homeFixtures.length > 0 || facilityEntries.length > 0 || scoutingEntries.length > 0 || productivity.length > 0)) {
         const catalogForFinance = await getLeagueData();
         const priceMult = (playerSquad.facilities?.items ? comfortPriceMult(playerSquad.facilities) : 1) * (playerSquad.ticketPriceMult ?? 1);
         const homeFixturesToday: PlayerHomeFixtureToday[] = ds.homeFixtures.map((f, i) => ({
           competition: f.competition, kind: f.kind, ...(f.neutral ? { neutral: true } : {}),
           label: competitionName(f.competition, catalogForFinance as unknown as LeagueData[], "en"),
           ...(attendanceToday ? { attendance: attendanceToday[i]!, priceMult } : {}),
+          ...(attendanceToday && playerSquad!.members ? { members: { count: playerSquad!.members.count, discount: playerSquad!.members.discount } } : {}),
         }));
         const loanedOutWages = isWeeklyTick
           ? parentLoanWages((await saveService.getMarket(saveId, ds.seatId))?.loans, playerSquad.id)
@@ -2416,6 +2440,7 @@ export async function advanceOneDay(
             ...(ds.board ? { fillRate: stadiumFillRate(ds.board.fans) } : {}),
           }),
           ...facilityEntries,
+          ...(memberFees > 0 ? [{ date: currentDate, kind: "gate" as const, amount: memberFees, label: "Club members", ref: { stage: "members" } }] : []),
           ...(playerSquad.id === seatClubId ? scoutingEntries : []),
           ...productivity,
         ];
@@ -2749,6 +2774,10 @@ export async function advanceOneDay(
           } else {
             const human = applyHumanSeasonReaction(next, outcome);
             next = human.squad;
+            // Members follow the season: titles and promotions bring more, a relegation takes some away.
+            if (next.members) {
+              next = { ...next, members: membersAfterSeason(next.members, { champion: outcome.rank === 1 && outcome.played, move: outcome.move }, next.venue?.capacity ?? 0) };
+            }
             // The assistant's work on the mentality moves on with the season (`personality.md` → "Mentalidade").
             const mentored = advanceMentoring(next, currentDate);
             next = mentored.squad;

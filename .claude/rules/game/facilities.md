@@ -523,3 +523,7 @@ Pedido do usuário ("se vou aumentar 2k cadeiras, então tenho que comprar ou fa
 - **Outros itens** (`CRAFT.ITEM_UNITS`): placas de grama por gramado (estádio 72, treino 90, base 72; placa = 1 grama, 0,5 dia), refletores 40, aparelhos da academia 20, kits médicos 15, móveis do refeitório 30 e do alojamento 40. Reconstrução pede tudo; melhoria × `REPAIR.COST_SHARE`; reforma × essa parte × o que recupera. Piscina e a oficina seguem pela mistura escalada ao custo.
 - A verba da diretoria e o estoque inicial não trazem plástico (`GIFT_MATERIALS`); estoque de save antigo ganha a chave zerada (`normalizeStock`, em `ensureCraft`). Pedido da oficina até `MAX_ORDER` (20 000), linha da loja até `MAX_BUY` (50 000).
 - `bun scripts/craft-measure.ts` (40 clubes): valor da receita ÷ custo da cotação por tipo 0,90–1,16 (reforma 1,16, reconstrução 1,15, melhoria 1,06, grama 0,90); Arsenal +1000 lugares = 1000 cadeiras + 36 lajes + 24 vigas (16 dias de bancada na oficina 1), conforto = 60 383 cadeiras + 192 lajes (220 dias na oficina 1, 76 na 3; a obra leva 112). Clube pequeno (Mirassol, receita €26M) ainda pede muita estrutura numa ampliação: o lugar custa euros fixos.
+
+## Sócios (12.55)
+
+O público de um jogo em casa do clube humano é no mínimo o número de sócios (até a lotação), e a linha de público guarda `members`. Painel Sócios na aba Estádio. Ver `.claude/rules/game/members.md`.

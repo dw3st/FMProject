@@ -1,4 +1,5 @@
-import { gateFromAttendance, gateRevenue, type GateKind } from "@/Domain/finance/gate";
+import { GATE, gateFromAttendance, gateRevenue, type GateKind } from "@/Domain/finance/gate";
+import { gateWithMembers } from "@/Domain/members/members";
 import { weeklyUpkeep } from "@/Domain/facilities/facilities";
 import { bankLoanPaymentDue } from "@/Domain/finance/bankLoan";
 import type { LedgerEntry } from "@/Domain/finance/ledger";
@@ -34,6 +35,8 @@ export interface PlayerHomeFixtureToday {
    */
   attendance?: number;
   priceMult?: number;
+  /** Club members (`src/Domain/members/members.ts`): they come at a discount. Absent = everyone at full price. */
+  members?: { count: number; discount: number };
 }
 
 /**
@@ -97,7 +100,9 @@ export function computeAdvanceDayMoney(args: {
   const capacity = playerSquad.venue?.capacity ?? 0;
   for (const f of homeFixturesToday) {
     const amount = f.attendance !== undefined
-      ? gateFromAttendance(f.attendance, f.kind, f.neutral, f.priceMult ?? 1)
+      ? (f.members && !f.neutral
+        ? gateWithMembers(f.attendance, f.members.count, f.members.discount, GATE.TICKET_PRICE * (f.kind === "continental" ? GATE.CONTINENTAL_MULT : 1) * (f.priceMult ?? 1))
+        : gateFromAttendance(f.attendance, f.kind, f.neutral, f.priceMult ?? 1))
       : gateRevenue(capacity, f.kind, f.neutral, fillRate);
     if (amount <= 0) continue;
     entries.push({

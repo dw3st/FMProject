@@ -31,6 +31,16 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.55",
+    date: "2026-12-03",
+    time: "20:30",
+    items: [
+      { tab: "club", pt: "Sócios: o clube tem sócios que pagam a mensalidade todo mês e entram nos jogos em casa com desconto no ingresso (25, 50 ou 75%). Você escolhe a mensalidade e o desconto na aba Estádio do Clube, e pode fazer uma campanha de sócios por temporada.", en: "Club members: the club has members who pay a monthly fee and get a ticket discount at home games (25, 50 or 75%). Set the fee and the discount in the Club's Stadium tab, and run one members campaign a season." },
+      { tab: "finances", pt: "As mensalidades dos sócios entram no caixa todo dia 1 e aparecem no extrato.", en: "Members' fees come in on the 1st of every month and show in the statement." },
+      { tab: "stats", pt: "Estatísticas → Sócios: o ranking dos clubes por número de sócios, na liga, no país e no mundo.", en: "Stats → Members: clubs ranked by members, in the league, the country and the world." },
+    ],
+  },
+  {
     version: "12.54.2",
     date: "2026-12-03",
     time: "20:00",

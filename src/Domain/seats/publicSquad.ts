@@ -16,7 +16,7 @@ type PrivatePlayerKey = "morale" | "moraleLog" | "squadStatus";
  */
 export function publicSeatSquad(squad: Squad): PublicSeatSquad {
   const {
-    moraleClub: _mc, staff: _s, facilities: _f, sponsors: _sp, managerAttributes: _ma, styleFamiliarity: _sf, registrations: _r, bankLoan: _bl,
+    moraleClub: _mc, staff: _s, facilities: _f, sponsors: _sp, managerAttributes: _ma, styleFamiliarity: _sf, registrations: _r, bankLoan: _bl, members: _mem,
     finances, players, ...rest
   } = squad;
   const pub: PublicSeatSquad = {

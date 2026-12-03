@@ -47,6 +47,8 @@ export async function fanbaseClubs(saveId: string): Promise<FanbaseClub[] | null
       tier: financialTierOf(squad),
       place: placeOf.get(entry.squadId) ?? null,
       human: humans.has(entry.squadId),
+      capacity: squad.venue?.capacity ?? 0,
+      ...(squad.members ? { members: squad.members.count } : {}),
     });
   }
   cache.delete(saveId);

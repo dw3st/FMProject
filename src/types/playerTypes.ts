@@ -353,6 +353,8 @@ export interface Squad {
   foundedBy?: { seatId: string; on: string; left?: string };
   /** Ticket price multiplier set by the president (0.5–2.0); absent = 1. */
   ticketPriceMult?: number;
+  /** Club members of a human club (`src/Domain/members/members.ts`); absent = none yet (AI clubs never have it). */
+  members?: import("@/types/membersTypes").ClubMembers;
   /** Youth trial reveals of the club: more and better youngsters come to its trials. */
   trialFame?: number;
   id: string;

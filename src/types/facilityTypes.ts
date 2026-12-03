@@ -103,6 +103,8 @@ export interface AttendanceRow {
   demand: number;
   /** Big-match multiplier of the demand (derby, cup or continental knockout); absent = an ordinary game. */
   importance?: number;
+  /** Club members in the crowd (the rest bought a ticket); absent before the members existed. */
+  members?: number;
 }
 
 export interface ClubFacilities {

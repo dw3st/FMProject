@@ -111,6 +111,6 @@ export function lastWeekScouting(entries: LedgerEntry[]): number {
 
 /** Average gate of the home games in the entries; null without any. */
 export function averageGate(entries: LedgerEntry[]): number | null {
-  const gates = entries.filter((e) => e.kind === "gate");
+  const gates = entries.filter((e) => e.kind === "gate" && e.ref?.stage !== "members");
   return gates.length === 0 ? null : Math.round(sum(gates) / gates.length);
 }
