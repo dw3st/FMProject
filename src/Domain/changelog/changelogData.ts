@@ -31,6 +31,15 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.55.1",
+    date: "2026-12-03",
+    time: "21:00",
+    items: [],
+    fixes: [
+      { tab: "squad", pt: "Peneira de jovens: marcar uma peneira com a tela aberta desde antes do avanço do dia dava \"Peneira inválida\". Agora a data conta a partir de hoje.", en: "Youth trials: booking a trial with the screen open since before the day advanced said \"Invalid trial\". The date now counts from today." },
+    ],
+  },
+  {
     version: "12.55",
     date: "2026-12-03",
     time: "20:30",

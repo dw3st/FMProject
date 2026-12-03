@@ -1,3 +1,4 @@
+import { addDays } from "@/Domain/dates";
 import { saveService, type SeatMeta } from "@/backend/SaveService";
 import { requireSeat } from "@/backend/auth/middleware";
 import { withSaveLock } from "@/backend/saveLock";
@@ -79,9 +80,13 @@ export const youthTrialRoutes = {
     return withSaveLock(saveId, async () => {
       const h = await human(saveId, auth.seatId);
       if (h instanceof Response) return h;
-      const request = parseTrialRequest(body);
-      if (!request) return Response.json({ error: "invalidTrial" }, { status: 400 });
       const date = h.meta.currentDate ?? "";
+      // `days` (14..28) counts from today on the server: a screen opened before the day advanced would send a stale date.
+      const b = body as { days?: unknown } | null;
+      const request = parseTrialRequest(
+        b && typeof b.days === "number" && Number.isInteger(b.days) ? { ...b, date: addDays(date, b.days) } : body,
+      );
+      if (!request) return Response.json({ error: "invalidTrial" }, { status: 400 });
       const season = await seasonOf(saveId, h.ref.leagueSlug, date);
       const refusal = checkTrialRequest(request, { today: date, state: h.meta.youthTrials, season: String(season) });
       if (refusal) return Response.json({ error: refusal }, { status: refusal === "invalidTrial" ? 400 : 409 });

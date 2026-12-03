@@ -25,6 +25,7 @@ export function YouthTrialsPanel({ onSigned }: { onSigned?: () => void }) {
   const { t, i18n } = useTranslation();
   const { session } = useGameSave();
   const saveId = session?.saveId;
+  const today = session?.currentDate;
   const [view, setView] = useState<YouthTrialsView | null>(null);
   const [age, setAge] = useState<TrialAge>(16);
   const [size, setSize] = useState<TrialSize>("medium");
@@ -39,7 +40,7 @@ export function YouthTrialsPanel({ onSigned }: { onSigned?: () => void }) {
     if (!saveId) return;
     const res = await fetch(`/api/saves/${saveId}/youth/trials`);
     if (res.ok) setView(await res.json() as YouthTrialsView);
-  }, [saveId]);
+  }, [saveId, today]);
   useEffect(() => { void load(); }, [load]);
 
   async function send(url: string, method: string, body?: unknown): Promise<unknown | null> {
@@ -64,7 +65,7 @@ export function YouthTrialsPanel({ onSigned }: { onSigned?: () => void }) {
   const date = addDays(view.window.from, lead - LEADS[0]);
 
   async function schedule() {
-    const out = await send(base, "POST", { age, size, date }) as YouthTrialsView | null;
+    const out = await send(base, "POST", { age, size, days: lead }) as YouthTrialsView | null;
     if (out) setView(out);
   }
   async function cancel() {
