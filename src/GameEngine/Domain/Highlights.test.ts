@@ -27,6 +27,23 @@ describe('highlight classifier', () => {
     expect(h!.end).toBeLessThan(20);
   });
 
+  test('a counter goal is shown from the steal; a shot of the same spell keeps the short pre-roll (report f5cbdc8a)', () => {
+    const goal = createHighlightState();
+    run(goal, 20, { possession: 'B' });
+    run(goal, 15); // A wins the ball at ~20 s and scores 15 s later
+    highlightEvent(goal, 'goal', 'A');
+    run(goal, 8, { deadBall: true });
+    const [g] = highlightsOf(goal);
+    expect(g!.start).toBeCloseTo(35.2 - 15.2 - 1, 0);
+    const shot = createHighlightState();
+    run(shot, 20, { possession: 'B' });
+    run(shot, 15);
+    highlightEvent(shot, 'shot', 'A');
+    run(shot, 4, { deadBall: true });
+    const [h] = highlightsOf(shot);
+    expect(h!.start).toBeCloseTo(35.2 - 10, 0);
+  });
+
   test('a goal closes the window after the celebration and upgrades it to main', () => {
     const s = createHighlightState();
     run(s, 5);

@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { careerInGame, isLegend, legendExtraPrice, legendOffer, legendRarity, recordPurchase, shopPrice } from "@/Domain/achievements/shop";
+import { careerInGame, filterRetired, isLegend, legendExtraPrice, legendOffer, legendRarity, recordPurchase, shopPrice } from "@/Domain/achievements/shop";
 import { ACHIEVEMENTS as A } from "@/Domain/achievements/achievementsConfig";
 import type { AchievementsState } from "@/types/achievementTypes";
 import { closeSeasonForPlayers, withPeakLevel } from "@/Domain/history/history";
@@ -129,5 +129,14 @@ describe("legend rarity and price", () => {
     const state = { spent: 0, bought: {} } as unknown as AchievementsState;
     const after = recordPurchase(state, "legend", "2030-09-01", O.season, { id: "x", name: "x", positions: ["CM"] }, legendExtraPrice(rare));
     expect(after.spent).toBe(shopPrice(state, "legend") + A.LEGEND_OFFER.EXTRA.rare);
+  });
+});
+
+describe("retired list filter by position (tester report)", () => {
+  test("keeps only the chosen line", () => {
+    const list = [retired("gk", { positions: ["GK"] }), retired("cb", { positions: ["Defender"] }), retired("st", { positions: ["ST"] })];
+    expect(filterRetired(list, { line: "GK" }).map((r) => r.id)).toEqual(["gk"]);
+    expect(filterRetired(list, { line: "Forward" }).map((r) => r.id)).toEqual(["st"]);
+    expect(filterRetired(list, {}).length).toBe(3);
   });
 });

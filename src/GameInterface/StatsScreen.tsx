@@ -1,3 +1,4 @@
+import { MAIN_ROLE_ABBR } from "@/GameInterface/positionHelpers";
 import { ClubLink } from "@/GameInterface/Components/EntityLinks";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useTableSort } from "@/GameInterface/ui/tableSort";
@@ -180,6 +181,7 @@ export function RetiredList({ saveId, leagues, legendsOnly = false }: { saveId: 
   const [notable, setNotable] = useState(true);
   const [nations, setNations] = useState<string[]>([]);
   const [year, setYear] = useState("");
+  const [line, setLine] = useState("");
   const [years, setYears] = useState<number[]>([]);
   useEffect(() => {
     const id = setTimeout(() => setSearch(searchText.trim()), 300);
@@ -205,7 +207,7 @@ export function RetiredList({ saveId, leagues, legendsOnly = false }: { saveId: 
 
   const fetchPage = (offset: number) =>
     fetch(`/api/saves/${saveId}/retired?offset=${offset}&limit=${RETIRED_PAGE}${mine ? "&mine=1" : ""}${legends ? "&legends=1" : ""}${filter === "favorites" ? "&favorites=1" : ""}`
-      + `${notable && !legends ? "&notable=1" : ""}${search ? `&q=${encodeURIComponent(search)}` : ""}${nation ? `&nation=${encodeURIComponent(nation)}` : ""}${year ? `&year=${year}` : ""}`)
+      + `${notable && !legends ? "&notable=1" : ""}${search ? `&q=${encodeURIComponent(search)}` : ""}${nation ? `&nation=${encodeURIComponent(nation)}` : ""}${year ? `&year=${year}` : ""}${line ? `&line=${line}` : ""}`)
       .then((r) => (r.ok
         ? (r.json() as Promise<{ total: number; items: RetiredRow[]; nations: string[]; years?: number[]; legendHire: { thisSeason: boolean } }>)
         : Promise.reject(new Error(String(r.status)))));
@@ -223,7 +225,7 @@ export function RetiredList({ saveId, leagues, legendsOnly = false }: { saveId: 
       .catch(() => { if (!cancelled) setError(true); });
     return () => { cancelled = true; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [saveId, filter, reload, notable, search, nation, year]);
+  }, [saveId, filter, reload, notable, search, nation, year, line]);
 
   const toggleFavorite = async (id: string, on: boolean) => {
     const res = await fetch(`/api/saves/${saveId}/retired/${encodeURIComponent(id)}/favorite`, {
@@ -324,6 +326,17 @@ export function RetiredList({ saveId, leagues, legendsOnly = false }: { saveId: 
           className="w-44"
         />
       </div>
+      <OptionChips
+        options={[
+          { key: "", label: t("statsScreen.retired.allLines") },
+          { key: "GK", label: MAIN_ROLE_ABBR.GK },
+          { key: "Defender", label: MAIN_ROLE_ABBR.Defender },
+          { key: "Midfielder", label: MAIN_ROLE_ABBR.Midfielder },
+          { key: "Forward", label: MAIN_ROLE_ABBR.Forward },
+        ]}
+        value={line}
+        onChange={setLine}
+      />
     </div>
   );
 

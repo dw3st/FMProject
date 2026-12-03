@@ -4575,7 +4575,8 @@
       "allNations": "All countries",
       "emptyFiltered": "No retired player with these filters.",
       "year": "Year retired",
-      "allYears": "All years"
+      "allYears": "All years",
+      "allLines": "All positions"
     },
     "managers": {
       "detail": {

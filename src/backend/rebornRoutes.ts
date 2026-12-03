@@ -57,7 +57,10 @@ export const rebornRoutes = {
     const search = (q.get("q") ?? "").slice(0, 60);
     const yearParam = q.get("year");
     const year = yearParam && /^\d{4}$/.test(yearParam) ? Number(yearParam) : undefined;
-    retired = filterRetired(retired, { q: search, nation: q.get("nation") ?? "", notable: q.get("notable") === "1", year });
+    // Position filter (tester report): GK, Defender, Midfielder, Forward; anything else is ignored.
+    const lineParam = q.get("line") ?? "";
+    const line = (["GK", "Defender", "Midfielder", "Forward"] as const).find((l) => l === lineParam);
+    retired = filterRetired(retired, { q: search, nation: q.get("nation") ?? "", notable: q.get("notable") === "1", year, line });
     const index = await saveService.getSquadIndex(saveId);
     const managers = retired.some((r) => r.legendBy) ? await saveService.getManagers(saveId) : [];
     const managerName = (seatId: string) => managers.find((m) => m.seatId === seatId)?.name ?? null;

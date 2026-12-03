@@ -65,3 +65,7 @@ Ver `fm-numbers.md` → "Etapa 18". `bun scripts/highlights-measure.ts [partidas
 The windows drive the live match's mode B: a Worker forecasts ahead and the page plays only the windows of the chosen
 level, jumping over the rest. `HighlightTracker` registers its memory and exposes `openHighlight` / `closedHighlights`.
 See `live-modes.md`.
+
+## Contra-ataque desde o roubo (12.54.2)
+
+Report f5cbdc8a. Um gatilho de nível principal (gol, chance clara, pênalti…) volta até o início da posse do time em até `PRE_MAIN_MAX_S` (20 s), não `PRE_MAX_S` (10): o gol de contra-ataque (10 a 20 s desde o roubo, `scripts/goal-spell-probe.ts`) aparece desde o roubo. Os outros níveis seguem com 10 s.

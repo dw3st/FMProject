@@ -31,6 +31,16 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.54.2",
+    date: "2026-12-03",
+    time: "20:00",
+    items: [],
+    fixes: [
+      { tab: "manager", pt: "Lendas do clube e Aposentados têm filtro de posição.", en: "Club legends and Retired players have a position filter." },
+      { tab: "match", pt: "Nos lances principais, o gol de contra-ataque aparece desde o roubo de bola.", en: "In the main highlights, a counter-attack goal is shown from the moment the ball is won." },
+    ],
+  },
+  {
     version: "12.54.1",
     date: "2026-12-03",
     time: "19:30",

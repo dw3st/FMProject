@@ -5,7 +5,7 @@ import { clamp } from "@/Domain/math";
 import { weightedScore } from "@/Domain/playerRating";
 import { generateReborn } from "@/Domain/retirement/retirement";
 import { RETIREMENT } from "@/Domain/retirement/retirementConfig";
-import { getMainRole } from "@/Domain/roles";
+import { getMainRole, type MainRole } from "@/Domain/roles";
 import { nationalityFlagCode } from "@/Domain/world/nationalityFlag";
 import { mulberry32, seedFrom } from "@/Domain/rng";
 import { normalizeForSearch } from "@/Domain/world/labels";
@@ -166,14 +166,15 @@ export function isNotableRetiree(r: RetiredPlayer): boolean {
 /** The retired list filters: name (accents and case ignored), nationality, and only the notable ones. */
 export function filterRetired(
   list: RetiredPlayer[],
-  f: { q?: string; nation?: string; notable?: boolean; year?: number },
+  f: { q?: string; nation?: string; notable?: boolean; year?: number; line?: MainRole },
 ): RetiredPlayer[] {
   const q = normalizeForSearch((f.q ?? "").trim());
   return list.filter((r) =>
     (!q || normalizeForSearch(r.name).includes(q))
     && (!f.nation || r.nationality === f.nation)
     && (!f.notable || isNotableRetiree(r))
-    && (f.year === undefined || r.retiredOn.startsWith(`${f.year}-`)));
+    && (f.year === undefined || r.retiredOn.startsWith(`${f.year}-`))
+    && (!f.line || getMainRole(r.positions[0] ?? "") === f.line));
 }
 
 /** Still out of the game: never brought back as a reborn or a legend, by anyone. */

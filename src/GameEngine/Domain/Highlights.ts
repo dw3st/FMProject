@@ -138,7 +138,8 @@ function startOf(s: HighlightState, trigger: HighlightTrigger, team: TeamId | nu
   else if (pre === 'period') start = s.periodStart ?? t;
   else {
     const anchor = team !== null && s.poss.team === team ? s.poss.since - cfg.SPELL_LEAD_S : t - cfg.PRE_MAX_S / 2;
-    start = Math.min(t - cfg.PRE_MIN_S, Math.max(t - cfg.PRE_MAX_S, anchor));
+    const max = HIGHLIGHT_TRIGGERS[trigger].level === 'main' ? cfg.PRE_MAIN_MAX_S : cfg.PRE_MAX_S;
+    start = Math.min(t - cfg.PRE_MIN_S, Math.max(t - max, anchor));
   }
   return Math.max(0, start);
 }

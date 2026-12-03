@@ -125,3 +125,7 @@ Report de tester, opção B do mock. Todo jogador com `reborn` (renascido aceito
 ## Qualquer lenda livre com dinheiro (12.50)
 
 Report de tester. Trazer uma lenda com dinheiro (Estatísticas → Aposentados → Lendas) vale para qualquer lenda ainda fora do jogo (`legendAvailable`), uma por temporada; a lista da temporada (`legendOffer`) fica só para a roleta de pontos. `GET /retired` aceita `year` (ano de aposentadoria, `filterRetired`) e devolve `years`; a tela tem o seletor "Ano de aposentadoria".
+
+## Filtro de posição (12.54.2)
+
+Report de tester. `GET /retired?line=GK|Defender|Midfielder|Forward` (`filterRetired`, `line`; outro valor é ignorado); chips de posição abaixo dos filtros, em Estatísticas → Aposentados e em Lendas do clube.

@@ -4569,7 +4569,8 @@
       "allNations": "Todos os países",
       "emptyFiltered": "Nenhum aposentado com esses filtros.",
       "year": "Ano de aposentadoria",
-      "allYears": "Todos os anos"
+      "allYears": "Todos os anos",
+      "allLines": "Todas as posições"
     },
     "managers": {
       "detail": {

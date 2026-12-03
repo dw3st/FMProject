@@ -9,6 +9,9 @@ export const HIGHLIGHT_CONFIG = {
   /** Pre-roll of an open-play lance: from the attacking spell's start, never more than MAX nor less than MIN before the trigger. */
   PRE_MAX_S: 10,
   PRE_MIN_S: 3,
+  /** A main-level lance (goal, clear chance, penalty…) goes back to the spell's start up to this far, so a counter from
+   *  a won ball is shown from the steal (report f5cbdc8a: a counter of 10–20 s lost its start at PRE_MAX_S). */
+  PRE_MAIN_MAX_S: 20,
   /** Seconds before the spell's start shown (the recovery that started it). */
   SPELL_LEAD_S: 1,
   /** Pre-roll of a set-piece award (the foul or the clearance that gave it). */
