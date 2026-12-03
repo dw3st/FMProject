@@ -1,5 +1,6 @@
-import { Fragment, useEffect, useRef, type ReactNode } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 import { Layout } from "@/GameInterface/Components/Layout";
+import { PageErrorBoundary } from "@/GameInterface/ui/PageErrorBoundary";
 import { ScreenContainer } from "@/GameInterface/ui/ScreenContainer";
 import { useGameSave } from "@/GameInterface/GameSaveProvider";
 import { interceptedTarget, matchAppPath, type RouteMatch } from "@/GameInterface/router/appRoutes";
@@ -102,9 +103,9 @@ export function AppShell() {
 
   return (
     <Layout chrome={match.route.chrome ?? "full"}>
-      <Fragment key={`${route.key}:${route.pathname}${route.search}`}>
+      <PageErrorBoundary key={`${route.key}:${route.pathname}${route.search}`}>
         {screenFor(match, route.search)}
-      </Fragment>
+      </PageErrorBoundary>
     </Layout>
   );
 }

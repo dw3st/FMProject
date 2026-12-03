@@ -31,6 +31,15 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.53.3",
+    date: "2026-12-03",
+    time: "12:00",
+    items: [],
+    fixes: [
+      { tab: "general", pt: "Se uma tela der erro, ela mostra o aviso com um botão para recarregar, em vez de ficar toda preta, e o erro chega até nós para ser corrigido.", en: "If a screen hits an error, it shows a notice with a reload button instead of going all black, and the error reaches us so it can be fixed." },
+    ],
+  },
+  {
     version: "12.53.2",
     date: "2026-12-02",
     time: "17:00",

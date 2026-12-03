@@ -10151,5 +10151,11 @@
     "operating": "Receitas menos salários e custos do dia a dia, sem compras e vendas de jogadores.",
     "result": "Tudo o que entrou menos tudo o que saiu no período.",
     "closing": "Dinheiro em caixa no fim do período."
+  },
+  "pageCrash": {
+    "title": "Algo deu errado nesta tela",
+    "body": "O erro foi enviado para nós. Recarregue a página para continuar.",
+    "reload": "Recarregar",
+    "home": "Ir para o início"
   }
 }

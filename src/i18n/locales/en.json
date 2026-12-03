@@ -10166,5 +10166,11 @@
     "operating": "Revenue minus wages and running costs, without player buys and sales.",
     "result": "Everything that came in minus everything that went out in the period.",
     "closing": "Cash at the end of the period."
+  },
+  "pageCrash": {
+    "title": "Something went wrong on this screen",
+    "body": "The error was sent to us. Reload the page to carry on.",
+    "reload": "Reload",
+    "home": "Go to the start"
   }
 }

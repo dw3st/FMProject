@@ -1,6 +1,7 @@
 import { rivalsRoutes } from "@/backend/rivals/rivalsRoutes";
 import { changelog, upcoming } from "@/Domain/changelog/changelogData";
 import { GAME_VERSION } from "@/Domain/saveVersion";
+import { handleClientError } from "@/backend/clientErrors";
 import { matchSetupFor } from "@/backend/matchSetup";
 import { withJsonErrors } from "@/backend/routeErrors";
 import { withLobbyGuard } from "@/backend/worlds/worldLobbyGuard";
@@ -178,6 +179,10 @@ export const apiRoutes = withJsonErrors(withLobbyGuard({
   // "What's new" text, fetched by the modal (kept out of the page bundles, perf audit 4.41.29). Public, cached briefly.
   // The running server's version: an open tab compares it with its own bundle and offers a reload (8.8.8).
   "/api/version": () => Response.json({ version: GAME_VERSION }, { headers: { "Cache-Control": "no-store" } }),
+
+  // A page that crashed while rendering reports it here (12.53.3), see clientErrors.ts.
+  "/api/client-error": (req: Request, server: { requestIP(r: Request): { address: string } | null }) =>
+    handleClientError(req, req.headers.get("cf-connecting-ip") ?? req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? server?.requestIP?.(req)?.address ?? "?"),
 
   "/api/changelog": () => Response.json({ changelog, upcoming }, { headers: { "Cache-Control": "public, max-age=300" } }),
 
