@@ -31,6 +31,15 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.54.1",
+    date: "2026-12-03",
+    time: "19:30",
+    items: [],
+    fixes: [
+      { tab: "market", pt: "O teto da folha não impede mais contratações, livres e pré-contratos: a janela avisa quando a folha passa do limite, e cada contratação acima de 85% da receita tira 2 pontos da diretoria.", en: "The wage bill ceiling no longer blocks signings, free agents and pre-contracts: the window warns when the bill goes past the limit, and each signing past 85% of the revenue costs 2 points of board confidence." },
+    ],
+  },
+  {
     version: "12.54",
     date: "2026-12-03",
     time: "13:00",

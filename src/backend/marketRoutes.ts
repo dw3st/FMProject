@@ -1,7 +1,7 @@
 import { managerDemandCtx } from "@/backend/managerDemand";
 import { loanedInFrom } from "@/Domain/negotiation/loans";
 import { answerRenewalProposal, managerWeeklyWage as renewalWage, renewalLimits, MANAGER_CONTRACT } from "@/Domain/managers/managerContract";
-import { applyRenewalOverreach } from "@/Domain/boardFans/boardFans";
+import { applyOverPayroll, applyRenewalOverreach } from "@/Domain/boardFans/boardFans";
 import { saveService } from "@/backend/SaveService";
 import { starLimitResponse } from "@/backend/starLimitWorld";
 import { requireSeat } from "@/backend/auth/middleware";
@@ -136,13 +136,14 @@ export const marketRoutes = {
           ? { accepted: false, reason: answer.reason, preference: answer.preference, demand: answer.demand, bonusAsk: free.ask }
           : { error: answer.reason, demand: answer.demand, bonusAsk: free.ask }, status);
       }
-      // The wage bill ceiling (`finances.md` → "Teto da folha"): today's bill plus the pre-contracts already signed.
+      // The wage bill ceiling (`finances.md` → "Teto da folha", 12.54.1): today's bill plus the pre-contracts already
+      // signed. Past it the pre-contract goes through and the board loses confidence.
+      let overPayroll = false;
       {
         const factor = wageFactorOf(human);
         const leaving = loanedIn ? clubWage(loanedIn, factor) : 0;
         const pending = signed.filter((p) => p.toClubId === human.id).reduce((sum, p) => sum + p.wage, 0);
-        const overCap = payrollCapRefusal(human, wage, { leaving, pending });
-        if (overCap) return json({ error: "payrollCap", ...overCap, bonusAsk: free.ask }, 409);
+        overPayroll = !!payrollCapRefusal(human, wage, { leaving, pending });
       }
       await saveService.saveMarket(saveId, {
         ...market,
@@ -154,6 +155,7 @@ export const marketRoutes = {
       await emitInboxMessage(saveId, buildTransferNegotiationMessage({
         date, kind: "pre_contract", playerId, playerName: player.name, clubName: current.name, wage, years,
       }), saveService, auth.seatId);
+      if (overPayroll && meta.board) await saveService.updateSeat(saveId, auth.seatId, { board: applyOverPayroll(meta.board) });
       return json({ accepted: true, preference: answer.preference });
     });
   },

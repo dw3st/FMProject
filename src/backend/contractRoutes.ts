@@ -1,3 +1,4 @@
+import { applyOverPayroll } from "@/Domain/boardFans/boardFans";
 import { squadWeeklyWages, wageFactorOf, wageRevenueBasisOf } from "@/Domain/finance/wages";
 import { managerDemandCtx } from "@/backend/managerDemand";
 import { releaseToFreePool } from "@/backend/playerRelease";
@@ -336,9 +337,10 @@ export const contractRoutes = {
         });
         if (rival) return Response.json({ error: "prefersRival", rival: { clubName: rival.clubName }, demand: check.demand }, { status: 400 });
       }
-      // The wage bill ceiling (`finances.md` → "Teto da folha").
+      // The wage bill ceiling (`finances.md` → "Teto da folha", 12.54.1): past it the signing goes through and the
+      // board loses confidence.
       const overCap = payrollCapRefusal(squad, wage);
-      if (overCap) return Response.json({ error: "payrollCap", ...overCap, demand: check.demand }, { status: 409 });
+      if (overCap && meta.board) await saveService.updateSeat(saveId, auth.seatId, { board: applyOverPayroll(meta.board) });
 
       const seasonEnd = (meta.activeLeagues ?? []).find((l) => l.leagueSlug === meta.leagueSlug)?.end
         ?? defaultSeasonEnd(date);

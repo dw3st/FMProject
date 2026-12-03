@@ -414,3 +414,7 @@ Report do usuário (Ferroviária e Maringá presos em ~€28M de receita na Sér
 - O crédito de TV do clube humano na virada é a TV nova (o extrato continua igual ao saldo).
 - O teto da folha (`payrollCap`) não barra mais a renovação no próprio clube; continua nas contratações, nos livres e nos pré-contratos. O aviso de 70% continua.
 - `tierAdjustedCredits` ficou sem uso na virada (só o teste dele).
+
+## Teto da folha só avisa (12.54.1)
+
+Pedido do usuário (o empréstimo já passava por fora, então barrar a compra não fazia sentido). `payrollCapRefusal` não recusa mais nada: na compra, no livre e no pré-contrato acima de 85% da receita semanal a operação passa e a diretoria perde `BOARD_FANS.transfer.OVER_PAYROLL_BOARD` (2, `applyOverPayroll`), só quando o negócio fecha. A janela mostra o aviso de 70% (`contracts.payrollWarning`). A renovação nunca é conferida.

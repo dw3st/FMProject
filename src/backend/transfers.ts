@@ -27,7 +27,7 @@ import { completeHumanSale, historyFromOf, humanRosterSize, isOtherSeatClub, mar
 import { swapRefusal, swapValue } from "@/Domain/negotiation/swap";
 import { aiTransferBudgetOf } from "@/Domain/aiFinance/aiClubFinance";
 import { buildTransferNegotiationMessage } from "@/Domain/inbox/inboxEvents";
-import { applyPurchase } from "@/Domain/boardFans/boardFans";
+import { applyOverPayroll, applyPurchase } from "@/Domain/boardFans/boardFans";
 import { initMarketState } from "@/Domain/transfer/marketRotation";
 import { emptySeatMarket } from "@/Domain/market/seatMarket";
 import { requireSeat } from "@/backend/auth/middleware";
@@ -249,15 +249,16 @@ export const transferRoutes = {
         if (!contractCheck.accepted) {
           return Response.json({ error: contractCheck.reason, demand: contractCheck.demand }, { status: 400 });
         }
-        // The wage bill ceiling (`finances.md` → "Teto da folha"): what leaves with the deal (the swapped player, the
+        // The wage bill ceiling (`finances.md` → "Teto da folha", 12.54.1): past it the signing goes through and the
+        // board loses confidence (below, once the deal is done). What leaves with the deal (the swapped player, the
         // share of a player already here on loan) comes off the bill first.
+        let overPayroll = false;
         {
           const factor = wageFactorOf(buyerSquad);
           const leaving = buyerSquad.players
             .filter((p) => p.id === swapId || (loanedIn && p.id === playerId))
             .reduce((sum, p) => sum + clubWage(p, factor), 0);
-          const overCap = payrollCapRefusal(buyerSquad, contractWage, { leaving });
-          if (overCap) return Response.json({ error: "payrollCap", ...overCap, demand: contractCheck.demand }, { status: 409 });
+          overPayroll = !!payrollCapRefusal(buyerSquad, contractWage, { leaving });
         }
         const seasonEnd = (meta.activeLeagues ?? []).find((l) => l.leagueSlug === meta.leagueSlug)?.end
           ?? defaultSeasonEnd(meta.currentDate ?? new Date().toISOString().slice(0, 10));
@@ -470,8 +471,9 @@ export const transferRoutes = {
 
           // Board (`.claude/rules/game/board-fans.md`): spending past the balance costs confidence.
           const budgetAfter = (buyerSquad.finances?.budget ?? 0) - cash;
-          if (updatedMeta.board && budgetAfter < 0) {
-            const board = applyPurchase(updatedMeta.board, { balanceAfter: budgetAfter });
+          if (updatedMeta.board && (budgetAfter < 0 || overPayroll)) {
+            const bought = applyPurchase(updatedMeta.board, { balanceAfter: budgetAfter });
+            const board = overPayroll ? applyOverPayroll(bought) : bought;
             await saveService.updateSeat(saveId, auth.seatId, { board });
             updatedMeta = { ...updatedMeta, board };
           }

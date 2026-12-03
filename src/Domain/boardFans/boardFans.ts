@@ -248,6 +248,11 @@ export function applyPurchase(state: BoardState, p: { balanceAfter: number }): B
   return p.balanceAfter < 0 ? moveMeters(state, BOARD_FANS.transfer.OVER_BUDGET_BOARD, 0) : state;
 }
 
+/** A signing past the wage bill ceiling (12.54.1): the signing goes through, the board loses confidence. */
+export function applyOverPayroll(state: BoardState): BoardState {
+  return moveMeters(state, BOARD_FANS.transfer.OVER_PAYROLL_BOARD, 0);
+}
+
 /** The manager asked for more than the board will pay. */
 export function applyRenewalOverreach(state: BoardState, delta: number): BoardState {
   return moveMeters(state, delta, 0);

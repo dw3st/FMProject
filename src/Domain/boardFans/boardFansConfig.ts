@@ -100,6 +100,8 @@ export const BOARD_FANS = {
     OVER_BUDGET_BOARD: -4,
     /** Asking the bank for money. */
     BANK_LOAN_BOARD: -3,
+    /** A signing that takes the wage bill past the ceiling (12.54.1): allowed, the board loses confidence. */
+    OVER_PAYROLL_BOARD: -2,
     /** Selling the squad's best player, or one with at least IDOL_SEASONS seasons at the club. */
     IDOL_SALE_FANS: -8,
     IDOL_SEASONS: 4,
