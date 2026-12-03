@@ -31,6 +31,18 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.54",
+    date: "2026-12-03",
+    time: "13:00",
+    items: [
+      { tab: "finances", pt: "A cota de TV agora acompanha a campanha: a cada temporada, o dinheiro de TV do clube anda em direção ao da posição em que ele terminou na liga. Quem sobe e se mantém na Série A passa a ganhar como os clubes de lá em duas ou três temporadas.", en: "TV money now follows the campaign: each season, a club's TV money moves toward that of the place it finished in its league. A club that goes up and stays up earns like the established clubs within two or three seasons." },
+      { tab: "finances", pt: "Quem sobe de divisão recebe no mínimo 80% da menor cota de TV dos clubes que já estavam na liga.", en: "A promoted club gets at least 80% of the lowest TV money of the clubs already in its new league." },
+    ],
+    fixes: [
+      { tab: "squad", pt: "O teto da folha salarial não impede mais a renovação dos seus jogadores: ele continua valendo para contratações, jogadores livres e pré-contratos.", en: "The wage bill ceiling no longer stops you from renewing your own players: it still applies to signings, free agents and pre-contracts." },
+    ],
+  },
+  {
     version: "12.53.3",
     date: "2026-12-03",
     time: "12:00",

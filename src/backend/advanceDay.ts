@@ -152,7 +152,8 @@ import { buildNationalCoachMessage } from "@/Domain/inbox/nationalCoachMessage";
 import { managerNation } from "@/Domain/national/nationalCoach";
 import { applyHumanBroadcastingCredit, buildNextSeasonCalendar, runSeasonTransition } from "@/Domain/season/seasonTransition";
 import { clubRolloverOutcome, findDueRollovers, planCountryRollover, tierOfLeague } from "@/Domain/season/countryRollover";
-import { applyTierFinanceChange, tierAdjustedCredits } from "@/Domain/advanceDay/tierFinances";
+import { applyTierFinanceChange, tierIncomeRatio } from "@/Domain/advanceDay/tierFinances";
+import { promotedTv, tvAfterQuota, tvQuotaOf } from "@/Domain/finance/tvQuota";
 import { applyAISeasonReaction, applyHumanSeasonReaction, clubSeasonOutcome } from "@/Domain/aiFinance/seasonReaction";
 import {
   aiTransferBudgetOf, financialTierOf, popularityFromFollowers, seasonalTransferBudgetFor,
@@ -2561,6 +2562,13 @@ export async function advanceOneDay(
 
       // Cup + continental fixtures for the club-history records, read once for the unit.
       let unitCupFixtures: Fixture[] | undefined;
+      // TV quotas (12.54): every league's TV per club on the OLD membership, read before any reset or move.
+      const leagueTvs = new Map<string, Map<string, number>>();
+      for (const slug of unit.leagues) {
+        const tvs = new Map<string, number>();
+        for (const sq of await saveService.getSquadsInLeague(saveId, slug)) tvs.set(sq.id, sq.finances?.broadcasting ?? 0);
+        leagueTvs.set(slug, tvs);
+      }
 
       // 3. Archive + reset every league with the OLD membership. Reset squads are saved where
       //    they live now, before any move; moved clubs get their new tier's income here.
@@ -2679,9 +2687,34 @@ export async function advanceOneDay(
 
         // Each human club's annual broadcasting goes onto its RESET squad (once: it is in one league).
         // At the tier of the season AHEAD: a promoted club is paid its new division's TV money, a relegated one the lower.
-        const tvCredits = tierAdjustedCredits(transition.humanBroadcastingCredit, plan.tierChanges);
-        const refs = applyHumanBroadcastingCredit(transition.squadsToSave, tvCredits);
         const table = standings[slug] ?? [];
+        // Each club's TV for the season ahead (12.54, `tvQuota.ts`): a club that stays moves toward the quota of the
+        // place it finished, a promoted one gets the floor of its new league, a relegated one only the tier ratio.
+        const newTv: Record<string, number> = {};
+        {
+          const ownTvs = [...(leagueTvs.get(slug)?.values() ?? [])];
+          for (const { squad } of transition.squadsToSave) {
+            const tv = squad.finances?.broadcasting ?? 0;
+            const tc = plan.tierChanges[squad.id];
+            if (tc && tc.from !== tc.to) {
+              const scaled = Math.round(tv * tierIncomeRatio(tc.from, tc.to));
+              const dest = plan.moves.find((m) => m.squadId === squad.id)?.to;
+              if (tc.to < tc.from && dest) {
+                const leaving = new Set(plan.moves.filter((m) => m.from === dest).map((m) => m.squadId));
+                const peers = [...(leagueTvs.get(dest)?.entries() ?? [])].filter(([id]) => !leaving.has(id)).map(([, v]) => v);
+                newTv[squad.id] = promotedTv(scaled, peers);
+              } else newTv[squad.id] = scaled;
+            } else {
+              const at = table.findIndex((r) => r.squadId === squad.id);
+              const quota = at >= 0 && table[at]!.mp > 0 ? tvQuotaOf(ownTvs, at + 1) : null;
+              newTv[squad.id] = tvAfterQuota(tv, quota);
+            }
+          }
+        }
+        // The human clubs' credit is the TV of the season AHEAD (the quota and the new division included).
+        const tvCredits: Record<string, number> = {};
+        for (const id of Object.keys(transition.humanBroadcastingCredit)) tvCredits[id] = newTv[id] ?? transition.humanBroadcastingCredit[id]!;
+        const refs = applyHumanBroadcastingCredit(transition.squadsToSave, tvCredits);
         // Then every club reacts to its season: AI clubs get followers + financial tier + next
         // season's transfer budget; the human club only its followers. Every club with a final
         // table position also gets its league merit prize (design spec §3 "Liga") — the club's
@@ -2694,6 +2727,10 @@ export async function advanceOneDay(
 
           const tc = plan.tierChanges[squad.id];
           let next = tc ? applyTierFinanceChange(squad, tc.from, tc.to) : squad;
+          if (next.finances && newTv[squad.id] !== undefined && newTv[squad.id] !== next.finances.broadcasting) {
+            const broadcasting = newTv[squad.id]!;
+            next = { ...next, finances: { ...next.finances, broadcasting, total: broadcasting + next.finances.commercial } };
+          }
           const outcome = clubSeasonOutcome(standings[slug] ?? [], squad.id, plan.moves, continentalSeasonStatus);
           const ds = seatOf.get(squad.id);
           if (!ds) {

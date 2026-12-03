@@ -154,10 +154,8 @@ export const contractRoutes = {
       if (!check.accepted) {
         return Response.json({ error: check.reason, demand: check.demand }, { status: 400 });
       }
-      // The club's wage bill ceiling (`finances.md` → "Teto da folha"): a raise past it is refused; keeping or
-      // lowering the wage always passes. A player out on loan is skipped (his wage is split with the borrower).
-      const overCap = out ? null : payrollCapRefusal(squad, wage, { leaving: player.contract?.wage ?? 0 });
-      if (overCap) return Response.json({ error: "payrollCap", ...overCap, demand: check.demand }, { status: 409 });
+      // The wage bill ceiling (`finances.md` → "Teto da folha") does not stop a renewal (12.54): a club over it could
+      // not keep its own players. It still stops signings, free agents and pre-contracts; the screen keeps warning.
 
       const seasonEnd = (meta.activeLeagues ?? []).find((l) => l.leagueSlug === meta.leagueSlug)?.end
         ?? defaultSeasonEnd(date);
