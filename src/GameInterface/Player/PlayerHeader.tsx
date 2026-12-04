@@ -19,6 +19,7 @@ import { valueText } from "@/GameInterface/Scouting/KnowledgeBar";
 import { FactCard, type IdentityFact } from "@/GameInterface/Components/FactCard";
 import { Flag } from "@/GameInterface/Components/Flag";
 import { nationalityFlagCode } from "@/Domain/world/nationalityFlag";
+import { nationalityDisplayName } from "@/Domain/world/labels";
 import { formatGameDate } from "@/GameInterface/formatDate";
 import { formatEuros, monthlyFromWeekly } from "@/Domain/money";
 import { formatBirthDate } from "@/GameInterface/playerIdentity";
@@ -85,11 +86,11 @@ export function PlayerHeader({ player, clubColors, clubHref, nameBadge, identity
           {player.ownNationality && (
             <FactCard
               label={t("playerScreen.facts.nationality")}
-              title={player.secondNationality ? `${player.ownNationality} · ${player.secondNationality}` : player.ownNationality}
+              title={player.secondNationality ? `${nationalityDisplayName(player.ownNationality, i18n.language, t)} · ${nationalityDisplayName(player.secondNationality, i18n.language, t)}` : nationalityDisplayName(player.ownNationality, i18n.language, t)}
             >
               {nationalityFlagCode(player.ownNationality) && <Flag code={nationalityFlagCode(player.ownNationality)!} />}
               {player.secondNationality && nationalityFlagCode(player.secondNationality) && <Flag code={nationalityFlagCode(player.secondNationality)!} />}
-              <span className="truncate max-w-[160px]">{player.ownNationality}</span>
+              <span className="truncate max-w-[160px]">{nationalityDisplayName(player.ownNationality, i18n.language, t)}</span>
             </FactCard>
           )}
           <FactCard label={t("playerScreen.facts.position")} tone={posColor}>
