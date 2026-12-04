@@ -659,7 +659,25 @@
     "playerNotFound": "Player not found.",
     "currentTeam": "Current team",
     "openSquadPage": "Open squad page →",
-    "makeOffer": "Make offer"
+    "makeOffer": "Make offer",
+    "tabs": { "overview": "Overview", "contract": "Contract", "development": "Development", "history": "History" },
+    "attrGroups": { "technical": "Technical", "goalkeeping": "Goalkeeping", "mental": "Mental", "physical": "Physical" },
+    "keyAttrs": "Highlighted: the attributes that matter most in his position.",
+    "roles": {
+      "title": "Roles",
+      "compared": "Compared to your starters",
+      "starsTitle": "{{stars}} of 5 stars",
+      "noClub": "Without a club: the stars compare with your squad."
+    },
+    "season": {
+      "title": "Season",
+      "apps": "Apps",
+      "goals": "Goals",
+      "assists": "Assists",
+      "rating": "Average rating",
+      "last5": "Last 5 games",
+      "none": "Hasn't played this season yet"
+    }
   },
   "nav": {
     "fullscreen": "Full screen",
