@@ -33,7 +33,7 @@ export const changelog: ChangelogEntry[] = [
   {
     version: "12.56",
     date: "2026-12-04",
-    time: "12:00",
+    time: "19:07",
     items: [
       { tab: "squad", pt: "Ficha do jogador nova: os números principais no topo, abas (Visão geral, Contrato, Desenvolvimento, Histórico) e os atributos em três colunas, com os que mais pesam na posição em destaque.", en: "New player profile: the key numbers at the top, tabs (Overview, Contract, Development, History) and the attributes in three columns, with the ones that matter most for the position highlighted." },
       { tab: "squad", pt: "Funções do jogador com estrelas, comparando com os titulares do seu time, e a temporada (jogos, gols, nota e os últimos 5 jogos) logo abaixo dos atributos.", en: "Player roles with stars, compared with your own starters, and the season (games, goals, rating and the last 5 games) right below the attributes." },
