@@ -67,7 +67,7 @@ export function PlayerScreen({
   const [renewOpen, setRenewOpen] = useState(false);
   const [priceRequest, setPriceRequest] = useState(0);
   // `?action=renew|talk` (dashboard Attention buttons): open the renewal or the conversation straight away.
-  const [action] = useState(() => new URLSearchParams(window.location.search).get("action"));
+  const [action, setAction] = useState(() => new URLSearchParams(window.location.search).get("action"));
   const actionDone = useRef(false);
   const [tab, setTab] = useState<PlayerTab>(() => playerTabFrom(window.location.search));
   const changeTab = (next: PlayerTab) => {
@@ -75,6 +75,7 @@ export function PlayerScreen({
     const url = new URL(window.location.href);
     url.searchParams.set("tab", next);
     url.searchParams.delete("action");
+    setAction(null);
     window.history.replaceState(null, "", url.toString());
   };
   const lastTransferResult = useRef<TransferRecord | null>(null);

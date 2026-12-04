@@ -657,17 +657,15 @@
     "height": "{{cm}} cm",
     "loadingPlayer": "Carregando jogador...",
     "playerNotFound": "Jogador não encontrado.",
-    "currentTeam": "Clube atual",
-    "openSquadPage": "Abrir página do elenco →",
     "makeOffer": "Fazer Oferta",
     "tabs": { "overview": "Visão geral", "contract": "Contrato", "development": "Desenvolvimento", "history": "Histórico" },
     "attrGroups": { "technical": "Técnico", "goalkeeping": "Goleiro", "mental": "Mental", "physical": "Físico" },
     "keyAttrs": "Em destaque: os atributos que mais pesam na posição dele.",
     "roles": {
       "title": "Funções",
-      "compared": "Comparado aos seus titulares",
+      "compared": "Comparado ao melhor do seu elenco em cada função",
       "starsTitle": "{{stars}} de 5 estrelas",
-      "noClub": "Sem clube: as estrelas comparam com o seu elenco."
+      "noClub": "Sem clube: sem estrelas por função."
     },
     "season": {
       "title": "Temporada",

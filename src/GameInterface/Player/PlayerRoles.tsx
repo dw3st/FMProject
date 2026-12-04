@@ -38,7 +38,7 @@ export function PlayerRoles({ roster, display, squadPlayers }: {
             <div key={role} className="flex items-center justify-between min-h-[48px] py-1">
               <div>
                 <p className="text-sm font-semibold m-0">{t(`roles.detailed.${role}` as never)}</p>
-                <p className="text-sm text-muted-foreground m-0 mb-4">{t(`roles.aptitude.${apt[role]}` as never)}</p>
+                <p className="text-sm text-muted-foreground m-0">{t(`roles.aptitude.${apt[role]}` as never)}</p>
               </div>
               {stars && (
                 <span className="inline-flex items-center gap-2" title={t("playerScreen.roles.starsTitle", { stars: label })}>

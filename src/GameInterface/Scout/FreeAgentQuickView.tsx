@@ -6,6 +6,7 @@ import { useTranslation } from "react-i18next";
 import { Modal } from "@/GameInterface/Components/Modal";
 import { PlayerHeader } from "@/GameInterface/Player/PlayerHeader";
 import { PlayerAttributes } from "@/GameInterface/Player/PlayerAttributes";
+import { PositionPitch } from "@/GameInterface/Components/PositionPitch";
 import { Button } from "@/GameInterface/ui/Button";
 import { Icon } from "@/GameInterface/Icons";
 import type { DisplayPlayer } from "@/Domain/scout/displayPlayer";
@@ -29,8 +30,9 @@ export function FreeAgentQuickView({ player, onClose, onSign }: {
             </Button>
           </div>
           <PlayerHeader player={player} />
-          <div className="card-arcade rounded-md p-6">
-            <PlayerAttributes player={player} />
+          <div className="card-arcade rounded-md p-6 flex gap-6 items-start">
+            <div className="flex-1 min-w-0"><PlayerAttributes player={player} /></div>
+            {player.aptitudes && <PositionPitch aptitudes={player.aptitudes} maxWidth={190} />}
           </div>
           <div className="flex justify-end">
             <Button variant="primary" onClick={() => onSign(player)}>

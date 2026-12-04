@@ -657,17 +657,15 @@
     "height": "{{cm}} cm",
     "loadingPlayer": "Loading player...",
     "playerNotFound": "Player not found.",
-    "currentTeam": "Current team",
-    "openSquadPage": "Open squad page →",
     "makeOffer": "Make offer",
     "tabs": { "overview": "Overview", "contract": "Contract", "development": "Development", "history": "History" },
     "attrGroups": { "technical": "Technical", "goalkeeping": "Goalkeeping", "mental": "Mental", "physical": "Physical" },
     "keyAttrs": "Highlighted: the attributes that matter most in his position.",
     "roles": {
       "title": "Roles",
-      "compared": "Compared to your starters",
+      "compared": "Compared with the best of your squad in each role",
       "starsTitle": "{{stars}} of 5 stars",
-      "noClub": "Without a club: the stars compare with your squad."
+      "noClub": "Without a club: no role stars."
     },
     "season": {
       "title": "Season",

@@ -23,7 +23,7 @@ import { nationalityDisplayName } from "@/Domain/world/labels";
 import { formatGameDate } from "@/GameInterface/formatDate";
 import { formatEuros, monthlyFromWeekly } from "@/Domain/money";
 import { formatBirthDate } from "@/GameInterface/playerIdentity";
-import { AvgRing } from "@/GameInterface/Dashboard/PlayerCard";
+import { AvgRing } from "@/GameInterface/Player/AvgRing";
 
 const TILE_LABEL = "text-[13px] text-muted-foreground uppercase tracking-[0.08em] mb-1 m-0 font-display font-bold";
 const TILE_VALUE = "text-lg font-black font-display m-0 tabular-nums";
