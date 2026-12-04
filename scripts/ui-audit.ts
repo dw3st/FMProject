@@ -91,7 +91,7 @@ export const ALLOWLIST: { file: string; rule: string; match: string; reason: str
     reason: "Shade over the painted scene of the profile banner: keeps the name readable on the picture (not a button or text style)",
   },
   {
-    file: "src/GameInterface/Dashboard/PlayerCard.tsx",
+    file: "src/GameInterface/Player/AvgRing.tsx",
     rule: "inline-font",
     match: "fontSize={fs}",
     reason: "SVG rating hexagon: size in viewBox units, scales with the drawing (not CSS text)",

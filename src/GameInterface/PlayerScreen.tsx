@@ -8,8 +8,12 @@ import type { Squad, RosterPlayer } from "@/types/playerTypes";
 import { useGameSave } from "@/GameInterface/GameSaveProvider";
 import { toDisplayPlayer } from "@/Domain/scout/displayPlayer";
 import type { DisplayPlayer } from "@/Domain/scout/displayPlayer";
-import { PlayerCard } from "@/GameInterface/Dashboard/PlayerCard";
-import { ClubLogo, squadLogoUrl } from "@/GameInterface/Components/ClubLogo";
+import { SegmentedTabs } from "@/GameInterface/ui/SegmentedTabs";
+import { PlayerHeader } from "@/GameInterface/Player/PlayerHeader";
+import { PlayerAttributes } from "@/GameInterface/Player/PlayerAttributes";
+import { PlayerSeason } from "@/GameInterface/Player/PlayerSeason";
+import { PlayerRoles } from "@/GameInterface/Player/PlayerRoles";
+import { playerTabFrom, PLAYER_TABS, type PlayerTab } from "@/GameInterface/Player/playerTabs";
 import { PlayerOfferModal } from "@/GameInterface/Components/PlayerOfferModal";
 import type { TransferRecord } from "@/types/transferTypes";
 import { sessionMatchesClubRoute } from "@/GameInterface/sessionClubMatch";
@@ -63,8 +67,17 @@ export function PlayerScreen({
   const [renewOpen, setRenewOpen] = useState(false);
   const [priceRequest, setPriceRequest] = useState(0);
   // `?action=renew|talk` (dashboard Attention buttons): open the renewal or the conversation straight away.
-  const [action] = useState(() => new URLSearchParams(window.location.search).get("action"));
+  const [action, setAction] = useState(() => new URLSearchParams(window.location.search).get("action"));
   const actionDone = useRef(false);
+  const [tab, setTab] = useState<PlayerTab>(() => playerTabFrom(window.location.search));
+  const changeTab = (next: PlayerTab) => {
+    setTab(next);
+    const url = new URL(window.location.href);
+    url.searchParams.set("tab", next);
+    url.searchParams.delete("action");
+    setAction(null);
+    window.history.replaceState(null, "", url.toString());
+  };
   const lastTransferResult = useRef<TransferRecord | null>(null);
   const [leagues, setLeagues] = useState<LeagueData[]>([]);
 
@@ -210,8 +223,47 @@ export function PlayerScreen({
                   ? windowClosedText(t, i18n.language, windowsData?.player.opensOn)
                   : offerState === "precontract" ? t("negotiation.preContract.tab") : t("loanedIn.offer", { club: player.loan.fromClubName })}
               </button>
-            ) : isOwnPlayer && !player.loan ? (
-              <div className="flex flex-wrap items-center justify-end gap-2">
+            ) : undefined
+          }
+        >
+          {t("screenTitles.player.main")}
+        </ScreenTitle>
+
+        {isOwnPlayer && player.loan && <LoanedInCard player={player} canPreContract={canPreContract} saveId={session?.saveId} onReturned={() => { void refresh(); navigate(backTo); }} />}
+
+        <PlayerHeader
+          player={displayPlayer}
+          clubColors={squadColors}
+          clubHref={backTo}
+          nameBadge={<PersonalitySummaryBadge view={personalityViewOf(player)} className="mt-0.5" />}
+          identityFacts={identityFacts}
+        />
+
+        <SegmentedTabs
+          tabs={PLAYER_TABS.map((k) => ({ key: k, label: t(`playerScreen.tabs.${k}` as never) }))}
+          active={tab}
+          onChange={changeTab}
+        />
+
+        {tab === "overview" && (
+          <div className="grid xl:grid-cols-[1fr_420px] gap-6">
+            <div className="card-arcade rounded-md p-6 space-y-6">
+              <PlayerAttributes player={displayPlayer} />
+              <PlayerSeason log={player.seasonLog} />
+            </div>
+            <div className="card-arcade rounded-md p-6 space-y-6">
+              <PlayerRoles roster={player} display={displayPlayer} squadPlayers={mySquad?.players ?? []} />
+              {!isOwnPlayer && session && (
+                <PlayerKnowledgePanel saveId={session.saveId} playerId={player.id} squadId={squadId} />
+              )}
+            </div>
+          </div>
+        )}
+
+        {tab === "contract" && (
+          <>
+            {isOwnPlayer && !player.loan && (
+              <div className="flex flex-wrap items-center gap-2">
                 {session && <ListToggles saveId={session.saveId} playerId={player.id} playerName={player.name} value={playerMarketValue(player)} priceRequest={priceRequest} />}
                 {session && player.contract && (
                   <TerminateButton saveId={session.saveId} playerId={player.id} playerName={player.name} onDone={() => { navigate(backTo); }} />
@@ -225,85 +277,53 @@ export function PlayerScreen({
                   {t("contracts.renew")}
                 </button>
               </div>
-            ) : undefined
-          }
-        >
-          {t("screenTitles.player.main")}
-        </ScreenTitle>
-
-        <a
-          href={backTo}
-          className="card-arcade rounded-md p-4 md:p-5 flex flex-col sm:flex-row sm:items-center gap-4 md:gap-6 border border-border hover:border-primary/40 transition-colors no-underline group"
-        >
-          <ClubLogo
-            logoUrl={squadLogoUrl(squadId)}
-            primaryColor={squadColors[0]}
-            secondaryColor={squadColors[1]}
-            className="w-16 h-16 rounded-full shrink-0"
-            imgClassName="w-full h-full object-contain p-1"
-          />
-          <div className="min-w-0 flex-1">
-            <p className="font-display font-bold uppercase tracking-[0.08em] text-[13px] text-muted-foreground m-0">
-              {t("playerScreen.currentTeam")}
-            </p>
-            <p className="text-lg md:text-xl font-black text-foreground font-display truncate m-0 group-hover:text-primary transition-colors">
-              {squadName}
-            </p>
-            <p className="text-sm text-primary font-semibold m-0 mt-1">{t("playerScreen.openSquadPage")}</p>
-          </div>
-        </a>
-
-        {isOwnPlayer && player.loan && <LoanedInCard player={player} canPreContract={canPreContract} saveId={session?.saveId} onReturned={() => { void refresh(); navigate(backTo); }} />}
-        {!isOwnPlayer && <ForeignCheckLine playerId={player.id} fromSquadId={squadId} />}
-        {!isOwnPlayer && <StarLimitLine playerId={player.id} />}
-
-        <PlayerCard
-          player={displayPlayer}
-          layout="wide"
-          clubColors={squadColors}
-          nameBadge={<PersonalitySummaryBadge view={personalityViewOf(player)} className="mt-0.5" />}
-          identityFacts={identityFacts}
-        />
-
-        <PlayerAwards history={player.history} leagues={leagues} />
-
-        {!isOwnPlayer && session && (
-          <PlayerKnowledgePanel saveId={session.saveId} playerId={player.id} squadId={squadId} />
+            )}
+            {!isOwnPlayer && <ForeignCheckLine playerId={player.id} fromSquadId={squadId} />}
+            {!isOwnPlayer && <StarLimitLine playerId={player.id} />}
+            {isOwnPlayer && session && (
+              <PlayerMoralePanel
+                saveId={session.saveId}
+                playerId={player.id}
+                playerName={player.name}
+                onRenew={() => setRenewOpen(true)}
+                onChanged={() => void refresh({ background: true })}
+                openTalk={action === "talk"}
+              />
+            )}
+          </>
         )}
 
-        <StandingPanel player={player} />
-        <PersonalityPanel player={player} />
-        {isOwnPlayer && !player.loan && session && <MentoringPanel key={player.id} saveId={session.saveId} player={player} />}
-
-        {isOwnPlayer && session && (
-          <PlayerMoralePanel
-            saveId={session.saveId}
-            playerId={player.id}
-            playerName={player.name}
-            onRenew={() => setRenewOpen(true)}
-            onChanged={() => void refresh({ background: true })}
-            openTalk={action === "talk"}
-          />
+        {tab === "development" && (
+          <>
+            <PersonalityPanel player={player} />
+            {isOwnPlayer && !player.loan && session && <MentoringPanel key={player.id} saveId={session.saveId} player={player} />}
+            <StandingPanel player={player} />
+            <YouthSeasonLine log={player.seasonLog} />
+          </>
         )}
 
-        <section className="space-y-2">
-          <h2 className="font-display font-black uppercase text-xl leading-none m-0">{t("career.title")}</h2>
-          <CareerTable
-            rows={player.history ?? []}
-            current={(() => {
-              const row = withArrival(historyRowFromLog(player.seasonLog, { squadId, clubName: squadName, league }, "", [], player.history), player);
-              return row && player.loan ? { ...row, loan: true as const } : row;
-            })()}
-            leagues={leagues}
-          />
-          <YouthSeasonLine log={player.seasonLog} />
-          {player.trialOf && (
-            <p className="text-sm text-muted-foreground m-0">
-              {t("youthTrials.foundAt", { club: player.trialOf.clubName, date: new Date(`${player.trialOf.date}T12:00:00`).toLocaleDateString(i18n.language) })}
-            </p>
-          )}
-          <NationalCareerLine player={player} today={today || undefined} />
-        </section>
+        {tab === "history" && (
+          <>
+            <section className="space-y-2">
+              <h2 className="font-display font-black uppercase text-xl leading-none m-0">{t("career.title")}</h2>
+              <CareerTable
+                rows={player.history ?? []}
+                current={(() => {
+                  const row = withArrival(historyRowFromLog(player.seasonLog, { squadId, clubName: squadName, league }, "", [], player.history), player);
+                  return row && player.loan ? { ...row, loan: true as const } : row;
+                })()}
+                leagues={leagues}
+              />
+              {player.trialOf && (
+                <p className="text-sm text-muted-foreground m-0">
+                  {t("youthTrials.foundAt", { club: player.trialOf.clubName, date: new Date(`${player.trialOf.date}T12:00:00`).toLocaleDateString(i18n.language) })}
+                </p>
+              )}
+              <NationalCareerLine player={player} today={today || undefined} />
+            </section>
+            <PlayerAwards history={player.history} leagues={leagues} />
+          </>
+        )}
     </ScreenContainer>
 
       <ContractOfferModal

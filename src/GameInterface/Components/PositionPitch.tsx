@@ -20,7 +20,7 @@ const LEGEND: { apt: Exclude<Aptitude, "unsuitable">; dot: string; key: string }
 type RolePos = Record<string, { position: { x: number; y: number } }>;
 
 /** Little pitch that marks where a player fits: strong green natural, light green suited, amber needs training. */
-export function PositionPitch({ aptitudes }: { aptitudes: Record<DetailedRole, Aptitude> }) {
+export function PositionPitch({ aptitudes, maxWidth = 320 }: { aptitudes: Record<DetailedRole, Aptitude>; maxWidth?: number }) {
   const { t } = useTranslation();
   const pos = ROLES as unknown as RolePos;
   const art = newVisualOn();
@@ -29,7 +29,7 @@ export function PositionPitch({ aptitudes }: { aptitudes: Record<DetailedRole, A
       <p className="text-[13px] font-bold text-muted-foreground uppercase tracking-[0.08em] mb-3 m-0 font-display">
         {t("roles.aptitudeTitle")}
       </p>
-      <svg viewBox="0 0 100 110" className="w-full max-w-[320px] mx-auto rounded-lg bg-[#2e7836] border border-border" role="img" aria-label={t("roles.aptitudeTitle")}>
+      <svg viewBox="0 0 100 110" style={{ maxWidth }} className="w-full mx-auto rounded-lg bg-[#2e7836] border border-border" role="img" aria-label={t("roles.aptitudeTitle")}>
         {art ? (
           <image href={gameArtUrl("pitch/position-pitch.webp")} x="0" y="0" width="100" height="110" preserveAspectRatio="none" />
         ) : (
