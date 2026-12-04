@@ -4,7 +4,8 @@
  */
 import { useTranslation } from "react-i18next";
 import { Modal } from "@/GameInterface/Components/Modal";
-import { PlayerCard } from "@/GameInterface/Dashboard/PlayerCard";
+import { PlayerHeader } from "@/GameInterface/Player/PlayerHeader";
+import { PlayerAttributes } from "@/GameInterface/Player/PlayerAttributes";
 import { Button } from "@/GameInterface/ui/Button";
 import { Icon } from "@/GameInterface/Icons";
 import type { DisplayPlayer } from "@/Domain/scout/displayPlayer";
@@ -27,7 +28,10 @@ export function FreeAgentQuickView({ player, onClose, onSign }: {
               <Icon name="close" size={16} />
             </Button>
           </div>
-          <PlayerCard player={player} layout="wide" />
+          <PlayerHeader player={player} />
+          <div className="card-arcade rounded-md p-6">
+            <PlayerAttributes player={player} />
+          </div>
           <div className="flex justify-end">
             <Button variant="primary" onClick={() => onSign(player)}>
               <Icon name="user-plus" size={16} />
