@@ -93,7 +93,7 @@ function StatBar({
   );
 }
 
-function AvgRing({ value, size = "sm" }: { value: number; size?: "sm" | "lg" }) {
+export function AvgRing({ value, size = "sm" }: { value: number; size?: "sm" | "lg" }) {
   const dim = size === "lg" ? 96 : 56;
   const r = size === "lg" ? 40 : 22;
   const cx = dim / 2;
