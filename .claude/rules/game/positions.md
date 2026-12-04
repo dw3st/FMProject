@@ -95,3 +95,13 @@ Ficha do jogador (8.8.6, report do usuário): `PlayerTipBody` mostra o OVR (0–
 ## Campinho de posições (9.0.1)
 
 Report de tester, opção A do mock. `PositionPitch`: gramado pintado (`pitch/position-pitch.webp`, FLUX, `data_process/assets/position_pitch_mock.py`) com o visual novo, senão as marcações desenhadas; bolinhas grandes com borda branca e a sigla escura; natural `star-green`, adequada `star-green/45`, precisa treinar `chart-4`.
+
+## Ficha do jogador (12.56)
+
+Pedido do usuário, inspirada no FM27. Spec: `docs/superpowers/specs/2026-12-04-player-profile-design.md`. A ficha (`PlayerScreen.tsx`) tem um cabeçalho (`Player/PlayerHeader.tsx`: rosto, nome, selos, nacionalidade, posição, pé, altura, idade, valor, salário, fim do contrato, energia e o OVR) e quatro abas (`Player/playerTabs.ts`, `?tab=overview|contract|development|history`, guardada com `history.replaceState`):
+
+- **Visão geral:** atributos em três colunas (Técnico ou Goleiro, Mental, Físico; `Player/PlayerAttributes.tsx`), os que mais pesam na posição natural em destaque; a temporada abaixo (`Player/PlayerSeason.tsx`); à direita as funções com estrelas (`Player/PlayerRoles.tsx`), o campinho de posições e, de outro clube, o conhecimento do olheiro.
+- **Estrelas por função** (`src/Domain/positions/roleStars.ts`, com teste): `slotValue` do jogador na função contra os titulares do clube do técnico na mesma função; com o olheiro incerto, uma faixa. Sem clube, contra a média do mundo.
+- **Contrato:** próprio jogador: listas, rescisão, renovação e moral; de outro clube: o limite de estrangeiros e o do top 25.
+- **Desenvolvimento:** personalidade, mentalidade, prestígio, base. **Histórico:** carreira, peneira, seleção, prêmios.
+- O jogador livre (`FreeAgentQuickView`) usa o mesmo cabeçalho e atributos.
