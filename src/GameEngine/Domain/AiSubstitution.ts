@@ -143,9 +143,12 @@ export function findBestBenchForRole(bench: GamePlayer[], role: string): GamePla
 
 function scoreForRole(player: GamePlayer, role: string): number {
   // Use a composite of energy and base stats proxy (withBall.speed as a crude overall)
-  const statScore = player.baseStats.withBall.speed
-    + player.baseStats.withBall.passingSkill
-    + player.baseStats.withoutBall.tackleChance;
+  // A wire player (match between two managers, assistant tips in the browser) has no `baseStats`: the
+  // fatigue-adjusted stats stand in. The engine always has `baseStats`, so its choice never changes.
+  const base = player.baseStats ?? player.runtimeStats;
+  const statScore = base.withBall.speed
+    + base.withBall.passingSkill
+    + base.withoutBall.tackleChance;
   // Position fit for the slot: a natural beats an unsuitable one (same factor the engine applies).
   const fitK = factorFromAptitudes(player.fit?.aptitudes, role);
   return statScore * fitK * (player.energy / 100);

@@ -31,6 +31,15 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.56.1",
+    date: "2026-12-07",
+    time: "14:40",
+    items: [],
+    fixes: [
+      { tab: "match", pt: "Jogo ao vivo contra outro técnico: a partida travava no segundo tempo quando o assistente ia sugerir uma troca, e recarregar a página tirava você da partida. Agora as dicas funcionam e a partida segue normal.", en: "Live match against another manager: the match froze in the second half when the assistant was about to suggest a change, and reloading the page took you out of the match. The tips now work and the match carries on." },
+    ],
+  },
+  {
     version: "12.56",
     date: "2026-12-04",
     time: "19:07",

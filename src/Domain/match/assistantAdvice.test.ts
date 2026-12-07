@@ -47,6 +47,12 @@ describe("assistant advice", () => {
     expect((tips[1] as { sub?: { inId: number } }).sub?.inId).not.toBe(51);
     expect(tips[2]).toMatchObject({ kind: "mark", marker: { name: "Tired CB" } });
   });
+  test("a state from the server (no baseStats) still gets its tips (two-manager match)", () => {
+    const wire = (p: ReturnType<typeof pl>) => { const { baseStats, ...rest } = p; return { ...rest, runtimeStats: baseStats }; };
+    const s = state({ benchA: two.benchA.map(wire), players: two.players.map(wire), cards: two.cards });
+    const tips = assistantAdvice(s, "A", 70, "balanced", none);
+    expect(tips[0]).toMatchObject({ kind: "tired", sub: { inId: 51 } });
+  });
   test("never more change tips than free changes (queued and injury vacancies count)", () => {
     const kinds = (over: Record<string, unknown>) => assistantAdvice(state({ ...two, ...over }), "A", 70, "balanced", none)
       .filter((t) => t.kind === "tired" || t.kind === "booked").length;
