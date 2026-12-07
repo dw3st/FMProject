@@ -105,3 +105,7 @@ Pedido do usuário, inspirada no FM27. Spec: `docs/superpowers/specs/2026-12-04-
 - **Contrato:** próprio jogador: listas, rescisão, renovação e moral; de outro clube: o limite de estrangeiros e o do top 25.
 - **Desenvolvimento:** personalidade, mentalidade, prestígio, base. **Histórico:** carreira, peneira, seleção, prêmios.
 - O jogador livre (`FreeAgentQuickView`) usa o mesmo cabeçalho e atributos.
+
+## Atributos e comparação no Elenco (12.57)
+
+Pedido do usuário. Na tabela do Elenco (`SquadRosterTable`), parar o mouse 280 ms no nome abre a ficha flutuante de atributos (`ScoutHoverCard`, a mesma do Olheiro). O alfinete da linha fixa um jogador (faixa "Comparando com..." e Soltar); parar o mouse em outro da mesma linha (GK/DEF/MID/FWD, `canCompare`) mostra os dois lado a lado (`Squad/SquadCompareCard.tsx`) com a diferença de cada atributo em verde ou vermelho (`comparePlayers`, `src/Domain/squad/comparePlayers.ts`, com teste: goleiro sem o grupo de ataque, linha sem o de goleiro, atributo oculto sem número). Outra linha: a ficha simples.

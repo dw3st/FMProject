@@ -10218,5 +10218,6 @@
       "shareLong": "Sócios sobre os lugares do estádio",
       "note": "Clubes de outros técnicos e o seu mostram o número real; os demais (com ~) são uma estimativa pelo estádio, pelo tamanho do clube e pelos seguidores."
     }
-  }
+  },
+  "squadCompare": {"title":"Comparação","pin":"Fixar para comparar","unpin":"Soltar a comparação","pinned":"Comparando com {{name}}: pare o mouse em outro jogador da mesma linha.","release":"Soltar"}
 }

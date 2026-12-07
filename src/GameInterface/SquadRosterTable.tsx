@@ -1,12 +1,14 @@
 import { followLinkOnly } from "@/GameInterface/router/navigation";
-import { summaryOf } from "@/Domain/personality/personality";
 import { addDays } from "@/Domain/dates";
 import { MORALE } from "@/Domain/morale/moraleConfig";
 import { ATTENTION_BUTTON, AVAILABILITY_DOT, availabilityOf } from "@/GameInterface/statusColors";
 import { contractRenewalDue, renewalAvailableOn } from "@/Domain/contracts/contracts";
 import { CONTRACT_CONFIG } from "@/Domain/contracts/contractConfig";
 import { formatGameDate } from "@/GameInterface/formatDate";
-import { useState, useMemo, useEffect } from "react";
+import { useState, useMemo, useEffect, useRef } from "react";
+import { HOVER_CARD_WIDTH, ScoutHoverCard } from "@/GameInterface/Scout/ScoutHoverCard";
+import { COMPARE_CARD_WIDTH, SquadCompareCard } from "@/GameInterface/Squad/SquadCompareCard";
+import { canCompare } from "@/Domain/squad/comparePlayers";
 import { matchesCountryQuery } from "@/Domain/world/labels";
 import { AskingPriceModal } from "@/GameInterface/Negotiation/AskingPriceModal";
 import { ContractOfferModal } from "@/GameInterface/Contracts/ContractOfferModal";
@@ -103,6 +105,28 @@ export function SquadRosterTable({
     return () => { alive = false; };
   }, [showMorale, session?.saveId]);
   const [onlyUnhappy, setOnlyUnhappy] = useState(false);
+  // Floating card on the name (user request, 12.57): the attributes, or the comparison with the pinned player.
+  const [hover, setHover] = useState<{ id: string; x: number; y: number } | null>(null);
+  const [pinnedId, setPinnedId] = useState<string | null>(null);
+  const hoverTimer = useRef<number | null>(null);
+  useEffect(() => () => { if (hoverTimer.current !== null) window.clearTimeout(hoverTimer.current); }, []);
+  const hoverProps = (id: string) => ({
+    onMouseEnter: (e: React.MouseEvent) => {
+      const { clientX, clientY } = e;
+      if (hoverTimer.current !== null) window.clearTimeout(hoverTimer.current);
+      hoverTimer.current = window.setTimeout(() => {
+        const w = Math.max(HOVER_CARD_WIDTH, COMPARE_CARD_WIDTH);
+        const x = clientX + 18 + w > window.innerWidth ? Math.max(8, clientX - 18 - w) : clientX + 18;
+        const y = Math.max(64, Math.min(clientY - 40, window.innerHeight - 560));
+        setHover({ id, x, y });
+      }, 280);
+    },
+    onMouseLeave: () => {
+      if (hoverTimer.current !== null) window.clearTimeout(hoverTimer.current);
+      hoverTimer.current = null;
+      setHover(null);
+    },
+  });
   const [search, setSearch] = useState("");
 
   // One grid template shared by the header and every row, so each label sits over its values.
@@ -207,6 +231,14 @@ export function SquadRosterTable({
 
   return (
     <div className="flex-1 card-arcade rounded-md overflow-hidden flex flex-col">
+      {(() => {
+        const shown = hover ? allPlayers.find((p) => p.id === hover.id) : undefined;
+        const pinned = pinnedId ? allPlayers.find((p) => p.id === pinnedId) : undefined;
+        if (!hover || !shown) return null;
+        return pinned && canCompare(pinned, shown)
+          ? <SquadCompareCard pinned={pinned} other={shown} x={hover.x} y={hover.y} />
+          : <ScoutHoverCard player={shown} x={hover.x} y={hover.y} />;
+      })()}
       <div className="px-4 py-3 bg-muted/20 border-b border-border flex items-center justify-between gap-4">
         <span className="text-[13px] text-muted-foreground font-bold uppercase tracking-[0.08em] font-display whitespace-nowrap">
           <span className="text-primary font-black font-display">{players.length}</span> {t("dashboard.squadRosterTable.players")}
@@ -232,6 +264,15 @@ export function SquadRosterTable({
         </div>
       </div>
 
+      {pinnedId && allPlayers.some((p) => p.id === pinnedId) && (
+        <div className="px-4 py-2 border-b border-border flex items-center gap-3 text-sm bg-primary/10">
+          <Icon name="pin" size={16} className="text-primary shrink-0" />
+          <span className="min-w-0 truncate">{t("squadCompare.pinned", { name: allPlayers.find((p) => p.id === pinnedId)!.name })}</span>
+          <button type="button" onClick={() => setPinnedId(null)} className="ml-auto h-8 px-3 rounded text-muted-foreground hover:text-foreground font-semibold">
+            {t("squadCompare.release")}
+          </button>
+        </div>
+      )}
       <div className="overflow-x-auto flex-1 flex flex-col">
       {/* A fixed minimum, not min-w-max: with max-content the name column grew to the longest name and its badges
           and pushed the actions off the screen (tester report 2026-11-18); now the name truncates instead. */}
@@ -275,8 +316,8 @@ export function SquadRosterTable({
               navigate(playerDetailHref(player));
             }}
             style={{ gridTemplateColumns }}
-            className={`grid items-center text-sm tabular-nums border-b border-border/30 cursor-pointer transition-all ${
-              index % 2 === 0
+            className={`group grid items-center text-sm tabular-nums border-b border-border/30 cursor-pointer transition-all ${
+              pinnedId === player.id ? "bg-primary/10" : index % 2 === 0
                 ? "bg-transparent hover:bg-muted/20"
                 : "bg-muted/5 hover:bg-muted/20"
             }`}
@@ -300,12 +341,24 @@ export function SquadRosterTable({
               )}
               <a
                 href={playerDetailHref(player)}
-                title={player.personality ? t(`personality.summary.${summaryOf(player.personality.traits)}`) : undefined}
+                {...hoverProps(player.id)}
                 className={`${player.reborn ? LEGEND_NAME_CLASS : "text-foreground"} hover:text-primary hover:underline no-underline`}
                 onClick={followLinkOnly}
               >
                 {player.name}
               </a>
+              <button
+                type="button"
+                onClick={(e) => { e.stopPropagation(); setPinnedId((cur) => (cur === player.id ? null : player.id)); }}
+                title={pinnedId === player.id ? t("squadCompare.unpin") : t("squadCompare.pin")}
+                aria-label={pinnedId === player.id ? t("squadCompare.unpin") : t("squadCompare.pin")}
+                aria-pressed={pinnedId === player.id}
+                className={`ml-1 inline-flex h-8 w-8 items-center justify-center rounded align-middle transition-opacity hover:text-primary ${
+                  pinnedId === player.id ? "text-primary opacity-100" : "text-muted-foreground opacity-0 group-hover:opacity-100 focus-visible:opacity-100"
+                }`}
+              >
+                <Icon name="pin" size={16} />
+              </button>
               {player.reborn && <LegendLaurel className="ml-1.5" />}
               {isCreatedPlayer(player.id) && <CreatedStar className="ml-1.5 align-middle" />}
               {stars.get(player.id) && <StarBadge kind={stars.get(player.id)} className="ml-1.5 align-middle" />}

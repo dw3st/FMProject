@@ -55,6 +55,7 @@ import {
   ArrowDownLeft,
   ArrowUpRight,
   MapPin,
+  Pin,
   Flame,
   PartyPopper,
   Sparkles,
@@ -240,6 +241,7 @@ export type IconName =
   | "arrow-down-left"
   | "arrow-up-right"
   | "map-pin"
+  | "pin"
   | "load"
   | "sparkles"
   | "image"
@@ -435,6 +437,7 @@ const ICON_MAP: Record<IconName, IconComponent> = {
   "arrow-down-left": ArrowDownLeft,
   "arrow-up-right":  ArrowUpRight,
   "map-pin":      MapPin,
+  "pin":          Pin,
   "load":         Flame,
   "sparkles":     Sparkles,
   "image":        ImageIcon,

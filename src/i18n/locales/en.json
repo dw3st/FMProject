@@ -10233,5 +10233,6 @@
       "shareLong": "Members over the stadium's seats",
       "note": "Managers' clubs show the real count; the others (with ~) are an estimate from the stadium, the club's size and its followers."
     }
-  }
+  },
+  "squadCompare": {"title":"Comparison","pin":"Pin to compare","unpin":"Stop comparing","pinned":"Comparing with {{name}}: rest the pointer on another player of the same line.","release":"Stop"}
 }

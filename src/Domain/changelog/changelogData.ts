@@ -31,6 +31,14 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.57",
+    date: "2026-12-07",
+    time: "15:30",
+    items: [
+      { tab: "squad", pt: "Elenco: pare o mouse no nome de um jogador para ver os atributos dele. Fixe um jogador no alfinete da linha e pare o mouse em outro da mesma linha para comparar os dois lado a lado, com a diferença de cada atributo.", en: "Squad: rest the pointer on a player's name to see his attributes. Pin a player with the row's pin and rest the pointer on another of the same line to compare the two side by side, with the difference on each attribute." },
+    ],
+  },
+  {
     version: "12.56.1",
     date: "2026-12-07",
     time: "14:40",
