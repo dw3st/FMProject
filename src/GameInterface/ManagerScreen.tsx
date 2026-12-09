@@ -23,7 +23,8 @@ import { ScreenTitle } from "@/GameInterface/ui/ScreenTitle";
 import { SectionTitle } from "@/GameInterface/ui/SectionTitle";
 import { TABLE_STYLE } from "@/GameInterface/ui/leagueTableStyle";
 import type { ManagerFace } from "@/Domain/faces/managerFace";
-import { ASSET_KINDS, LEGENDARY_LEVEL, fameBand, legendaryCount, type ManagerAssets } from "@/Domain/managers/assets";
+import { ASSET_KINDS, LEGENDARY_LEVEL, legendaryCount, type ManagerAssets } from "@/Domain/managers/assets";
+import { managerFameBand } from "@/Domain/managers/fame";
 import { DECOR_ITEMS, type DecorItemId } from "@/Domain/achievements/decorShop";
 import { gameArtUrl, newVisualOn } from "@/Domain/art/paintedFaces";
 import type { ManagerRecord } from "@/types/managerTypes";
@@ -164,8 +165,8 @@ export function ManagerScreen({ managerId }: { managerId: string }) {
               </span>
             ) : t("statsScreen.managers.noClub"),
             data.human ? <HumanBadge nickname={data.human} /> : null,
-            fameBand(data.assets, data.decor) > 0
-              ? <>{t("fame.label")}: <span className="font-semibold text-chart-4">{t(`fame.band.${fameBand(data.assets, data.decor)}`)}</span></>
+            managerFameBand(data, data.assets, data.decor) > 0
+              ? <>{t("fame.label")}: <span className="font-semibold text-chart-4">{t(`fame.band.${managerFameBand(data, data.assets, data.decor)}`)}</span></>
               : null,
             legendaryCount(data.assets) > 0 ? (
               <span className="flex items-center gap-1.5 font-semibold text-star-gold">

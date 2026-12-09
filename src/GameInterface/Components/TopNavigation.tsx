@@ -5,7 +5,7 @@ import { useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "reac
 import { GroupedTabs } from "@/GameInterface/Components/GroupedTabs";
 import { NavTabIcon, useNavEntries } from "@/GameInterface/Components/useNavEntries";
 import { useTranslation } from "react-i18next";
-import { useRoute } from "@/GameInterface/router/navigation";
+import { historyMoves, useRoute } from "@/GameInterface/router/navigation";
 import { useGameSave } from "@/GameInterface/GameSaveProvider";
 import { useGroupAdvance } from "@/GameInterface/World/GroupAdvanceProvider";
 import { Icon, type IconName } from "@/GameInterface/Icons";
@@ -186,6 +186,7 @@ export function TopNavigation({
         <a href="/dashboard" className="no-underline shrink-0 mr-3 phone:hidden">
           <Wordmark size="sm" />
         </a>
+        <HistoryButtons />
 
         <nav
           ref={outerRef}
@@ -314,5 +315,23 @@ ${badgeTitle}` : label}
         </div>
       </div>
     </header>
+  );
+}
+
+/** Back and forward through the screens opened in the frame (tester report). */
+function HistoryButtons() {
+  const { t } = useTranslation();
+  useRoute();
+  const { back, forward } = historyMoves();
+  const cls = "flex items-center justify-center w-8 h-8 rounded-md bg-transparent border-0 text-muted-foreground hover:text-foreground hover:bg-muted/50 cursor-pointer disabled:opacity-30 disabled:cursor-default disabled:hover:bg-transparent";
+  return (
+    <div className="flex items-center gap-0.5 shrink-0 -ml-3 phone:ml-0">
+      <button type="button" className={cls} disabled={!back} title={t("nav.historyBack")} aria-label={t("nav.historyBack")} onClick={() => window.history.back()}>
+        <Icon name="chevron-left" size={18} />
+      </button>
+      <button type="button" className={cls} disabled={!forward} title={t("nav.historyForward")} aria-label={t("nav.historyForward")} onClick={() => window.history.forward()}>
+        <Icon name="chevron-right" size={18} />
+      </button>
+    </div>
   );
 }

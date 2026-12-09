@@ -106,3 +106,7 @@ Report do usuário, opção B do mock. Na partida (`StatusBar matchMode`, chrome
 ## Links dentro de uma janela (10.0.1)
 
 Report do usuário. O clique num link dentro de um `Modal` (Headless UI) não chegava ao ouvinte do quadro e a página inteira recarregava (rodapé e rádio). O `Modal` agora trata o clique no painel: caminho do quadro troca a tela no lugar (`navigate`) e fecha a janela.
+
+## Voltar e avançar na barra de cima (12.59)
+
+Report de tester. Dois botões ao lado do logo (`HistoryButtons`, `TopNavigation.tsx`) chamam `history.back()` / `forward()`. Cada navegação da moldura guarda a posição em `history.state.fmIdx` (`router/historyPosition.ts`, com teste; `historyMoves()` em `navigation.ts`); voltar fica desligado na primeira tela da moldura e avançar quando não há para onde. Uma tela que troca a URL com `replaceState` passa `window.history.state` adiante, para não perder a posição.

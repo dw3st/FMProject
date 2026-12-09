@@ -254,3 +254,7 @@ Decisão do usuário (opção B). `src/Domain/managers/assets.ts` (`FAME`): o va
 ## Bens novos e nível lendário (9.0)
 
 Report de tester. `ASSET_KINDS` ganhou helicóptero, haras, carros clássicos, restaurante, ilha e franquia esportiva, e todo bem tem 5 níveis: o 5º (`LEGENDARY_LEVEL`) é lendário (de €10M na roupa a €2 bi na franquia). `legendaryCount` dá o selo dourado na página do técnico; a fama continua com teto de 5 pontos. Imagens em `manager-assets/<tipo>-<nível>.webp` (`data_process/assets/manager_assets/build_manager_assets_legend.py`).
+
+## Fama pela carreira (12.59)
+
+Report de tester (técnico campeão e melhor do mundo com a fama baixa). A fama mostrada (`managerFameBand`, `src/Domain/managers/fame.ts`, com teste) soma a carreira e os bens: os pontos de ranking de todos os títulos mais os prêmios (melhor técnico da liga 40, do mundo 150) dão até 5 pontos (`CAREER_FAME.SCALE` 300: 300 pontos ≈ 3,2), e os bens somam por cima, até 5. Vale na página do técnico e no desconto de salário dos ambiciosos (`managerDemandCtx` → `managerFameShare`). A reputação (propostas, salário do técnico) não mudou: os bens continuam somando os pontos dela, e os títulos já contavam. A aba Bens mostra só a "Fama pelos bens".

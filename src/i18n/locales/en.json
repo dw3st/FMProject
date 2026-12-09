@@ -680,6 +680,8 @@
   },
   "nav": {
     "fullscreen": "Full screen",
+    "historyBack": "Back",
+    "historyForward": "Forward",
     "fullscreenExit": "Leave full screen",
     "worldTab": "My league",
     "world": "League",
@@ -7447,7 +7449,7 @@
         "generic": "The purchase failed. Try again.",
         "owned": "You already own that decoration."
       },
-      "fame": "Fame",
+      "fame": "Fame from belongings",
       "fameDetail": "{{value}} in belongings · +{{points}} reputation",
       "legendary": "Legendary"
     },

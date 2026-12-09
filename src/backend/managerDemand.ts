@@ -1,11 +1,16 @@
-import { fameShare } from "@/Domain/managers/assets";
+import { managerFameShare } from "@/Domain/managers/fame";
 import { saveService } from "@/backend/SaveService";
 
 /**
  * What the human manager brings to a wage demand: his Negotiation attribute (`.claude/rules/game/achievements.md`) and
- * the fame of his belongings (`fameShare`, 8.9.39).
+ * his fame (`managerFameShare`: titles, awards and belongings).
  */
 export async function managerDemandCtx(saveId: string, seatId: string): Promise<{ negotiation: number; fame: number }> {
-  const [achievements, seat] = await Promise.all([saveService.getAchievements(saveId, seatId), saveService.getSeat(saveId, seatId)]);
-  return { negotiation: achievements.attributes.negotiation, fame: fameShare(seat?.managerAssets, seat?.managerDecor) };
+  const [achievements, seat, managers] = await Promise.all([
+    saveService.getAchievements(saveId, seatId),
+    saveService.getSeat(saveId, seatId),
+    saveService.getManagers(saveId).catch(() => []),
+  ]);
+  const me = managers.find((m) => m.seatId === seatId) ?? {};
+  return { negotiation: achievements.attributes.negotiation, fame: managerFameShare(me, seat?.managerAssets, seat?.managerDecor) };
 }

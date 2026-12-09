@@ -1,6 +1,7 @@
 import { useSyncExternalStore } from "react";
 import type { MouseEvent as ReactMouseEvent } from "react";
 import { interceptedTarget, matchAppPath } from "@/GameInterface/router/appRoutes";
+import { afterPop, afterPush, canGoBack, canGoForward, stateIndex, type HistoryPosition } from "@/GameInterface/router/historyPosition";
 
 // Navigation inside the fixed frame (`docs/superpowers/specs/2026-11-06-spa-shell-design.md`). On a page of its own
 // (match, preview, landing…) the frame is not running and `navigate` is a normal page load, so every caller can use it.
@@ -15,6 +16,7 @@ export interface RouteLocation {
 let frameActive = false;
 let counter = 0;
 let current: RouteLocation = read();
+let position: HistoryPosition = { index: 0, max: 0 };
 const listeners = new Set<() => void>();
 
 function read(): RouteLocation {
@@ -33,7 +35,10 @@ export function activateFrame(): () => void {
   // The live match runs in an iframe of the frame (same origin): its navigations go to the frame.
   (window as unknown as FrameWindow).__fmNavigate = navigate;
   current = read();
-  const onPop = () => { counter++; emit(); };
+  const start = stateIndex(window.history.state) ?? 0;
+  position = { index: start, max: start };
+  if (stateIndex(window.history.state) === null) window.history.replaceState({ ...(window.history.state ?? {}), fmIdx: 0 }, "");
+  const onPop = (e: PopStateEvent) => { position = afterPop(position, e.state); counter++; emit(); };
   window.addEventListener("popstate", onPop);
   return () => {
     frameActive = false;
@@ -74,8 +79,11 @@ export function navigate(to: string, opts: { replace?: boolean } = {}): void {
     return;
   }
   const target = url.pathname + url.search + url.hash;
-  if (opts.replace) window.history.replaceState(null, "", target);
-  else window.history.pushState(null, "", target);
+  if (opts.replace) window.history.replaceState({ fmIdx: position.index }, "", target);
+  else {
+    position = afterPush(position);
+    window.history.pushState({ fmIdx: position.index }, "", target);
+  }
   counter++;
   emit();
 }
@@ -106,4 +114,9 @@ function snapshot(): RouteLocation {
 /** The current location; re-renders on every in-frame navigation. */
 export function useRoute(): RouteLocation {
   return useSyncExternalStore(subscribe, snapshot, snapshot);
+}
+
+/** Back and forward of the frame's own history (the top bar's buttons); both false outside the frame. */
+export function historyMoves(): { back: boolean; forward: boolean } {
+  return frameActive ? { back: canGoBack(position), forward: canGoForward(position) } : { back: false, forward: false };
 }

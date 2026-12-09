@@ -76,7 +76,7 @@ export function PlayerScreen({
     url.searchParams.set("tab", next);
     url.searchParams.delete("action");
     setAction(null);
-    window.history.replaceState(null, "", url.toString());
+    window.history.replaceState(window.history.state, "", url.toString());
   };
   const lastTransferResult = useRef<TransferRecord | null>(null);
   const [leagues, setLeagues] = useState<LeagueData[]>([]);

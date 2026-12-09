@@ -248,7 +248,7 @@ export function ScoutScreen() {
     try {
       const url = new URL(window.location.href);
       url.searchParams.set("tab", next);
-      window.history.replaceState(null, "", url);
+      window.history.replaceState(window.history.state, "", url);
     } catch { /* unavailable */ }
     if (next !== "search") void scouting.reload();
   }

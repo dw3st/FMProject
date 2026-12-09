@@ -125,7 +125,7 @@ export function WorldScreen() {
     const url = new URL(window.location.href);
     if (next === "league") url.searchParams.delete("tab");
     else url.searchParams.set("tab", next);
-    window.history.replaceState(null, "", url);
+    window.history.replaceState(window.history.state, "", url);
   }
 
   if (starting) return <PreSeasonLoadingScreen />;

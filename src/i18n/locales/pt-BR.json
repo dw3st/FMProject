@@ -680,6 +680,8 @@
   },
   "nav": {
     "fullscreen": "Tela cheia",
+    "historyBack": "Voltar",
+    "historyForward": "Avançar",
     "fullscreenExit": "Sair da tela cheia",
     "worldTab": "Sua liga",
     "world": "Liga",
@@ -7441,7 +7443,7 @@
         "generic": "Não foi possível comprar. Tente de novo.",
         "owned": "Você já tem esse enfeite."
       },
-      "fame": "Fama",
+      "fame": "Fama pelos bens",
       "fameDetail": "{{value}} em bens · +{{points}} de reputação",
       "legendary": "Lendário"
     },

@@ -31,6 +31,15 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.59",
+    date: "2026-12-09",
+    time: "18:55",
+    items: [
+      { tab: "general", pt: "Botões de voltar e avançar na barra de cima, ao lado do logo: andam pelas telas que você abriu.", en: "Back and forward buttons in the top bar, next to the logo: they move through the screens you opened." },
+      { tab: "manager", pt: "A fama do técnico agora conta os títulos e os prêmios da carreira, não só os bens. Um técnico campeão e eleito o melhor do mundo é famoso mesmo sem comprar nada.", en: "The manager's fame now counts the titles and awards of his career, not only his belongings. A manager who wins titles and the world award is famous even without buying anything." },
+    ],
+  },
+  {
     version: "12.58.1",
     date: "2026-12-09",
     time: "17:55",
