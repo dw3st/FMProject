@@ -1065,3 +1065,7 @@ assentos: 31,8 s → 7,4 s (compressão de hoje); com 90 minutos de física, 2 j
   assento simulados no motor também (`runRecording`, `nationalWorld.ts` começa todos antes de aplicar o primeiro).
 - Testes: `src/backend/h2h/h2hMatch.test.ts` (ritmo do modo A, quadros, modo B com previsão em linha, mesma ordem dá a
   mesma partida, votos), `src/Domain/h2h/h2hRules.test.ts`, `src/GraficsEngine/remoteInterp.test.ts`.
+
+### Pênalti com a conexão caída (12.58.1)
+
+Report do usuário (o pênalti do visitante foi batido pela IA sem ele ver). `choosesPenalty` (`h2hRooms.ts`) não olha mais se o lado tem conexão na sala naquele instante: um técnico de pênalti em 2D e não suspenso é sempre esperado, e o relógio da rodada (`H2H.PENALTY_CHOICE_S`) escolhe pela IA se ele não voltar. Antes, uma queda de um instante (ou a troca da sala para a partida) no momento do pênalti fazia a IA bater na hora. Teste em `h2hRooms.test.ts`.

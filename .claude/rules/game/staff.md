@@ -283,3 +283,7 @@ Report de tester e6707450, desenho aprovado pelo usuário. Lógica pura em `src/
 - Não mudam: renovação, comissão de confiança (`joinNewClub`), comissão inicial e a IA.
 - **Tela:** Mercado → Comissão com a coluna Interesse (`Transfers/StaffInterestBadge.tsx`, motivo no `title`) e o chip Só interessados; a janela de contratação mostra o prêmio do hesitante e desliga o botão com o motivo de quem não viria. i18n `staffPool.interest.*`.
 - Testes: `bun test src/Domain/staff src/backend/staff.routes.test.ts`.
+
+## Treinador da base na véspera (12.58.1)
+
+Na véspera de um jogo oficial do time principal o treinador da base não convoca ninguém do elenco (`coachCallUps({ restFirstTeam })`, dia e véspera do `coachCallUpsToday`); as convocações do técnico ficam. Ver `youth-competitions.md` → "Véspera de jogo do time principal".

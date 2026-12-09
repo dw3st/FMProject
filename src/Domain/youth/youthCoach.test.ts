@@ -72,6 +72,11 @@ describe("coachCallUps", () => {
     const half = squadOf([starter, mk("half", 20, { apps: 10 })]);
     expect(coachCallUps({ squad: half, age: "u21", current: undefined, firstTeamXI: xi, date: DATE })).toEqual([]);
   });
+  test("the day before a first-team game he calls nobody from the squad and keeps the manager's entries", () => {
+    const manual: YouthCallUp = { id: "regular", duration: "games3", left: 3 };
+    const list = coachCallUps({ squad, age: "u21", current: [manual], firstTeamXI: xi, date: DATE, restFirstTeam: true });
+    expect(list).toEqual([manual]);
+  });
   test("before anybody played, every youngster outside the XI qualifies", () => {
     const fresh = squadOf([mk("a", 20), mk("b", 19), mk("c", 30)]);
     const list = coachCallUps({ squad: fresh, age: "u21", current: undefined, firstTeamXI: new Set(["a"]), date: DATE });

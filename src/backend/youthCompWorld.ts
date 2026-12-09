@@ -4,6 +4,7 @@
  * date-index, standings) and is NEVER part of meta.activeLeagues
  * (`.claude/rules/game/youth-competitions.md`).
  */
+import { addDays } from "@/Domain/dates";
 import type { SaveService } from "@/backend/SaveService";
 import type { SquadIndex } from "@/backend/squadIndex";
 import type { LeagueDataEntry } from "@/backend/advanceDay";
@@ -410,6 +411,8 @@ export async function playYouthDay(args: {
     return sets;
   };
 
+  // Clubs with an official game tomorrow: their squad only plays youth through the manager's call-ups.
+  const tomorrowClubs = await service.getClubsWithFixtureOn(saveId, addDays(date, 1));
   const firstTeamXIs = new Map<string, Set<string>>();
   const squadNow = async (id: string): Promise<Squad | null> => out.squads.get(id) ?? (await args.squadOf(id));
   /** The call-ups of `age` of every seat of the fixture were used today (played or cancelled). */
@@ -500,8 +503,10 @@ export async function playYouthDay(args: {
           }
           return xi;
         };
+        const rest = tomorrowClubs.has(squad.id);
+        const list = human?.callUps?.[age] ?? [];
         return pickYouthLineup({
-          age, squad, firstTeamXI, callUps: human ? callUpIds(human.callUps?.[age]) : [],
+          age, squad, firstTeamXI, callUps: callUpIds(rest ? list.filter((c) => !c.byCoach) : list), restFirstTeam: rest,
           playedToday: out.participants, date, filler, nationality: country,
         });
       };

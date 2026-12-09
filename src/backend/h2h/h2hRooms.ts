@@ -853,9 +853,13 @@ export async function removeH2HLiveEntry(svc: SaveService, saveId: string, fixtu
 
 // ── 2D penalties ─────────────────────────────────────────────────────────────
 
-/** A manager who answers his own penalties: chose 2D, is in the room and not banned. */
+/**
+ * A manager who answers his own penalties: chose 2D and not banned. A side with no socket at this instant (a drop, the
+ * tab moving from the room to the match) is still waited for: the round's timer fills the choice if he never comes
+ * back (report: an away manager's penalty was kicked by the assistant without him seeing it).
+ */
 function choosesPenalty(rec: Rec, side: H2HSide): boolean {
-  return rec.penalty2d[side] && !rec.banned[side] && [...rec.sockets.values()].includes(side);
+  return rec.penalty2d[side] && !rec.banned[side];
 }
 
 function clearPenalty(rec: Rec): void {

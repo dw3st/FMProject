@@ -160,4 +160,18 @@ describe("youthFillers", () => {
     const two = youthFillers(filler, s, "u21", "Defender", 2, "England");
     expect(one[0]).toEqual(two[0]!);
   });
+
+  test("the day before a first-team game, squad players stay out unless the manager called them up", () => {
+    const s = squad(
+      [mk("sq18", "ST", 18), mk("sq19", "CB", 19), mk("sq20", "CM", 20), mk("old", "ST", 30)],
+      [mk("y17", "ST", 17)],
+    );
+    const u19 = real(pickYouthLineup(base(s, { restFirstTeam: true })));
+    expect(u19).toContain("y17");
+    for (const id of ["sq18", "sq19"]) expect(u19).not.toContain(id);
+    const u21 = real(pickYouthLineup(base(s, { age: "u21", restFirstTeam: true, callUps: ["sq20"] })));
+    expect(u21).toContain("sq20");
+    expect(u21).toContain("y17");
+    for (const id of ["sq18", "sq19", "old"]) expect(u21).not.toContain(id);
+  });
 });

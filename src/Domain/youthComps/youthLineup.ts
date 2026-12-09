@@ -39,6 +39,11 @@ export interface YouthLineupInput {
   /** Real players who already played a youth game today. */
   playedToday: ReadonlySet<string>;
   date: string;
+  /**
+   * The first team has an official game the next day: no squad player plays unless called up (`callUps` then
+   * holds only the manager's own call-ups). Academy players are not affected.
+   */
+  restFirstTeam?: boolean;
   filler: YouthFillerKey;
   nationality: string | null;
 }
@@ -113,9 +118,10 @@ export function pickYouthLineup(input: YouthLineupInput): YouthLineup {
   let xi: ReadonlySet<string> | null = typeof input.firstTeamXI === "function" ? null : input.firstTeamXI;
   const firstTeamXI = (): ReadonlySet<string> => (xi ??= (input.firstTeamXI as () => ReadonlySet<string>)());
   const maxAge = YOUTH_COMP.MAX_AGE[age];
-  const players = squad.players;
   const youth = squad.youth ?? [];
-  const byId = new Map([...players, ...youth].map((p) => [p.id, p]));
+  const byId = new Map([...squad.players, ...youth].map((p) => [p.id, p]));
+  // The day before a first-team game the squad only plays through the manager's call-ups.
+  const players = input.restFirstTeam ? [] : squad.players;
 
   const alwaysOut = (p: RosterPlayer) => isUnavailable(p, date) || playedToday.has(p.id);
   const fit = (p: RosterPlayer) => fitnessOf(p) >= YOUTH_COMP.MIN_FITNESS;
@@ -128,7 +134,7 @@ export function pickYouthLineup(input: YouthLineupInput): YouthLineup {
       .filter((p): p is RosterPlayer => !!p && !alwaysOut(p) && (age === "u21" || p.age <= 19)),
   );
   const notCalled = (p: RosterPlayer) => !callUpSet.has(p.id);
-  const maxApps = Math.max(0, ...players.map(appsOf));
+  const maxApps = Math.max(0, ...squad.players.map(appsOf));
 
   const groups: { list: RosterPlayer[]; overage?: true }[] = [{ list: called }];
   if (age === "u19") {

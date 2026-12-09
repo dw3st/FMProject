@@ -203,3 +203,7 @@ Report de tester. O bloco "Jogos da base" da aba Base é uma tabela só (`YouthC
 ## Treinador da base (12.1)
 
 Com a responsabilidade Base no treinador da base, no dia de jogo do sub-21 ou sub-19 ele acrescenta convocações `next` com `YouthCallUp.byCoach` (jovens do elenco fora do XI, disponíveis, com fôlego ≥ 70 e poucos jogos; até 6 por idade, nunca além de 11), antes de o `playYouthDay` escalar; as do técnico não mudam. `GET /youth-callups` devolve `coach`. A DP de um jogo de base de quem está na base × o multiplicador do treinador (`youthDpMult(squad, p, true)`). Ver `.claude/rules/game/staff.md` → "Treinador da base (12.1)".
+
+## Véspera de jogo do time principal (12.58.1)
+
+Report do usuário (titulares cansados sem jogo do time principal na semana: jogavam o sub-21 e o sub-19 na véspera da Libertadores). Num dia em que o clube tem jogo oficial no dia seguinte (liga, copa, continental, Intercontinental: `getClubsWithFixtureOn(amanhã)`), ninguém do elenco principal joga pela base (`pickYouthLineup({ restFirstTeam })`), salvo quem o técnico convocou à mão (as convocações do treinador da base ficam de fora nesse dia). Os jovens que estão só na base jogam como sempre. Vale para todos os clubes, humanos e da IA.

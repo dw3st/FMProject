@@ -31,6 +31,16 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.58.1",
+    date: "2026-12-09",
+    time: "17:55",
+    items: [],
+    fixes: [
+      { tab: "development", pt: "Na véspera de um jogo do time principal, os jogadores do elenco não jogam mais pelo sub-21 nem pelo sub-19 (a não ser que você os convoque). O treinador da base também não os chama nesse dia.", en: "The day before a first-team match, squad players no longer play for the under-21s or under-19s (unless you call them up). The youth coach does not call them that day either." },
+      { tab: "match", pt: "Na partida contra outro técnico, o pênalti dele não é mais batido pela IA quando a conexão cai por um instante: o jogo espera ele voltar.", en: "In a match against another manager, his penalty is no longer taken by the AI when his connection drops for a moment: the match waits for him to come back." },
+    ],
+  },
+  {
     version: "12.58",
     date: "2026-12-08",
     time: "00:35",

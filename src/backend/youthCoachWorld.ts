@@ -5,6 +5,7 @@
  */
 import type { SaveService } from "@/backend/SaveService";
 import type { DaySeat } from "@/backend/daySeats";
+import { addDays } from "@/Domain/dates";
 import { firstTeamLineup } from "@/backend/youthCompWorld";
 import { youthByCoach } from "@/Domain/responsibilities/director";
 import { coachCallUps, coachTrainingPlan, youthCoachOnDuty } from "@/Domain/youth/youthCoach";
@@ -26,7 +27,7 @@ const sameList = (a: YouthCallUps[YouthCompAge], b: YouthCallUps[YouthCompAge]):
  * (`currentOf` = the call-ups after today's games), so the manager sees the list a day ahead.
  * A club that plays for the first team on the day is skipped (its youth game is postponed and the youngsters are
  * needed). The under-19 game is handled first, and who is called up for it is left out of the under-21 list of the
- * same day (nobody plays twice).
+ * same day (nobody plays twice). The day before an official first-team game he calls nobody from the squad.
  */
 export async function coachCallUpsToday(args: {
   service: SaveService;
@@ -43,6 +44,7 @@ export async function coachCallUpsToday(args: {
     && s.meta.youthCoachPlanned !== args.date);
   if (seats.length === 0) return out;
   const fixtures = await args.service.getYouthFixturesForDate(args.saveId, args.date);
+  const tomorrowClubs = await args.service.getClubsWithFixtureOn(args.saveId, addDays(args.date, 1));
   for (const seat of seats) {
     const clubId = seat.clubId!;
     const playing = new Set(fixtures.filter((f) => f.home === clubId || f.away === clubId).map((f) => youthCompAgeOf(f.competition)));
@@ -56,7 +58,8 @@ export async function coachCallUpsToday(args: {
     let changed = false;
     const calledToday = new Set<string>();
     for (const age of ages) {
-      const list = coachCallUps({ squad, age, current: next[age], firstTeamXI: xi, date: args.date, exclude: calledToday });
+      const list = coachCallUps({ squad, age, current: next[age], firstTeamXI: xi, date: args.date, exclude: calledToday,
+        restFirstTeam: tomorrowClubs.has(clubId) });
       if (!sameList(list, next[age])) changed = true;
       if (list.length > 0) next[age] = list;
       else delete next[age];

@@ -48,7 +48,7 @@ const fitnessOf = (p: RosterPlayer): number => p.seasonLog?.fitness ?? emptySeas
  * not in the first-team XI, are available, fit (`MIN_FITNESS`) and short of minutes (`MINUTES_SHARE`), fewest
  * appearances first (then the better player, then the id): at most `MAX_CALL_UPS`, never past
  * `YOUTH_COMP.MAX_CALL_UPS` for the age, never a player already on the list or in `exclude` (called up for the
- * other age's game today).
+ * other age's game today). The day before an official first-team game (`restFirstTeam`) he calls nobody.
  */
 export function coachCallUps(args: {
   squad: Squad;
@@ -57,13 +57,15 @@ export function coachCallUps(args: {
   firstTeamXI: ReadonlySet<string>;
   date: string;
   exclude?: ReadonlySet<string>;
+  /** The first team has an official game the next day: he calls nobody, the manager's entries stay. */
+  restFirstTeam?: boolean;
 }): YouthCallUp[] {
   const { squad, age, firstTeamXI, date, exclude } = args;
   const kept = (args.current ?? []).filter((c) => !c.byCoach);
   const taken = new Set(kept.map((c) => c.id));
   const maxApps = Math.max(0, ...squad.players.map(appsOf));
   const room = Math.min(YOUTH_COACH.MAX_CALL_UPS, YOUTH_COMP.MAX_CALL_UPS - kept.length);
-  if (room <= 0) return kept;
+  if (room <= 0 || args.restFirstTeam) return kept;
   const picks = squad.players
     .filter((p) => p.age <= YOUTH_COMP.MAX_AGE[age] && callUpAgeOk(age, p.age))
     .filter((p) => !taken.has(p.id) && !exclude?.has(p.id) && !firstTeamXI.has(p.id))

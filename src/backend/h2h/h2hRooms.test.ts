@@ -246,6 +246,26 @@ describe("h2h rooms (live match between two managers)", () => {
     setH2HPenalty2d(saveId, match.id, "A", false);
   }, 30_000);
 
+  test("2D penalties (12.58.1): a side whose socket dropped still takes his penalty when he is back", async () => {
+    const takerId = engine!.match!.state.players.find((p) => p.team === "B" && p.role !== "GK")!.id;
+    const keeperId = engine!.match!.state.players.find((p) => p.team === "A" && p.role === "GK")!.id;
+    const pending = { kind: "match", team: "B", takerId, keeperId };
+    const results = () => sockA.sent.filter((e) => e.type === "h2h_penalty_result").length;
+    setH2HPenalty2d(saveId, match.id, "A", true);
+    setH2HPenalty2d(saveId, match.id, "B", true);
+    h2hSocketClosed(sockB);
+    const before = results();
+    engine!.deliver({ type: "event", name: "penaltyPending", payload: pending });
+    // B is not in the room this instant: his kick is still awaited, not taken by the assistant.
+    expect(results()).toBe(before);
+    await handleH2HEvent(sockB, { type: "h2h_join", saveId, fixtureId: match.id });
+    await handleClientEvent(sockA, JSON.stringify({ type: "h2h_penalty", choice: { dive: "low-left" } }));
+    expect(results()).toBe(before);
+    await handleClientEvent(sockB, JSON.stringify({ type: "h2h_penalty", choice: { kick: { area: "high-right" } } }));
+    expect(results()).toBe(before + 1);
+    await until(() => engine!.posted.filter((m) => m.type === "penalty").length >= 2, H2H.PENALTY_APPLY_MS + 2000);
+  }, 30_000);
+
   test("pauses: three per manager, only who paused resumes early, a pause runs out", async () => {
     await handleH2HEvent(sockA, { type: "h2h_pause" });
     expect(engine!.match!.paused).toBe(true);
