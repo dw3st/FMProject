@@ -31,6 +31,20 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.58",
+    date: "2026-12-08",
+    time: "00:35",
+    items: [
+      { tab: "match", pt: "Melhor em campo: toda partida tem o melhor jogador, marcado com uma estrela no resultado. A ficha do jogador mostra quantas vezes ele foi o melhor em campo na temporada.", en: "Player of the match: every match has its best player, marked with a star on the result. The player profile shows how many times he was the player of the match this season." },
+    ],
+    fixes: [
+      { tab: "match", pt: "Goleiro que defende um pênalti agora ganha nota por isso, e mais ainda quando a defesa decide o jogo.", en: "A keeper who saves a penalty now gets a better rating for it, more when the save decides the match." },
+      { tab: "squad", pt: "Um jovem que já joga como titular não pede mais uma chance no time.", en: "A youngster who already starts no longer asks for a chance in the team." },
+      { tab: "manager", pt: "A carreira na página do técnico ocupa a largura toda.", en: "The career on the manager page takes the full width." },
+      { tab: "general", pt: "O convite de uma seleção não mostra mais o estado do convite anterior na caixa de entrada.", en: "A national team offer no longer shows the state of the previous offer in the inbox." },
+    ],
+  },
+  {
     version: "12.57",
     date: "2026-12-07",
     time: "15:30",

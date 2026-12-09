@@ -86,7 +86,7 @@ export function NationalCoachInboxBody({ message }: { message: NationalCoachInbo
   return (
     <div className="flex flex-col gap-3">
       <p className="text-sm text-foreground m-0">{text}</p>
-      {message.kind === "offer" && message.offer && <NationalOfferCard offer={message.offer} />}
+      {message.kind === "offer" && message.offer && <NationalOfferCard key={message.offer.id} offer={message.offer} />}
       {(message.kind === "hired" || message.kind === "callup_soon") && (
         <a href={COACH_HREF} className="text-sm text-primary font-semibold no-underline hover:underline">{t("nationalCoach.inbox.open")}</a>
       )}

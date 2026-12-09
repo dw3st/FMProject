@@ -673,6 +673,7 @@
       "goals": "Gols",
       "assists": "Assistências",
       "rating": "Nota média",
+      "mvps": "Melhor em campo",
       "last5": "Últimos 5 jogos",
       "none": "Ainda não jogou nesta temporada"
     }
@@ -3752,6 +3753,7 @@
     "foreignLimitReplaced": "Limite de estrangeiros: {{out}} dá lugar a {{in}}"
   },
   "matchResult": {
+    "mvp": "Melhor em campo",
     "matchdayRound": "Rodada {{round}} • {{competition}}",
     "matchRatings": "Avaliações da partida",
     "squadPerformance": "Desempenho do elenco",

@@ -204,6 +204,13 @@ gameBus.on('keeperSave', e => {
   notify();
 });
 gameBus.on('gkClaim', e => { if (e.claimed) regained(e.keeperId); });
+gameBus.on('penaltyResolved', e => {
+  if (!e.saved || e.keeperId === null) return;
+  adjust(e.keeperId, RATING_WEIGHTS.PENALTY_SAVE + (e.decisive ? RATING_WEIGHTS.DECISIVE_PENALTY_SAVE : 0));
+  hook(e.keeperId, 'penaltySaves');
+  if (e.decisive) hook(e.keeperId, 'decisivePenaltySaves');
+  notify();
+});
 gameBus.on('foul', e => { hook(e.offenderId, 'fouls'); notify(); });
 gameBus.on('card', e => {
   adjust(e.playerId, e.card === 'yellow' ? RATING_WEIGHTS.YELLOW_CARD : RATING_WEIGHTS.RED_CARD);

@@ -28,6 +28,8 @@ export const RATING_WEIGHTS = {
   YELLOW_CARD:       -0.3,
   RED_CARD:          -1.0,
   PENALTY_CONCEDED:  -0.5,
+  PENALTY_SAVE:          0.6,
+  DECISIVE_PENALTY_SAVE: 0.4,
 } as const;
 
 /**
@@ -77,6 +79,8 @@ export const FM_RATING = {
   SAVE:            +0.02,
   GOOD_SAVE:       +0.04,
   GREAT_SAVE:      +0.06,
+  PENALTY_SAVE:    +0.6,
+  DECISIVE_PENALTY_SAVE: +0.4,
 
   MISTAKE_TO_GOAL: -0.6,
   /** Opponent completed passes after which a lost ball is no longer "the mistake" behind a goal. */

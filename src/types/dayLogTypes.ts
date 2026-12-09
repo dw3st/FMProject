@@ -165,6 +165,8 @@ export interface MatchEvent {
    * developmentChanges are empty to keep the day log small. UI must not expect player rows.
    */
   compact?: true;
+  /** Roster id of the match's best player (`matchMvp`). Absent: before 12.58 or no ratings. */
+  mvp?: string;
   /** Slimmed past `DAY_LOG_KEEP_FULL_DAYS` (`slimDayLog`): result, scorers and the required team numbers only. */
   slim?: true;
   /** Formation id and tactical style of each side (pre-match analyst, report 955c069c). Absent: before 12.35. */

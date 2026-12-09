@@ -87,6 +87,8 @@ export interface PlayerSeasonLog {
    */
   injuries?: number;
   daysInjured?: number;
+  /** Matches he was the best player of (`matchMvp`), all competitions. Absent = 0. */
+  mvps?: number;
 }
 
 export function emptySeasonLog(): PlayerSeasonLog {
@@ -615,6 +617,8 @@ export interface PlayerHistoryRow {
   redCards: number;
   injuries: number;
   daysInjured: number;
+  /** Matches as the best player (`matchMvp`) at this club this season. Absent = 0. */
+  mvps?: number;
   /** "league:<slug>" | "cup:<slug>" | "continental:<slug>". */
   titles: string[];
   /** Stint at a club the player left mid-season (transfer). */

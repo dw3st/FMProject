@@ -673,6 +673,7 @@
       "goals": "Goals",
       "assists": "Assists",
       "rating": "Average rating",
+      "mvps": "Player of the match",
       "last5": "Last 5 games",
       "none": "Hasn't played this season yet"
     }
@@ -3755,6 +3756,7 @@
     "foreignLimitReplaced": "Foreign player limit: {{out}} makes way for {{in}}"
   },
   "matchResult": {
+    "mvp": "Player of the match",
     "matchdayRound": "Matchday {{round}} • {{competition}}",
     "matchRatings": "Match ratings",
     "squadPerformance": "Squad performance",

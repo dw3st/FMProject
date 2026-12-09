@@ -42,6 +42,9 @@ export interface RatingTally {
   saves: number;
   goodSaves: number;
   greatSaves: number;
+  /** Penalties he stopped in the match; decisive = from 80' with his team level or one ahead. */
+  penaltySaves: number;
+  decisivePenaltySaves: number;
   yellow: number;
   red: number;
   penaltiesConceded: number;
@@ -51,7 +54,7 @@ export const RATING_TALLY_KEYS = [
   'goals', 'goodGoals', 'greatGoals', 'decisiveGoals', 'assists', 'shots', 'shotsOnTarget', 'npxg', 'npGoals',
   'keyPasses', 'xa', 'passesCompleted', 'passesIncomplete', 'dribblesWon', 'dribblesLost', 'crossesCompleted',
   'tacklesWon', 'tacklesLost', 'interceptions', 'blocks', 'clearances', 'mistakesToGoal', 'possessionWon', 'aerialWon',
-  'aerialLost', 'fouls', 'saves', 'goodSaves', 'greatSaves', 'yellow', 'red', 'penaltiesConceded',
+  'aerialLost', 'fouls', 'saves', 'goodSaves', 'greatSaves', 'penaltySaves', 'decisivePenaltySaves', 'yellow', 'red', 'penaltiesConceded',
 ] as const satisfies readonly (keyof RatingTally)[];
 
 export function emptyTally(): RatingTally {
@@ -71,7 +74,8 @@ export function ratingParts(t: RatingTally, w: typeof FM_RATING = FM_RATING): Re
     defending: t.tacklesWon * w.TACKLE_WON + t.tacklesLost * w.TACKLE_LOST + t.interceptions * w.INTERCEPTION
       + t.blocks * w.BLOCK + t.clearances * w.CLEARANCE + t.possessionWon * w.POSSESSION_WON,
     aerial: t.aerialWon * w.AERIAL_WON + t.aerialLost * w.AERIAL_LOST,
-    keeping: t.saves * w.SAVE + t.goodSaves * w.GOOD_SAVE + t.greatSaves * w.GREAT_SAVE,
+    keeping: t.saves * w.SAVE + t.goodSaves * w.GOOD_SAVE + t.greatSaves * w.GREAT_SAVE
+      + t.penaltySaves * w.PENALTY_SAVE + t.decisivePenaltySaves * w.DECISIVE_PENALTY_SAVE,
     errors: t.mistakesToGoal * w.MISTAKE_TO_GOAL + t.fouls * w.FOUL + t.penaltiesConceded * w.PENALTY_CONCEDED,
     cards: t.yellow * w.YELLOW + t.red * w.RED,
   };

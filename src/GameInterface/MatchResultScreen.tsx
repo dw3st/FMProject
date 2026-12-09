@@ -1,3 +1,4 @@
+import i18n from "@/i18n/i18n";
 import { PlayerNameLink } from "@/GameInterface/Inbox/PlayerNameText";
 import { useState, useEffect, useRef, type ReactNode } from "react";
 import { TesterReportButton } from "@/GameInterface/Components/ReportButton";
@@ -142,6 +143,12 @@ function ResultPlayerRow({
   const goals = event.playerStats[playerId]?.goals ?? 0;
   const assists = event.playerStats[playerId]?.assists ?? 0;
   const highlight = goals > 0 || assists > 0;
+  const mvp = event.mvp === playerId;
+  const mvpBadge = mvp ? (
+    <span className="flex items-center text-chart-4 shrink-0" title={i18n.t("matchResult.mvp")}>
+      <Icon name="star" className="w-4 h-4" />
+    </span>
+  ) : null;
   const ratingLabel =
     rating != null && Number.isFinite(rating) ? rating.toFixed(1) : "—";
   const ratingClass = rating != null && Number.isFinite(rating) ? ratingTextClass10(rating) : "text-muted-foreground";
@@ -166,6 +173,7 @@ function ResultPlayerRow({
             <span className="text-base font-black tabular-nums">{assists > 1 ? assists : ""}A</span>
           </span>
         )}
+        {mvpBadge}
         <span className={`w-10 text-lg font-display font-bold tabular-nums shrink-0 ${ratingClass}`}>{ratingLabel}</span>
       </div>
     );
@@ -174,6 +182,7 @@ function ResultPlayerRow({
   return (
     <div className={`flex items-center gap-2.5 min-h-9 [@media(min-height:900px)]:min-h-11 px-1.5 -mx-1.5 ${rowClass}`}>
       <span className={`w-10 text-lg font-display font-bold tabular-nums shrink-0 ${ratingClass}`}>{ratingLabel}</span>
+      {mvpBadge}
       {assists > 0 && (
         <span className="flex items-center gap-0.5 text-chart-3 shrink-0" title={`${assists} assist${assists > 1 ? "s" : ""}`}>
           <span className="text-base font-black tabular-nums">{assists > 1 ? assists : ""}A</span>

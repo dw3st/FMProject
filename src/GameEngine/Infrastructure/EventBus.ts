@@ -291,7 +291,7 @@ export interface GameEvents {
   /** A penalty was awarded to `team` (the fouled side). */
   penaltyAwarded: { team: TeamId; takerId: number; offenderId: number; minute: number };
   /** An in-match penalty was taken (shootout kicks use `penaltyKick` instead). */
-  penaltyResolved: { team: TeamId; takerId: number; keeperId: number | null; scored: boolean; chance: number };
+  penaltyResolved: { team: TeamId; takerId: number; keeperId: number | null; scored: boolean; chance: number; saved?: boolean; decisive?: boolean };
 
   // ── Offside event ─────────────────────────────────────────────────────────
   /** Emitted when a pass completion is cancelled due to the receiver being offside. */

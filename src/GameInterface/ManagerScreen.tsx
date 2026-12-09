@@ -258,9 +258,7 @@ export function ManagerScreen({ managerId }: { managerId: string }) {
 
         <TrophyGallery titles={data.titles} leagues={leagues} homeLeague={data.leagueSlug ?? null} />
 
-        {data.isPlayer && session && <SeasonReportsSection saveId={session.saveId} leagues={leagues} />}
-
-        <section className="flex flex-col gap-2.5 min-w-0">
+        <section className="flex flex-col gap-2.5 min-w-0 lg:col-span-2">
           <SectionTitle>{t("statsScreen.managers.career")}</SectionTitle>
           {data.clubs.length === 0 ? <p className="text-sm text-muted-foreground m-0">{t("managerPage.noCareer")}</p> : (
             <div className={TABLE_STYLE.shell}>
@@ -278,8 +276,8 @@ export function ManagerScreen({ managerId }: { managerId: string }) {
                       <span className="flex items-center gap-2.5 min-w-0">
                         <ClubLogo logoUrl={squadLogoUrl(c.squadId)} className="w-8 h-8 shrink-0" imgClassName="w-full h-full object-contain" />
                         {href
-                          ? <a href={href} className={`${TABLE_STYLE.name} no-underline hover:text-primary`}>{c.clubName ?? "-"}</a>
-                          : <span className={TABLE_STYLE.name}>{c.clubName ?? "-"}</span>}
+                          ? <a href={href} className={`${TABLE_STYLE.name} truncate no-underline hover:text-primary`}>{c.clubName ?? "-"}</a>
+                          : <span className={`${TABLE_STYLE.name} truncate`}>{c.clubName ?? "-"}</span>}
                       </span>
                       <span className="text-sm text-muted-foreground tabular-nums">
                         {formatDay(c.from, i18n.language, "year")} – {c.to ? formatDay(c.to, i18n.language, "year") : t("statsScreen.managers.current")}
@@ -312,6 +310,8 @@ export function ManagerScreen({ managerId }: { managerId: string }) {
             </ul>
           )}
         </section>
+
+        {data.isPlayer && session && <SeasonReportsSection saveId={session.saveId} leagues={leagues} />}
       </div>
 
       {/* What he bought with his own money, as status (tester report, 10.7). */}

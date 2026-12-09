@@ -33,6 +33,7 @@ export function slimDayLog(log: StoredDayLog, humanClubs: ReadonlySet<string>): 
     changed = true;
     const names: Record<string, string> = {};
     for (const s of e.scorers) names[s.playerId] = s.playerName;
+    if (e.mvp && e.playerNames[e.mvp]) names[e.mvp] = e.playerNames[e.mvp]!;
     const team = (t: MatchTeamStats): MatchTeamStats => ({
       shots: t.shots, passesCompleted: t.passesCompleted, passesAttempted: t.passesAttempted,
       tackles: t.tackles, interceptions: t.interceptions,
@@ -42,7 +43,7 @@ export function slimDayLog(log: StoredDayLog, humanClubs: ReadonlySet<string>): 
       score: e.score, teamStats: { home: team(e.teamStats.home), away: team(e.teamStats.away) },
       playerStats: {}, playerRatings: {}, playerNames: names, playerTeams: {}, scorers: e.scorers,
       substitutions: [], developmentChanges: [], durationMs: 0,
-      ...(e.decider ? { decider: e.decider } : {}), ...(e.formations ? { formations: e.formations } : {}), compact: true, slim: true,
+      ...(e.decider ? { decider: e.decider } : {}), ...(e.formations ? { formations: e.formations } : {}), ...(e.mvp ? { mvp: e.mvp } : {}), compact: true, slim: true,
     });
   }
   let youthMatches = log.youthMatches;

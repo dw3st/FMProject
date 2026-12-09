@@ -554,7 +554,10 @@ export function talkReasonOf(p: RosterPlayer, status: SquadStatus, date: string,
   const until = p.contract?.until;
   if ((status === "key" || status === "starter") && until && daysBetween(date, until) <= MORALE.CONTRACT_TALK_DAYS
     && !hasPromise(state, p.id, "renewal")) return "contract";
-  if (status === "youth" && v >= MORALE.YOUTH_TALK_MORALE) {
+  // A youngster already playing like a starter (report: a starter kept asking for a chance) never asks.
+  const playing = windowMatches(log.minutes);
+  const alreadyStarts = playing !== null && playing >= expectedRange("starter")[0];
+  if (status === "youth" && v >= MORALE.YOUTH_TALK_MORALE && !alreadyStarts) {
     const r = p.seasonLog?.recentRatings ?? [];
     const avg = r.length ? r.reduce((a, b) => a + b, 0) / r.length : 0;
     if (r.length >= 2 && avg >= MORALE.YOUTH_TALK_RATING && r[r.length - 1]! >= r[0]!) return "chance";

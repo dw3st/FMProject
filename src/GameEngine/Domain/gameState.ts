@@ -1846,7 +1846,7 @@ function resolveInMatchPenalty(state: GameState, rng: () => number = matchRandom
     taker.runtimeStats.withBall.shootAccuracy,
     gk ? { id: gk.id, reflex: gk.runtimeStats.withoutBall.gkReflex, diving: gk.runtimeStats.withoutBall.gkDiving } : null,
   );
-  return finishInMatchPenalty(state, taker, gk, rng() < chance, chance);
+  return finishInMatchPenalty(state, taker, gk, rng() < chance, chance, true);
 }
 
 /**
@@ -1863,7 +1863,7 @@ export function applyPenaltyOutcome(state: GameState, outcome: PenaltyOutcome): 
   if (pending.kind === 'match') {
     if (!taker) return { ...state, pendingPenalty: null };
     const gk = pending.keeperId === null ? null : state.players.find(p => p.id === pending.keeperId) ?? null;
-    return finishInMatchPenalty({ ...state, pendingPenalty: null }, taker, gk, outcome.scored, outcome.chance).state;
+    return finishInMatchPenalty({ ...state, pendingPenalty: null }, taker, gk, outcome.scored, outcome.chance, outcome.result === 'saved').state;
   }
   const so = state.shootout;
   if (!so?.live) return { ...state, pendingPenalty: null };
@@ -1890,9 +1890,18 @@ export function applyPenaltyOutcome(state: GameState, outcome: PenaltyOutcome): 
 }
 
 /** The end of a penalty in the match, once its outcome is known (automatic or 2D). */
-function finishInMatchPenalty(state: GameState, taker: GamePlayer, gk: GamePlayer | null, scored: boolean, chance: number): TickResult {
+function finishInMatchPenalty(
+  state: GameState, taker: GamePlayer, gk: GamePlayer | null, scored: boolean, chance: number, savable: boolean,
+): TickResult {
   gameBus.emit('shot', { player: taker.id, xg: DECISION_FLAGS.FM_XG ? XG_PENALTY : chance, penalty: true });
-  gameBus.emit('penaltyResolved', { team: taker.team, takerId: taker.id, keeperId: gk?.id ?? null, scored, chance });
+  // A stopped penalty counts for the keeper (tester report: a late save at 0-0 left him on 5.9). The automatic penalty
+  // has no saved / missed split (the keeper is inside its chance), so every miss counts; the 2D one only a save.
+  // Decisive: from 80' with his team level or one goal ahead.
+  const keeperTeam: TeamId = taker.team === 'A' ? 'B' : 'A';
+  const lead = state.score[keeperTeam] - state.score[taker.team];
+  const saved = !scored && savable && gk !== null;
+  const decisive = saved && matchMinute(state) >= 80 && lead >= 0 && lead <= 1;
+  gameBus.emit('penaltyResolved', { team: taker.team, takerId: taker.id, keeperId: gk?.id ?? null, scored, chance, saved, decisive });
   debugLog('foul', `Penalty by ${taker.name}: ${scored ? 'GOAL' : 'saved/missed'} (chance ${(chance * 100).toFixed(0)}%)`, {
     playerId: taker.id, data: { chance, scored },
   });

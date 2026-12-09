@@ -282,6 +282,15 @@ describe("moraleDay", () => {
     expect(talkReasonOf(f0, "backup", "2027-03-01", { talks: [], promises: [] })).toBeNull();
   });
 
+  test("a youngster who already starts never asks for a chance", () => {
+    const sq = fullSquad();
+    const base = { ...sq.players.find((p) => p.id === "f0")!, morale: 80 };
+    const good = { ...base, seasonLog: { ...base.seasonLog!, recentRatings: [7.2, 7.4] } } as typeof base;
+    const st = { talks: [], promises: [] };
+    expect(talkReasonOf({ ...good, moraleLog: { minutes: [0, 21, 0, 0], trend: [] } }, "youth", "2027-03-01", st)).toBe("chance");
+    expect(talkReasonOf({ ...good, moraleLog: { minutes: [21, 90, 82, 86], trend: [] } }, "youth", "2027-03-01", st)).toBeNull();
+  });
+
   test("the director answers a contract talk at once: no request, morale as the answer", () => {
     const sq = fullSquad();
     sq.players = sq.players.map((p) => (p.id === "f0" ? { ...p, morale: 65, contract: { until: "2027-06-30", wage: 1000 } } : p));

@@ -36,6 +36,7 @@ import { trainingGroundEffectsOf } from "@/Domain/facilities/facilities";
 import { clearHealed, mergeInjury, returnDate as injuryReturnDate, withInjuryCounted } from "@/Domain/injury/injury";
 import { applyMatchCards, isUnavailable, serveSuspension } from "@/Domain/discipline/discipline";
 import { goalGeometry, sanitizeRecordedGoals } from "@/Domain/awards/goalOfSeason";
+import { matchMvp } from "@/Domain/match/mvp";
 
 /** A new match ban from this match's cards (`.claude/rules/game/discipline.md`) — for the inbox. */
 interface AppliedSuspension {
@@ -227,7 +228,10 @@ function finalizeSquadsAfterMatch(
   healedPlayerIds: string[];
   suspensionsApplied: AppliedSuspension[];
   suspensionsServed: number;
+  /** Best player of the match (`matchMvp`), null without ratings. */
+  mvp: string | null;
 } {
+  const mvp = matchMvp(playerRatings, playerStats);
   // Shared across both squads — `playerStats` already combines home + away.
   //
   // A player injured and removed outright (no bench candidate / no subs left) never appears as a
@@ -291,6 +295,7 @@ function finalizeSquadsAfterMatch(
           log.passesAttempted += ps.passesAttempted;
           log.tackles += ps.tackles;
           log.interceptions += ps.interceptions;
+          if (p.id === mvp) log.mvps = (log.mvps ?? 0) + 1;
           if (isCup) {
             const c = log.cup ?? { appearances: 0, goals: 0, assists: 0 };
             log.cup = {
@@ -390,6 +395,7 @@ function finalizeSquadsAfterMatch(
     healedPlayerIds,
     suspensionsApplied,
     suspensionsServed,
+    mvp,
   };
 }
 
@@ -446,7 +452,7 @@ export function buildMatchEventFromRecording(
   const scorers = buildScorers(recording.playerStats, playerNames, playerTeams);
   const goals = sanitizeRecordedGoals(recording.goals, recording.score, homeSquad, awaySquad);
 
-  const { updatedHome, updatedAway, homeDevChanges, awayDevChanges, injuriesApplied, healedPlayerIds, suspensionsApplied, suspensionsServed } = finalizeSquadsAfterMatch(
+  const { updatedHome, updatedAway, homeDevChanges, awayDevChanges, injuriesApplied, healedPlayerIds, suspensionsApplied, suspensionsServed, mvp } = finalizeSquadsAfterMatch(
     homeSquad,
     awaySquad,
     recording.playerStats,
@@ -486,6 +492,7 @@ export function buildMatchEventFromRecording(
     durationMs: recording.durationMs,
     ...(recording.decider ? { decider: recording.decider } : {}),
     ...(recording.var ? { var: recording.var } : {}),
+    ...(mvp ? { mvp } : {}),
   };
 
   return { event, updatedHome, updatedAway, injuriesApplied, healedPlayerIds, suspensionsApplied, suspensionsServed };
@@ -793,7 +800,7 @@ export function buildMatchEvent(
 ): MatchSimResult {
   const { result, playerStats, playerRatings, playerEnergy, playerNames, playerTeams, scorers, substitutions, injuries, goals, cards } =
     engineMatch(fixture, homeSquad, awaySquad, sim);
-  const { updatedHome: devHome, updatedAway: devAway, homeDevChanges, awayDevChanges, injuriesApplied, healedPlayerIds, suspensionsApplied, suspensionsServed } =
+  const { updatedHome: devHome, updatedAway: devAway, homeDevChanges, awayDevChanges, injuriesApplied, healedPlayerIds, suspensionsApplied, suspensionsServed, mvp } =
     finalizeSquadsAfterMatch(
       homeSquad, awaySquad, playerStats, playerRatings, playerEnergy,
       substitutions, totalMatchMinutes(result.decider),
@@ -840,6 +847,7 @@ export function buildMatchEvent(
       : {}),
     // Referee errors and VAR checks (`var.md`): only with a referee who can err.
     ...(typeof sim.referee?.quality === "number" ? { var: matchVarStats(result.teamStats.A, result.teamStats.B) } : {}),
+    ...(mvp ? { mvp } : {}),
   };
 
   const withPitch = withRefereeLog(sim.pitchCondition !== undefined ? { ...event, pitchCondition: sim.pitchCondition } : event, sim.referee);
@@ -852,8 +860,14 @@ function compactMatchEvent(event: MatchEvent): MatchEvent {
     ...event,
     playerStats: {},
     playerRatings: {},
-    playerNames: Object.fromEntries(event.scorers.map((s) => [s.playerId, s.playerName])),
-    playerTeams: Object.fromEntries(event.scorers.map((s) => [s.playerId, s.team])),
+    playerNames: {
+      ...Object.fromEntries(event.scorers.map((s) => [s.playerId, s.playerName])),
+      ...(event.mvp && event.playerNames[event.mvp] ? { [event.mvp]: event.playerNames[event.mvp]! } : {}),
+    },
+    playerTeams: {
+      ...Object.fromEntries(event.scorers.map((s) => [s.playerId, s.team])),
+      ...(event.mvp && event.playerTeams[event.mvp] ? { [event.mvp]: event.playerTeams[event.mvp]! } : {}),
+    },
     developmentChanges: [],
     compact: true,
   };

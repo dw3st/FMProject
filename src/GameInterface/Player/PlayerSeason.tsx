@@ -19,6 +19,7 @@ export function PlayerSeason({ log }: { log?: PlayerSeasonLog }) {
           <div><p className={LABEL}>{t("playerScreen.season.apps")}</p><p className={NUMBER}>{apps}</p></div>
           <div><p className={LABEL}>{t("playerScreen.season.goals")}</p><p className={NUMBER}>{log.goals}</p></div>
           <div><p className={LABEL}>{t("playerScreen.season.assists")}</p><p className={NUMBER}>{log.assists}</p></div>
+          <div><p className={LABEL}>{t("playerScreen.season.mvps")}</p><p className={NUMBER}>{log.mvps ?? 0}</p></div>
           <div>
             <p className={LABEL}>{t("playerScreen.season.rating")}</p>
             <p className={`${NUMBER} tabular-nums ${ratingTextClass10(log.avgRating)}`}>{log.avgRating.toFixed(1)}</p>

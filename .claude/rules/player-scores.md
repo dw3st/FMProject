@@ -223,3 +223,11 @@ It adds **context bonuses**, like:
   once a second.
 - Screens: `MomentumBar` in the match summary panel (slot `momentum`) and in the `/test` Stats panel (with the
   per-minute strip and the points). `/lab`: momentum points per match.
+
+# Player of the match (12.58)
+
+Tester report. `matchMvp(ratings, stats)` (`src/Domain/match/mvp.ts`, with test): the highest rating among players who
+played, ties to more goals, then assists, then the lower id. `finalizeSquadsAfterMatch` adds `seasonLog.mvps`, the match
+event keeps `MatchEvent.mvp` (compact and slimmed logs too) and history rows carry `mvps`. Screens: a star next to his
+rating on the match result, "Melhor em campo" in the season block of the player profile. Penalty saves rate +0.6
+(+0.4 more when the save decides a shoot-out or a match penalty).

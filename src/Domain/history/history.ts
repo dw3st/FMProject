@@ -26,7 +26,7 @@ export function careerTotals(rows: readonly PlayerHistoryRow[] | undefined): { a
 interface RowStats {
   apps: number; goals: number; assists: number; ratingSum: number;
   cupApps: number; cupGoals: number; contApps: number; contGoals: number;
-  yellowCards: number; redCards: number; injuries: number; daysInjured: number;
+  yellowCards: number; redCards: number; injuries: number; daysInjured: number; mvps: number;
 }
 
 function statsOfLog(log: PlayerSeasonLog): RowStats {
@@ -36,7 +36,7 @@ function statsOfLog(log: PlayerSeasonLog): RowStats {
     cupApps: log.cup?.appearances ?? 0, cupGoals: log.cup?.goals ?? 0,
     contApps: log.continental?.appearances ?? 0, contGoals: log.continental?.goals ?? 0,
     yellowCards: log.yellowCards ?? 0, redCards: log.redCards ?? 0,
-    injuries: log.injuries ?? 0, daysInjured: log.daysInjured ?? 0,
+    injuries: log.injuries ?? 0, daysInjured: log.daysInjured ?? 0, mvps: log.mvps ?? 0,
   };
 }
 
@@ -56,7 +56,7 @@ function remainingStats(log: PlayerSeasonLog, history: PlayerHistoryRow[] | unde
     s.ratingSum -= (r.avgRating ?? 0) * r.apps;
     s.cupApps -= r.cupApps; s.cupGoals -= r.cupGoals; s.contApps -= r.contApps; s.contGoals -= r.contGoals;
     s.yellowCards -= r.yellowCards; s.redCards -= r.redCards;
-    s.injuries -= r.injuries; s.daysInjured -= r.daysInjured;
+    s.injuries -= r.injuries; s.daysInjured -= r.daysInjured; s.mvps -= r.mvps ?? 0;
   }
   for (const k of Object.keys(s) as (keyof RowStats)[]) s[k] = Math.max(0, s[k]);
   return s;
@@ -71,6 +71,7 @@ function rowFromStats(s: RowStats, club: HistoryClub, season: string, titles: st
     avgRating: avg > 0 ? Math.round(avg * 100) / 100 : null,
     cupApps: s.cupApps, cupGoals: s.cupGoals, contApps: s.contApps, contGoals: s.contGoals,
     yellowCards: s.yellowCards, redCards: s.redCards, injuries: s.injuries, daysInjured: s.daysInjured,
+    ...(s.mvps > 0 ? { mvps: s.mvps } : {}),
     titles: [...titles],
   };
 }
