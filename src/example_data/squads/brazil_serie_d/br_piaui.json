@@ -1,0 +1,971 @@
+{
+  "id": "br_piaui",
+  "slug": "br_piaui",
+  "name": "Piauí",
+  "shortName": "PIA",
+  "colors": [
+    "#0000DD",
+    "#FFFFFF"
+  ],
+  "code": "PIA",
+  "country": "Brazil",
+  "venue": {
+    "name": "Lindolfinho",
+    "city": "Teresina",
+    "capacity": 8000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_piaui_coach",
+    "name": "S. Cardoso",
+    "age": 48,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_piaui_p1",
+      "name": "A. Wescley",
+      "fullName": "A. Wescley",
+      "age": 25,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.8,
+        "jump": 0.5,
+        "decisions": 0,
+        "composure": 0.3,
+        "flair": 0.7,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p2",
+      "name": "J. Rodinei",
+      "fullName": "J. Rodinei",
+      "age": 20,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0.5,
+        "decisions": 0.1,
+        "composure": 0.6,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p3",
+      "name": "A. Hygor",
+      "fullName": "A. Hygor",
+      "age": 25,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.4,
+        "jump": 0.3,
+        "decisions": 0.9,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p4",
+      "name": "A. Pira",
+      "fullName": "A. Pira",
+      "age": 18,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.1,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0.4,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0,
+        "flair": 0.8,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p5",
+      "name": "K. Flávio",
+      "fullName": "K. Flávio",
+      "age": 20,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0.9,
+        "speed": 0.6,
+        "acceleration": 1.1,
+        "tackling": 0.8,
+        "pressing": 0.6,
+        "stamina": 0.4,
+        "heading": 1.5,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.2,
+        "flair": 0.5,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p6",
+      "name": "W. Iverton",
+      "fullName": "W. Iverton",
+      "age": 21,
+      "squadId": "br_piaui",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.9,
+        "acceleration": 0.4,
+        "tackling": 1.2,
+        "pressing": 0.6,
+        "stamina": 0.5,
+        "heading": 1.3,
+        "strength": 1.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p7",
+      "name": "R. Leo",
+      "fullName": "R. Leo",
+      "age": 22,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.5,
+        "acceleration": 0.4,
+        "tackling": 0.7,
+        "pressing": 0.8,
+        "stamina": 1,
+        "heading": 1.6,
+        "strength": 2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 0.6,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p8",
+      "name": "M. Nem",
+      "fullName": "M. Nem",
+      "age": 20,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.6,
+        "finishing": 0,
+        "dribbling": 0.9,
+        "speed": 0.5,
+        "acceleration": 1.2,
+        "tackling": 1.3,
+        "pressing": 1.1,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.4,
+        "flair": 1.1,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p9",
+      "name": "W. Iseppe",
+      "fullName": "W. Iseppe",
+      "age": 21,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.6,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.2,
+        "acceleration": 0.9,
+        "tackling": 0.9,
+        "pressing": 1.1,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.8,
+        "flair": 1,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p10",
+      "name": "E. Sabino",
+      "fullName": "E. Sabino",
+      "age": 34,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 2.3,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0.6,
+        "acceleration": 2.2,
+        "tackling": 0.5,
+        "pressing": 1.6,
+        "stamina": 1,
+        "heading": 0.5,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 2,
+        "flair": 0.4,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p11",
+      "name": "V. Inacio",
+      "fullName": "V. Inacio",
+      "age": 29,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 0.6,
+        "acceleration": 1,
+        "tackling": 0.7,
+        "pressing": 1.1,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.8,
+        "flair": 0.4,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p12",
+      "name": "J. Camara",
+      "fullName": "J. Camara",
+      "age": 19,
+      "squadId": "br_piaui",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.5,
+        "acceleration": 0.5,
+        "tackling": 0.9,
+        "pressing": 1.9,
+        "stamina": 1.3,
+        "heading": 1.4,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0,
+        "flair": 0.4,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p13",
+      "name": "D. Bremer",
+      "fullName": "D. Bremer",
+      "age": 31,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.4,
+        "tackling": 0.9,
+        "pressing": 0.8,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 2.1,
+        "flair": 0.3,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p14",
+      "name": "J. Iury",
+      "fullName": "J. Iury",
+      "age": 33,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 1.4,
+        "finishing": 1.1,
+        "dribbling": 0.1,
+        "speed": 0.1,
+        "acceleration": 0.3,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 1.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 3.1,
+        "flair": 0.1,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p15",
+      "name": "T. Marllon",
+      "fullName": "T. Marllon",
+      "age": 34,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.5,
+        "finishing": 0.5,
+        "dribbling": 0.6,
+        "speed": 0.8,
+        "acceleration": 0.9,
+        "tackling": 1.1,
+        "pressing": 1.7,
+        "stamina": 1.1,
+        "heading": 0.1,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.4,
+        "flair": 0.1,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p16",
+      "name": "J. Jhonatan",
+      "fullName": "J. Jhonatan",
+      "age": 23,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 1.4,
+        "finishing": 1.5,
+        "dribbling": 1.5,
+        "speed": 1.1,
+        "acceleration": 1.6,
+        "tackling": 1.5,
+        "pressing": 1.3,
+        "stamina": 2.2,
+        "heading": 1.1,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0.3,
+        "decisions": 1.6,
+        "composure": 1.8,
+        "flair": 1.4,
+        "anticipation": 2.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p17",
+      "name": "C. Ribeiro",
+      "fullName": "C. Ribeiro",
+      "age": 22,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1,
+        "finishing": 0.7,
+        "dribbling": 0.5,
+        "speed": 0,
+        "acceleration": 0.6,
+        "tackling": 0.2,
+        "pressing": 0,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 0.5,
+        "composure": 0.8,
+        "flair": 1.2,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p18",
+      "name": "D. Oya",
+      "fullName": "D. Oya",
+      "age": 20,
+      "squadId": "br_piaui",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 1.4,
+        "finishing": 1.6,
+        "dribbling": 2.3,
+        "speed": 1.4,
+        "acceleration": 1.2,
+        "tackling": 1.1,
+        "pressing": 1.1,
+        "stamina": 1,
+        "heading": 1.1,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 0.6,
+        "flair": 1.7,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p19",
+      "name": "V. Iago",
+      "fullName": "V. Iago",
+      "age": 22,
+      "squadId": "br_piaui",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.5,
+        "finishing": 0.3,
+        "dribbling": 0.5,
+        "speed": 0.9,
+        "acceleration": 0.6,
+        "tackling": 0.2,
+        "pressing": 0,
+        "stamina": 0.4,
+        "heading": 0.2,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 1.3,
+        "flair": 0.5,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p20",
+      "name": "N. Taylor",
+      "fullName": "N. Taylor",
+      "age": 34,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0.5,
+        "dribbling": 0.1,
+        "speed": 0.7,
+        "acceleration": 0.5,
+        "tackling": 0.1,
+        "pressing": 0.8,
+        "stamina": 0.4,
+        "heading": 0.6,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.8,
+        "flair": 0.2,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p21",
+      "name": "J. Ademir",
+      "fullName": "J. Ademir",
+      "age": 18,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.9,
+        "finishing": 1.9,
+        "dribbling": 1,
+        "speed": 1.6,
+        "acceleration": 1.3,
+        "tackling": 0.4,
+        "pressing": 1.4,
+        "stamina": 0.9,
+        "heading": 1.9,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.3,
+        "flair": 1.5,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p22",
+      "name": "I. Rodolfo",
+      "fullName": "I. Rodolfo",
+      "age": 24,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0,
+        "finishing": 1.5,
+        "dribbling": 0.4,
+        "speed": 0.6,
+        "acceleration": 1.6,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 1,
+        "heading": 0.7,
+        "strength": 1.1,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 2,
+        "flair": 0.6,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p23",
+      "name": "K. Machado",
+      "fullName": "K. Machado",
+      "age": 22,
+      "squadId": "br_piaui",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.6,
+        "vision": 1.4,
+        "finishing": 1.6,
+        "dribbling": 1.8,
+        "speed": 0.8,
+        "acceleration": 1.6,
+        "tackling": 0.8,
+        "pressing": 1,
+        "stamina": 1.5,
+        "heading": 0.5,
+        "strength": 0.1,
+        "reflex": 0.4,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 1.9,
+        "flair": 0.9,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p24",
+      "name": "M. Rick",
+      "fullName": "M. Rick",
+      "age": 18,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.3,
+        "finishing": 1,
+        "dribbling": 0.7,
+        "speed": 1.4,
+        "acceleration": 1.8,
+        "tackling": 0.9,
+        "pressing": 0.3,
+        "stamina": 1.5,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.5,
+        "flair": 0.7,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p25",
+      "name": "R. Bolt",
+      "fullName": "R. Bolt",
+      "age": 19,
+      "squadId": "br_piaui",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0.1,
+        "dribbling": 0.9,
+        "speed": 1.3,
+        "acceleration": 0.2,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.4,
+        "flair": 0.9,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_piaui_p26",
+      "name": "F. Sérgio",
+      "fullName": "F. Sérgio",
+      "age": 34,
+      "squadId": "br_piaui",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.4,
+        "finishing": 1.4,
+        "dribbling": 1.2,
+        "speed": 0.7,
+        "acceleration": 1.3,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 2.1,
+        "flair": 1.3,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

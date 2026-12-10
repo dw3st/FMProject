@@ -1,0 +1,971 @@
+{
+  "id": "br_real_noroeste",
+  "slug": "br_real_noroeste",
+  "name": "Real Noroeste",
+  "shortName": "REA",
+  "colors": [
+    "#0047AB",
+    "#FFFFFF"
+  ],
+  "code": "REA",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio José Olímpio da Rocha",
+    "city": "Águia Branca",
+    "capacity": 5281,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_real_noroeste_coach",
+    "name": "M. Dionísio",
+    "age": 50,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_real_noroeste_p1",
+      "name": "H. Turatto",
+      "fullName": "H. Turatto",
+      "age": 23,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.3,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p2",
+      "name": "W. Kessinho",
+      "fullName": "W. Kessinho",
+      "age": 18,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 0.3,
+        "decisions": 0,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p3",
+      "name": "J. Welliton",
+      "fullName": "J. Welliton",
+      "age": 30,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.1,
+        "jump": 0.1,
+        "decisions": 0.9,
+        "composure": 0.9,
+        "flair": 0,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p4",
+      "name": "R. Machado",
+      "fullName": "R. Machado",
+      "age": 29,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.5,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0.7,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.7,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p5",
+      "name": "A. André",
+      "fullName": "A. André",
+      "age": 32,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0.5,
+        "dribbling": 0.2,
+        "speed": 0.5,
+        "acceleration": 0.9,
+        "tackling": 0.8,
+        "pressing": 1.2,
+        "stamina": 0.7,
+        "heading": 0.5,
+        "strength": 2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 2.3,
+        "flair": 0.2,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p6",
+      "name": "E. Ítalo",
+      "fullName": "E. Ítalo",
+      "age": 20,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.2,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 0.2,
+        "tackling": 0.5,
+        "pressing": 0,
+        "stamina": 0.5,
+        "heading": 2,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.1,
+        "composure": 0.4,
+        "flair": 0.1,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p7",
+      "name": "O. Caran",
+      "fullName": "O. Caran",
+      "age": 23,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.8,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 0.5,
+        "tackling": 1,
+        "pressing": 0.8,
+        "stamina": 1.1,
+        "heading": 1.4,
+        "strength": 2.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.5,
+        "flair": 0.5,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p8",
+      "name": "A. Tiepo",
+      "fullName": "A. Tiepo",
+      "age": 33,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.7,
+        "finishing": 0.1,
+        "dribbling": 0.3,
+        "speed": 0.8,
+        "acceleration": 1.4,
+        "tackling": 1.6,
+        "pressing": 0.5,
+        "stamina": 1,
+        "heading": 0.3,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.9,
+        "flair": 0.3,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p9",
+      "name": "A. Manga",
+      "fullName": "A. Manga",
+      "age": 28,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 2.1,
+        "acceleration": 1.1,
+        "tackling": 1.1,
+        "pressing": 1.6,
+        "stamina": 1.5,
+        "heading": 0,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.1,
+        "flair": 0.3,
+        "anticipation": 2.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p10",
+      "name": "C. Cacá",
+      "fullName": "C. Cacá",
+      "age": 30,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 0.7,
+        "acceleration": 1.2,
+        "tackling": 0.7,
+        "pressing": 1,
+        "stamina": 1.5,
+        "heading": 0.5,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 0.7,
+        "flair": 1.4,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p11",
+      "name": "K. Jesus",
+      "fullName": "K. Jesus",
+      "age": 32,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 0.2,
+        "acceleration": 1.4,
+        "tackling": 1.2,
+        "pressing": 0.6,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.6,
+        "flair": 0.7,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p12",
+      "name": "I. Fuchs",
+      "fullName": "I. Fuchs",
+      "age": 31,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 1.1,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.9,
+        "flair": 0,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p13",
+      "name": "F. Lyanco",
+      "fullName": "F. Lyanco",
+      "age": 29,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0.1,
+        "acceleration": 0.5,
+        "tackling": 1.3,
+        "pressing": 0.3,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.4,
+        "flair": 1.1,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p14",
+      "name": "E. Bonaldo",
+      "fullName": "E. Bonaldo",
+      "age": 31,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 2.1,
+        "vision": 1.1,
+        "finishing": 1,
+        "dribbling": 1.4,
+        "speed": 1.4,
+        "acceleration": 1.6,
+        "tackling": 1.4,
+        "pressing": 1,
+        "stamina": 2.4,
+        "heading": 1.3,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 2.3,
+        "flair": 1.1,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p15",
+      "name": "C. Caíque",
+      "fullName": "C. Caíque",
+      "age": 31,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.1,
+        "finishing": 0.8,
+        "dribbling": 0.6,
+        "speed": 1.1,
+        "acceleration": 0.3,
+        "tackling": 0.6,
+        "pressing": 0.8,
+        "stamina": 1.5,
+        "heading": 0.3,
+        "strength": 0.1,
+        "reflex": 0.6,
+        "jump": 0,
+        "decisions": 2.3,
+        "composure": 1.9,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p16",
+      "name": "K. Jemerson",
+      "fullName": "K. Jemerson",
+      "age": 31,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.6,
+        "finishing": 0.4,
+        "dribbling": 0.2,
+        "speed": 0.3,
+        "acceleration": 0.9,
+        "tackling": 0.4,
+        "pressing": 0.2,
+        "stamina": 0.9,
+        "heading": 0.8,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.2,
+        "flair": 0.9,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p17",
+      "name": "N. Eguinaldo",
+      "fullName": "N. Eguinaldo",
+      "age": 22,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1.3,
+        "finishing": 0.5,
+        "dribbling": 0.8,
+        "speed": 0.4,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 0.8,
+        "flair": 0.8,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p18",
+      "name": "Z. Rosa",
+      "fullName": "Z. Rosa",
+      "age": 30,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1.1,
+        "finishing": 1,
+        "dribbling": 1.3,
+        "speed": 2.3,
+        "acceleration": 1.9,
+        "tackling": 1.2,
+        "pressing": 0.8,
+        "stamina": 1.8,
+        "heading": 1.6,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0.3,
+        "decisions": 1.3,
+        "composure": 2,
+        "flair": 0.9,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p19",
+      "name": "D. Nogueira",
+      "fullName": "D. Nogueira",
+      "age": 19,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.7,
+        "finishing": 0.2,
+        "dribbling": 0.7,
+        "speed": 1.7,
+        "acceleration": 0.7,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.9,
+        "flair": 1.1,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p20",
+      "name": "K. Bernabé",
+      "fullName": "K. Bernabé",
+      "age": 24,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.5,
+        "finishing": 2.1,
+        "dribbling": 0.8,
+        "speed": 0.8,
+        "acceleration": 1.4,
+        "tackling": 0.8,
+        "pressing": 1.3,
+        "stamina": 1.7,
+        "heading": 0.4,
+        "strength": 1.1,
+        "reflex": 0.5,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.6,
+        "flair": 0.9,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p21",
+      "name": "E. Railson",
+      "fullName": "E. Railson",
+      "age": 31,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.2,
+        "dribbling": 0,
+        "speed": 1.2,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 1.3,
+        "stamina": 0.4,
+        "heading": 0.2,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.3,
+        "flair": 1.2,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p22",
+      "name": "A. Renê",
+      "fullName": "A. Renê",
+      "age": 19,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 1.2,
+        "dribbling": 0.8,
+        "speed": 1.4,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 1.8,
+        "stamina": 0.7,
+        "heading": 1.1,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 0.6,
+        "composure": 1.1,
+        "flair": 0.6,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p23",
+      "name": "P. Tinga",
+      "fullName": "P. Tinga",
+      "age": 32,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.9,
+        "speed": 1.8,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0.8,
+        "stamina": 1,
+        "heading": 0.2,
+        "strength": 0.8,
+        "reflex": 0.3,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 1,
+        "flair": 0.4,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p24",
+      "name": "R. Naressi",
+      "fullName": "R. Naressi",
+      "age": 26,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.6,
+        "vision": 1.1,
+        "finishing": 1.2,
+        "dribbling": 1.3,
+        "speed": 1.4,
+        "acceleration": 1.2,
+        "tackling": 0.5,
+        "pressing": 0.3,
+        "stamina": 0.9,
+        "heading": 0.9,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 0.6,
+        "flair": 1.2,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p25",
+      "name": "K. Kaká",
+      "fullName": "K. Kaká",
+      "age": 29,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.3,
+        "finishing": 1.3,
+        "dribbling": 1.6,
+        "speed": 1.1,
+        "acceleration": 1.6,
+        "tackling": 0,
+        "pressing": 0.9,
+        "stamina": 1.6,
+        "heading": 0.8,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.3,
+        "composure": 2.2,
+        "flair": 0.8,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_real_noroeste_p26",
+      "name": "W. Breno",
+      "fullName": "W. Breno",
+      "age": 19,
+      "squadId": "br_real_noroeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1.4,
+        "finishing": 0.4,
+        "dribbling": 1.4,
+        "speed": 1.2,
+        "acceleration": 1.9,
+        "tackling": 0.6,
+        "pressing": 0.4,
+        "stamina": 1.3,
+        "heading": 0.3,
+        "strength": 0.1,
+        "reflex": 0.1,
+        "jump": 0.4,
+        "decisions": 0.9,
+        "composure": 0.7,
+        "flair": 1.1,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

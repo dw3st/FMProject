@@ -1,0 +1,971 @@
+{
+  "id": "br_trem",
+  "slug": "br_trem",
+  "name": "Trem",
+  "shortName": "TRE",
+  "colors": [
+    "#C8102E",
+    "#000000"
+  ],
+  "code": "TRE",
+  "country": "Brazil",
+  "venue": {
+    "name": "Zerão",
+    "city": "Macapá",
+    "capacity": 13680,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_trem_coach",
+    "name": "E. Thales",
+    "age": 43,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_trem_p1",
+      "name": "W. Jonathan",
+      "fullName": "W. Jonathan",
+      "age": 22,
+      "squadId": "br_trem",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.1,
+        "flair": 1,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p2",
+      "name": "M. Macula",
+      "fullName": "M. Macula",
+      "age": 32,
+      "squadId": "br_trem",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.1,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1,
+        "jump": 1.5,
+        "decisions": 1.5,
+        "composure": 1.4,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p3",
+      "name": "C. Veneno",
+      "fullName": "C. Veneno",
+      "age": 23,
+      "squadId": "br_trem",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0.8,
+        "decisions": 0.2,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p4",
+      "name": "E. José",
+      "fullName": "E. José",
+      "age": 20,
+      "squadId": "br_trem",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.1,
+        "acceleration": 0.9,
+        "tackling": 1.3,
+        "pressing": 1.2,
+        "stamina": 0.5,
+        "heading": 0.2,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p5",
+      "name": "G. Britto",
+      "fullName": "G. Britto",
+      "age": 21,
+      "squadId": "br_trem",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 1.3,
+        "acceleration": 0.6,
+        "tackling": 0.9,
+        "pressing": 1.3,
+        "stamina": 2.1,
+        "heading": 1.7,
+        "strength": 1.2,
+        "reflex": 0.8,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.6,
+        "flair": 0.1,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p6",
+      "name": "E. Schappo",
+      "fullName": "E. Schappo",
+      "age": 29,
+      "squadId": "br_trem",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1,
+        "acceleration": 1.4,
+        "tackling": 1.6,
+        "pressing": 1.2,
+        "stamina": 0.9,
+        "heading": 1.4,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0.9,
+        "flair": 0.3,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p7",
+      "name": "G. Nelsinho",
+      "fullName": "G. Nelsinho",
+      "age": 19,
+      "squadId": "br_trem",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.3,
+        "finishing": 0.3,
+        "dribbling": 0.2,
+        "speed": 1,
+        "acceleration": 1.2,
+        "tackling": 1.6,
+        "pressing": 0.4,
+        "stamina": 0.1,
+        "heading": 1.8,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.9,
+        "flair": 1.4,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p8",
+      "name": "B. Sérgio",
+      "fullName": "B. Sérgio",
+      "age": 21,
+      "squadId": "br_trem",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 0.7,
+        "tackling": 0.8,
+        "pressing": 0.4,
+        "stamina": 1.5,
+        "heading": 0.4,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0.3,
+        "flair": 0,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p9",
+      "name": "T. Evanilson",
+      "fullName": "T. Evanilson",
+      "age": 32,
+      "squadId": "br_trem",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 2,
+        "vision": 1.2,
+        "finishing": 0.7,
+        "dribbling": 1.2,
+        "speed": 1.3,
+        "acceleration": 1.6,
+        "tackling": 1.3,
+        "pressing": 1.5,
+        "stamina": 1.6,
+        "heading": 0.8,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.4,
+        "composure": 1.9,
+        "flair": 1.2,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p10",
+      "name": "R. Jemerson",
+      "fullName": "R. Jemerson",
+      "age": 18,
+      "squadId": "br_trem",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 1.1,
+        "acceleration": 1.4,
+        "tackling": 1.1,
+        "pressing": 0.8,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.1,
+        "flair": 0.4,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p11",
+      "name": "K. Medeiros",
+      "fullName": "K. Medeiros",
+      "age": 25,
+      "squadId": "br_trem",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 1.2,
+        "speed": 0.6,
+        "acceleration": 1.7,
+        "tackling": 1,
+        "pressing": 1,
+        "stamina": 0.9,
+        "heading": 0.5,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.3,
+        "flair": 0.4,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p12",
+      "name": "A. Micael",
+      "fullName": "A. Micael",
+      "age": 30,
+      "squadId": "br_trem",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 1.7,
+        "speed": 1,
+        "acceleration": 0.8,
+        "tackling": 1.7,
+        "pressing": 1.8,
+        "stamina": 0.5,
+        "heading": 1.3,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0.3,
+        "decisions": 1.1,
+        "composure": 2.2,
+        "flair": 1.2,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p13",
+      "name": "R. Bidu",
+      "fullName": "R. Bidu",
+      "age": 21,
+      "squadId": "br_trem",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1.7,
+        "finishing": 0.1,
+        "dribbling": 0,
+        "speed": 1.2,
+        "acceleration": 0.6,
+        "tackling": 1.6,
+        "pressing": 1.2,
+        "stamina": 0.9,
+        "heading": 1.1,
+        "strength": 1,
+        "reflex": 0.8,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 0.9,
+        "flair": 0,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p14",
+      "name": "J. Jardiel",
+      "fullName": "J. Jardiel",
+      "age": 25,
+      "squadId": "br_trem",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 0.7,
+        "finishing": 0.8,
+        "dribbling": 0.8,
+        "speed": 1.2,
+        "acceleration": 1,
+        "tackling": 1.2,
+        "pressing": 0.8,
+        "stamina": 2,
+        "heading": 0.8,
+        "strength": 1.5,
+        "reflex": 0.4,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.3,
+        "flair": 1,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p15",
+      "name": "D. Pira",
+      "fullName": "D. Pira",
+      "age": 34,
+      "squadId": "br_trem",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 1.1,
+        "speed": 0.9,
+        "acceleration": 0.8,
+        "tackling": 0.4,
+        "pressing": 0.7,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.8,
+        "flair": 0.5,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p16",
+      "name": "R. Matias",
+      "fullName": "R. Matias",
+      "age": 32,
+      "squadId": "br_trem",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 0.8,
+        "tackling": 1,
+        "pressing": 0.4,
+        "stamina": 1.6,
+        "heading": 0.4,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.6,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p17",
+      "name": "V. Marcao",
+      "fullName": "V. Marcao",
+      "age": 26,
+      "squadId": "br_trem",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.6,
+        "vision": 1.5,
+        "finishing": 0.4,
+        "dribbling": 1.2,
+        "speed": 1.2,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.9,
+        "heading": 1,
+        "strength": 0.9,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.7,
+        "flair": 0.4,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p18",
+      "name": "R. Andrigo",
+      "fullName": "R. Andrigo",
+      "age": 28,
+      "squadId": "br_trem",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0,
+        "finishing": 0.6,
+        "dribbling": 0,
+        "speed": 1.2,
+        "acceleration": 2.4,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 0.6,
+        "flair": 0.8,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p19",
+      "name": "O. Neres",
+      "fullName": "O. Neres",
+      "age": 28,
+      "squadId": "br_trem",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.9,
+        "finishing": 0.2,
+        "dribbling": 0.1,
+        "speed": 1.2,
+        "acceleration": 1.1,
+        "tackling": 0.4,
+        "pressing": 0,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.8,
+        "flair": 0.2,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p20",
+      "name": "V. Scienza",
+      "fullName": "V. Scienza",
+      "age": 25,
+      "squadId": "br_trem",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.7,
+        "finishing": 1.6,
+        "dribbling": 0.3,
+        "speed": 1.3,
+        "acceleration": 0.4,
+        "tackling": 0.2,
+        "pressing": 1,
+        "stamina": 1.4,
+        "heading": 1.5,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.9,
+        "flair": 1,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p21",
+      "name": "Â. Eudes",
+      "fullName": "Â. Eudes",
+      "age": 28,
+      "squadId": "br_trem",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.4,
+        "finishing": 1.2,
+        "dribbling": 0.5,
+        "speed": 1.5,
+        "acceleration": 0.7,
+        "tackling": 0,
+        "pressing": 0.9,
+        "stamina": 0.9,
+        "heading": 1.2,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 1.7,
+        "flair": 0.8,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p22",
+      "name": "M. Anthoni",
+      "fullName": "M. Anthoni",
+      "age": 23,
+      "squadId": "br_trem",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1.1,
+        "finishing": 2.3,
+        "dribbling": 2.3,
+        "speed": 1.4,
+        "acceleration": 1.6,
+        "tackling": 0.6,
+        "pressing": 1.4,
+        "stamina": 0.9,
+        "heading": 1.9,
+        "strength": 1.3,
+        "reflex": 0.2,
+        "jump": 0.2,
+        "decisions": 2.1,
+        "composure": 2.8,
+        "flair": 2.3,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p23",
+      "name": "C. Lucio",
+      "fullName": "C. Lucio",
+      "age": 20,
+      "squadId": "br_trem",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1,
+        "finishing": 1.7,
+        "dribbling": 1.3,
+        "speed": 1.7,
+        "acceleration": 1.1,
+        "tackling": 0.2,
+        "pressing": 0.5,
+        "stamina": 1.1,
+        "heading": 0.8,
+        "strength": 1.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0.8,
+        "flair": 1,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p24",
+      "name": "K. Alex",
+      "fullName": "K. Alex",
+      "age": 29,
+      "squadId": "br_trem",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 1.1,
+        "finishing": 0.3,
+        "dribbling": 0.1,
+        "speed": 0.2,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0.8,
+        "heading": 0.1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.3,
+        "flair": 0.3,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p25",
+      "name": "L. Carlão",
+      "fullName": "L. Carlão",
+      "age": 29,
+      "squadId": "br_trem",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.5,
+        "finishing": 0.8,
+        "dribbling": 0.2,
+        "speed": 0.7,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.7,
+        "flair": 0.5,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_trem_p26",
+      "name": "D. Valim",
+      "fullName": "D. Valim",
+      "age": 33,
+      "squadId": "br_trem",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 1,
+        "finishing": 1.4,
+        "dribbling": 1.6,
+        "speed": 1.7,
+        "acceleration": 1.1,
+        "tackling": 0.4,
+        "pressing": 0.8,
+        "stamina": 0.8,
+        "heading": 0.2,
+        "strength": 0.2,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 2.8,
+        "flair": 1.2,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

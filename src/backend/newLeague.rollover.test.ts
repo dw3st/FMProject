@@ -1,6 +1,5 @@
 import { afterAll, describe, expect, test } from "bun:test";
 import { rm, readdir } from "fs/promises";
-import { existsSync } from "fs";
 import { RUNTIME_DATA_DIR } from "@/backend/runtimeDir";
 import { saveService } from "@/backend/SaveService";
 import { advanceOneDay } from "@/backend/advanceDay";
@@ -96,13 +95,22 @@ describe("a pyramid league missing from a running save", () => {
     expect(cInB.length).toBeGreaterThan(0);
   }, 300_000);
 
-  const hasSerieD = existsSync(new URL("../Data/squads/brazil_serie_d", import.meta.url));
-  test.skipIf(!hasSerieD)("a save made before the Série D gets it at the Brazilian rollover", async () => {
+  test("a save made before the Série D gets it at the Brazilian rollover", async () => {
     const meta = await saveService.createSave({
       leagueSlug: "brazil_serie_a", leagueName: "Brasileirão", clubId: "1062", clubName: "Test",
       clubColors: ["#000000", "#ffffff"], manager: { name: "Zé", nationalityIso: "br", backgroundId: "former-player" },
     });
     saves.push(meta.id);
+    // A new career has the Série D: 96 clubs, 22 rounds, the 10 group rounds filled and the knockout empty.
+    expect(meta.activeLeagues!.some((l) => l.leagueSlug === "brazil_serie_d")).toBe(true);
+    expect((await saveService.getSquadIndex(meta.id)).inLeague("brazil_serie_d")).toHaveLength(96);
+    const dMeta = (await saveService.getLeagueMeta(meta.id, "brazil_serie_d"))!;
+    expect(dMeta.totalRounds).toBe(22);
+    expect(dMeta.groupsKnockout!.groups).toHaveLength(16);
+    for (let r = 1; r <= 22; r++) {
+      const round = await saveService.getRound(meta.id, "brazil_serie_d", r);
+      expect(round?.fixtures.length ?? 0).toBe(r <= 10 ? 48 : 0);
+    }
     const year = meta.activeLeagues!.find((l) => l.leagueSlug === "brazil_serie_c")!.year;
     await dropLeague(meta.id, "brazil_serie_d");
     expect(await ensurePyramidLeagues(saveService, meta.id, "Brazil", year)).toEqual(["brazil_serie_d"]);

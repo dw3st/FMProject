@@ -1739,6 +1739,12 @@
         "color": "green",
         "from": 1,
         "to": 4
+      },
+      {
+        "id": "rel",
+        "label": "Relegation",
+        "color": "red",
+        "fromEnd": 4
       }
     ],
     "standings": [
@@ -1961,6 +1967,984 @@
         ],
         "country": "Brazil",
         "logo": "logos/brazil_serie_c/barra.png"
+      }
+    ]
+  },
+  {
+    "slug": "brazil_serie_d",
+    "name": "Brasileirão Série D",
+    "country": "Brazil",
+    "iso2": "BR",
+    "season": "2027",
+    "zones": [
+      {
+        "id": "prom",
+        "label": "Promotion",
+        "color": "green",
+        "from": 1,
+        "to": 4
+      }
+    ],
+    "standings": [
+      {
+        "squadId": "br_nacional_am",
+        "slug": "br_nacional_am",
+        "name": "Nacional-AM",
+        "colors": [
+          "#0033A0",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_manaus",
+        "slug": "br_manaus",
+        "name": "Manaus",
+        "colors": [
+          "#005128",
+          "#000000"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_manauara",
+        "slug": "br_manauara",
+        "name": "Manauara",
+        "colors": [
+          "#FF6600",
+          "#000000"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_gas",
+        "slug": "br_gas",
+        "name": "GAS",
+        "colors": [
+          "#FFEE00",
+          "#0033A0"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_monte_roraima",
+        "slug": "br_monte_roraima",
+        "name": "Monte Roraima",
+        "colors": [
+          "#006633",
+          "#FFD700"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_sao_raimundo_rr",
+        "slug": "br_sao_raimundo_rr",
+        "name": "São Raimundo-RR",
+        "colors": [
+          "#0A1F6B",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_independencia_ac",
+        "slug": "br_independencia_ac",
+        "name": "Independência",
+        "colors": [
+          "#C8102E",
+          "#006B3F"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_galvez",
+        "slug": "br_galvez",
+        "name": "Galvez",
+        "colors": [
+          "#FFD700",
+          "#006B3F"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_humaita_ac",
+        "slug": "br_humaita_ac",
+        "name": "Humaitá",
+        "colors": [
+          "#660000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_porto_velho",
+        "slug": "br_porto_velho",
+        "name": "Porto Velho",
+        "colors": [
+          "#0047AB",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_guapore",
+        "slug": "br_guapore",
+        "name": "Guaporé",
+        "colors": [
+          "#FF6600",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_araguaina",
+        "slug": "br_araguaina",
+        "name": "Araguaína",
+        "colors": [
+          "#00008B",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_gama",
+        "slug": "br_gama",
+        "name": "Gama",
+        "colors": [
+          "#016637",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_brasiliense",
+        "slug": "br_brasiliense",
+        "name": "Brasiliense",
+        "colors": [
+          "#FFD100",
+          "#006B3F"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_luverdense",
+        "slug": "br_luverdense",
+        "name": "Luverdense",
+        "colors": [
+          "#00843D",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_primavera_mt",
+        "slug": "br_primavera_mt",
+        "name": "Primavera",
+        "colors": [
+          "#580E89",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_inhumas",
+        "slug": "br_inhumas",
+        "name": "Inhumas",
+        "colors": [
+          "#770000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_aparecidense",
+        "slug": "br_aparecidense",
+        "name": "Aparecidense",
+        "colors": [
+          "#0D2450",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_capital_df",
+        "slug": "br_capital_df",
+        "name": "Capital",
+        "colors": [
+          "#000000",
+          "#1E5AA8"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_ceilandia",
+        "slug": "br_ceilandia",
+        "name": "Ceilândia",
+        "colors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_mixto",
+        "slug": "br_mixto",
+        "name": "Mixto",
+        "colors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_operario_vg",
+        "slug": "br_operario_vg",
+        "name": "Operário VG",
+        "colors": [
+          "#C8102E",
+          "#006B3F"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_uniao_rondonopolis",
+        "slug": "br_uniao_rondonopolis",
+        "name": "União Rondonópolis",
+        "colors": [
+          "#C8102E",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_goiatuba",
+        "slug": "br_goiatuba",
+        "name": "Goiatuba",
+        "colors": [
+          "#0000EE",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_trem",
+        "slug": "br_trem",
+        "name": "Trem",
+        "colors": [
+          "#C8102E",
+          "#000000"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_oratorio",
+        "slug": "br_oratorio",
+        "name": "Oratório",
+        "colors": [
+          "#5BB8E8",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_tuna_luso",
+        "slug": "br_tuna_luso",
+        "name": "Tuna Luso",
+        "colors": [
+          "#C8102E",
+          "#006B3F"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_aguia_maraba",
+        "slug": "br_aguia_maraba",
+        "name": "Águia de Marabá",
+        "colors": [
+          "#0000D0",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_tocantinopolis",
+        "slug": "br_tocantinopolis",
+        "name": "Tocantinópolis",
+        "colors": [
+          "#005829",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_imperatriz",
+        "slug": "br_imperatriz",
+        "name": "Imperatriz",
+        "colors": [
+          "#E00000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_sampaio_correa",
+        "slug": "br_sampaio_correa",
+        "name": "Sampaio Corrêa",
+        "colors": [
+          "#FFEE00",
+          "#036022"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_moto_club",
+        "slug": "br_moto_club",
+        "name": "Moto Club",
+        "colors": [
+          "#E00000",
+          "#000000"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_iape",
+        "slug": "br_iape",
+        "name": "IAPE",
+        "colors": [
+          "#FFF200",
+          "#1E3A8A"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_maracana_ce",
+        "slug": "br_maracana_ce",
+        "name": "Maracanã",
+        "colors": [
+          "#4FA3E0",
+          "#003399"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_iguatu",
+        "slug": "br_iguatu",
+        "name": "Iguatu",
+        "colors": [
+          "#0000C0",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_parnahyba",
+        "slug": "br_parnahyba",
+        "name": "Parnahyba",
+        "colors": [
+          "#00008B",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_ferroviario_ce",
+        "slug": "br_ferroviario_ce",
+        "name": "Ferroviário",
+        "colors": [
+          "#C8102E",
+          "#000000"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_tirol",
+        "slug": "br_tirol",
+        "name": "Tirol",
+        "colors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_atletico_ce",
+        "slug": "br_atletico_ce",
+        "name": "Atlético-CE",
+        "colors": [
+          "#C8102E",
+          "#000000"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_altos",
+        "slug": "br_altos",
+        "name": "Altos",
+        "colors": [
+          "#003399",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_piaui",
+        "slug": "br_piaui",
+        "name": "Piauí",
+        "colors": [
+          "#0000DD",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_fluminense_pi",
+        "slug": "br_fluminense_pi",
+        "name": "Fluminense-PI",
+        "colors": [
+          "#008800",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_abc",
+        "slug": "br_abc",
+        "name": "ABC",
+        "colors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_america_rn",
+        "slug": "br_america_rn",
+        "name": "América-RN",
+        "colors": [
+          "#E00000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_laguna",
+        "slug": "br_laguna",
+        "name": "Laguna",
+        "colors": [
+          "#F698FC",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_sousa",
+        "slug": "br_sousa",
+        "name": "Sousa",
+        "colors": [
+          "#005833",
+          "#FFD700"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_maguary",
+        "slug": "br_maguary",
+        "name": "Maguary",
+        "colors": [
+          "#0000BB",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_central",
+        "slug": "br_central",
+        "name": "Central",
+        "colors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_retro",
+        "slug": "br_retro",
+        "name": "Retrô",
+        "colors": [
+          "#FFDD00",
+          "#003399"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_decisao",
+        "slug": "br_decisao",
+        "name": "Decisão",
+        "colors": [
+          "#000066",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_serra_branca",
+        "slug": "br_serra_branca",
+        "name": "Serra Branca",
+        "colors": [
+          "#1E3A8A",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_treze",
+        "slug": "br_treze",
+        "name": "Treze",
+        "colors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_lagarto",
+        "slug": "br_lagarto",
+        "name": "Lagarto",
+        "colors": [
+          "#004433",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_sergipe",
+        "slug": "br_sergipe",
+        "name": "Sergipe",
+        "colors": [
+          "#E00000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_asa",
+        "slug": "br_asa",
+        "name": "ASA",
+        "colors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_csa",
+        "slug": "br_csa",
+        "name": "CSA",
+        "colors": [
+          "#0000D4",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_cse",
+        "slug": "br_cse",
+        "name": "CSE",
+        "colors": [
+          "#006600",
+          "#C8102E"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_jacuipense",
+        "slug": "br_jacuipense",
+        "name": "Jacuipense",
+        "colors": [
+          "#650D18",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_atletico_alagoinhas",
+        "slug": "br_atletico_alagoinhas",
+        "name": "Atlético de Alagoinhas",
+        "colors": [
+          "#000000",
+          "#C8102E"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_juazeirense",
+        "slug": "br_juazeirense",
+        "name": "Juazeirense",
+        "colors": [
+          "#FFDD00",
+          "#EE0000"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_uberlandia",
+        "slug": "br_uberlandia",
+        "name": "Uberlândia",
+        "colors": [
+          "#006215",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_betim",
+        "slug": "br_betim",
+        "name": "Betim",
+        "colors": [
+          "#002288",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_crac",
+        "slug": "br_crac",
+        "name": "CRAC",
+        "colors": [
+          "#29A3DD",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_abecat",
+        "slug": "br_abecat",
+        "name": "ABECAT",
+        "colors": [
+          "#FF6600",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_operario_ms",
+        "slug": "br_operario_ms",
+        "name": "Operário-MS",
+        "colors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_ivinhema",
+        "slug": "br_ivinhema",
+        "name": "Ivinhema",
+        "colors": [
+          "#0033CC",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_porto_ba",
+        "slug": "br_porto_ba",
+        "name": "Porto-BA",
+        "colors": [
+          "#DC0000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_rio_branco_es",
+        "slug": "br_rio_branco_es",
+        "name": "Rio Branco-ES",
+        "colors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_vitoria_es",
+        "slug": "br_vitoria_es",
+        "name": "Vitória-ES",
+        "colors": [
+          "#0033A0",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_real_noroeste",
+        "slug": "br_real_noroeste",
+        "name": "Real Noroeste",
+        "colors": [
+          "#0047AB",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_tombense",
+        "slug": "br_tombense",
+        "name": "Tombense",
+        "colors": [
+          "#C8102E",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_democrata_gv",
+        "slug": "br_democrata_gv",
+        "name": "Democrata GV",
+        "colors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_madureira",
+        "slug": "br_madureira",
+        "name": "Madureira",
+        "colors": [
+          "#830000",
+          "#FFD100"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_portuguesa_rj",
+        "slug": "br_portuguesa_rj",
+        "name": "Portuguesa-RJ",
+        "colors": [
+          "#005B00",
+          "#C8102E"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_america_rj",
+        "slug": "br_america_rj",
+        "name": "America-RJ",
+        "colors": [
+          "#E00000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_portuguesa",
+        "slug": "br_portuguesa",
+        "name": "Portuguesa",
+        "colors": [
+          "#E00000",
+          "#007B35"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_agua_santa",
+        "slug": "br_agua_santa",
+        "name": "Água Santa",
+        "colors": [
+          "#0033A0",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_pouso_alegre",
+        "slug": "br_pouso_alegre",
+        "name": "Pouso Alegre",
+        "colors": [
+          "#E00000",
+          "#000000"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_nova_iguacu",
+        "slug": "br_nova_iguacu",
+        "name": "Nova Iguaçu",
+        "colors": [
+          "#FF6600",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_sampaio_correa_rj",
+        "slug": "br_sampaio_correa_rj",
+        "name": "Sampaio Corrêa-RJ",
+        "colors": [
+          "#0000E2",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_marica",
+        "slug": "br_marica",
+        "name": "Maricá",
+        "colors": [
+          "#000050",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_xv_piracicaba",
+        "slug": "br_xv_piracicaba",
+        "name": "XV de Piracicaba",
+        "colors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_noroeste",
+        "slug": "br_noroeste",
+        "name": "Noroeste",
+        "colors": [
+          "#E00000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_velo_clube",
+        "slug": "br_velo_clube",
+        "name": "Velo Clube",
+        "colors": [
+          "#E00000",
+          "#006B3F"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_cianorte",
+        "slug": "br_cianorte",
+        "name": "Cianorte",
+        "colors": [
+          "#1C52BD",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_fc_cascavel",
+        "slug": "br_fc_cascavel",
+        "name": "FC Cascavel",
+        "colors": [
+          "#FFE800",
+          "#000000"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_santa_catarina",
+        "slug": "br_santa_catarina",
+        "name": "Santa Catarina",
+        "colors": [
+          "#FF7000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_joinville",
+        "slug": "br_joinville",
+        "name": "Joinville",
+        "colors": [
+          "#C8102E",
+          "#000000"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_guarany_bage",
+        "slug": "br_guarany_bage",
+        "name": "Guarany de Bagé",
+        "colors": [
+          "#C8102E",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_sao_luiz",
+        "slug": "br_sao_luiz",
+        "name": "São Luiz",
+        "colors": [
+          "#E00000",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_blumenau",
+        "slug": "br_blumenau",
+        "name": "Blumenau",
+        "colors": [
+          "#831D1C",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_marcilio_dias",
+        "slug": "br_marcilio_dias",
+        "name": "Marcílio Dias",
+        "colors": [
+          "#E00000",
+          "#0000FF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_sao_joseense",
+        "slug": "br_sao_joseense",
+        "name": "São Joseense",
+        "colors": [
+          "#0829FB",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_azuriz",
+        "slug": "br_azuriz",
+        "name": "Azuriz",
+        "colors": [
+          "#122C7D",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_sao_jose_rs",
+        "slug": "br_sao_jose_rs",
+        "name": "São José-RS",
+        "colors": [
+          "#000050",
+          "#FFFFFF"
+        ],
+        "country": "Brazil"
+      },
+      {
+        "squadId": "br_brasil_pelotas",
+        "slug": "br_brasil_pelotas",
+        "name": "Brasil de Pelotas",
+        "colors": [
+          "#E00000",
+          "#000000"
+        ],
+        "country": "Brazil"
       }
     ]
   },

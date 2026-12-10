@@ -1,0 +1,971 @@
+{
+  "id": "br_tombense",
+  "slug": "br_tombense",
+  "name": "Tombense",
+  "shortName": "TOM",
+  "colors": [
+    "#C8102E",
+    "#FFFFFF"
+  ],
+  "code": "TOM",
+  "country": "Brazil",
+  "venue": {
+    "name": "Almeidão",
+    "city": "Tombos",
+    "capacity": 3050,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_tombense_coach",
+    "name": "H. Estevão",
+    "age": 45,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_tombense_p1",
+      "name": "M. Raul",
+      "fullName": "M. Raul",
+      "age": 30,
+      "squadId": "br_tombense",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.8,
+        "jump": 0.9,
+        "decisions": 1.2,
+        "composure": 1.3,
+        "flair": 0.6,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p2",
+      "name": "C. Neemias",
+      "fullName": "C. Neemias",
+      "age": 34,
+      "squadId": "br_tombense",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0.3,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.1,
+        "jump": 0.9,
+        "decisions": 1.4,
+        "composure": 1.4,
+        "flair": 0.2,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p3",
+      "name": "A. Ygor",
+      "fullName": "A. Ygor",
+      "age": 27,
+      "squadId": "br_tombense",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 0.9,
+        "decisions": 0.7,
+        "composure": 0.6,
+        "flair": 0.5,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p4",
+      "name": "J. Kennedy",
+      "fullName": "J. Kennedy",
+      "age": 28,
+      "squadId": "br_tombense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.2,
+        "acceleration": 0.2,
+        "tackling": 1.2,
+        "pressing": 0.4,
+        "stamina": 0.6,
+        "heading": 0.8,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.1,
+        "flair": 0.4,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p5",
+      "name": "K. Torrão",
+      "fullName": "K. Torrão",
+      "age": 21,
+      "squadId": "br_tombense",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.5,
+        "acceleration": 0.5,
+        "tackling": 1.4,
+        "pressing": 0.6,
+        "stamina": 0.8,
+        "heading": 1.5,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.4,
+        "flair": 0.1,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p6",
+      "name": "B. Johnathan",
+      "fullName": "B. Johnathan",
+      "age": 22,
+      "squadId": "br_tombense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 0.7,
+        "tackling": 1.6,
+        "pressing": 1.8,
+        "stamina": 1,
+        "heading": 0.9,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p7",
+      "name": "W. Peglow",
+      "fullName": "W. Peglow",
+      "age": 26,
+      "squadId": "br_tombense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.3,
+        "acceleration": 0.7,
+        "tackling": 0.5,
+        "pressing": 0.2,
+        "stamina": 0,
+        "heading": 1.1,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p8",
+      "name": "L. Vilela",
+      "fullName": "L. Vilela",
+      "age": 24,
+      "squadId": "br_tombense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 1.7,
+        "acceleration": 1.8,
+        "tackling": 1.7,
+        "pressing": 1.2,
+        "stamina": 1.5,
+        "heading": 1.2,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 0.9,
+        "flair": 0.2,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p9",
+      "name": "R. Lucio",
+      "fullName": "R. Lucio",
+      "age": 18,
+      "squadId": "br_tombense",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.9,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 2.2,
+        "acceleration": 1.2,
+        "tackling": 0.5,
+        "pressing": 1.9,
+        "stamina": 1.3,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.6,
+        "flair": 0.8,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p10",
+      "name": "C. Trindade",
+      "fullName": "C. Trindade",
+      "age": 20,
+      "squadId": "br_tombense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.7,
+        "finishing": 0.7,
+        "dribbling": 1.3,
+        "speed": 2,
+        "acceleration": 1.9,
+        "tackling": 1.8,
+        "pressing": 1.8,
+        "stamina": 1.3,
+        "heading": 0.5,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.7,
+        "flair": 1.3,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p11",
+      "name": "M. Taliari",
+      "fullName": "M. Taliari",
+      "age": 30,
+      "squadId": "br_tombense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 2.1,
+        "acceleration": 2.1,
+        "tackling": 1.1,
+        "pressing": 1.8,
+        "stamina": 1.6,
+        "heading": 1,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 1.7,
+        "flair": 0.7,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p12",
+      "name": "D. Rosa",
+      "fullName": "D. Rosa",
+      "age": 24,
+      "squadId": "br_tombense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 0.1,
+        "acceleration": 1.1,
+        "tackling": 0.5,
+        "pressing": 2.2,
+        "stamina": 0.9,
+        "heading": 0.2,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 0.9,
+        "flair": 0.8,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p13",
+      "name": "E. Habraão",
+      "fullName": "E. Habraão",
+      "age": 24,
+      "squadId": "br_tombense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.5,
+        "finishing": 0.3,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.5,
+        "tackling": 1.8,
+        "pressing": 1.7,
+        "stamina": 0.8,
+        "heading": 0.1,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 0.3,
+        "flair": 0.1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p14",
+      "name": "É. Ferraz",
+      "fullName": "É. Ferraz",
+      "age": 22,
+      "squadId": "br_tombense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.2,
+        "finishing": 1,
+        "dribbling": 0.7,
+        "speed": 0,
+        "acceleration": 0.9,
+        "tackling": 0.3,
+        "pressing": 0.8,
+        "stamina": 0.9,
+        "heading": 0.2,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0.3,
+        "decisions": 0.9,
+        "composure": 1.4,
+        "flair": 0.4,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p15",
+      "name": "H. Weverton",
+      "fullName": "H. Weverton",
+      "age": 32,
+      "squadId": "br_tombense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 2.1,
+        "finishing": 1.2,
+        "dribbling": 0.8,
+        "speed": 0.4,
+        "acceleration": 0.5,
+        "tackling": 1.6,
+        "pressing": 0.9,
+        "stamina": 1.1,
+        "heading": 0.5,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.5,
+        "composure": 2.2,
+        "flair": 1,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p16",
+      "name": "S. Furquim",
+      "fullName": "S. Furquim",
+      "age": 19,
+      "squadId": "br_tombense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1.7,
+        "finishing": 0.6,
+        "dribbling": 1.2,
+        "speed": 1.2,
+        "acceleration": 0.8,
+        "tackling": 1.4,
+        "pressing": 0.6,
+        "stamina": 2.9,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0.3,
+        "decisions": 1.7,
+        "composure": 1.3,
+        "flair": 0.9,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p17",
+      "name": "M. Amorim",
+      "fullName": "M. Amorim",
+      "age": 22,
+      "squadId": "br_tombense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1.3,
+        "finishing": 2.2,
+        "dribbling": 2.3,
+        "speed": 0.8,
+        "acceleration": 0.9,
+        "tackling": 0.1,
+        "pressing": 0.9,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.6,
+        "flair": 1.7,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p18",
+      "name": "L. Ramos",
+      "fullName": "L. Ramos",
+      "age": 34,
+      "squadId": "br_tombense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.9,
+        "finishing": 0.6,
+        "dribbling": 1.6,
+        "speed": 1.4,
+        "acceleration": 1.5,
+        "tackling": 1.5,
+        "pressing": 0.8,
+        "stamina": 1,
+        "heading": 0.1,
+        "strength": 0.8,
+        "reflex": 0.5,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 1.4,
+        "flair": 2,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p19",
+      "name": "W. Gustavo",
+      "fullName": "W. Gustavo",
+      "age": 19,
+      "squadId": "br_tombense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.9,
+        "finishing": 0,
+        "dribbling": 1.4,
+        "speed": 0.6,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0.2,
+        "flair": 1.5,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p20",
+      "name": "R. Mascote",
+      "fullName": "R. Mascote",
+      "age": 18,
+      "squadId": "br_tombense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 1.1,
+        "finishing": 1.3,
+        "dribbling": 1.6,
+        "speed": 1.1,
+        "acceleration": 1.9,
+        "tackling": 0.3,
+        "pressing": 0.8,
+        "stamina": 1.9,
+        "heading": 1.6,
+        "strength": 1.3,
+        "reflex": 0.1,
+        "jump": 0.8,
+        "decisions": 0.9,
+        "composure": 0.9,
+        "flair": 1.5,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p21",
+      "name": "L. Vitor",
+      "fullName": "L. Vitor",
+      "age": 27,
+      "squadId": "br_tombense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.3,
+        "finishing": 3,
+        "dribbling": 0.6,
+        "speed": 1.1,
+        "acceleration": 0.9,
+        "tackling": 0.3,
+        "pressing": 1.6,
+        "stamina": 1.3,
+        "heading": 0.9,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2.6,
+        "flair": 1.5,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p22",
+      "name": "M. Curcio",
+      "fullName": "M. Curcio",
+      "age": 20,
+      "squadId": "br_tombense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.4,
+        "finishing": 1.7,
+        "dribbling": 0,
+        "speed": 1.4,
+        "acceleration": 1.2,
+        "tackling": 0,
+        "pressing": 0.9,
+        "stamina": 0.2,
+        "heading": 1.3,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.2,
+        "flair": 0.5,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p23",
+      "name": "I. Taverna",
+      "fullName": "I. Taverna",
+      "age": 32,
+      "squadId": "br_tombense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.2,
+        "finishing": 0.6,
+        "dribbling": 1.2,
+        "speed": 1.3,
+        "acceleration": 1.9,
+        "tackling": 0.1,
+        "pressing": 0.6,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.9,
+        "flair": 0.6,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p24",
+      "name": "M. Ewandro",
+      "fullName": "M. Ewandro",
+      "age": 27,
+      "squadId": "br_tombense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.9,
+        "finishing": 1.8,
+        "dribbling": 2.2,
+        "speed": 2.3,
+        "acceleration": 3.4,
+        "tackling": 0,
+        "pressing": 1.5,
+        "stamina": 1.4,
+        "heading": 0.4,
+        "strength": 0.6,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 2,
+        "flair": 1.7,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p25",
+      "name": "S. Claudinho",
+      "fullName": "S. Claudinho",
+      "age": 26,
+      "squadId": "br_tombense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.8,
+        "speed": 0.1,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 1.3,
+        "flair": 0.7,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tombense_p26",
+      "name": "P. Carlinhos",
+      "fullName": "P. Carlinhos",
+      "age": 25,
+      "squadId": "br_tombense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.2,
+        "finishing": 0.3,
+        "dribbling": 1.1,
+        "speed": 0.3,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.6,
+        "flair": 1.4,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

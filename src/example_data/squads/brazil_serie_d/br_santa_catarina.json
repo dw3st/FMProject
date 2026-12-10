@@ -1,0 +1,971 @@
+{
+  "id": "br_santa_catarina",
+  "slug": "br_santa_catarina",
+  "name": "Santa Catarina",
+  "shortName": "SCA",
+  "colors": [
+    "#FF7000",
+    "#FFFFFF"
+  ],
+  "code": "SCA",
+  "country": "Brazil",
+  "venue": {
+    "name": "Alfredão",
+    "city": "Rio do Sul",
+    "capacity": 2959,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_santa_catarina_coach",
+    "name": "R. Maia",
+    "age": 60,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_santa_catarina_p1",
+      "name": "C. Ricardo",
+      "fullName": "C. Ricardo",
+      "age": 27,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.7,
+        "tackling": 0.1,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.6,
+        "jump": 0.7,
+        "decisions": 0.3,
+        "composure": 1.5,
+        "flair": 0,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p2",
+      "name": "E. Magalhães",
+      "fullName": "E. Magalhães",
+      "age": 27,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.7,
+        "jump": 1.5,
+        "decisions": 0.6,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p3",
+      "name": "C. Maycon",
+      "fullName": "C. Maycon",
+      "age": 30,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.5,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.6,
+        "jump": 1.2,
+        "decisions": 1.1,
+        "composure": 1,
+        "flair": 0.4,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p4",
+      "name": "B. Anderson",
+      "fullName": "B. Anderson",
+      "age": 27,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.2,
+        "finishing": 1,
+        "dribbling": 0.7,
+        "speed": 1.4,
+        "acceleration": 1.4,
+        "tackling": 2.3,
+        "pressing": 2.4,
+        "stamina": 1.3,
+        "heading": 2.1,
+        "strength": 2,
+        "reflex": 0.4,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.3,
+        "flair": 0.9,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p5",
+      "name": "E. Delfim",
+      "fullName": "E. Delfim",
+      "age": 30,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.8,
+        "finishing": 0.2,
+        "dribbling": 0.1,
+        "speed": 0.6,
+        "acceleration": 1.4,
+        "tackling": 2.2,
+        "pressing": 1.4,
+        "stamina": 1.6,
+        "heading": 1.4,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.1,
+        "flair": 0,
+        "anticipation": 2.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p6",
+      "name": "E. Roque",
+      "fullName": "E. Roque",
+      "age": 23,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1.2,
+        "finishing": 0.4,
+        "dribbling": 1,
+        "speed": 0.8,
+        "acceleration": 0.8,
+        "tackling": 1.4,
+        "pressing": 1.6,
+        "stamina": 1.2,
+        "heading": 0.7,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 1.9,
+        "composure": 0.8,
+        "flair": 0.6,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p7",
+      "name": "K. Warley",
+      "fullName": "K. Warley",
+      "age": 27,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 1.1,
+        "finishing": 0.7,
+        "dribbling": 1.4,
+        "speed": 0.9,
+        "acceleration": 1.4,
+        "tackling": 0.9,
+        "pressing": 1,
+        "stamina": 0.7,
+        "heading": 0.1,
+        "strength": 1.6,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 1.1,
+        "flair": 1,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p8",
+      "name": "C. Mycael",
+      "fullName": "C. Mycael",
+      "age": 31,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 0.9,
+        "tackling": 0.2,
+        "pressing": 0.8,
+        "stamina": 1.3,
+        "heading": 0.1,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.6,
+        "flair": 1.4,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p9",
+      "name": "S. Cauê",
+      "fullName": "S. Cauê",
+      "age": 27,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 0.8,
+        "finishing": 1.3,
+        "dribbling": 1.5,
+        "speed": 1.8,
+        "acceleration": 2.2,
+        "tackling": 1.6,
+        "pressing": 2.3,
+        "stamina": 1.6,
+        "heading": 1,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.6,
+        "flair": 0.5,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p10",
+      "name": "A. Lui",
+      "fullName": "A. Lui",
+      "age": 28,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 1.6,
+        "finishing": 0.3,
+        "dribbling": 0.6,
+        "speed": 1.4,
+        "acceleration": 1.2,
+        "tackling": 0.9,
+        "pressing": 0.4,
+        "stamina": 1.5,
+        "heading": 0.9,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0.3,
+        "decisions": 1.7,
+        "composure": 1,
+        "flair": 1.2,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p11",
+      "name": "J. Mayk",
+      "fullName": "J. Mayk",
+      "age": 21,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 2,
+        "acceleration": 1.9,
+        "tackling": 0.6,
+        "pressing": 1.4,
+        "stamina": 1.8,
+        "heading": 0.5,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 0.8,
+        "flair": 0.7,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p12",
+      "name": "A. Geovani",
+      "fullName": "A. Geovani",
+      "age": 25,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.3,
+        "acceleration": 0.2,
+        "tackling": 0.9,
+        "pressing": 0.9,
+        "stamina": 0.3,
+        "heading": 0.7,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.8,
+        "flair": 0,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p13",
+      "name": "A. Yano",
+      "fullName": "A. Yano",
+      "age": 20,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 1.2,
+        "pressing": 0.9,
+        "stamina": 0.5,
+        "heading": 0.7,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0,
+        "flair": 0.5,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p14",
+      "name": "C. Vilela",
+      "fullName": "C. Vilela",
+      "age": 28,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.7,
+        "finishing": 0.7,
+        "dribbling": 0.4,
+        "speed": 1.6,
+        "acceleration": 1.4,
+        "tackling": 0.4,
+        "pressing": 1,
+        "stamina": 1.7,
+        "heading": 0.6,
+        "strength": 0.2,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.1,
+        "flair": 0.3,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p15",
+      "name": "L. Fellipe",
+      "fullName": "L. Fellipe",
+      "age": 22,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.5,
+        "finishing": 0.1,
+        "dribbling": 0.1,
+        "speed": 0.3,
+        "acceleration": 0.5,
+        "tackling": 0.5,
+        "pressing": 1.3,
+        "stamina": 1.2,
+        "heading": 0.1,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.7,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p16",
+      "name": "R. Amaral",
+      "fullName": "R. Amaral",
+      "age": 28,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.6,
+        "finishing": 1,
+        "dribbling": 0.7,
+        "speed": 1.3,
+        "acceleration": 0.9,
+        "tackling": 1,
+        "pressing": 1.4,
+        "stamina": 2.2,
+        "heading": 0.2,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.9,
+        "flair": 1,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p17",
+      "name": "K. Moraes",
+      "fullName": "K. Moraes",
+      "age": 27,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1.1,
+        "finishing": 0.3,
+        "dribbling": 0.2,
+        "speed": 1.3,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 0.8,
+        "flair": 0.1,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p18",
+      "name": "G. Luccas",
+      "fullName": "G. Luccas",
+      "age": 34,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0,
+        "finishing": 0.5,
+        "dribbling": 1,
+        "speed": 1.7,
+        "acceleration": 1.4,
+        "tackling": 0,
+        "pressing": 1.1,
+        "stamina": 0.5,
+        "heading": 0.6,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 2.2,
+        "flair": 0.9,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p19",
+      "name": "R. Kevyson",
+      "fullName": "R. Kevyson",
+      "age": 20,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0.4,
+        "dribbling": 0.9,
+        "speed": 0.4,
+        "acceleration": 0.2,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.2,
+        "flair": 0.3,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p20",
+      "name": "D. Saimon",
+      "fullName": "D. Saimon",
+      "age": 18,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.7,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 0.3,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 1.1,
+        "flair": 0.5,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p21",
+      "name": "R. Cioletti",
+      "fullName": "R. Cioletti",
+      "age": 25,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.6,
+        "heading": 0.5,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.9,
+        "flair": 0,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p22",
+      "name": "B. Atila",
+      "fullName": "B. Atila",
+      "age": 18,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.3,
+        "dribbling": 0.1,
+        "speed": 0.8,
+        "acceleration": 0.2,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0.5,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p23",
+      "name": "E. Vialle",
+      "fullName": "E. Vialle",
+      "age": 25,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.8,
+        "finishing": 0.3,
+        "dribbling": 1.6,
+        "speed": 1.3,
+        "acceleration": 1.4,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.2,
+        "flair": 1.1,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p24",
+      "name": "M. Robson",
+      "fullName": "M. Robson",
+      "age": 32,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.6,
+        "finishing": 0.8,
+        "dribbling": 1.3,
+        "speed": 1.3,
+        "acceleration": 1.6,
+        "tackling": 0.3,
+        "pressing": 1,
+        "stamina": 1.6,
+        "heading": 0.3,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.5,
+        "flair": 1.2,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p25",
+      "name": "L. Derek",
+      "fullName": "L. Derek",
+      "age": 33,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.1,
+        "finishing": 0.9,
+        "dribbling": 0.8,
+        "speed": 1.6,
+        "acceleration": 1.2,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 1.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.9,
+        "flair": 0.3,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_santa_catarina_p26",
+      "name": "O. Nicolas",
+      "fullName": "O. Nicolas",
+      "age": 31,
+      "squadId": "br_santa_catarina",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 1,
+        "finishing": 0.9,
+        "dribbling": 1,
+        "speed": 1.2,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0.8,
+        "heading": 0.2,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 2.5,
+        "flair": 1.2,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "id": "br_pouso_alegre",
+  "slug": "br_pouso_alegre",
+  "name": "Pouso Alegre",
+  "shortName": "PAL",
+  "colors": [
+    "#E00000",
+    "#000000"
+  ],
+  "code": "PAL",
+  "country": "Brazil",
+  "venue": {
+    "name": "Manduzão",
+    "city": "Pouso Alegre",
+    "capacity": 18560,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_pouso_alegre_coach",
+    "name": "C. Vinicius",
+    "age": 56,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_pouso_alegre_p1",
+      "name": "A. Maílson",
+      "fullName": "A. Maílson",
+      "age": 30,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.3,
+        "jump": 1.3,
+        "decisions": 1.3,
+        "composure": 1.2,
+        "flair": 0.1,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p2",
+      "name": "V. Marques",
+      "fullName": "V. Marques",
+      "age": 30,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.7,
+        "jump": 0.9,
+        "decisions": 0.9,
+        "composure": 1,
+        "flair": 0.2,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p3",
+      "name": "M. Kessinho",
+      "fullName": "M. Kessinho",
+      "age": 19,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.7,
+        "jump": 1.2,
+        "decisions": 0.5,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p4",
+      "name": "H. Romao",
+      "fullName": "H. Romao",
+      "age": 23,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 1.1,
+        "tackling": 0.8,
+        "pressing": 0.7,
+        "stamina": 0.5,
+        "heading": 1,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 1.2,
+        "flair": 0.5,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p5",
+      "name": "V. Lourenço",
+      "fullName": "V. Lourenço",
+      "age": 26,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 1.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.4,
+        "acceleration": 0.3,
+        "tackling": 1,
+        "pressing": 0.7,
+        "stamina": 0.8,
+        "heading": 1.7,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p6",
+      "name": "M. Barra",
+      "fullName": "M. Barra",
+      "age": 20,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 0,
+        "tackling": 1.2,
+        "pressing": 0.8,
+        "stamina": 0.1,
+        "heading": 2,
+        "strength": 1.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p7",
+      "name": "R. Prado",
+      "fullName": "R. Prado",
+      "age": 26,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 1.4,
+        "finishing": 0.1,
+        "dribbling": 0,
+        "speed": 0.2,
+        "acceleration": 0.9,
+        "tackling": 1.4,
+        "pressing": 1.3,
+        "stamina": 0,
+        "heading": 1.2,
+        "strength": 2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 0.9,
+        "flair": 0,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p8",
+      "name": "R. Mayk",
+      "fullName": "R. Mayk",
+      "age": 24,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 2,
+        "vision": 0.9,
+        "finishing": 0.5,
+        "dribbling": 1.1,
+        "speed": 1.6,
+        "acceleration": 1.6,
+        "tackling": 1.5,
+        "pressing": 1.2,
+        "stamina": 2.4,
+        "heading": 0.6,
+        "strength": 0.7,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 2.2,
+        "composure": 1.2,
+        "flair": 0.9,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p9",
+      "name": "S. Aloisio",
+      "fullName": "S. Aloisio",
+      "age": 22,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 2.3,
+        "vision": 0.8,
+        "finishing": 0.3,
+        "dribbling": 0.8,
+        "speed": 0.7,
+        "acceleration": 1.9,
+        "tackling": 1.9,
+        "pressing": 1.9,
+        "stamina": 1.6,
+        "heading": 0.9,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.2,
+        "flair": 0.3,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p10",
+      "name": "K. Aiás",
+      "fullName": "K. Aiás",
+      "age": 21,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 1.7,
+        "tackling": 0.7,
+        "pressing": 0.6,
+        "stamina": 1.5,
+        "heading": 0.3,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.1,
+        "composure": 0.6,
+        "flair": 0.1,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p11",
+      "name": "F. Vargas",
+      "fullName": "F. Vargas",
+      "age": 19,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.6,
+        "finishing": 0.3,
+        "dribbling": 0.3,
+        "speed": 1.5,
+        "acceleration": 1.7,
+        "tackling": 0.7,
+        "pressing": 1.3,
+        "stamina": 1.5,
+        "heading": 0.7,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0,
+        "flair": 0.4,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p12",
+      "name": "F. Pucci",
+      "fullName": "F. Pucci",
+      "age": 19,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.4,
+        "finishing": 0.3,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.1,
+        "tackling": 0.8,
+        "pressing": 1.3,
+        "stamina": 0.8,
+        "heading": 0.2,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p13",
+      "name": "W. Nunes",
+      "fullName": "W. Nunes",
+      "age": 34,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.5,
+        "acceleration": 0.6,
+        "tackling": 1.3,
+        "pressing": 1,
+        "stamina": 0,
+        "heading": 0.6,
+        "strength": 1.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 2,
+        "flair": 0.6,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p14",
+      "name": "G. Vialle",
+      "fullName": "G. Vialle",
+      "age": 20,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1.3,
+        "finishing": 0.4,
+        "dribbling": 0.8,
+        "speed": 1,
+        "acceleration": 0,
+        "tackling": 1,
+        "pressing": 0.5,
+        "stamina": 2.1,
+        "heading": 0.3,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.8,
+        "flair": 1.5,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p15",
+      "name": "I. Pec",
+      "fullName": "I. Pec",
+      "age": 25,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.5,
+        "finishing": 0.7,
+        "dribbling": 0.7,
+        "speed": 0.8,
+        "acceleration": 0.5,
+        "tackling": 0.5,
+        "pressing": 0.8,
+        "stamina": 1.7,
+        "heading": 0.7,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.1,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p16",
+      "name": "S. Azevedo",
+      "fullName": "S. Azevedo",
+      "age": 20,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.8,
+        "finishing": 0.4,
+        "dribbling": 1.4,
+        "speed": 0,
+        "acceleration": 0.6,
+        "tackling": 0.7,
+        "pressing": 0.7,
+        "stamina": 1.8,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.6,
+        "flair": 0.6,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p17",
+      "name": "S. Volpi",
+      "fullName": "S. Volpi",
+      "age": 32,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.9,
+        "finishing": 0.6,
+        "dribbling": 0.8,
+        "speed": 0,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.8,
+        "flair": 1.1,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p18",
+      "name": "A. Paulinho",
+      "fullName": "A. Paulinho",
+      "age": 28,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1.1,
+        "finishing": 0.8,
+        "dribbling": 1.3,
+        "speed": 1.3,
+        "acceleration": 2.1,
+        "tackling": 0.6,
+        "pressing": 0.6,
+        "stamina": 0.9,
+        "heading": 0.5,
+        "strength": 0.4,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 1.9,
+        "flair": 0.5,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p19",
+      "name": "L. Caju",
+      "fullName": "L. Caju",
+      "age": 19,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.3,
+        "finishing": 0.9,
+        "dribbling": 1.1,
+        "speed": 1.7,
+        "acceleration": 2.1,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1,
+        "flair": 0.2,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p20",
+      "name": "K. Klayver",
+      "fullName": "K. Klayver",
+      "age": 31,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.4,
+        "dribbling": 0.2,
+        "speed": 0.6,
+        "acceleration": 0.1,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 1.1,
+        "heading": 0.6,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.1,
+        "flair": 0.2,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p21",
+      "name": "M. Kayky",
+      "fullName": "M. Kayky",
+      "age": 19,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.9,
+        "finishing": 1.2,
+        "dribbling": 1.9,
+        "speed": 2,
+        "acceleration": 0.4,
+        "tackling": 1,
+        "pressing": 1.6,
+        "stamina": 0.9,
+        "heading": 1.4,
+        "strength": 1.9,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.2,
+        "flair": 1.8,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p22",
+      "name": "K. França",
+      "fullName": "K. França",
+      "age": 20,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 2.1,
+        "dribbling": 0.5,
+        "speed": 0.1,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 0.9,
+        "stamina": 0,
+        "heading": 0.1,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 1.9,
+        "flair": 0.2,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p23",
+      "name": "S. Castán",
+      "fullName": "S. Castán",
+      "age": 20,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.6,
+        "finishing": 1,
+        "dribbling": 1.1,
+        "speed": 1.6,
+        "acceleration": 1.8,
+        "tackling": 0.6,
+        "pressing": 0.6,
+        "stamina": 1.3,
+        "heading": 0.4,
+        "strength": 0.2,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.7,
+        "flair": 1,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p24",
+      "name": "R. Benedetti",
+      "fullName": "R. Benedetti",
+      "age": 27,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.6,
+        "finishing": 0.5,
+        "dribbling": 1.2,
+        "speed": 1.3,
+        "acceleration": 2.3,
+        "tackling": 0.7,
+        "pressing": 0.5,
+        "stamina": 1,
+        "heading": 0.2,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.6,
+        "flair": 0.3,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p25",
+      "name": "E. Marcos",
+      "fullName": "E. Marcos",
+      "age": 19,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 1.9,
+        "finishing": 1.1,
+        "dribbling": 1.4,
+        "speed": 1.7,
+        "acceleration": 2,
+        "tackling": 0.6,
+        "pressing": 0.1,
+        "stamina": 1.6,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0.1,
+        "jump": 0.1,
+        "decisions": 0.7,
+        "composure": 1.1,
+        "flair": 1.5,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pouso_alegre_p26",
+      "name": "O. Andrigo",
+      "fullName": "O. Andrigo",
+      "age": 20,
+      "squadId": "br_pouso_alegre",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.9,
+        "dribbling": 1.7,
+        "speed": 0.9,
+        "acceleration": 1.8,
+        "tackling": 0,
+        "pressing": 0.3,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.8,
+        "flair": 1,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

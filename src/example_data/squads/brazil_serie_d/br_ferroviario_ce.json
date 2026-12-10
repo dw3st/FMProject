@@ -1,0 +1,971 @@
+{
+  "id": "br_ferroviario_ce",
+  "slug": "br_ferroviario_ce",
+  "name": "Ferroviário",
+  "shortName": "FER",
+  "colors": [
+    "#C8102E",
+    "#000000"
+  ],
+  "code": "FER",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Elzir Cabral",
+    "city": "Fortaleza",
+    "capacity": 2160,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_ferroviario_ce_coach",
+    "name": "K. Caue",
+    "age": 55,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_ferroviario_ce_p1",
+      "name": "S. Kadu",
+      "fullName": "S. Kadu",
+      "age": 31,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.2,
+        "jump": 0.5,
+        "decisions": 1.2,
+        "composure": 1.5,
+        "flair": 0.3,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p2",
+      "name": "N. Naldi",
+      "fullName": "N. Naldi",
+      "age": 27,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.1,
+        "jump": 1.5,
+        "decisions": 1,
+        "composure": 0.9,
+        "flair": 0.2,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p3",
+      "name": "A. Aragão",
+      "fullName": "A. Aragão",
+      "age": 27,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.2,
+        "jump": 1.8,
+        "decisions": 1,
+        "composure": 1.1,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p4",
+      "name": "J. Hayner",
+      "fullName": "J. Hayner",
+      "age": 32,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1.3,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 1.3,
+        "acceleration": 0.5,
+        "tackling": 1.2,
+        "pressing": 1.1,
+        "stamina": 1.4,
+        "heading": 1.6,
+        "strength": 2.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.3,
+        "composure": 1.8,
+        "flair": 0.6,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p5",
+      "name": "C. Vanderson",
+      "fullName": "C. Vanderson",
+      "age": 32,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.8,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.6,
+        "flair": 0,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p6",
+      "name": "J. Léo",
+      "fullName": "J. Léo",
+      "age": 30,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.5,
+        "acceleration": 0.2,
+        "tackling": 1.9,
+        "pressing": 1,
+        "stamina": 0.5,
+        "heading": 0.8,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 1.2,
+        "flair": 0.4,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p7",
+      "name": "G. Tobias",
+      "fullName": "G. Tobias",
+      "age": 30,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.7,
+        "tackling": 1.6,
+        "pressing": 1.1,
+        "stamina": 0.1,
+        "heading": 0.5,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.3,
+        "flair": 0,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p8",
+      "name": "M. Paulista",
+      "fullName": "M. Paulista",
+      "age": 30,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0.2,
+        "dribbling": 0,
+        "speed": 1.4,
+        "acceleration": 0.6,
+        "tackling": 0.8,
+        "pressing": 0.6,
+        "stamina": 1.4,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 1.6,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p9",
+      "name": "S. Miranda",
+      "fullName": "S. Miranda",
+      "age": 21,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 2.2,
+        "vision": 0.1,
+        "finishing": 0.4,
+        "dribbling": 1.8,
+        "speed": 1.6,
+        "acceleration": 2.2,
+        "tackling": 1.2,
+        "pressing": 1.5,
+        "stamina": 1.6,
+        "heading": 0.9,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 0.7,
+        "composure": 1.5,
+        "flair": 1.2,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p10",
+      "name": "C. Couto",
+      "fullName": "C. Couto",
+      "age": 29,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0.2,
+        "speed": 0.6,
+        "acceleration": 1.3,
+        "tackling": 0.9,
+        "pressing": 0,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 2.2,
+        "flair": 1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p11",
+      "name": "R. Moroso",
+      "fullName": "R. Moroso",
+      "age": 25,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.8,
+        "speed": 0.5,
+        "acceleration": 0.5,
+        "tackling": 0.7,
+        "pressing": 0.7,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.3,
+        "flair": 0.4,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p12",
+      "name": "R. Arana",
+      "fullName": "R. Arana",
+      "age": 21,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.9,
+        "finishing": 0,
+        "dribbling": 1.5,
+        "speed": 0.8,
+        "acceleration": 1,
+        "tackling": 2.1,
+        "pressing": 1,
+        "stamina": 1.1,
+        "heading": 1.5,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.4,
+        "flair": 1.8,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p13",
+      "name": "H. Nascimento",
+      "fullName": "H. Nascimento",
+      "age": 23,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.1,
+        "tackling": 1.7,
+        "pressing": 0.7,
+        "stamina": 1.3,
+        "heading": 0.5,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p14",
+      "name": "A. Abdias",
+      "fullName": "A. Abdias",
+      "age": 32,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.9,
+        "finishing": 0.3,
+        "dribbling": 0.9,
+        "speed": 0.8,
+        "acceleration": 0.1,
+        "tackling": 1.2,
+        "pressing": 1.2,
+        "stamina": 2.8,
+        "heading": 0.1,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 2.1,
+        "flair": 0.8,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p15",
+      "name": "C. Raposo",
+      "fullName": "C. Raposo",
+      "age": 32,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0.1,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.7,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 2.4,
+        "flair": 0.5,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p16",
+      "name": "L. Tiepo",
+      "fullName": "L. Tiepo",
+      "age": 26,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.3,
+        "finishing": 0.4,
+        "dribbling": 0.9,
+        "speed": 0.9,
+        "acceleration": 1.1,
+        "tackling": 0.3,
+        "pressing": 0.8,
+        "stamina": 1.3,
+        "heading": 0,
+        "strength": 1.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.6,
+        "flair": 1.4,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p17",
+      "name": "N. Japa",
+      "fullName": "N. Japa",
+      "age": 34,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 2.5,
+        "finishing": 1.6,
+        "dribbling": 1.9,
+        "speed": 0.7,
+        "acceleration": 1.7,
+        "tackling": 0,
+        "pressing": 1.6,
+        "stamina": 1.9,
+        "heading": 0.8,
+        "strength": 0,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 2.8,
+        "composure": 1.5,
+        "flair": 2,
+        "anticipation": 2.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p18",
+      "name": "A. Meer",
+      "fullName": "A. Meer",
+      "age": 33,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.1,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 0.3,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p19",
+      "name": "J. Thyere",
+      "fullName": "J. Thyere",
+      "age": 22,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 1.3,
+        "finishing": 0.7,
+        "dribbling": 1.6,
+        "speed": 0.3,
+        "acceleration": 0.9,
+        "tackling": 0.1,
+        "pressing": 0.7,
+        "stamina": 1.7,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.2,
+        "flair": 0.7,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p20",
+      "name": "O. Leles",
+      "fullName": "O. Leles",
+      "age": 33,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.6,
+        "dribbling": 0,
+        "speed": 1.1,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0.8,
+        "stamina": 0.7,
+        "heading": 0.8,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.4,
+        "flair": 0.2,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p21",
+      "name": "J. Bryan",
+      "fullName": "J. Bryan",
+      "age": 34,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.2,
+        "dribbling": 0.2,
+        "speed": 0.5,
+        "acceleration": 0.4,
+        "tackling": 0.1,
+        "pressing": 0.3,
+        "stamina": 0.6,
+        "heading": 0.3,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.3,
+        "flair": 0,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p22",
+      "name": "A. Eurico",
+      "fullName": "A. Eurico",
+      "age": 34,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.1,
+        "dribbling": 0.8,
+        "speed": 1.6,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 1,
+        "heading": 1.1,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 2,
+        "flair": 0.3,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p23",
+      "name": "W. Iseppe",
+      "fullName": "W. Iseppe",
+      "age": 20,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.8,
+        "finishing": 0.3,
+        "dribbling": 1.4,
+        "speed": 1,
+        "acceleration": 1.7,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 1.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.3,
+        "flair": 1.5,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p24",
+      "name": "C. Khensane",
+      "fullName": "C. Khensane",
+      "age": 20,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 1.2,
+        "finishing": 2.1,
+        "dribbling": 1.7,
+        "speed": 1.6,
+        "acceleration": 2.5,
+        "tackling": 1.4,
+        "pressing": 2.1,
+        "stamina": 1.6,
+        "heading": 1.2,
+        "strength": 0,
+        "reflex": 0.2,
+        "jump": 0.3,
+        "decisions": 2,
+        "composure": 1.4,
+        "flair": 1.7,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p25",
+      "name": "A. Patryck",
+      "fullName": "A. Patryck",
+      "age": 26,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1.1,
+        "finishing": 0.5,
+        "dribbling": 1.6,
+        "speed": 1.7,
+        "acceleration": 2,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 1.7,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.5,
+        "flair": 1,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ferroviario_ce_p26",
+      "name": "P. Freitas",
+      "fullName": "P. Freitas",
+      "age": 21,
+      "squadId": "br_ferroviario_ce",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.9,
+        "finishing": 0.8,
+        "dribbling": 1.5,
+        "speed": 1.7,
+        "acceleration": 0.6,
+        "tackling": 0.8,
+        "pressing": 0.7,
+        "stamina": 1.4,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 1.1,
+        "flair": 0.7,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "id": "br_treze",
+  "slug": "br_treze",
+  "name": "Treze",
+  "shortName": "TRZ",
+  "colors": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "code": "TRZ",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Presidente Vargas",
+    "city": "Campina Grande",
+    "capacity": 8885,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_treze_coach",
+    "name": "R. França",
+    "age": 47,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_treze_p1",
+      "name": "A. Wallison",
+      "fullName": "A. Wallison",
+      "age": 20,
+      "squadId": "br_treze",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.8,
+        "jump": 1.1,
+        "decisions": 0.7,
+        "composure": 1.3,
+        "flair": 0,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p2",
+      "name": "W. Edílson",
+      "fullName": "W. Edílson",
+      "age": 32,
+      "squadId": "br_treze",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0.6,
+        "strength": 0,
+        "reflex": 0.9,
+        "jump": 1.6,
+        "decisions": 0.8,
+        "composure": 2,
+        "flair": 0.2,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p3",
+      "name": "G. Carlinhos",
+      "fullName": "G. Carlinhos",
+      "age": 30,
+      "squadId": "br_treze",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.1,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.2,
+        "jump": 1.3,
+        "decisions": 1.1,
+        "composure": 1.3,
+        "flair": 0,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p4",
+      "name": "R. Leilson",
+      "fullName": "R. Leilson",
+      "age": 34,
+      "squadId": "br_treze",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.3,
+        "acceleration": 0.9,
+        "tackling": 1,
+        "pressing": 0.4,
+        "stamina": 1,
+        "heading": 0.9,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 1.7,
+        "flair": 0,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p5",
+      "name": "C. Pelegrini",
+      "fullName": "C. Pelegrini",
+      "age": 26,
+      "squadId": "br_treze",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.6,
+        "pressing": 1.1,
+        "stamina": 0.2,
+        "heading": 0.9,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.5,
+        "flair": 0.4,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p6",
+      "name": "P. Cordeiro",
+      "fullName": "P. Cordeiro",
+      "age": 34,
+      "squadId": "br_treze",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1,
+        "finishing": 0.4,
+        "dribbling": 0,
+        "speed": 0.9,
+        "acceleration": 0.5,
+        "tackling": 0.9,
+        "pressing": 2,
+        "stamina": 0.7,
+        "heading": 1.6,
+        "strength": 1.8,
+        "reflex": 0.8,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.9,
+        "flair": 1.2,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p7",
+      "name": "E. Romano",
+      "fullName": "E. Romano",
+      "age": 18,
+      "squadId": "br_treze",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 1.5,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1,
+        "acceleration": 1.3,
+        "tackling": 1.6,
+        "pressing": 2.5,
+        "stamina": 1.4,
+        "heading": 1.8,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 0.4,
+        "flair": 0.9,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p8",
+      "name": "N. Naressi",
+      "fullName": "N. Naressi",
+      "age": 30,
+      "squadId": "br_treze",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.9,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.2,
+        "acceleration": 1.7,
+        "tackling": 0.7,
+        "pressing": 0.9,
+        "stamina": 0.7,
+        "heading": 0.2,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.5,
+        "composure": 1.5,
+        "flair": 0,
+        "anticipation": 2.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p9",
+      "name": "R. Hygor",
+      "fullName": "R. Hygor",
+      "age": 30,
+      "squadId": "br_treze",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 2.4,
+        "vision": 1.5,
+        "finishing": 0.8,
+        "dribbling": 1.1,
+        "speed": 1.2,
+        "acceleration": 2,
+        "tackling": 1.3,
+        "pressing": 1.2,
+        "stamina": 1.7,
+        "heading": 0.6,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 2.3,
+        "composure": 2.3,
+        "flair": 1.5,
+        "anticipation": 2.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p10",
+      "name": "C. Noga",
+      "fullName": "C. Noga",
+      "age": 31,
+      "squadId": "br_treze",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0.4,
+        "dribbling": 0.3,
+        "speed": 0.9,
+        "acceleration": 1.3,
+        "tackling": 0.7,
+        "pressing": 1.2,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.8,
+        "flair": 0.5,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p11",
+      "name": "E. Manga",
+      "fullName": "E. Manga",
+      "age": 24,
+      "squadId": "br_treze",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 1.1,
+        "acceleration": 0.9,
+        "tackling": 1.3,
+        "pressing": 1,
+        "stamina": 2.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p12",
+      "name": "S. Darlan",
+      "fullName": "S. Darlan",
+      "age": 22,
+      "squadId": "br_treze",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1.2,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 0.3,
+        "acceleration": 0.9,
+        "tackling": 1.1,
+        "pressing": 1.4,
+        "stamina": 0.8,
+        "heading": 0.7,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p13",
+      "name": "N. Empereur",
+      "fullName": "N. Empereur",
+      "age": 25,
+      "squadId": "br_treze",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1.3,
+        "finishing": 0.3,
+        "dribbling": 0.2,
+        "speed": 0.7,
+        "acceleration": 1,
+        "tackling": 1.3,
+        "pressing": 0.7,
+        "stamina": 0.7,
+        "heading": 0.1,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1,
+        "flair": 0.1,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p14",
+      "name": "L. Kevyn",
+      "fullName": "L. Kevyn",
+      "age": 29,
+      "squadId": "br_treze",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1,
+        "finishing": 1,
+        "dribbling": 1,
+        "speed": 0.8,
+        "acceleration": 1,
+        "tackling": 0.8,
+        "pressing": 0.7,
+        "stamina": 1.7,
+        "heading": 0.1,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.3,
+        "flair": 1.1,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p15",
+      "name": "C. Cuiabano",
+      "fullName": "C. Cuiabano",
+      "age": 30,
+      "squadId": "br_treze",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0,
+        "finishing": 0.1,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 0.3,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.9,
+        "flair": 0,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p16",
+      "name": "W. Junior",
+      "fullName": "W. Junior",
+      "age": 20,
+      "squadId": "br_treze",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.9,
+        "finishing": 0.6,
+        "dribbling": 0.7,
+        "speed": 0.5,
+        "acceleration": 1.7,
+        "tackling": 1.2,
+        "pressing": 0.5,
+        "stamina": 1.7,
+        "heading": 0,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0,
+        "flair": 1,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p17",
+      "name": "I. Felippe",
+      "fullName": "I. Felippe",
+      "age": 33,
+      "squadId": "br_treze",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 1.3,
+        "finishing": 0.4,
+        "dribbling": 0.9,
+        "speed": 0.3,
+        "acceleration": 0.7,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 1.6,
+        "flair": 0.9,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p18",
+      "name": "A. Arielson",
+      "fullName": "A. Arielson",
+      "age": 29,
+      "squadId": "br_treze",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1.3,
+        "finishing": 1.2,
+        "dribbling": 0.9,
+        "speed": 1,
+        "acceleration": 1.7,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 2,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 2,
+        "flair": 0.7,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p19",
+      "name": "R. Mauro",
+      "fullName": "R. Mauro",
+      "age": 25,
+      "squadId": "br_treze",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.8,
+        "finishing": 1.1,
+        "dribbling": 1.1,
+        "speed": 2.1,
+        "acceleration": 1.2,
+        "tackling": 0.5,
+        "pressing": 0.5,
+        "stamina": 1.7,
+        "heading": 0.1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 1,
+        "composure": 1.2,
+        "flair": 0.4,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p20",
+      "name": "M. Arthur",
+      "fullName": "M. Arthur",
+      "age": 21,
+      "squadId": "br_treze",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.2,
+        "dribbling": 0.6,
+        "speed": 0.7,
+        "acceleration": 1.2,
+        "tackling": 0.7,
+        "pressing": 1.3,
+        "stamina": 1.4,
+        "heading": 0.8,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.4,
+        "flair": 0.2,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p21",
+      "name": "O. Perotti",
+      "fullName": "O. Perotti",
+      "age": 30,
+      "squadId": "br_treze",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.4,
+        "dribbling": 0.3,
+        "speed": 0,
+        "acceleration": 0.9,
+        "tackling": 1.1,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0.5,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 2,
+        "flair": 0.5,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p22",
+      "name": "R. Campos",
+      "fullName": "R. Campos",
+      "age": 28,
+      "squadId": "br_treze",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.3,
+        "finishing": 1.3,
+        "dribbling": 0,
+        "speed": 1.2,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0.7,
+        "heading": 0.3,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 2.3,
+        "flair": 0.8,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p23",
+      "name": "M. Elias",
+      "fullName": "M. Elias",
+      "age": 21,
+      "squadId": "br_treze",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.8,
+        "finishing": 0.1,
+        "dribbling": 1.5,
+        "speed": 1.8,
+        "acceleration": 1.6,
+        "tackling": 0.6,
+        "pressing": 0.8,
+        "stamina": 0.5,
+        "heading": 0.7,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 1.5,
+        "flair": 1.3,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p24",
+      "name": "M. Augusto",
+      "fullName": "M. Augusto",
+      "age": 22,
+      "squadId": "br_treze",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.8,
+        "finishing": 0.7,
+        "dribbling": 2.1,
+        "speed": 1.7,
+        "acceleration": 1.9,
+        "tackling": 0.5,
+        "pressing": 0.6,
+        "stamina": 1.1,
+        "heading": 0.5,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.9,
+        "flair": 1.2,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p25",
+      "name": "C. Cedric",
+      "fullName": "C. Cedric",
+      "age": 32,
+      "squadId": "br_treze",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 2,
+        "acceleration": 1.5,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1.1,
+        "heading": 0.4,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.5,
+        "flair": 1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_treze_p26",
+      "name": "D. Patrick",
+      "fullName": "D. Patrick",
+      "age": 24,
+      "squadId": "br_treze",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.1,
+        "finishing": 1.2,
+        "dribbling": 1.2,
+        "speed": 1.1,
+        "acceleration": 2,
+        "tackling": 0.4,
+        "pressing": 0.4,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.3,
+        "flair": 1.3,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

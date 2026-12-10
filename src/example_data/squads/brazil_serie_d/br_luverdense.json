@@ -1,0 +1,971 @@
+{
+  "id": "br_luverdense",
+  "slug": "br_luverdense",
+  "name": "Luverdense",
+  "shortName": "LUV",
+  "colors": [
+    "#00843D",
+    "#FFFFFF"
+  ],
+  "code": "LUV",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Passo das Emas",
+    "city": "Lucas do Rio Verde",
+    "capacity": 10000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_luverdense_coach",
+    "name": "L. Batista",
+    "age": 46,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_luverdense_p1",
+      "name": "L. Breno",
+      "fullName": "L. Breno",
+      "age": 23,
+      "squadId": "br_luverdense",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.3,
+        "jump": 1.7,
+        "decisions": 0.7,
+        "composure": 0.7,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p2",
+      "name": "R. Lipe",
+      "fullName": "R. Lipe",
+      "age": 25,
+      "squadId": "br_luverdense",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1,
+        "flair": 0.1,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p3",
+      "name": "É. Halter",
+      "fullName": "É. Halter",
+      "age": 19,
+      "squadId": "br_luverdense",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.6,
+        "jump": 1.2,
+        "decisions": 0,
+        "composure": 0.2,
+        "flair": 0.3,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p4",
+      "name": "J. Dyogo",
+      "fullName": "J. Dyogo",
+      "age": 23,
+      "squadId": "br_luverdense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 0.4,
+        "tackling": 0.6,
+        "pressing": 0.5,
+        "stamina": 0,
+        "heading": 1.4,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0.9,
+        "flair": 0,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p5",
+      "name": "I. Bauermann",
+      "fullName": "I. Bauermann",
+      "age": 31,
+      "squadId": "br_luverdense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 1.4,
+        "acceleration": 1,
+        "tackling": 2.1,
+        "pressing": 0.5,
+        "stamina": 0.9,
+        "heading": 2,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.2,
+        "flair": 1.4,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p6",
+      "name": "R. Neemias",
+      "fullName": "R. Neemias",
+      "age": 28,
+      "squadId": "br_luverdense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1,
+        "acceleration": 0.7,
+        "tackling": 1.3,
+        "pressing": 1.4,
+        "stamina": 0.7,
+        "heading": 1.2,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.5,
+        "flair": 0,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p7",
+      "name": "N. Tocantins",
+      "fullName": "N. Tocantins",
+      "age": 31,
+      "squadId": "br_luverdense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.2,
+        "acceleration": 0.6,
+        "tackling": 0.5,
+        "pressing": 1.2,
+        "stamina": 0.3,
+        "heading": 0.9,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p8",
+      "name": "M. Saymon",
+      "fullName": "M. Saymon",
+      "age": 27,
+      "squadId": "br_luverdense",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 1.4,
+        "finishing": 0.4,
+        "dribbling": 0.5,
+        "speed": 0.5,
+        "acceleration": 1.1,
+        "tackling": 0.7,
+        "pressing": 1.9,
+        "stamina": 1.3,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.3,
+        "flair": 1.6,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p9",
+      "name": "L. Barreto",
+      "fullName": "L. Barreto",
+      "age": 25,
+      "squadId": "br_luverdense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 1.1,
+        "acceleration": 0.7,
+        "tackling": 0.2,
+        "pressing": 0.4,
+        "stamina": 1.4,
+        "heading": 0.2,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.4,
+        "flair": 1.3,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p10",
+      "name": "A. Caike",
+      "fullName": "A. Caike",
+      "age": 21,
+      "squadId": "br_luverdense",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.2,
+        "acceleration": 0.5,
+        "tackling": 0.2,
+        "pressing": 0,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.9,
+        "flair": 0.1,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p11",
+      "name": "A. Ederson",
+      "fullName": "A. Ederson",
+      "age": 29,
+      "squadId": "br_luverdense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.8,
+        "flair": 0.6,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p12",
+      "name": "L. Praxedes",
+      "fullName": "L. Praxedes",
+      "age": 23,
+      "squadId": "br_luverdense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 1,
+        "finishing": 0.3,
+        "dribbling": 0,
+        "speed": 0.9,
+        "acceleration": 1.2,
+        "tackling": 2,
+        "pressing": 1.1,
+        "stamina": 1.6,
+        "heading": 0.8,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0.4,
+        "flair": 0.7,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p13",
+      "name": "B. Carlão",
+      "fullName": "B. Carlão",
+      "age": 27,
+      "squadId": "br_luverdense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 1.1,
+        "finishing": 0.1,
+        "dribbling": 0,
+        "speed": 1.1,
+        "acceleration": 0.4,
+        "tackling": 0.9,
+        "pressing": 2,
+        "stamina": 1.6,
+        "heading": 1,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.5,
+        "flair": 0.7,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p14",
+      "name": "D. Walce",
+      "fullName": "D. Walce",
+      "age": 24,
+      "squadId": "br_luverdense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 1.9,
+        "finishing": 0.4,
+        "dribbling": 1,
+        "speed": 1.7,
+        "acceleration": 1.7,
+        "tackling": 1.4,
+        "pressing": 1.5,
+        "stamina": 2.2,
+        "heading": 1.1,
+        "strength": 1.5,
+        "reflex": 0.3,
+        "jump": 0,
+        "decisions": 2.9,
+        "composure": 1.5,
+        "flair": 0.9,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p15",
+      "name": "R. Raul",
+      "fullName": "R. Raul",
+      "age": 27,
+      "squadId": "br_luverdense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1.2,
+        "finishing": 0.3,
+        "dribbling": 0.2,
+        "speed": 0.6,
+        "acceleration": 0.6,
+        "tackling": 0.8,
+        "pressing": 0.9,
+        "stamina": 1.8,
+        "heading": 0.7,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 1.6,
+        "flair": 0.1,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p16",
+      "name": "É. Lara",
+      "fullName": "É. Lara",
+      "age": 25,
+      "squadId": "br_luverdense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.2,
+        "finishing": 1.6,
+        "dribbling": 0.4,
+        "speed": 1.4,
+        "acceleration": 0.9,
+        "tackling": 0.7,
+        "pressing": 1.8,
+        "stamina": 1.2,
+        "heading": 0.9,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 1.5,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p17",
+      "name": "M. Ribeiro",
+      "fullName": "M. Ribeiro",
+      "age": 34,
+      "squadId": "br_luverdense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 2,
+        "finishing": 1.1,
+        "dribbling": 1.6,
+        "speed": 1.3,
+        "acceleration": 2,
+        "tackling": 0.6,
+        "pressing": 0.6,
+        "stamina": 0.7,
+        "heading": 0.8,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 2.5,
+        "composure": 2.2,
+        "flair": 1.5,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p18",
+      "name": "V. Leoni",
+      "fullName": "V. Leoni",
+      "age": 31,
+      "squadId": "br_luverdense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 1.1,
+        "finishing": 0.8,
+        "dribbling": 1.3,
+        "speed": 1.1,
+        "acceleration": 1.7,
+        "tackling": 1.1,
+        "pressing": 0.4,
+        "stamina": 1.9,
+        "heading": 0.6,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.2,
+        "composure": 2.6,
+        "flair": 0.7,
+        "anticipation": 2.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p19",
+      "name": "E. Lucão",
+      "fullName": "E. Lucão",
+      "age": 29,
+      "squadId": "br_luverdense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.7,
+        "finishing": 0.6,
+        "dribbling": 0.9,
+        "speed": 1.6,
+        "acceleration": 1.5,
+        "tackling": 0,
+        "pressing": 1.1,
+        "stamina": 1.1,
+        "heading": 0.6,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 2,
+        "flair": 1,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p20",
+      "name": "J. Flávio",
+      "fullName": "J. Flávio",
+      "age": 26,
+      "squadId": "br_luverdense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.1,
+        "finishing": 1.3,
+        "dribbling": 0.4,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.4,
+        "heading": 1.4,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.9,
+        "flair": 0.4,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p21",
+      "name": "S. Guimarães",
+      "fullName": "S. Guimarães",
+      "age": 25,
+      "squadId": "br_luverdense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.8,
+        "finishing": 1.8,
+        "dribbling": 0.8,
+        "speed": 1.4,
+        "acceleration": 0.2,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 1,
+        "heading": 1.7,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.4,
+        "flair": 0.9,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p22",
+      "name": "N. Kruger",
+      "fullName": "N. Kruger",
+      "age": 18,
+      "squadId": "br_luverdense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.6,
+        "dribbling": 0.5,
+        "speed": 1,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 1.3,
+        "stamina": 1.1,
+        "heading": 0.7,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 1.1,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p23",
+      "name": "N. Tobias",
+      "fullName": "N. Tobias",
+      "age": 23,
+      "squadId": "br_luverdense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.7,
+        "finishing": 0.2,
+        "dribbling": 0.8,
+        "speed": 0.9,
+        "acceleration": 0.6,
+        "tackling": 0.4,
+        "pressing": 1,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.1,
+        "flair": 0.7,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p24",
+      "name": "M. Oliveira",
+      "fullName": "M. Oliveira",
+      "age": 24,
+      "squadId": "br_luverdense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.1,
+        "finishing": 0.9,
+        "dribbling": 1.5,
+        "speed": 1.2,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0.7,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.2,
+        "flair": 0.3,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p25",
+      "name": "W. Gean",
+      "fullName": "W. Gean",
+      "age": 31,
+      "squadId": "br_luverdense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1.3,
+        "finishing": 0.4,
+        "dribbling": 0.6,
+        "speed": 0.6,
+        "acceleration": 1.6,
+        "tackling": 0.3,
+        "pressing": 0.6,
+        "stamina": 1.5,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.4,
+        "flair": 1.2,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luverdense_p26",
+      "name": "R. Kauan",
+      "fullName": "R. Kauan",
+      "age": 18,
+      "squadId": "br_luverdense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1.1,
+        "finishing": 0.9,
+        "dribbling": 1,
+        "speed": 1.3,
+        "acceleration": 1.7,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1.7,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 1.1,
+        "flair": 0.5,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

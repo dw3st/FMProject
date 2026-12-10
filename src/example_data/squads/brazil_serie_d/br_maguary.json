@@ -1,0 +1,971 @@
+{
+  "id": "br_maguary",
+  "slug": "br_maguary",
+  "name": "Maguary",
+  "shortName": "MAG",
+  "colors": [
+    "#0000BB",
+    "#FFFFFF"
+  ],
+  "code": "MAG",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Arthur Tavares de Melo",
+    "city": "Bonito",
+    "capacity": 4000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_maguary_coach",
+    "name": "H. Telles",
+    "age": 57,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_maguary_p1",
+      "name": "R. Morelatto",
+      "fullName": "R. Morelatto",
+      "age": 18,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.7,
+        "jump": 1,
+        "decisions": 0.2,
+        "composure": 0.3,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p2",
+      "name": "K. Welinton",
+      "fullName": "K. Welinton",
+      "age": 31,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1,
+        "jump": 0.7,
+        "decisions": 1,
+        "composure": 1.7,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p3",
+      "name": "C. Pascini",
+      "fullName": "C. Pascini",
+      "age": 23,
+      "squadId": "br_maguary",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.1,
+        "jump": 0.7,
+        "decisions": 0.6,
+        "composure": 0.1,
+        "flair": 0.1,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p4",
+      "name": "V. Alba",
+      "fullName": "V. Alba",
+      "age": 18,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.9,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 0,
+        "acceleration": 1.3,
+        "tackling": 1.4,
+        "pressing": 1.5,
+        "stamina": 0.6,
+        "heading": 2,
+        "strength": 2.4,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 0.5,
+        "flair": 0.6,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p5",
+      "name": "M. Miullen",
+      "fullName": "M. Miullen",
+      "age": 30,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.9,
+        "speed": 0.8,
+        "acceleration": 0.3,
+        "tackling": 1.8,
+        "pressing": 1.4,
+        "stamina": 1.1,
+        "heading": 1.9,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 2.6,
+        "flair": 0,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p6",
+      "name": "J. Natanael",
+      "fullName": "J. Natanael",
+      "age": 18,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.5,
+        "finishing": 1.2,
+        "dribbling": 1.2,
+        "speed": 0.9,
+        "acceleration": 1.4,
+        "tackling": 1,
+        "pressing": 2.5,
+        "stamina": 1.9,
+        "heading": 1.3,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 1.2,
+        "flair": 0.8,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p7",
+      "name": "A. Matheusinho",
+      "fullName": "A. Matheusinho",
+      "age": 28,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.9,
+        "finishing": 0.2,
+        "dribbling": 0,
+        "speed": 1,
+        "acceleration": 0.9,
+        "tackling": 1.7,
+        "pressing": 1.6,
+        "stamina": 0.9,
+        "heading": 2.1,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.2,
+        "flair": 1,
+        "anticipation": 2.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p8",
+      "name": "G. Navarro",
+      "fullName": "G. Navarro",
+      "age": 30,
+      "squadId": "br_maguary",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 2,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 2.1,
+        "acceleration": 1.1,
+        "tackling": 1.5,
+        "pressing": 1.1,
+        "stamina": 2.1,
+        "heading": 0.1,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0.4,
+        "decisions": 2,
+        "composure": 1.5,
+        "flair": 0.6,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p9",
+      "name": "B. Mádson",
+      "fullName": "B. Mádson",
+      "age": 20,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.3,
+        "acceleration": 0.6,
+        "tackling": 0.2,
+        "pressing": 0.3,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p10",
+      "name": "G. Hermes",
+      "fullName": "G. Hermes",
+      "age": 26,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 1.5,
+        "acceleration": 1.2,
+        "tackling": 0.6,
+        "pressing": 1.2,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.3,
+        "flair": 1.2,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p11",
+      "name": "W. Santana",
+      "fullName": "W. Santana",
+      "age": 34,
+      "squadId": "br_maguary",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 1.1,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 1.3,
+        "acceleration": 1.1,
+        "tackling": 1.6,
+        "pressing": 0.4,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.7,
+        "flair": 0.2,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p12",
+      "name": "D. Vareta",
+      "fullName": "D. Vareta",
+      "age": 19,
+      "squadId": "br_maguary",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.8,
+        "pressing": 0.4,
+        "stamina": 0.2,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.1,
+        "flair": 0,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p13",
+      "name": "C. Magalhães",
+      "fullName": "C. Magalhães",
+      "age": 34,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 0.6,
+        "acceleration": 0.8,
+        "tackling": 0.8,
+        "pressing": 1.2,
+        "stamina": 2.2,
+        "heading": 1.2,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 1.8,
+        "composure": 1.9,
+        "flair": 0.9,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p14",
+      "name": "K. Kaká",
+      "fullName": "K. Kaká",
+      "age": 28,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1.4,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 1.1,
+        "acceleration": 1.9,
+        "tackling": 1.4,
+        "pressing": 1,
+        "stamina": 1.6,
+        "heading": 1.1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 2.2,
+        "flair": 0.7,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p15",
+      "name": "T. Danrley",
+      "fullName": "T. Danrley",
+      "age": 22,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 1.2,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0.8,
+        "acceleration": 1.2,
+        "tackling": 0.6,
+        "pressing": 0.6,
+        "stamina": 1.9,
+        "heading": 0.7,
+        "strength": 0.4,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 0.9,
+        "flair": 1,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p16",
+      "name": "H. Raí",
+      "fullName": "H. Raí",
+      "age": 30,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 2.2,
+        "finishing": 0.9,
+        "dribbling": 1.1,
+        "speed": 1.2,
+        "acceleration": 1.4,
+        "tackling": 1,
+        "pressing": 1.9,
+        "stamina": 2.3,
+        "heading": 1.1,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0.4,
+        "decisions": 2.2,
+        "composure": 1.9,
+        "flair": 1.5,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p17",
+      "name": "N. Shinyashiki",
+      "fullName": "N. Shinyashiki",
+      "age": 30,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.7,
+        "finishing": 0.6,
+        "dribbling": 0.6,
+        "speed": 0,
+        "acceleration": 0.4,
+        "tackling": 0.3,
+        "pressing": 0.5,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.7,
+        "flair": 1.5,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p18",
+      "name": "M. Perotti",
+      "fullName": "M. Perotti",
+      "age": 22,
+      "squadId": "br_maguary",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 1.3,
+        "finishing": 1.8,
+        "dribbling": 0.7,
+        "speed": 2,
+        "acceleration": 3,
+        "tackling": 0.9,
+        "pressing": 1,
+        "stamina": 2.4,
+        "heading": 0.9,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0.3,
+        "decisions": 1.5,
+        "composure": 1.6,
+        "flair": 1.4,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p19",
+      "name": "T. Venancio",
+      "fullName": "T. Venancio",
+      "age": 26,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.1,
+        "finishing": 0.8,
+        "dribbling": 1.3,
+        "speed": 1.1,
+        "acceleration": 0.9,
+        "tackling": 0.4,
+        "pressing": 0.5,
+        "stamina": 1.5,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.6,
+        "flair": 1,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p20",
+      "name": "E. Brenno",
+      "fullName": "E. Brenno",
+      "age": 32,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 0.7,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0.4,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2.1,
+        "flair": 0.4,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p21",
+      "name": "J. Rodinei",
+      "fullName": "J. Rodinei",
+      "age": 21,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1,
+        "dribbling": 0,
+        "speed": 0.3,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.7,
+        "flair": 0.5,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p22",
+      "name": "D. Pará",
+      "fullName": "D. Pará",
+      "age": 21,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 1.4,
+        "dribbling": 0.9,
+        "speed": 1.2,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 0.5,
+        "heading": 1.6,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.2,
+        "flair": 0.2,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p23",
+      "name": "S. Vladimir",
+      "fullName": "S. Vladimir",
+      "age": 33,
+      "squadId": "br_maguary",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 1.2,
+        "speed": 0.7,
+        "acceleration": 0.7,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 2.6,
+        "flair": 0.4,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p24",
+      "name": "M. Freire",
+      "fullName": "M. Freire",
+      "age": 21,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.8,
+        "finishing": 1.1,
+        "dribbling": 1.3,
+        "speed": 1.4,
+        "acceleration": 1.9,
+        "tackling": 0.3,
+        "pressing": 0.3,
+        "stamina": 1.6,
+        "heading": 0.9,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.5,
+        "flair": 0.8,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p25",
+      "name": "C. Rosalvo",
+      "fullName": "C. Rosalvo",
+      "age": 27,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 1.4,
+        "finishing": 1.5,
+        "dribbling": 1.8,
+        "speed": 2.3,
+        "acceleration": 1.8,
+        "tackling": 0,
+        "pressing": 0.3,
+        "stamina": 1.4,
+        "heading": 0.4,
+        "strength": 1.2,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2,
+        "flair": 0.6,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_maguary_p26",
+      "name": "C. Richarlyson",
+      "fullName": "C. Richarlyson",
+      "age": 21,
+      "squadId": "br_maguary",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 1,
+        "dribbling": 0.7,
+        "speed": 1.4,
+        "acceleration": 0.7,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.9,
+        "flair": 0.5,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

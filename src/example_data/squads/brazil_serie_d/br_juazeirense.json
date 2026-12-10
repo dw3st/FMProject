@@ -1,0 +1,971 @@
+{
+  "id": "br_juazeirense",
+  "slug": "br_juazeirense",
+  "name": "Juazeirense",
+  "shortName": "JUA",
+  "colors": [
+    "#FFDD00",
+    "#EE0000"
+  ],
+  "code": "JUA",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Adauto Moraes",
+    "city": "Juazeiro",
+    "capacity": 8000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_juazeirense_coach",
+    "name": "S. Fintelman",
+    "age": 52,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_juazeirense_p1",
+      "name": "F. Mancha",
+      "fullName": "F. Mancha",
+      "age": 28,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1,
+        "jump": 1.5,
+        "decisions": 0.2,
+        "composure": 1.8,
+        "flair": 0.2,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p2",
+      "name": "J. Romao",
+      "fullName": "J. Romao",
+      "age": 28,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.4,
+        "jump": 0.7,
+        "decisions": 0.7,
+        "composure": 2.4,
+        "flair": 0.5,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p3",
+      "name": "G. Allanzinho",
+      "fullName": "G. Allanzinho",
+      "age": 25,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.4,
+        "jump": 0.8,
+        "decisions": 1.2,
+        "composure": 0.6,
+        "flair": 0,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p4",
+      "name": "P. Porfirio",
+      "fullName": "P. Porfirio",
+      "age": 19,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 0.4,
+        "tackling": 0.5,
+        "pressing": 0.4,
+        "stamina": 0,
+        "heading": 0.3,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 0,
+        "flair": 0.6,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p5",
+      "name": "J. Vagner",
+      "fullName": "J. Vagner",
+      "age": 30,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1.6,
+        "finishing": 1.1,
+        "dribbling": 0.8,
+        "speed": 1,
+        "acceleration": 1.6,
+        "tackling": 1,
+        "pressing": 1.8,
+        "stamina": 0.5,
+        "heading": 1,
+        "strength": 0.7,
+        "reflex": 0.3,
+        "jump": 0,
+        "decisions": 2.4,
+        "composure": 1.8,
+        "flair": 0.8,
+        "anticipation": 2.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p6",
+      "name": "K. Shinyashiki",
+      "fullName": "K. Shinyashiki",
+      "age": 34,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1.5,
+        "finishing": 0.1,
+        "dribbling": 1.5,
+        "speed": 1.3,
+        "acceleration": 1.8,
+        "tackling": 2.3,
+        "pressing": 2.3,
+        "stamina": 2,
+        "heading": 2.4,
+        "strength": 1.9,
+        "reflex": 0.3,
+        "jump": 0.7,
+        "decisions": 2.2,
+        "composure": 2.1,
+        "flair": 1.8,
+        "anticipation": 2.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p7",
+      "name": "E. Maxwell",
+      "fullName": "E. Maxwell",
+      "age": 32,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.7,
+        "finishing": 0.6,
+        "dribbling": 0.1,
+        "speed": 1.1,
+        "acceleration": 0.7,
+        "tackling": 0.8,
+        "pressing": 0.5,
+        "stamina": 1.7,
+        "heading": 1.6,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 2,
+        "flair": 0.1,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p8",
+      "name": "A. Safira",
+      "fullName": "A. Safira",
+      "age": 18,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 1.6,
+        "speed": 1.2,
+        "acceleration": 1.6,
+        "tackling": 0.9,
+        "pressing": 0.5,
+        "stamina": 1.4,
+        "heading": 0.4,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p9",
+      "name": "J. Lime",
+      "fullName": "J. Lime",
+      "age": 34,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.6,
+        "vision": 1,
+        "finishing": 0.3,
+        "dribbling": 1.4,
+        "speed": 1.8,
+        "acceleration": 2,
+        "tackling": 1.2,
+        "pressing": 2,
+        "stamina": 1.3,
+        "heading": 0.8,
+        "strength": 1.5,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 2.4,
+        "flair": 1.9,
+        "anticipation": 2.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p10",
+      "name": "L. Tetê",
+      "fullName": "L. Tetê",
+      "age": 30,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 1.3,
+        "speed": 1.9,
+        "acceleration": 1.6,
+        "tackling": 2.2,
+        "pressing": 1.8,
+        "stamina": 1.4,
+        "heading": 0.9,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0.4,
+        "decisions": 1.6,
+        "composure": 2.3,
+        "flair": 1.4,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p11",
+      "name": "K. Borim",
+      "fullName": "K. Borim",
+      "age": 18,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 1.6,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 0.8,
+        "flair": 0.9,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p12",
+      "name": "N. Hinkel",
+      "fullName": "N. Hinkel",
+      "age": 27,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.2,
+        "finishing": 0.2,
+        "dribbling": 0.2,
+        "speed": 1.4,
+        "acceleration": 0.6,
+        "tackling": 1.5,
+        "pressing": 0.6,
+        "stamina": 1.3,
+        "heading": 0.7,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.2,
+        "flair": 0,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p13",
+      "name": "R. Mateus",
+      "fullName": "R. Mateus",
+      "age": 32,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1.4,
+        "finishing": 0.4,
+        "dribbling": 1,
+        "speed": 0.6,
+        "acceleration": 1,
+        "tackling": 1.9,
+        "pressing": 1.9,
+        "stamina": 1.6,
+        "heading": 1,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.4,
+        "composure": 1.9,
+        "flair": 0.4,
+        "anticipation": 3.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p14",
+      "name": "N. Augusto",
+      "fullName": "N. Augusto",
+      "age": 22,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.7,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.2,
+        "flair": 0,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p15",
+      "name": "W. Guimarães",
+      "fullName": "W. Guimarães",
+      "age": 29,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.3,
+        "tackling": 0.6,
+        "pressing": 0.7,
+        "stamina": 1.3,
+        "heading": 0.1,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.5,
+        "composure": 1.1,
+        "flair": 0,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p16",
+      "name": "S. Thales",
+      "fullName": "S. Thales",
+      "age": 26,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 1.1,
+        "finishing": 0,
+        "dribbling": 1.4,
+        "speed": 1.5,
+        "acceleration": 0.9,
+        "tackling": 0.1,
+        "pressing": 1.6,
+        "stamina": 0.9,
+        "heading": 0.7,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.6,
+        "composure": 1.6,
+        "flair": 0.2,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p17",
+      "name": "H. Ratinho",
+      "fullName": "H. Ratinho",
+      "age": 26,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 1.8,
+        "finishing": 1.4,
+        "dribbling": 1.2,
+        "speed": 1.5,
+        "acceleration": 1.1,
+        "tackling": 0.1,
+        "pressing": 1.1,
+        "stamina": 0.8,
+        "heading": 0.5,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.5,
+        "composure": 1.7,
+        "flair": 0.7,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p18",
+      "name": "D. Maicon",
+      "fullName": "D. Maicon",
+      "age": 19,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.4,
+        "finishing": 0.8,
+        "dribbling": 1.1,
+        "speed": 1.9,
+        "acceleration": 1.7,
+        "tackling": 1.3,
+        "pressing": 0.1,
+        "stamina": 1.4,
+        "heading": 0.2,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 0.4,
+        "composure": 1.7,
+        "flair": 1.5,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p19",
+      "name": "H. Henrique",
+      "fullName": "H. Henrique",
+      "age": 26,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 1.6,
+        "finishing": 0.5,
+        "dribbling": 1.6,
+        "speed": 0.9,
+        "acceleration": 0.7,
+        "tackling": 0.4,
+        "pressing": 1,
+        "stamina": 1.4,
+        "heading": 0,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 0.9,
+        "flair": 1.5,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p20",
+      "name": "A. Lomba",
+      "fullName": "A. Lomba",
+      "age": 34,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 1.3,
+        "dribbling": 0.5,
+        "speed": 1,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0.6,
+        "heading": 0.8,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.5,
+        "composure": 2.9,
+        "flair": 0.7,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p21",
+      "name": "J. Yarlen",
+      "fullName": "J. Yarlen",
+      "age": 18,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1,
+        "finishing": 1.1,
+        "dribbling": 1.1,
+        "speed": 2.4,
+        "acceleration": 1.5,
+        "tackling": 0.1,
+        "pressing": 1.4,
+        "stamina": 1.6,
+        "heading": 1.5,
+        "strength": 1.8,
+        "reflex": 0.4,
+        "jump": 0.1,
+        "decisions": 1.4,
+        "composure": 1.7,
+        "flair": 1.2,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p22",
+      "name": "J. Ventura",
+      "fullName": "J. Ventura",
+      "age": 21,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1,
+        "dribbling": 0.5,
+        "speed": 0.3,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0.9,
+        "stamina": 0,
+        "heading": 1.4,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.9,
+        "flair": 0.6,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p23",
+      "name": "L. Iseppe",
+      "fullName": "L. Iseppe",
+      "age": 25,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.5,
+        "finishing": 0.6,
+        "dribbling": 1.2,
+        "speed": 1.1,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.2,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1,
+        "flair": 0.9,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p24",
+      "name": "T. Chaves",
+      "fullName": "T. Chaves",
+      "age": 20,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.6,
+        "finishing": 1.6,
+        "dribbling": 1,
+        "speed": 1,
+        "acceleration": 1.5,
+        "tackling": 0,
+        "pressing": 0.7,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 0.5,
+        "flair": 0.6,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p25",
+      "name": "W. Reginaldo",
+      "fullName": "W. Reginaldo",
+      "age": 31,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.9,
+        "dribbling": 0.5,
+        "speed": 1.8,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 2.3,
+        "flair": 0.1,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_juazeirense_p26",
+      "name": "A. Sinfronio",
+      "fullName": "A. Sinfronio",
+      "age": 28,
+      "squadId": "br_juazeirense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.7,
+        "finishing": 0.9,
+        "dribbling": 0.4,
+        "speed": 1.7,
+        "acceleration": 1.4,
+        "tackling": 0,
+        "pressing": 0.8,
+        "stamina": 0.4,
+        "heading": 0.8,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.1,
+        "flair": 0.7,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

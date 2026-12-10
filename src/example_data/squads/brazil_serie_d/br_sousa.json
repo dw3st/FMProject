@@ -1,0 +1,971 @@
+{
+  "id": "br_sousa",
+  "slug": "br_sousa",
+  "name": "Sousa",
+  "shortName": "SOU",
+  "colors": [
+    "#005833",
+    "#FFD700"
+  ],
+  "code": "SOU",
+  "country": "Brazil",
+  "venue": {
+    "name": "Marizão",
+    "city": "Sousa",
+    "capacity": 13000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_sousa_coach",
+    "name": "G. Jardiel",
+    "age": 54,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_sousa_p1",
+      "name": "F. Andrew",
+      "fullName": "F. Andrew",
+      "age": 32,
+      "squadId": "br_sousa",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.6,
+        "jump": 0.8,
+        "decisions": 1.4,
+        "composure": 1.8,
+        "flair": 0,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p2",
+      "name": "U. Mailson",
+      "fullName": "U. Mailson",
+      "age": 20,
+      "squadId": "br_sousa",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.4,
+        "jump": 1.2,
+        "decisions": 0.6,
+        "composure": 0.1,
+        "flair": 0.5,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p3",
+      "name": "L. Wenderson",
+      "fullName": "L. Wenderson",
+      "age": 33,
+      "squadId": "br_sousa",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.8,
+        "jump": 0.7,
+        "decisions": 1.7,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p4",
+      "name": "C. Prates",
+      "fullName": "C. Prates",
+      "age": 32,
+      "squadId": "br_sousa",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 1.1,
+        "finishing": 0,
+        "dribbling": 0.8,
+        "speed": 0.9,
+        "acceleration": 0.9,
+        "tackling": 1.2,
+        "pressing": 1.4,
+        "stamina": 0.6,
+        "heading": 2,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 2.5,
+        "composure": 2.5,
+        "flair": 1.4,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p5",
+      "name": "V. Italo",
+      "fullName": "V. Italo",
+      "age": 21,
+      "squadId": "br_sousa",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.3,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 1.2,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p6",
+      "name": "C. Klayvert",
+      "fullName": "C. Klayvert",
+      "age": 22,
+      "squadId": "br_sousa",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.9,
+        "finishing": 0.8,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 1.1,
+        "tackling": 1.5,
+        "pressing": 1.4,
+        "stamina": 1.9,
+        "heading": 1.9,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 1.9,
+        "composure": 1.1,
+        "flair": 1.1,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p7",
+      "name": "G. Bandaró",
+      "fullName": "G. Bandaró",
+      "age": 32,
+      "squadId": "br_sousa",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.6,
+        "vision": 1.1,
+        "finishing": 0.3,
+        "dribbling": 0.8,
+        "speed": 1.9,
+        "acceleration": 2.1,
+        "tackling": 1.6,
+        "pressing": 1.5,
+        "stamina": 0.9,
+        "heading": 1.8,
+        "strength": 2.3,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.7,
+        "flair": 1,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p8",
+      "name": "S. Souto",
+      "fullName": "S. Souto",
+      "age": 18,
+      "squadId": "br_sousa",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.4,
+        "finishing": 0.2,
+        "dribbling": 0.4,
+        "speed": 1.3,
+        "acceleration": 1,
+        "tackling": 1,
+        "pressing": 1.9,
+        "stamina": 1.1,
+        "heading": 0.4,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.1,
+        "flair": 0.1,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p9",
+      "name": "R. Danielzinho",
+      "fullName": "R. Danielzinho",
+      "age": 26,
+      "squadId": "br_sousa",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 1.1,
+        "speed": 1.4,
+        "acceleration": 1.8,
+        "tackling": 0.9,
+        "pressing": 1.7,
+        "stamina": 1.7,
+        "heading": 1,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 0.9,
+        "flair": 0.7,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p10",
+      "name": "C. Vieira",
+      "fullName": "C. Vieira",
+      "age": 30,
+      "squadId": "br_sousa",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.6,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.8,
+        "speed": 1.7,
+        "acceleration": 1.8,
+        "tackling": 0.6,
+        "pressing": 1.6,
+        "stamina": 1.3,
+        "heading": 0,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.7,
+        "composure": 2.6,
+        "flair": 0.8,
+        "anticipation": 2.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p11",
+      "name": "C. Jefferson",
+      "fullName": "C. Jefferson",
+      "age": 24,
+      "squadId": "br_sousa",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.6,
+        "acceleration": 0.2,
+        "tackling": 0.8,
+        "pressing": 1.3,
+        "stamina": 1.6,
+        "heading": 0.2,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0,
+        "flair": 0.2,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p12",
+      "name": "A. Erik",
+      "fullName": "A. Erik",
+      "age": 28,
+      "squadId": "br_sousa",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.9,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.5,
+        "flair": 0,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p13",
+      "name": "M. Azzi",
+      "fullName": "M. Azzi",
+      "age": 20,
+      "squadId": "br_sousa",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.7,
+        "finishing": 0.3,
+        "dribbling": 0,
+        "speed": 0.6,
+        "acceleration": 0,
+        "tackling": 1.4,
+        "pressing": 0.5,
+        "stamina": 1,
+        "heading": 0.6,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1,
+        "flair": 0.6,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p14",
+      "name": "W. Caina",
+      "fullName": "W. Caina",
+      "age": 18,
+      "squadId": "br_sousa",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.3,
+        "stamina": 1.2,
+        "heading": 0.7,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0.7,
+        "flair": 0.3,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p15",
+      "name": "H. Viana",
+      "fullName": "H. Viana",
+      "age": 21,
+      "squadId": "br_sousa",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.7,
+        "finishing": 0.4,
+        "dribbling": 0.2,
+        "speed": 0.1,
+        "acceleration": 1.5,
+        "tackling": 0.8,
+        "pressing": 0.9,
+        "stamina": 1,
+        "heading": 0.3,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.6,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p16",
+      "name": "C. Estêvão",
+      "fullName": "C. Estêvão",
+      "age": 30,
+      "squadId": "br_sousa",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.4,
+        "finishing": 0.3,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 0.8,
+        "tackling": 0.1,
+        "pressing": 0.9,
+        "stamina": 1.3,
+        "heading": 0.1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.6,
+        "flair": 0.5,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p17",
+      "name": "A. Biro",
+      "fullName": "A. Biro",
+      "age": 28,
+      "squadId": "br_sousa",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 0.2,
+        "finishing": 1.3,
+        "dribbling": 1.3,
+        "speed": 0.6,
+        "acceleration": 0.7,
+        "tackling": 0.1,
+        "pressing": 0.2,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 2,
+        "flair": 0.8,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p18",
+      "name": "J. Iseppe",
+      "fullName": "J. Iseppe",
+      "age": 32,
+      "squadId": "br_sousa",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.6,
+        "finishing": 0.7,
+        "dribbling": 1.2,
+        "speed": 1.4,
+        "acceleration": 1.2,
+        "tackling": 0.4,
+        "pressing": 1.3,
+        "stamina": 0.9,
+        "heading": 0.2,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.9,
+        "flair": 1,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p19",
+      "name": "M. Garcia",
+      "fullName": "M. Garcia",
+      "age": 23,
+      "squadId": "br_sousa",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.6,
+        "finishing": 0.8,
+        "dribbling": 0.3,
+        "speed": 0.9,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.4,
+        "flair": 1,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p20",
+      "name": "S. Luiz",
+      "fullName": "S. Luiz",
+      "age": 18,
+      "squadId": "br_sousa",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 1.1,
+        "finishing": 2.4,
+        "dribbling": 1.7,
+        "speed": 1.3,
+        "acceleration": 1.5,
+        "tackling": 0.3,
+        "pressing": 2.2,
+        "stamina": 1.9,
+        "heading": 1.6,
+        "strength": 1.7,
+        "reflex": 1.1,
+        "jump": 0.7,
+        "decisions": 0.1,
+        "composure": 0.7,
+        "flair": 2,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p21",
+      "name": "W. Índio",
+      "fullName": "W. Índio",
+      "age": 22,
+      "squadId": "br_sousa",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.9,
+        "finishing": 2.2,
+        "dribbling": 0.3,
+        "speed": 1.5,
+        "acceleration": 0.9,
+        "tackling": 0.1,
+        "pressing": 1.1,
+        "stamina": 1.3,
+        "heading": 1.1,
+        "strength": 1.2,
+        "reflex": 0.4,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.6,
+        "flair": 1.1,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p22",
+      "name": "R. Araujo",
+      "fullName": "R. Araujo",
+      "age": 22,
+      "squadId": "br_sousa",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1,
+        "dribbling": 0.6,
+        "speed": 0.7,
+        "acceleration": 1.5,
+        "tackling": 0.1,
+        "pressing": 1.4,
+        "stamina": 0.5,
+        "heading": 0.8,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 1,
+        "flair": 0.7,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p23",
+      "name": "E. David",
+      "fullName": "E. David",
+      "age": 26,
+      "squadId": "br_sousa",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0.4,
+        "dribbling": 1.2,
+        "speed": 0.8,
+        "acceleration": 1.5,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.9,
+        "flair": 0.5,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p24",
+      "name": "R. Sabino",
+      "fullName": "R. Sabino",
+      "age": 25,
+      "squadId": "br_sousa",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.3,
+        "finishing": 0.6,
+        "dribbling": 1,
+        "speed": 1,
+        "acceleration": 1.6,
+        "tackling": 0.5,
+        "pressing": 0.1,
+        "stamina": 0.7,
+        "heading": 0.1,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.6,
+        "flair": 0.9,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p25",
+      "name": "M. Vidotto",
+      "fullName": "M. Vidotto",
+      "age": 32,
+      "squadId": "br_sousa",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.4,
+        "dribbling": 0.5,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.8,
+        "flair": 0.6,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sousa_p26",
+      "name": "C. Dahora",
+      "fullName": "C. Dahora",
+      "age": 30,
+      "squadId": "br_sousa",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.6,
+        "finishing": 1.5,
+        "dribbling": 0.9,
+        "speed": 2,
+        "acceleration": 1.3,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.5,
+        "flair": 1.1,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}
