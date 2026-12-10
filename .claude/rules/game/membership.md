@@ -132,3 +132,7 @@ nenhuma entra em `activeLeagues` nem muda o pertencimento; a tabela da base usa 
 ## Assentos (Etapa 43)
 
 A liga e o clube de cada assento seguem o índice na virada do país do assento (`seat.json`, não a meta do mundo). "Clube do jogador" aqui = o clube de cada assento. Ver `.claude/rules/game/multiplayer.md`.
+
+## Liga nova da pirâmide (Série D)
+
+Uma liga da pirâmide que falta no save (criada no mundo depois do save, como a Série D) é criada na virada do país, antes do plano de acesso e rebaixamento (`ensurePyramidLeagues`, `src/backend/newLeagueWorld.ts`). Ver `.claude/rules/game/serie-d.md`.
