@@ -216,3 +216,7 @@ defending slots). Per slot (`SlotInstruction`): `duty` (defend / support / attac
 `OOP_ROLES` in `RoleVariantConfig.ts`) and the player's own `shooting`, `dribbling`, `crossing`, `positioning` on the
 same scales. The live Tactics tab shows the same panel for the match only. Engine side:
 `game-engine/tactical-config.md` → "Stage 20".
+
+## Dupla central da formação livre (12.60.1)
+
+Report do usuário (buraco entre os zagueiros). Na formação livre, uma linha com jogadores nas faixas 2 e 4 e a faixa do meio vazia (a dupla de zagueiros de uma linha de quatro, a dupla de volantes) jogava em y 22 e 52, a 30 jardas um do outro, e a coesão da linha nunca agia (o lateral fica a 14). `customToFormation` fecha essa dupla para y 28 e 46 (`CENTRAL_PAIR_Y`, as formações prontas), no ataque e na defesa; as vagas salvas continuam no centro da zona (a validação não muda), e o quadro da Formação mostra a posição fechada. Medido (formação livre 4-2-3-1 contra o 4-2-3-1 pronto, Premier, 36 jogos semeados por lado): sem a correção 22 gols feitos, 31 sofridos, 318 chutes contra; com ela 26, 40, 321. Dentro do ruído do motor de 90 minutos.
