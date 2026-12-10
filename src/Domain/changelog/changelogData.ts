@@ -33,7 +33,7 @@ export const changelog: ChangelogEntry[] = [
   {
     version: "12.60.1",
     date: "2026-12-10",
-    time: "12:00",
+    time: "11:32",
     items: [],
     fixes: [
       { tab: "formation", pt: "Formação livre: dois zagueiros (ou dois volantes, meias ou atacantes) com a faixa do meio vazia ficavam muito separados e abriam um buraco no meio. Agora fecham como nas formações prontas.", en: "Free formation: two centre-backs (or two holding midfielders, midfielders or strikers) with the middle band empty stood far apart and left a hole in the middle. They now close in as in the ready-made formations." },
