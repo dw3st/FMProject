@@ -82,4 +82,21 @@ describe("advanceGroupsKnockout", () => {
     expect(out.events.some((e) => e.kind === "undecidedTie")).toBe(true);
     expect(out.meta.groupsKnockout!.stages[1]!.drawn).toBe(false);
   });
+
+  test("leg 1 done but leg 2 not loaded: no empty round written", () => {
+    const res = buildGroupsKnockoutSeason(config, ids, 2027, { stateOf, shuffleKey: "k" });
+    let meta = res.meta;
+    const rounds = new Map(res.rounds.map((r) => [r.round, r.fixtures]));
+    for (let r = 1; r <= 10; r++) {
+      rounds.set(r, playRound(rounds.get(r)!));
+      const out = advanceGroupsKnockout(meta, rounds, r);
+      if (out) { meta = out.meta; for (const w of out.writes) rounds.set(w.round, w.fixtures); }
+    }
+    rounds.set(11, playRound(rounds.get(11)!));
+    rounds.delete(12);
+    const out = advanceGroupsKnockout(meta, rounds, 11)!;
+    expect(out.writes.some((w) => w.round === 12)).toBe(false);
+    rounds.set(12, []);
+    expect(advanceGroupsKnockout(meta, rounds, 11)!.writes).toHaveLength(0);
+  });
 });

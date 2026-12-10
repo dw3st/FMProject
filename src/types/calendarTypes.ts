@@ -194,7 +194,6 @@ export interface IntercontinentalMetaData {
   pastYears:  number[];
 }
 
-/** Lightweight season metadata for one league (replaces SeasonData as the per-league store) */
 /** A league that is not a plain double round robin. */
 export type LeagueFormat = "groups_knockout";
 
@@ -218,6 +217,7 @@ export interface GroupsKnockoutMeta {
   championId:    string | null;
 }
 
+/** Lightweight season metadata for one league (replaces SeasonData as the per-league store) */
 export interface LeagueSeasonMeta {
   leagueSlug:   string;
   year:         number;

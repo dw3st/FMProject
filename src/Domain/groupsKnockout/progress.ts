@@ -69,10 +69,13 @@ export function advanceGroupsKnockout(
   if (playedRound === r1) {
     const leg1 = roundsById.get(r1);
     if (!allPlayed(leg1)) return null;
+    const leg2 = roundsById.get(r2);
+    // Leg 2 not loaded (or not the same ties): never write an empty round over it.
+    if (!leg2 || leg2.length !== leg1!.length) return { meta: next, writes, events };
     const byTie = new Map(leg1!.map((f) => [f.tieId, f]));
     writes.push({
       leagueSlug: meta.leagueSlug, round: r2,
-      fixtures: (roundsById.get(r2) ?? []).map((f) => withAggregate(f, byTie.get(f.tieId)!)),
+      fixtures: leg2.map((f) => withAggregate(f, byTie.get(f.tieId)!)),
     });
     return { meta: next, writes, events };
   }
