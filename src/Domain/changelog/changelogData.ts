@@ -31,6 +31,17 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.61",
+    date: "2026-12-10",
+    time: "18:00",
+    items: [
+      { tab: "finances", pt: "Clubes que cedem jogadores para Copa do Mundo, Eurocopa e Copa América recebem uma compensação por jogador e por dia de convocação, paga quando eles voltam.", en: "Clubs that release players to the World Cup, the Euro and the Copa América get paid per player and per day of the call-up, when the players come back." },
+    ],
+    fixes: [
+      { tab: "club", pt: "O público dos clubes promovidos crescia demais: um clube que subiu de divisão enchia qualquer estádio. Agora o crescimento tem teto.", en: "Crowds of promoted clubs grew too much: a club that went up filled any stadium. The growth now has a ceiling." },
+    ],
+  },
+  {
     version: "12.60.2",
     date: "2026-12-10",
     time: "11:45",
