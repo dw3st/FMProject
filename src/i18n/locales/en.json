@@ -4031,6 +4031,7 @@
       "transferIn": "Transfer fee from {{club}}",
       "transferOut": "Transfer fee paid to {{club}}",
       "boardBonus": "Board bonus",
+      "nationalRelease": "National-team release compensation",
       "presidentDeposit": "President's deposit",
       "clubLeave": "Balance left at {{club}}",
       "clubArrive": "Arrival at {{club}}",

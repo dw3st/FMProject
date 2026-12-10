@@ -94,6 +94,7 @@ export function describeLedgerEntry(entry: Pick<LedgerEntry, "kind" | "ref">): L
     case "prize": {
       // End-of-season board bonus (`.claude/rules/game/board-fans.md`): no competition.
       if (ref?.stage === "board_bonus") return { key: "boardBonus" };
+      if (ref?.stage === "national_release") return { key: "nationalRelease" };
       const competition = ref?.competition;
       if (!competition) return null;
       if (ref.position !== undefined) return { key: "leaguePrize", competition, position: ref.position };
