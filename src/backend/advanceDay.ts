@@ -233,6 +233,7 @@ import {
   seasonDefiningYear,
 } from "@/backend/continentalWorld";
 import { advanceIntercontinental, ensureIntercontinental, ICC_SLUG, playerIntercontinentalSlug } from "@/backend/intercontinentalWorld";
+import { advanceGroupsKnockoutStages } from "@/backend/groupsKnockoutWorld";
 import { ICC } from "@/Domain/intercontinental/iccConfig";
 import { yieldToEventLoop } from "@/backend/yieldToEventLoop";
 
@@ -769,12 +770,13 @@ export async function advanceOneDay(
             return n;
           };
 
-          // Continental second leg with no aggregate yet: the first-leg round's advanceContinental
+          // Second leg (continental or groups-knockout league) with no aggregate yet: the first-leg round's advance
           // step normally writes it the day the first leg completes, but a failure there (or a
           // stale round file) would leave the engine to decide extra time/penalties off the wrong
           // total. Compute it from the played first leg before kicking this leg off.
           let fixture = rawFixture;
-          if (isContinentalSlug(leagueSlug) && fixture.leg === 2 && fixture.aggregate === undefined) {
+          if (fixture.tieId && fixture.leg === 2 && fixture.aggregate === undefined) {
+            const legScope = isContinentalSlug(leagueSlug) ? "continental" : "groupsKnockout";
             const leg1Round = await saveService.getRound(saveId, leagueSlug, fixture.round - 1);
             const leg1Fixture = leg1Round?.fixtures.find((f) => f.tieId === fixture.tieId && f.played);
             if (leg1Fixture) {
@@ -783,21 +785,21 @@ export async function advanceOneDay(
                 const patchIdx = updatedFixtures.findIndex((f) => f.id === fixture.id);
                 if (patchIdx !== -1) updatedFixtures[patchIdx] = fixture;
                 logError(
-                  "continental",
+                  legScope,
                   `save ${saveId}: ${fixture.id} (tie ${fixture.tieId}) had no aggregate before kickoff — computed it from the first leg (${leg1Fixture.id})`,
                 );
               } catch (err) {
                 // Corrupt data (e.g. a mismatched tieId pairing) must not brick every future
                 // advance — play the leg as-is (no aggregate) rather than throwing the whole day.
                 logError(
-                  "continental",
+                  legScope,
                   `save ${saveId}: ${fixture.id} (tie ${fixture.tieId ?? "?"}) failed to compute its aggregate from leg 1 (${leg1Fixture.id}) — playing without it`,
                   err,
                 );
               }
             } else {
               logError(
-                "continental",
+                legScope,
                 `save ${saveId}: ${fixture.id} (tie ${fixture.tieId ?? "?"}) is a second leg with no played first leg to compute the aggregate from`,
               );
             }
@@ -1351,6 +1353,13 @@ export async function advanceOneDay(
     const continentalPlayed = new Map<string, number[]>();
     for (const [slug, rounds] of roundUpdates) if (isContinentalSlug(slug)) continentalPlayed.set(slug, [...rounds.keys()]);
     const continentalChanges = await advanceContinentalStages(saveService, saveId, continentalPlayed);
+
+    // ── Groups-knockout leagues (Série D): groups end → seeds and first stage, leg 1 → aggregate, leg 2 → next
+    // stage / champion (`advanceGroupsKnockout`). Round robin leagues are skipped inside. ─────────────────────
+    const leaguePlayed = new Map(
+      [...roundUpdates].filter(([slug]) => !isKnockoutComp(slug)).map(([slug, rounds]) => [slug, [...rounds.keys()]]),
+    );
+    if (leaguePlayed.size > 0) await advanceGroupsKnockoutStages(saveService, saveId, leaguePlayed);
 
     // ── Intercontinental Cup (`.claude/rules/game/intercontinental.md`): today's results move the bracket on; the
     // first day of December generates the year's edition (never in the start-kit pre-simulation). ──

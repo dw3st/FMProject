@@ -49,6 +49,15 @@ describe("findClubConflicts / countConflicts", () => {
 });
 
 describe("resolveFixtureConflicts", () => {
+  test("a league knockout leg (tieId) never moves: the clash is only counted", () => {
+    const lg = fx("lg", "2027-10-02", "A", "B", 11, { tieId: "lg_2027_r64_1", leg: 1, knockout: true });
+    const ucl = fx("ucl", "2027-10-03", "A", "X");
+    const r = resolveFixtureConflicts({ entries: [league(lg), cont(ucl)], windows: WINDOW, minDate: "2027-09-01" });
+    expect(r.moves).toHaveLength(0);
+    expect(r.entries.find((e) => e.fixture.id === lg.id)!.fixture.date).toBe("2027-10-02");
+    expect(countConflicts(r.entries).adjacentPairs).toBe(1);
+  });
+
   test("moves the league game to the nearest free midweek day, keeps the continental one", () => {
     // Sat 2027-10-02 league A-B; Tue 2027-10-05? no: UCL Sun 2027-10-03 for A.
     const lg = fx("lg", "2027-10-02", "A", "B");
