@@ -19,9 +19,11 @@ export async function advanceGroupsKnockoutStages(
     const byRound = new Map<number, Fixture[]>();
     for (let r = 1; r <= meta.totalRounds; r++) byRound.set(r, (await service.getRound(saveId, slug, r))?.fixtures ?? []);
     let championId: string | undefined;
+    let changed = false;
     for (const played of [...rounds].sort((a, b) => a - b)) {
       const res = advanceGroupsKnockout(meta, byRound, played);
       if (!res) continue;
+      changed = true;
       for (const w of res.writes) {
         await service.writeRound(saveId, slug, w.round, w);
         byRound.set(w.round, w.fixtures);
@@ -32,6 +34,7 @@ export async function advanceGroupsKnockoutStages(
         if (e.kind === "champion") championId = e.squadId;
       }
     }
+    if (!changed) continue;
     await service.writeLeagueMeta(saveId, meta);
     out.push({ slug, championId });
   }

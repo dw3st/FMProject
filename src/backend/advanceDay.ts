@@ -186,6 +186,7 @@ import { withRefereeLog, withWeatherLog } from "@/Domain/advanceDay/matches";
 import { matchWeatherOf } from "@/backend/stadiumData";
 import { ensureYouthCompetitions, playYouthDay, regenerateYouthComps } from "@/backend/youthCompWorld";
 import { advanceCallUps, callUpEligibleIds } from "@/Domain/youthComps/callUps";
+import { isYouthCompSlug } from "@/Domain/youthComps/youthCompIds";
 import { coachCallUpsToday, coachMondaySquad } from "@/backend/youthCoachWorld";
 import { settleGoals } from "@/Domain/youth/youthGoals";
 import { competitionName } from "@/Domain/world/labels";
@@ -1359,7 +1360,7 @@ export async function advanceOneDay(
     // ── Groups-knockout leagues (Série D): groups end → seeds and first stage, leg 1 → aggregate, leg 2 → next
     // stage / champion (`advanceGroupsKnockout`). Round robin leagues are skipped inside. ─────────────────────
     const leaguePlayed = new Map(
-      [...roundUpdates].filter(([slug]) => !isKnockoutComp(slug)).map(([slug, rounds]) => [slug, [...rounds.keys()]]),
+      [...roundUpdates].filter(([slug]) => !isKnockoutComp(slug) && !isYouthCompSlug(slug)).map(([slug, rounds]) => [slug, [...rounds.keys()]]),
     );
     if (leaguePlayed.size > 0) await advanceGroupsKnockoutStages(saveService, saveId, leaguePlayed);
 
