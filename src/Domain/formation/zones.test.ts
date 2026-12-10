@@ -73,6 +73,21 @@ describe("zones", () => {
     }
   });
 
+  it("closes a central pair with the middle band empty to y 28 / 46", () => {
+    // 4-2-3-1 like the report: LB, CB, CB, RB in cols 0/1/3/4, two CDMs in cols 1/3, three CAMs, one ST.
+    const custom = { slots: sortCustomSlots(slotsOf([[0, 2], [1, 0], [1, 1], [1, 3], [1, 4], [2, 1], [2, 3], [4, 1], [4, 2], [4, 3], [5, 2]])) };
+    const f = customToFormation(custom);
+    const ys = (role: string) => f.attacking.filter((s) => s.role === role).map((s) => s.y).sort((a, b) => a - b);
+    expect(ys("CB")).toEqual([28, 46]);
+    expect(ys("CDM")).toEqual([28, 46]);
+    expect(ys("CAM")).toEqual([22, 37, 52]);
+    expect(ys("LB")).toEqual([8]);
+    expect(f.defending.filter((s) => s.role === "CB").map((s) => s.y).sort((a, b) => a - b)).toEqual([28, 46]);
+    // Three centre-backs keep their bands.
+    const three = customToFormation({ slots: sortCustomSlots(slotsOf([[0, 2], [1, 1], [1, 2], [1, 3], [2, 1], [2, 3], [3, 0], [4, 1], [4, 3], [3, 4], [5, 2]])) });
+    expect(three.attacking.filter((s) => s.role === "CB").map((s) => s.y).sort((a, b) => a - b)).toEqual([22, 37, 52]);
+  });
+
   it("seeds a valid custom formation from every ready-made one", async () => {
     const { FORMATION_IDS } = await import("@/Domain/matchFormations");
     expect(FORMATION_IDS).toHaveLength(17);

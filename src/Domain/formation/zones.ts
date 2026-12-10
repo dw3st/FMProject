@@ -111,16 +111,37 @@ export function sortCustomSlots<T extends { x: number; y: number }>(slots: reado
   return [...slots].sort((a, b) => a.x - b.x || a.y - b.y);
 }
 
+/**
+ * A central pair with the middle band empty (cols 1 and 3, col 2 free) would play 30 yards apart (y 22 / 52) and leave
+ * a hole in the middle the line cohesion never closes (the full-back is 14 yards away). It closes in to the ready-made
+ * formations' pair (y 28 / 46). Only the played shape: the saved slots stay on their zone centres.
+ */
+export const CENTRAL_PAIR_Y = [28, 46] as const;
+
+function closedPairY(slots: readonly CustomFormationSlot[]): number[] {
+  const zones = slots.map((s) => zoneAt(s.x, s.y));
+  const ys = slots.map((s) => s.y);
+  for (let row = 1; row < ZONE_ROWS; row++) {
+    const cols = new Map<number, number>();
+    zones.forEach((z, i) => { if (z?.row === row) cols.set(z.col, i); });
+    if (cols.has(2) || !cols.has(1) || !cols.has(3)) continue;
+    ys[cols.get(1)!] = CENTRAL_PAIR_Y[0];
+    ys[cols.get(3)!] = CENTRAL_PAIR_Y[1];
+  }
+  return ys;
+}
+
 /** Converts a custom formation into the engine's `Formation` (slot order preserved). */
 export function customToFormation(custom: CustomFormation): Formation {
-  const attacking: FormationSlotDef[] = custom.slots.map((s) => ({
+  const ys = closedPairY(custom.slots);
+  const attacking: FormationSlotDef[] = custom.slots.map((s, i) => ({
     role: s.role as PlayerRole,
     x: s.x,
-    y: s.y,
+    y: ys[i]!,
   }));
-  const defending: FormationSlotDef[] = custom.slots.map((s) => {
+  const defending: FormationSlotDef[] = custom.slots.map((s, i) => {
     const z = zoneAt(s.x, s.y);
-    return { role: s.role as PlayerRole, x: ROW_DEFENDING_X[z?.row ?? 0]!, y: s.y };
+    return { role: s.role as PlayerRole, x: ROW_DEFENDING_X[z?.row ?? 0]!, y: ys[i]! };
   });
   return { id: CUSTOM_FORMATION_ID, attacking, defending };
 }
