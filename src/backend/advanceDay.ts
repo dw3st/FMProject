@@ -1362,6 +1362,9 @@ export async function advanceOneDay(
     const leaguePlayed = new Map(
       [...roundUpdates].filter(([slug]) => !isKnockoutComp(slug) && !isYouthCompSlug(slug)).map(([slug, rounds]) => [slug, [...rounds.keys()]]),
     );
+    // The champion it returns is only kept in the league meta: the title is credited once, at the country rollover,
+    // where step 1 puts the knockout order (champion first) on the final table and the 1st of the table gets
+    // `league:<slug>`, the manager's title points and the champion news like any league winner.
     if (leaguePlayed.size > 0) await advanceGroupsKnockoutStages(saveService, saveId, leaguePlayed);
 
     // ── Intercontinental Cup (`.claude/rules/game/intercontinental.md`): today's results move the bracket on; the
@@ -2680,6 +2683,7 @@ export async function advanceOneDay(
         if (!createdToday) {
           const season = seasonLabel(state.year, state.start, state.end);
           const table = standings[slug] ?? [];
+          // A groups-knockout league: row 1 is the knockout champion (step 1 reordered it), with its group games played.
           const championId = table.length > 0 && table[0]!.mp > 0 ? table[0]!.squadId : null;
           if (championId) newsCollector?.champions.push({ competition: slug, squadId: championId });
           // Season awards (`.claude/rules/game/awards.md`): the managers who ran the season and the
