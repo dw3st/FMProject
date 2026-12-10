@@ -92,7 +92,7 @@ export interface RefillResult {
 /**
  * Season-rollover refill after contract expiries. AI club: while any role is under its minimum or
  * the squad under `MIN_SQUAD_AI`, sign the best free agent of the neediest role that fits the wage
- * cap, else create a youngster (3-year contract). Human club: only a keeper and eleven players, always
+ * cap and is at least as good as the youngster the club would create, else create the youngster (3-year contract). Human club: only a keeper and eleven players, always
  * with youngsters (it never gets players it did not choose).
  */
 export function refillSquad(args: {
@@ -124,11 +124,20 @@ export function refillSquad(args: {
     // The 30-player cap never blocks a role minimum (a lopsided full squad still gets its missing GK).
     if (!role || (deficits.length === 0 && squad.players.length >= MAX_SQUAD)) break;
 
+    // The youngster the club would create instead: a free agent must be at least this good (a free keeper whose
+    // attributes had decayed to zero joined an ELITE club because he was the best free keeper under 35).
+    // The tag is the squad size, and the same size can come round again with the same prefix (three loans back
+    // on one day each leave the squad at the same size): never reuse an id already at the club.
+    const ids = new Set([...squad.players, ...(squad.youth ?? [])].map((p) => p.id));
+    let tag = `${tagPrefix}_${squad.players.length}`;
+    for (let n = 2; ids.has(`youth_${squad.id}_${tag}`); n++) tag = `${tagPrefix}_${squad.players.length}_${n}`;
+    const fallback = makeYouthPlayer(squad, role, tag);
     let added: RosterPlayer | null = null;
     if (!isHuman) {
+      const floor = overallAvg(fallback);
       const fin = aiClubFinance(squad);
       const candidates = pool
-        .filter((f) => !taken.has(f.player.id) && roleOf(f.player) === role && f.player.age < AI_SIGN_MAX_AGE)
+        .filter((f) => !taken.has(f.player.id) && roleOf(f.player) === role && f.player.age < AI_SIGN_MAX_AGE && overallAvg(f.player) >= floor)
         .map((f) => f.player)
         .sort((a, b) => overallAvg(b) - overallAvg(a));
       for (const p of candidates) {
@@ -143,13 +152,7 @@ export function refillSquad(args: {
       }
     }
     if (!added) {
-      // The tag is the squad size, and the same size can come round again with the same prefix (three loans back
-      // on one day each leave the squad at the same size): never reuse an id already at the club.
-      const ids = new Set([...squad.players, ...(squad.youth ?? [])].map((p) => p.id));
-      let tag = `${tagPrefix}_${squad.players.length}`;
-      for (let n = 2; ids.has(`youth_${squad.id}_${tag}`); n++) tag = `${tagPrefix}_${squad.players.length}_${n}`;
-      const y = makeYouthPlayer(squad, role, tag);
-      added = { ...y, contract: renewalContract(y, squad, nextSeasonEnd, C.YOUTH_CONTRACT_YEARS) };
+      added = { ...fallback, contract: renewalContract(fallback, squad, nextSeasonEnd, C.YOUTH_CONTRACT_YEARS) };
       youth.push(added);
     }
     squad = { ...squad, players: [...squad.players, added] };
