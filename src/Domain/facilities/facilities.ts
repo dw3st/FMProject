@@ -223,20 +223,21 @@ export interface DemandInput {
 
 /**
  * Seats the public wants today (unrounded):
- * anchor capacity × fans fill × (followers / anchor followers)^0.7 × league tier ratio × season phase.
+ * anchor capacity × fans fill × min((followers / anchor followers)^0.7 × tier ratio, DEMAND_CAP × √tier ratio) × season phase.
  * With the anchor unchanged and a neutral phase this is exactly `capacity × fill`, the old gate.
  */
 export function demandOf(f: ClubFacilities, input: DemandInput): number {
   const fill = input.fans === undefined ? GATE.FILL_RATE : stadiumFillRate(input.fans);
   const a = f.anchor;
   const followers = a.followers > 0 && input.followers > 0 ? Math.pow(input.followers / a.followers, F.FOLLOWERS_EXPONENT) : 1;
-  const tier = tierDemand(input.tier) / tierDemand(a.tier);
+  const tierRatio = tierDemand(input.tier) / tierDemand(a.tier);
+  const growth = Math.min(followers * tierRatio, F.DEMAND_CAP * Math.sqrt(tierRatio));
   const phase = input.fraction === undefined ? 1 : seasonPhaseMult(input.fraction);
   // Worn seats and structure keep some fans away (only below 40%).
   const upkeep = effectAt(F.WEAR.SEATS_DEMAND_MIN, itemCondition(f, "seats"))
     * effectAt(F.WEAR.STRUCTURE_DEMAND_MIN, itemCondition(f, "stadiumStructure"));
   const importance = input.importance ?? 1;
-  return Math.max(0, a.capacity * fill * followers * tier * phase * upkeep * importance * ticketDemandMult(input.priceMult ?? 1));
+  return Math.max(0, a.capacity * fill * growth * phase * upkeep * importance * ticketDemandMult(input.priceMult ?? 1));
 }
 
 /** Attendance = min(seats available, demand) (unrounded; round only for display). */

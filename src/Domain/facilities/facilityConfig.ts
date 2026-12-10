@@ -42,6 +42,12 @@ export const FACILITIES = {
   /** League tier → demand factor (relative to the anchor tier; tier 4+ uses the last). */
   TIER_DEMAND: [1, 0.6, 0.4, 0.3],
   /**
+   * Ceiling of the follower and tier growth over the anchor (12.60.3): at most DEMAND_CAP × √(tier ratio).
+   * Promotions grow the followers too, so the two factors compounded (a club promoted from the 3rd tier
+   * wanted 3 to 5 times its seats). Anchor unchanged: 1, under the cap.
+   */
+  DEMAND_CAP: 1.3,
+  /**
    * Season phase (fraction of the league window elapsed): opening rounds, middle, run-in. The
    * weighted mean is ~1.00, so the season gate stays where it was.
    */

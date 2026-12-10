@@ -72,11 +72,21 @@ describe("stadium", () => {
     const f = initialFacilities(squad(), 1);
     const base = demandOf(f, { followers: 2_000_000, tier: 1, fans: 60 });
     expect(base).toBeCloseTo(40000 * 0.65, 6);
-    expect(demandOf(f, { followers: 4_000_000, tier: 1, fans: 60 })).toBeCloseTo(base * Math.pow(2, F.FOLLOWERS_EXPONENT), 6);
+    expect(demandOf(f, { followers: 2_800_000, tier: 1, fans: 60 })).toBeCloseTo(base * Math.pow(1.4, F.FOLLOWERS_EXPONENT), 6);
     expect(demandOf(f, { followers: 2_000_000, tier: 2, fans: 60 })).toBeCloseTo(base * 0.6, 6);
     const big = attendanceOf(f, { followers: 20_000_000, tier: 1, fans: 100 });
     expect(big.demand).toBeGreaterThan(40000);
     expect(big.attendance).toBe(40000);
+  });
+
+  test("follower and tier growth over the anchor is capped (promoted small club)", () => {
+    const f = initialFacilities(squad(), 3);
+    const base = demandOf(f, { followers: 2_000_000, tier: 3, fans: 60 });
+    // Two promotions and 4x the followers: uncapped it would be 2.5 × 4^0.7 ≈ 6.6 times the base.
+    const up = demandOf(f, { followers: 8_000_000, tier: 1, fans: 60 });
+    expect(up).toBeCloseTo(base * F.DEMAND_CAP * Math.sqrt(1 / 0.4), 6);
+    // Relegated: the cap never lifts a smaller demand.
+    expect(demandOf(f, { followers: 2_000_000, tier: 4, fans: 60 })).toBeCloseTo(base * 0.75, 6);
   });
 
   test("comfort raises the price 10% per level", () => {
