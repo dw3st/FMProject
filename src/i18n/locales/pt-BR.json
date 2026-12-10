@@ -10223,5 +10223,14 @@
       "note": "Clubes de outros técnicos e o seu mostram o número real; os demais (com ~) são uma estimativa pelo estádio, pelo tamanho do clube e pelos seguidores."
     }
   },
-  "squadCompare": {"title":"Comparação","pin":"Fixar para comparar","unpin":"Soltar a comparação","pinned":"Comparando com {{name}}: pare o mouse em outro jogador da mesma linha.","release":"Soltar"}
+  "squadCompare": {"title":"Comparação","pin":"Fixar para comparar","unpin":"Soltar a comparação","pinned":"Comparando com {{name}}: pare o mouse em outro jogador da mesma linha.","release":"Soltar"},
+  "groupsKnockout": {
+    "group": "Grupo {{name}}",
+    "stage": {
+      "r64": "32 avos de final",
+      "r32": "16 avos de final"
+    },
+    "qualifyNote": "Os {{count}} primeiros de cada grupo vão ao mata-mata",
+    "promotedNote": "Os {{count}} semifinalistas sobem para a Série C"
+  }
 }

@@ -84,6 +84,7 @@ import { totalsByKind, weeklyNet } from "@/Domain/finance/ledger";
 import { getClubBudget } from "@/backend/FinancialService";
 import { continentalClubIds, isContinentalSlug } from "@/Domain/continental/competitions";
 import { intercontinentalView } from "@/backend/intercontinentalWorld";
+import { groupsKnockoutView } from "@/backend/groupsKnockoutWorld";
 import { groupTable } from "@/Domain/continental/groupTable";
 import { leaguePhaseTable } from "@/Domain/continental/leaguePhase";
 import { fillSquadMentalInPlace } from "@/Domain/mental/mental";
@@ -492,6 +493,18 @@ export const apiRoutes = withJsonErrors(withLobbyGuard({
     const standings = await saveService.getLeagueStandings(saveId!, leagueSlug!);
     if (!standings) return Response.json({ error: "standings not found" }, { status: 404 });
     return Response.json(standings);
+  },
+
+  /** A league with groups and a knockout (Série D): group tables, every fixture, names. 404 for a flat league. */
+  "/api/saves/:saveId/leagues/:leagueSlug/groups-knockout": async (req: Request & { params: Record<string, string> }) => {
+    if (req.method !== "GET") return Response.json({ error: "method not allowed" }, { status: 405 });
+    const { saveId, leagueSlug } = req.params;
+    const auth = requireSeat(req, saveId!);
+    if (auth instanceof Response) return auth;
+    if (!/^[a-z0-9_]{1,80}$/.test(leagueSlug!)) return Response.json({ error: "invalid league" }, { status: 400 });
+    const view = await groupsKnockoutView(saveService, saveId!, leagueSlug!);
+    if (!view) return Response.json({ error: "not a groups-knockout league" }, { status: 404 });
+    return Response.json(view);
   },
 
   // League "Finances" view: AI club tier / budgets / wages, computed server-side (one small row per club).

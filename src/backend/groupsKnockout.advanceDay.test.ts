@@ -1,6 +1,6 @@
 import { afterAll, beforeAll, describe, expect, test } from "bun:test";
 import { saveService } from "@/backend/SaveService";
-import { advanceGroupsKnockoutStages } from "@/backend/groupsKnockoutWorld";
+import { advanceGroupsKnockoutStages, groupsKnockoutView } from "@/backend/groupsKnockoutWorld";
 import { buildGroupsKnockoutSeason } from "@/Domain/groupsKnockout/season";
 
 describe("groups-knockout league on disk", () => {
@@ -41,6 +41,19 @@ describe("groups-knockout league on disk", () => {
     expect(Object.keys(meta!.groupsKnockout!.seeds)).toHaveLength(8);
     expect((await saveService.getRound(saveId, slug, gk.stages[0]!.rounds[0]))!.fixtures).toHaveLength(4);
   }, 60_000);
+
+  test("the view: group tables over the group rounds, names, knockout fixtures", async () => {
+    const view = await groupsKnockoutView(saveService, saveId, "test_gk");
+    expect(view).not.toBeNull();
+    expect(view!.groups).toHaveLength(2);
+    for (const g of view!.groups) {
+      expect(g.rows).toHaveLength(6);
+      expect(g.rows.every((r) => r.mp === 10)).toBe(true);
+    }
+    expect(view!.fixtures.some((f) => !!f.tieId)).toBe(true);
+    for (const f of view!.fixtures) expect(view!.names[f.home]).toBeTruthy();
+    expect(await groupsKnockoutView(saveService, saveId, "premier_league")).toBeNull();
+  });
 
   test("a round robin league is left alone", async () => {
     const out = await advanceGroupsKnockoutStages(saveService, saveId, new Map([["premier_league", [1]]]));
