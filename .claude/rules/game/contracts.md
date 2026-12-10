@@ -198,3 +198,7 @@ Report de tester. Lógica pura em `src/Domain/contracts/productivity.ts` (`PRODU
 ## Renovação de quem estourou (12.33)
 
 Report de tester. Na renovação no próprio clube, o teto de aumento sobe para `RENEWAL_BREAKOUT_CAP` (+100%) quando ele estourou (`renewalBreakouts`): estrela verde (prodígio), azul (ótima fase), dourada (top 25 do mundo, `getStarPlayers`) ou um prêmio individual em vigor (`awardBoost`). O pedido de hoje continua o mesmo; só o limite muda. A rota `demand` devolve `renewalBreakout` (lista separada por vírgula) e a janela diz o motivo ("até +100% sobre o salário atual, porque virou prodígio"). O diretor não usa (renova pela regra da IA).
+
+## Reposição sem livre ruim (12.60.2)
+
+Report do usuário (o PSG, clube ELITE, contratou na virada dois goleiros livres de 33 e 34 anos com os atributos zerados: os bons livres tinham 35+ e ficavam de fora). Na reposição da IA (`refillSquad`) um livre só entra se o nível dele for pelo menos o do jovem que o clube criaria na vaga (`makeYouthPlayer`: cópia do pior da linha com os atributos −1); senão entra o jovem. O reforço diário de livres (`freeAgentTick`) já exigia a faixa da necessidade (média do time − 0,3).

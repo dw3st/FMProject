@@ -31,6 +31,15 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.60.2",
+    date: "2026-12-10",
+    time: "11:45",
+    items: [],
+    fixes: [
+      { tab: "market", pt: "Na virada da temporada, os clubes da IA contratavam jogadores livres muito fracos (até goleiros sem nenhum atributo) para completar o elenco. Agora só contratam um livre que seja pelo menos tão bom quanto um jovem da casa; senão sobem um jovem.", en: "At the season turn, AI clubs signed very weak free agents (even keepers with no attributes left) to fill their squad. They now only sign a free agent at least as good as a youngster of their own; otherwise they bring up a youngster." },
+    ],
+  },
+  {
     version: "12.60.1",
     date: "2026-12-10",
     time: "11:32",

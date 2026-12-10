@@ -51,6 +51,15 @@ describe("refillSquad", () => {
     for (const y of r.youth) expect(y.age).toBeGreaterThanOrEqual(17);
   });
 
+  test("never signs a free agent worse than the youngster it would create", () => {
+    const sq = squad(full().filter((p) => p.id !== "g2"));
+    const r = refillSquad({ squad: sq, pool: [agent("junk", "GK", 0), agent("ok", "GK", 4.5)], nextSeasonEnd: "2028-05-31", isHuman: false, onlyMinimums: true, tagPrefix: "t" });
+    expect(r.signed.map((p) => p.id)).toEqual(["ok"]);
+    const r2 = refillSquad({ squad: sq, pool: [agent("junk", "GK", 0)], nextSeasonEnd: "2028-05-31", isHuman: false, onlyMinimums: true, tagPrefix: "t" });
+    expect(r2.signed).toHaveLength(0);
+    expect(r2.youth.map(roleOf)).toEqual(["GK"]);
+  });
+
   test("fills every role minimum", () => {
     const sq = squad(full().filter((p) => roleOf(p) !== "GK"));
     const r = refillSquad({ squad: sq, pool: [], nextSeasonEnd: "2028-05-31", isHuman: false, onlyMinimums: true, tagPrefix: "t" });
