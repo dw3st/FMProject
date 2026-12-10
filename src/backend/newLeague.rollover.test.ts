@@ -78,6 +78,16 @@ describe("a pyramid league missing from a running save", () => {
     expect(lmeta?.year).toBe(year + 1);
     // Nothing was played: no archive of the created league's (never played) season.
     expect(await saveService.readLeagueSeasonArchive(meta.id, "brazil_serie_c", year)).toBeNull();
+    // No awards and no club-history season row for the season it never played.
+    for (const y of [Number(today.slice(0, 4)), Number(today.slice(0, 4)) + 1]) {
+      const aw = await saveService.getAwardsYear(meta.id, y);
+      expect((aw?.leagues ?? []).some((l) => l.league === "brazil_serie_c")).toBe(false);
+    }
+    const createdIds = (await readdir(new URL("../Data/squads/brazil_serie_c", import.meta.url))).map((f) => f.replace(".json", ""));
+    for (const id of createdIds.slice(0, 5)) {
+      const h = await saveService.getClubHistory(meta.id, id);
+      expect((h?.seasons ?? []).filter((r) => r.league === "brazil_serie_c")).toHaveLength(0);
+    }
     // Its promotion went by strength: the B received clubs from the C (none of whom played).
     const index = await saveService.getSquadIndex(meta.id);
     expect(index.inLeague("brazil_serie_c").length).toBeGreaterThan(0);

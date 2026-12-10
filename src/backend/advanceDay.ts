@@ -2859,8 +2859,9 @@ export async function advanceOneDay(
               ds.rollover.followersChange = { before: human.followersBefore, after: followersAfter, leagueSlug: slug };
             }
             // The board judges the season: objective, league title, promotion/relegation; a happy
-            // board pays a bonus, an angry one may sack the manager (sacking enabled only).
-            if (ds.board) {
+            // board pays a bonus, an angry one may sack the manager (sacking enabled only). Never on a league
+            // created today: it played no season, its table is all zero.
+            if (ds.board && !createdToday) {
               const president = isPresident(await saveService.getSquadById(saveId, ds.clubId ?? ""), ds.seatId);
               const row = tablePos >= 0 ? table[tablePos]! : null;
               const position = row && row.mp > 0 ? tablePos + 1 : null;
