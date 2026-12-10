@@ -195,6 +195,29 @@ export interface IntercontinentalMetaData {
 }
 
 /** Lightweight season metadata for one league (replaces SeasonData as the per-league store) */
+/** A league that is not a plain double round robin. */
+export type LeagueFormat = "groups_knockout";
+
+/** Knockout stages of a groups-knockout league, first to last. */
+export type GkStageName = "r64" | "r32" | "r16" | "qf" | "sf" | "final";
+
+export interface GroupsKnockoutStage {
+  name:   GkStageName;
+  rounds: [number, number];   // leg 1, leg 2
+  dates:  [string, string];
+  drawn:  boolean;
+}
+
+export interface GroupsKnockoutMeta {
+  groups:        { name: string; clubs: string[] }[];
+  groupRounds:   number[];               // 1..10
+  stages:        GroupsKnockoutStage[];
+  seeds:         Record<string, number>; // 1..64, set when the groups end
+  semifinalists: string[];               // set when the quarterfinals end
+  finalists:     string[];               // set when the semifinals end
+  championId:    string | null;
+}
+
 export interface LeagueSeasonMeta {
   leagueSlug:   string;
   year:         number;
@@ -210,6 +233,9 @@ export interface LeagueSeasonMeta {
   /** Intercontinental Cup (`leagues/icc`, one edition a year in December). */
   intercontinental?: IntercontinentalMetaData;
   youth?:       YouthCompMetaData;
+  /** Absent = double round robin. */
+  format?:        LeagueFormat;
+  groupsKnockout?: GroupsKnockoutMeta;
 }
 
 /** All fixtures for a single round of one league */
