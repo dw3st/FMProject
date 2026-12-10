@@ -1,6 +1,8 @@
 import { PRESS } from "@/Domain/press/pressConfig";
 import { daysBetween } from "@/Domain/dates";
 import type { PressTrigger } from "@/types/pressTypes";
+import { isCupSlug } from "@/Domain/cups/cupIds";
+import { isContinentalSlug } from "@/Domain/continental/competitions";
 
 export interface PreMatchFacts { derby: boolean; knockout: boolean; runIn: boolean; ultimatum: boolean }
 
@@ -11,6 +13,22 @@ export function preMatchTriggers(f: PreMatchFacts): PressTrigger[] {
   if (f.runIn) out.push("run_in");
   if (f.ultimatum) out.push("ultimatum");
   return out;
+}
+
+/** The pre-match `knockout` trigger: a cup tie from the quarterfinals, a continental knockout tie, or a tie of a league
+ * with a knockout stage (Série D: `tieId` on a league fixture). */
+export function isKnockoutFixture(
+  f: { competition: string; knockout?: boolean; tieId?: string },
+  stage: string | undefined,
+): boolean {
+  if (isCupSlug(f.competition)) return !!f.knockout && ["qf", "sf", "final"].includes(stage ?? "");
+  if (isContinentalSlug(f.competition)) return !!f.knockout;
+  return !!f.tieId;
+}
+
+/** The run-in counts rounds left of a flat league: never on a knockout tie nor in a league with a format. */
+export function runInApplies(f: { tieId?: string }, leagueHasFormat: boolean): boolean {
+  return !f.tieId && !leagueHasFormat;
 }
 
 export interface PostMatchFacts {
