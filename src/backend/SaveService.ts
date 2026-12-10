@@ -10,7 +10,7 @@ import { readdir } from "fs/promises";
 import { FileSystemDAL } from "@/backend/dal/FileSystemDAL";
 import type { NewsItem } from "@/types/newsTypes";
 import type { ISaveDAL, SquadFile } from "@/backend/dal/ISaveDAL";
-import { generateLeagueCalendar } from "@/Domain/season/generateCalendar";
+import { buildSeasonCalendar } from "@/Domain/season/buildSeasonCalendar";
 import { countryBlockedDays } from "@/Domain/national/fifaCalendar";
 import { LEAGUE_SCHEDULE_CONFIGS } from "@/Domain/season/leagueScheduleConfig";
 import { DEFAULT_TACTICAL_STYLE } from "@/types/tacticsTypes";
@@ -1037,7 +1037,11 @@ export class SaveService {
         // The league stops in the FIFA windows and its confederation's summer tournament
         // (`.claude/rules/game/national-teams.md`).
         const blocked = countryBlockedDays(leagueEntry.country, `${year}-01-01`, `${year + 1}-12-31`);
-        const { meta, rounds, dateIndex } = generateLeagueCalendar(config, teamIds, year, { blocked });
+        // The round robin keeps its unshuffled order at career start; a groups-knockout league draws its groups.
+        const { meta, rounds, dateIndex } = buildSeasonCalendar(config, teamIds, year, {
+          blocked,
+          shuffleKey: config.format ? `${id}:${config.slug}:${year}` : undefined,
+        });
 
         await this.dal.writeLeagueMeta(id, meta);
         for (const round of rounds) {

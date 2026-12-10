@@ -3,7 +3,7 @@ import type { SeasonArchive, SeasonData, SeasonTitle, LeagueCalendarResult } fro
 import type { LeagueTeam, PlayerSeasonLog, Squad } from "@/types/playerTypes";
 import { emptyDevelopmentProgress, emptySeasonLog } from "@/types/playerTypes";
 import { computeStandings } from "@/Domain/season/computeStandings";
-import { generateLeagueCalendar } from "@/Domain/season/generateCalendar";
+import { buildSeasonCalendar } from "@/Domain/season/buildSeasonCalendar";
 import { countryBlockedDays } from "@/Domain/national/fifaCalendar";
 import type { LeagueScheduleConfig } from "@/Domain/season/leagueScheduleConfig";
 
@@ -149,7 +149,7 @@ export function buildNextSeasonCalendar(args: {
     baseWeekOffset: 0,
   };
   const blocked = countryBlockedDays(args.country ?? null, `${year}-01-01`, `${year + 1}-12-31`);
-  return generateLeagueCalendar(config, teamIds, year, { blocked, shuffleKey: args.shuffleKey });
+  return buildSeasonCalendar(config, teamIds, year, { blocked, shuffleKey: args.shuffleKey });
 }
 
 /**
