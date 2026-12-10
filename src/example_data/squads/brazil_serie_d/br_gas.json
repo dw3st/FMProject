@@ -1,0 +1,971 @@
+{
+  "id": "br_gas",
+  "slug": "br_gas",
+  "name": "GAS",
+  "shortName": "GAS",
+  "colors": [
+    "#FFEE00",
+    "#0033A0"
+  ],
+  "code": "GAS",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Canarinho",
+    "city": "Boa Vista",
+    "capacity": 4556,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_gas_coach",
+    "name": "A. Lino",
+    "age": 49,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_gas_p1",
+      "name": "O. Adell",
+      "fullName": "O. Adell",
+      "age": 19,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.3,
+        "jump": 1.2,
+        "decisions": 0.4,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p2",
+      "name": "M. Beraldo",
+      "fullName": "M. Beraldo",
+      "age": 26,
+      "squadId": "br_gas",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.2,
+        "jump": 0.9,
+        "decisions": 1.2,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p3",
+      "name": "T. Ramiro",
+      "fullName": "T. Ramiro",
+      "age": 21,
+      "squadId": "br_gas",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.7,
+        "jump": 1,
+        "decisions": 0.2,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p4",
+      "name": "M. Cheron",
+      "fullName": "M. Cheron",
+      "age": 32,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 0.1,
+        "tackling": 0.7,
+        "pressing": 0.6,
+        "stamina": 0,
+        "heading": 0.8,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.9,
+        "flair": 0,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p5",
+      "name": "C. França",
+      "fullName": "C. França",
+      "age": 21,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.7,
+        "tackling": 0.5,
+        "pressing": 0.4,
+        "stamina": 0.6,
+        "heading": 1,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 0.6,
+        "flair": 0.2,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p6",
+      "name": "M. Martinelli",
+      "fullName": "M. Martinelli",
+      "age": 22,
+      "squadId": "br_gas",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 1.2,
+        "finishing": 0.7,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 1.2,
+        "tackling": 1,
+        "pressing": 0.1,
+        "stamina": 0.7,
+        "heading": 1.3,
+        "strength": 1.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1,
+        "flair": 1.2,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p7",
+      "name": "G. Kayon",
+      "fullName": "G. Kayon",
+      "age": 23,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.2,
+        "acceleration": 1.2,
+        "tackling": 1.3,
+        "pressing": 0.9,
+        "stamina": 1.5,
+        "heading": 1.7,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.5,
+        "flair": 0.1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p8",
+      "name": "R. Neves",
+      "fullName": "R. Neves",
+      "age": 34,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 0.6,
+        "acceleration": 1.4,
+        "tackling": 0.3,
+        "pressing": 0.6,
+        "stamina": 0.4,
+        "heading": 0.3,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.2,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p9",
+      "name": "L. Razera",
+      "fullName": "L. Razera",
+      "age": 28,
+      "squadId": "br_gas",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 1.4,
+        "finishing": 0.4,
+        "dribbling": 0.5,
+        "speed": 1.3,
+        "acceleration": 1.2,
+        "tackling": 1.1,
+        "pressing": 1.5,
+        "stamina": 1.4,
+        "heading": 0,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.9,
+        "flair": 0.7,
+        "anticipation": 2.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p10",
+      "name": "N. Esli",
+      "fullName": "N. Esli",
+      "age": 26,
+      "squadId": "br_gas",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.8,
+        "finishing": 0.3,
+        "dribbling": 1.5,
+        "speed": 1.8,
+        "acceleration": 1.3,
+        "tackling": 1.9,
+        "pressing": 0.8,
+        "stamina": 1.2,
+        "heading": 0.6,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.5,
+        "flair": 0.7,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p11",
+      "name": "A. Marrony",
+      "fullName": "A. Marrony",
+      "age": 19,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 1.2,
+        "acceleration": 0.3,
+        "tackling": 1,
+        "pressing": 0.7,
+        "stamina": 1.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.3,
+        "flair": 0.1,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p12",
+      "name": "R. Maia",
+      "fullName": "R. Maia",
+      "age": 30,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 1.1,
+        "pressing": 1.5,
+        "stamina": 0.2,
+        "heading": 0.1,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.5,
+        "flair": 0,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p13",
+      "name": "T. Bento",
+      "fullName": "T. Bento",
+      "age": 20,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 1.3,
+        "finishing": 0.8,
+        "dribbling": 0.8,
+        "speed": 0,
+        "acceleration": 1.1,
+        "tackling": 1.3,
+        "pressing": 1.8,
+        "stamina": 0.7,
+        "heading": 0.8,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.7,
+        "flair": 0.4,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p14",
+      "name": "C. Barra",
+      "fullName": "C. Barra",
+      "age": 20,
+      "squadId": "br_gas",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.9,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 1,
+        "acceleration": 1.2,
+        "tackling": 0.9,
+        "pressing": 1.2,
+        "stamina": 1.5,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0.8,
+        "flair": 0.3,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p15",
+      "name": "A. Nunes",
+      "fullName": "A. Nunes",
+      "age": 30,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 1,
+        "finishing": 0.2,
+        "dribbling": 1,
+        "speed": 1,
+        "acceleration": 1.3,
+        "tackling": 1.5,
+        "pressing": 0.4,
+        "stamina": 1.5,
+        "heading": 0,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.4,
+        "composure": 1.6,
+        "flair": 0.3,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p16",
+      "name": "R. Windson",
+      "fullName": "R. Windson",
+      "age": 26,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 1,
+        "acceleration": 0,
+        "tackling": 0.7,
+        "pressing": 0.9,
+        "stamina": 0.9,
+        "heading": 0.4,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.8,
+        "flair": 1.1,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p17",
+      "name": "P. Cazonatti",
+      "fullName": "P. Cazonatti",
+      "age": 21,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 2,
+        "vision": 1.2,
+        "finishing": 1.6,
+        "dribbling": 1.4,
+        "speed": 1.6,
+        "acceleration": 1.5,
+        "tackling": 0.3,
+        "pressing": 0.1,
+        "stamina": 0.5,
+        "heading": 0.1,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.7,
+        "flair": 1.9,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p18",
+      "name": "C. Silvinho",
+      "fullName": "C. Silvinho",
+      "age": 34,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.3,
+        "finishing": 1,
+        "dribbling": 0.5,
+        "speed": 1.7,
+        "acceleration": 1.1,
+        "tackling": 0.3,
+        "pressing": 0.7,
+        "stamina": 0.8,
+        "heading": 0.4,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.1,
+        "flair": 0.1,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p19",
+      "name": "R. Bismark",
+      "fullName": "R. Bismark",
+      "age": 22,
+      "squadId": "br_gas",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.7,
+        "finishing": 0.9,
+        "dribbling": 0.7,
+        "speed": 1.2,
+        "acceleration": 1.5,
+        "tackling": 0.2,
+        "pressing": 0.9,
+        "stamina": 1.5,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 0.7,
+        "composure": 1.1,
+        "flair": 1.3,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p20",
+      "name": "A. Jonny",
+      "fullName": "A. Jonny",
+      "age": 19,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.4,
+        "finishing": 0.3,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 0.7,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0.6,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.6,
+        "flair": 0.4,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p21",
+      "name": "W. Fasson",
+      "fullName": "W. Fasson",
+      "age": 27,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 1.4,
+        "dribbling": 0.7,
+        "speed": 1.2,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 0.5,
+        "heading": 0.3,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.4,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p22",
+      "name": "B. Emersonn",
+      "fullName": "B. Emersonn",
+      "age": 27,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.1,
+        "dribbling": 0.3,
+        "speed": 0.3,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.6,
+        "flair": 0,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p23",
+      "name": "J. Isaque",
+      "fullName": "J. Isaque",
+      "age": 27,
+      "squadId": "br_gas",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.2,
+        "dribbling": 1.2,
+        "speed": 1.2,
+        "acceleration": 1.5,
+        "tackling": 0.4,
+        "pressing": 0.1,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 2.2,
+        "flair": 1.3,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p24",
+      "name": "J. Assis",
+      "fullName": "J. Assis",
+      "age": 21,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 0.7,
+        "finishing": 1.2,
+        "dribbling": 2.5,
+        "speed": 0.6,
+        "acceleration": 2.4,
+        "tackling": 0.4,
+        "pressing": 0.4,
+        "stamina": 1.3,
+        "heading": 0.6,
+        "strength": 0.3,
+        "reflex": 0.3,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2.1,
+        "flair": 1.3,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p25",
+      "name": "R. Lelis",
+      "fullName": "R. Lelis",
+      "age": 33,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.7,
+        "finishing": 1.6,
+        "dribbling": 2,
+        "speed": 1.3,
+        "acceleration": 1.9,
+        "tackling": 0.3,
+        "pressing": 1,
+        "stamina": 1.5,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 2.9,
+        "flair": 1.9,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_gas_p26",
+      "name": "K. Costantini",
+      "fullName": "K. Costantini",
+      "age": 33,
+      "squadId": "br_gas",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.6,
+        "vision": 1.3,
+        "finishing": 1.3,
+        "dribbling": 1.4,
+        "speed": 2.3,
+        "acceleration": 1.4,
+        "tackling": 0,
+        "pressing": 1.4,
+        "stamina": 1.5,
+        "heading": 1.1,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.5,
+        "composure": 2.5,
+        "flair": 1,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

@@ -31,6 +31,15 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.60",
+    date: "2026-12-10",
+    time: "04:25",
+    items: [
+      { tab: "leagues", pt: "Série D do Brasileirão: 96 clubes em 16 grupos regionais e mata-mata em ida e volta; os 4 semifinalistas sobem.", en: "Brazilian Série D: 96 clubs in 16 regional groups and a two-legged knockout; the 4 semifinalists go up." },
+      { tab: "leagues", pt: "Em carreiras já em andamento, a Série D aparece na próxima virada do Brasil.", en: "In running careers, the Série D appears at Brazil's next season change." },
+    ],
+  },
+  {
     version: "12.59",
     date: "2026-12-09",
     time: "18:55",
@@ -7347,5 +7356,7 @@ export const CURRENT_VERSION = latest.version;
  */
 export const upcoming: ChangelogText[] = [
   { pt: "Estilo de jogo próprio para os clubes de cada país (a Bundesliga mais pressão e jogo direto)", en: "A playing style of their own for each country's clubs (the Bundesliga pressing more and playing more direct)" },
+  { pt: "Calendário real do futebol brasileiro", en: "The real Brazilian football calendar" },
+  { pt: "Campeonatos estaduais", en: "State championships" },
   { pt: "Correções e ajustes pedidos pelos testers", en: "Fixes and tweaks asked for by testers" },
 ];

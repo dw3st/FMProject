@@ -1,0 +1,971 @@
+{
+  "id": "br_imperatriz",
+  "slug": "br_imperatriz",
+  "name": "Imperatriz",
+  "shortName": "IMP",
+  "colors": [
+    "#E00000",
+    "#FFFFFF"
+  ],
+  "code": "IMP",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Frei Epifânio d'Abadia",
+    "city": "Imperatriz",
+    "capacity": 12500,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_imperatriz_coach",
+    "name": "P. Pacheco",
+    "age": 55,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_imperatriz_p1",
+      "name": "R. Clayton",
+      "fullName": "R. Clayton",
+      "age": 31,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.4,
+        "jump": 1,
+        "decisions": 1.4,
+        "composure": 2,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p2",
+      "name": "C. Lime",
+      "fullName": "C. Lime",
+      "age": 22,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.7,
+        "jump": 1.1,
+        "decisions": 0,
+        "composure": 1.1,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p3",
+      "name": "D. Guth",
+      "fullName": "D. Guth",
+      "age": 22,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.1,
+        "jump": 1.3,
+        "decisions": 0.7,
+        "composure": 0.6,
+        "flair": 0,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p4",
+      "name": "I. Tiago",
+      "fullName": "I. Tiago",
+      "age": 20,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.2,
+        "finishing": 0.1,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 0.2,
+        "tackling": 1.7,
+        "pressing": 1,
+        "stamina": 0.6,
+        "heading": 1.9,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 0,
+        "flair": 0.6,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p5",
+      "name": "W. Ferrari",
+      "fullName": "W. Ferrari",
+      "age": 34,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.3,
+        "tackling": 0.9,
+        "pressing": 0.7,
+        "stamina": 0.7,
+        "heading": 1.1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.9,
+        "flair": 0,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p6",
+      "name": "U. Wingert",
+      "fullName": "U. Wingert",
+      "age": 19,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.5,
+        "acceleration": 0.6,
+        "tackling": 0.9,
+        "pressing": 0.3,
+        "stamina": 0.8,
+        "heading": 0.5,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p7",
+      "name": "J. Clóvis",
+      "fullName": "J. Clóvis",
+      "age": 26,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.3,
+        "dribbling": 0,
+        "speed": 1.1,
+        "acceleration": 0.5,
+        "tackling": 0.6,
+        "pressing": 0.7,
+        "stamina": 0.6,
+        "heading": 1.2,
+        "strength": 1.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 2,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p8",
+      "name": "E. Mec",
+      "fullName": "E. Mec",
+      "age": 28,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.4,
+        "finishing": 0.4,
+        "dribbling": 0.3,
+        "speed": 1.3,
+        "acceleration": 1.1,
+        "tackling": 1.3,
+        "pressing": 0.4,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 1.7,
+        "flair": 0.4,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p9",
+      "name": "M. Lucio",
+      "fullName": "M. Lucio",
+      "age": 32,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 1.3,
+        "acceleration": 0.4,
+        "tackling": 0.6,
+        "pressing": 0.2,
+        "stamina": 1.2,
+        "heading": 0.4,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 2.2,
+        "flair": 0.6,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p10",
+      "name": "M. Papagaio",
+      "fullName": "M. Papagaio",
+      "age": 22,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.2,
+        "speed": 1.8,
+        "acceleration": 1.1,
+        "tackling": 0.1,
+        "pressing": 0.3,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 1.2,
+        "flair": 0.9,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p11",
+      "name": "Y. Jardel",
+      "fullName": "Y. Jardel",
+      "age": 20,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.6,
+        "acceleration": 1.7,
+        "tackling": 0.5,
+        "pressing": 1.1,
+        "stamina": 1.3,
+        "heading": 0.6,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p12",
+      "name": "L. Preis",
+      "fullName": "L. Preis",
+      "age": 30,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 0.9,
+        "finishing": 0.3,
+        "dribbling": 0.8,
+        "speed": 0.6,
+        "acceleration": 0.5,
+        "tackling": 2.1,
+        "pressing": 1.6,
+        "stamina": 1.1,
+        "heading": 1.2,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0.3,
+        "decisions": 2.8,
+        "composure": 2.4,
+        "flair": 0.8,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p13",
+      "name": "M. Mourão",
+      "fullName": "M. Mourão",
+      "age": 34,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 1.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.6,
+        "acceleration": 0,
+        "tackling": 0.1,
+        "pressing": 0.8,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 1,
+        "flair": 1,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p14",
+      "name": "D. Darlisson",
+      "fullName": "D. Darlisson",
+      "age": 24,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 1.3,
+        "finishing": 0.1,
+        "dribbling": 0,
+        "speed": 0.6,
+        "acceleration": 0.7,
+        "tackling": 0.8,
+        "pressing": 0.7,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.3,
+        "flair": 0.5,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p15",
+      "name": "C. Galo",
+      "fullName": "C. Galo",
+      "age": 21,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1.1,
+        "finishing": 0.5,
+        "dribbling": 0.2,
+        "speed": 0.9,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 1,
+        "stamina": 1.4,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.9,
+        "flair": 0.8,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p16",
+      "name": "J. Vini",
+      "fullName": "J. Vini",
+      "age": 18,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 1.4,
+        "finishing": 0.6,
+        "dribbling": 1,
+        "speed": 1.6,
+        "acceleration": 0.6,
+        "tackling": 1.9,
+        "pressing": 0.4,
+        "stamina": 1.8,
+        "heading": 1.1,
+        "strength": 1,
+        "reflex": 0.5,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 0.9,
+        "flair": 0.7,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p17",
+      "name": "B. Willie",
+      "fullName": "B. Willie",
+      "age": 19,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.8,
+        "finishing": 0.6,
+        "dribbling": 0.9,
+        "speed": 1.1,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 0.7,
+        "flair": 0.3,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p18",
+      "name": "A. Marquinho",
+      "fullName": "A. Marquinho",
+      "age": 22,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 1,
+        "finishing": 0.8,
+        "dribbling": 1.1,
+        "speed": 1.2,
+        "acceleration": 0.8,
+        "tackling": 0.4,
+        "pressing": 0,
+        "stamina": 0.9,
+        "heading": 0.3,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 0.3,
+        "flair": 1,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p19",
+      "name": "K. Maracás",
+      "fullName": "K. Maracás",
+      "age": 34,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.5,
+        "finishing": 0.4,
+        "dribbling": 1,
+        "speed": 0.7,
+        "acceleration": 1.1,
+        "tackling": 0.1,
+        "pressing": 1.8,
+        "stamina": 1.4,
+        "heading": 0.5,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.7,
+        "flair": 1,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p20",
+      "name": "B. Landerson",
+      "fullName": "B. Landerson",
+      "age": 20,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.8,
+        "finishing": 1.8,
+        "dribbling": 0.8,
+        "speed": 1.6,
+        "acceleration": 1.5,
+        "tackling": 0.6,
+        "pressing": 1.2,
+        "stamina": 1.4,
+        "heading": 2.1,
+        "strength": 2,
+        "reflex": 0,
+        "jump": 0.3,
+        "decisions": 1.5,
+        "composure": 1.6,
+        "flair": 0.1,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p21",
+      "name": "M. Eguinaldo",
+      "fullName": "M. Eguinaldo",
+      "age": 25,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.7,
+        "finishing": 1,
+        "dribbling": 0.7,
+        "speed": 1.4,
+        "acceleration": 1.2,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 1.2,
+        "heading": 1.7,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1,
+        "flair": 0.9,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p22",
+      "name": "J. Pará",
+      "fullName": "J. Pará",
+      "age": 22,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.1,
+        "finishing": 1.3,
+        "dribbling": 0.9,
+        "speed": 0.5,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0.3,
+        "stamina": 0.6,
+        "heading": 0.9,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 1.7,
+        "flair": 0.4,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p23",
+      "name": "C. Pedro",
+      "fullName": "C. Pedro",
+      "age": 28,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 1,
+        "finishing": 1.3,
+        "dribbling": 1.9,
+        "speed": 1.1,
+        "acceleration": 1.1,
+        "tackling": 0.1,
+        "pressing": 0,
+        "stamina": 0.9,
+        "heading": 0.6,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 2.8,
+        "flair": 1.9,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p24",
+      "name": "R. Becker",
+      "fullName": "R. Becker",
+      "age": 31,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.5,
+        "finishing": 1.6,
+        "dribbling": 1.5,
+        "speed": 0.9,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 1.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2.3,
+        "flair": 1.7,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p25",
+      "name": "T. Costa",
+      "fullName": "T. Costa",
+      "age": 24,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 1.1,
+        "finishing": 1.8,
+        "dribbling": 2,
+        "speed": 0.6,
+        "acceleration": 0.6,
+        "tackling": 0.3,
+        "pressing": 0.5,
+        "stamina": 0.9,
+        "heading": 0.8,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.5,
+        "flair": 2.2,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_imperatriz_p26",
+      "name": "E. Tetê",
+      "fullName": "E. Tetê",
+      "age": 27,
+      "squadId": "br_imperatriz",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1.4,
+        "finishing": 0.8,
+        "dribbling": 1.6,
+        "speed": 1.1,
+        "acceleration": 2,
+        "tackling": 0,
+        "pressing": 0.7,
+        "stamina": 0.8,
+        "heading": 0.2,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.5,
+        "flair": 1.4,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

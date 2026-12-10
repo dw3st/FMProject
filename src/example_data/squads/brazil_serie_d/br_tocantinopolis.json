@@ -1,0 +1,971 @@
+{
+  "id": "br_tocantinopolis",
+  "slug": "br_tocantinopolis",
+  "name": "Tocantinópolis",
+  "shortName": "TOC",
+  "colors": [
+    "#005829",
+    "#FFFFFF"
+  ],
+  "code": "TOC",
+  "country": "Brazil",
+  "venue": {
+    "name": "Ribeirão",
+    "city": "Tocantinópolis",
+    "capacity": 8000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_tocantinopolis_coach",
+    "name": "E. Halls",
+    "age": 56,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_tocantinopolis_p1",
+      "name": "A. Esser",
+      "fullName": "A. Esser",
+      "age": 33,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.8,
+        "jump": 2.1,
+        "decisions": 1.2,
+        "composure": 1.1,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p2",
+      "name": "B. Marcos",
+      "fullName": "B. Marcos",
+      "age": 24,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.5,
+        "jump": 0.5,
+        "decisions": 0.8,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p3",
+      "name": "R. Ricardo",
+      "fullName": "R. Ricardo",
+      "age": 30,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1,
+        "jump": 0.8,
+        "decisions": 0.3,
+        "composure": 0.4,
+        "flair": 0.2,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p4",
+      "name": "F. Veronez",
+      "fullName": "F. Veronez",
+      "age": 18,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.8,
+        "pressing": 0,
+        "stamina": 0.9,
+        "heading": 1.1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p5",
+      "name": "M. Railan",
+      "fullName": "M. Railan",
+      "age": 29,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 1.4,
+        "tackling": 0.8,
+        "pressing": 0.7,
+        "stamina": 0.2,
+        "heading": 1.1,
+        "strength": 1.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 1.5,
+        "flair": 0.2,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p6",
+      "name": "F. Volpi",
+      "fullName": "F. Volpi",
+      "age": 23,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 0.6,
+        "tackling": 1,
+        "pressing": 0.6,
+        "stamina": 0.6,
+        "heading": 1.1,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p7",
+      "name": "D. Samuel",
+      "fullName": "D. Samuel",
+      "age": 27,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 1,
+        "finishing": 0.5,
+        "dribbling": 0.4,
+        "speed": 0.9,
+        "acceleration": 0.9,
+        "tackling": 2.1,
+        "pressing": 1.3,
+        "stamina": 1,
+        "heading": 1.5,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 0.6,
+        "flair": 0.5,
+        "anticipation": 2.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p8",
+      "name": "Y. Taylor",
+      "fullName": "Y. Taylor",
+      "age": 18,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.4,
+        "finishing": 0.2,
+        "dribbling": 0.8,
+        "speed": 0.6,
+        "acceleration": 1.5,
+        "tackling": 0.8,
+        "pressing": 0.9,
+        "stamina": 2.3,
+        "heading": 0,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.3,
+        "flair": 1.1,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p9",
+      "name": "J. Alcides",
+      "fullName": "J. Alcides",
+      "age": 32,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1,
+        "acceleration": 1.4,
+        "tackling": 0.4,
+        "pressing": 0.4,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.4,
+        "flair": 0.9,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p10",
+      "name": "M. Marcelinho",
+      "fullName": "M. Marcelinho",
+      "age": 27,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.7,
+        "finishing": 0.3,
+        "dribbling": 1,
+        "speed": 1,
+        "acceleration": 2.1,
+        "tackling": 1.1,
+        "pressing": 1,
+        "stamina": 1.2,
+        "heading": 0.5,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 1.1,
+        "flair": 0.4,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p11",
+      "name": "F. Rokenedy",
+      "fullName": "F. Rokenedy",
+      "age": 30,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.5,
+        "finishing": 0.3,
+        "dribbling": 1.4,
+        "speed": 0.8,
+        "acceleration": 1.2,
+        "tackling": 1.3,
+        "pressing": 1.9,
+        "stamina": 1.7,
+        "heading": 0.4,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.6,
+        "flair": 1.2,
+        "anticipation": 2.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p12",
+      "name": "J. Giovane",
+      "fullName": "J. Giovane",
+      "age": 20,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 0,
+        "acceleration": 0.3,
+        "tackling": 1.2,
+        "pressing": 1.3,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.6,
+        "flair": 1.1,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p13",
+      "name": "M. Dias",
+      "fullName": "M. Dias",
+      "age": 32,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0.6,
+        "acceleration": 0.5,
+        "tackling": 1,
+        "pressing": 1,
+        "stamina": 1.2,
+        "heading": 1.3,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.9,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p14",
+      "name": "T. Newton",
+      "fullName": "T. Newton",
+      "age": 20,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.9,
+        "finishing": 0.3,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.5,
+        "tackling": 0.4,
+        "pressing": 0.7,
+        "stamina": 1.4,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 1.3,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p15",
+      "name": "S. Joaquim",
+      "fullName": "S. Joaquim",
+      "age": 19,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 0.9,
+        "finishing": 0.3,
+        "dribbling": 0.3,
+        "speed": 0.1,
+        "acceleration": 1.4,
+        "tackling": 0.6,
+        "pressing": 0.8,
+        "stamina": 0.7,
+        "heading": 0.4,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.9,
+        "flair": 1.6,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p16",
+      "name": "L. Hyoran",
+      "fullName": "L. Hyoran",
+      "age": 33,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.7,
+        "finishing": 0.3,
+        "dribbling": 0.4,
+        "speed": 1.2,
+        "acceleration": 0.6,
+        "tackling": 0.8,
+        "pressing": 0.8,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.3,
+        "flair": 0.6,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p17",
+      "name": "W. Patryck",
+      "fullName": "W. Patryck",
+      "age": 28,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 1.2,
+        "finishing": 0.7,
+        "dribbling": 1,
+        "speed": 0,
+        "acceleration": 0.7,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0.2,
+        "strength": 0.1,
+        "reflex": 0.3,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.6,
+        "flair": 1,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p18",
+      "name": "W. Hanri",
+      "fullName": "W. Hanri",
+      "age": 33,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.6,
+        "finishing": 0.3,
+        "dribbling": 1.6,
+        "speed": 1.5,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 1.9,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.2,
+        "composure": 2.1,
+        "flair": 0.5,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p19",
+      "name": "K. Safira",
+      "fullName": "K. Safira",
+      "age": 24,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.8,
+        "finishing": 0.7,
+        "dribbling": 1.8,
+        "speed": 0.7,
+        "acceleration": 2,
+        "tackling": 0.1,
+        "pressing": 0.8,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.6,
+        "flair": 1.5,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p20",
+      "name": "J. Hernani",
+      "fullName": "J. Hernani",
+      "age": 23,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0,
+        "finishing": 1.2,
+        "dribbling": 1,
+        "speed": 0.9,
+        "acceleration": 1.6,
+        "tackling": 0.4,
+        "pressing": 1.3,
+        "stamina": 0.4,
+        "heading": 1,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.3,
+        "flair": 1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p21",
+      "name": "P. Baiano",
+      "fullName": "P. Baiano",
+      "age": 25,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 2.2,
+        "dribbling": 0.7,
+        "speed": 1,
+        "acceleration": 1,
+        "tackling": 0.7,
+        "pressing": 0.8,
+        "stamina": 1.4,
+        "heading": 1.8,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 1.9,
+        "flair": 0.5,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p22",
+      "name": "W. Roberto",
+      "fullName": "W. Roberto",
+      "age": 32,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.8,
+        "finishing": 0.7,
+        "dribbling": 0.9,
+        "speed": 1.6,
+        "acceleration": 0.9,
+        "tackling": 0.2,
+        "pressing": 1.1,
+        "stamina": 0,
+        "heading": 1.8,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 1.3,
+        "composure": 2,
+        "flair": 1.1,
+        "anticipation": 2.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p23",
+      "name": "E. Michael",
+      "fullName": "E. Michael",
+      "age": 28,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 1,
+        "finishing": 0.4,
+        "dribbling": 2,
+        "speed": 1.2,
+        "acceleration": 1.4,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.3,
+        "flair": 2.4,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p24",
+      "name": "D. Rodrigo",
+      "fullName": "D. Rodrigo",
+      "age": 25,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.3,
+        "finishing": 0.3,
+        "dribbling": 0,
+        "speed": 2,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.3,
+        "flair": 1,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p25",
+      "name": "A. Camargo",
+      "fullName": "A. Camargo",
+      "age": 24,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 2.1,
+        "finishing": 1.3,
+        "dribbling": 2,
+        "speed": 1.5,
+        "acceleration": 1.5,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 1.5,
+        "heading": 0.1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.9,
+        "flair": 1.8,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tocantinopolis_p26",
+      "name": "S. Chico",
+      "fullName": "S. Chico",
+      "age": 22,
+      "squadId": "br_tocantinopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0.3,
+        "dribbling": 0.2,
+        "speed": 0.8,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 1.9,
+        "flair": 0.7,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

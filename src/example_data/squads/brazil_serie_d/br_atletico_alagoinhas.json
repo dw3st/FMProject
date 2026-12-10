@@ -1,0 +1,971 @@
+{
+  "id": "br_atletico_alagoinhas",
+  "slug": "br_atletico_alagoinhas",
+  "name": "Atlético de Alagoinhas",
+  "shortName": "AAL",
+  "colors": [
+    "#000000",
+    "#C8102E"
+  ],
+  "code": "AAL",
+  "country": "Brazil",
+  "venue": {
+    "name": "Carneirão",
+    "city": "Alagoinhas",
+    "capacity": 18000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_atletico_alagoinhas_coach",
+    "name": "J. Poniewas",
+    "age": 53,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_atletico_alagoinhas_p1",
+      "name": "A. Windson",
+      "fullName": "A. Windson",
+      "age": 28,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.3,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.7,
+        "jump": 0.8,
+        "decisions": 1.2,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p2",
+      "name": "M. Paula",
+      "fullName": "M. Paula",
+      "age": 27,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.2,
+        "jump": 0.7,
+        "decisions": 0.2,
+        "composure": 1.3,
+        "flair": 0,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p3",
+      "name": "A. Allan",
+      "fullName": "A. Allan",
+      "age": 22,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.7,
+        "jump": 1.1,
+        "decisions": 0.3,
+        "composure": 0.3,
+        "flair": 0,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p4",
+      "name": "C. Jefferson",
+      "fullName": "C. Jefferson",
+      "age": 28,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.9,
+        "acceleration": 0.9,
+        "tackling": 1.1,
+        "pressing": 0.8,
+        "stamina": 0.9,
+        "heading": 0.5,
+        "strength": 1.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 1.2,
+        "flair": 0,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p5",
+      "name": "M. Callai",
+      "fullName": "M. Callai",
+      "age": 33,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1.8,
+        "finishing": 0.6,
+        "dribbling": 0.5,
+        "speed": 0.7,
+        "acceleration": 1.5,
+        "tackling": 2.6,
+        "pressing": 1.2,
+        "stamina": 2.2,
+        "heading": 1.9,
+        "strength": 1.1,
+        "reflex": 1,
+        "jump": 0.6,
+        "decisions": 2.3,
+        "composure": 1.8,
+        "flair": 1.2,
+        "anticipation": 2.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p6",
+      "name": "K. Gomes",
+      "fullName": "K. Gomes",
+      "age": 18,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.1,
+        "finishing": 0.1,
+        "dribbling": 0.2,
+        "speed": 0.4,
+        "acceleration": 1.1,
+        "tackling": 1,
+        "pressing": 0.4,
+        "stamina": 0,
+        "heading": 1.6,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.1,
+        "flair": 0.3,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p7",
+      "name": "I. Hulk",
+      "fullName": "I. Hulk",
+      "age": 33,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.9,
+        "finishing": 0.5,
+        "dribbling": 1.5,
+        "speed": 0.7,
+        "acceleration": 0.5,
+        "tackling": 2.5,
+        "pressing": 1.5,
+        "stamina": 1,
+        "heading": 1.7,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 2,
+        "flair": 1.5,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p8",
+      "name": "B. Mezenga",
+      "fullName": "B. Mezenga",
+      "age": 33,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.6,
+        "finishing": 0.2,
+        "dribbling": 0.2,
+        "speed": 1.3,
+        "acceleration": 1.7,
+        "tackling": 0.9,
+        "pressing": 0.7,
+        "stamina": 1.2,
+        "heading": 0.9,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.1,
+        "flair": 1,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p9",
+      "name": "H. Cavalheira",
+      "fullName": "H. Cavalheira",
+      "age": 34,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.1,
+        "acceleration": 1.1,
+        "tackling": 0.1,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.3,
+        "flair": 0.1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p10",
+      "name": "M. Carioca",
+      "fullName": "M. Carioca",
+      "age": 23,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0.8,
+        "speed": 1.8,
+        "acceleration": 1.2,
+        "tackling": 0.8,
+        "pressing": 1,
+        "stamina": 2,
+        "heading": 1.6,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 0.5,
+        "flair": 1.3,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p11",
+      "name": "J. Francisco",
+      "fullName": "J. Francisco",
+      "age": 22,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.6,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 1.5,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0.7,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p12",
+      "name": "W. Thiaguinho",
+      "fullName": "W. Thiaguinho",
+      "age": 24,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.8,
+        "vision": 0.8,
+        "finishing": 0.3,
+        "dribbling": 0.9,
+        "speed": 0.3,
+        "acceleration": 0.2,
+        "tackling": 1,
+        "pressing": 1.6,
+        "stamina": 1.4,
+        "heading": 1.3,
+        "strength": 1.9,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.1,
+        "flair": 0.6,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p13",
+      "name": "G. Landerson",
+      "fullName": "G. Landerson",
+      "age": 22,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 1.5,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 0.1,
+        "acceleration": 0.5,
+        "tackling": 0.7,
+        "pressing": 1.4,
+        "stamina": 1.7,
+        "heading": 1,
+        "strength": 1.2,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 2.2,
+        "composure": 1,
+        "flair": 1,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p14",
+      "name": "P. Caito",
+      "fullName": "P. Caito",
+      "age": 20,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 1.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.5,
+        "tackling": 0.5,
+        "pressing": 0.6,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0,
+        "flair": 0.3,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p15",
+      "name": "L. Luann",
+      "fullName": "L. Luann",
+      "age": 25,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 1.4,
+        "finishing": 1.2,
+        "dribbling": 0.4,
+        "speed": 1.8,
+        "acceleration": 0.8,
+        "tackling": 1.1,
+        "pressing": 1.1,
+        "stamina": 1.4,
+        "heading": 1.2,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.7,
+        "flair": 0.5,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p16",
+      "name": "H. Felipinho",
+      "fullName": "H. Felipinho",
+      "age": 23,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.1,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 0.6,
+        "acceleration": 0.7,
+        "tackling": 0.9,
+        "pressing": 0.8,
+        "stamina": 1,
+        "heading": 0.4,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 1.4,
+        "composure": 1,
+        "flair": 0.5,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p17",
+      "name": "M. Berguinho",
+      "fullName": "M. Berguinho",
+      "age": 31,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 1.9,
+        "finishing": 1,
+        "dribbling": 1.1,
+        "speed": 0.4,
+        "acceleration": 0.1,
+        "tackling": 0.1,
+        "pressing": 0,
+        "stamina": 0.3,
+        "heading": 0.1,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.5,
+        "composure": 2,
+        "flair": 1.3,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p18",
+      "name": "F. Richardson",
+      "fullName": "F. Richardson",
+      "age": 23,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.6,
+        "finishing": 0.1,
+        "dribbling": 0.2,
+        "speed": 1.1,
+        "acceleration": 1.1,
+        "tackling": 0.1,
+        "pressing": 0.7,
+        "stamina": 1.7,
+        "heading": 0.9,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0.5,
+        "decisions": 1,
+        "composure": 0.5,
+        "flair": 0.6,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p19",
+      "name": "D. Shinyashiki",
+      "fullName": "D. Shinyashiki",
+      "age": 31,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.5,
+        "finishing": 0.1,
+        "dribbling": 1,
+        "speed": 1,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 1.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 2.7,
+        "flair": 0.8,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p20",
+      "name": "V. Leonardo",
+      "fullName": "V. Leonardo",
+      "age": 33,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 0,
+        "heading": 0.2,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 0.5,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p21",
+      "name": "A. Lulinha",
+      "fullName": "A. Lulinha",
+      "age": 26,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.9,
+        "finishing": 1.7,
+        "dribbling": 1.7,
+        "speed": 1.4,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 1,
+        "stamina": 0,
+        "heading": 1.4,
+        "strength": 1.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 2.1,
+        "flair": 0.3,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p22",
+      "name": "L. Andrew",
+      "fullName": "L. Andrew",
+      "age": 28,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.8,
+        "finishing": 1.5,
+        "dribbling": 0.9,
+        "speed": 2.2,
+        "acceleration": 1.1,
+        "tackling": 0.5,
+        "pressing": 1.3,
+        "stamina": 1.1,
+        "heading": 1.3,
+        "strength": 1,
+        "reflex": 0.7,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.8,
+        "flair": 0,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p23",
+      "name": "C. Murilo",
+      "fullName": "C. Murilo",
+      "age": 26,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 0.9,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.3,
+        "flair": 0.3,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p24",
+      "name": "H. Campos",
+      "fullName": "H. Campos",
+      "age": 32,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 2.1,
+        "vision": 1.4,
+        "finishing": 1.5,
+        "dribbling": 1.8,
+        "speed": 1.9,
+        "acceleration": 2.5,
+        "tackling": 1,
+        "pressing": 1.4,
+        "stamina": 1.5,
+        "heading": 1,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0.3,
+        "decisions": 2.2,
+        "composure": 2.7,
+        "flair": 1.5,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p25",
+      "name": "J. Thalles",
+      "fullName": "J. Thalles",
+      "age": 20,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.8,
+        "vision": 0.7,
+        "finishing": 0.9,
+        "dribbling": 1.9,
+        "speed": 1.3,
+        "acceleration": 1.3,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1,
+        "heading": 0.8,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 1.1,
+        "composure": 0.9,
+        "flair": 1.5,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_atletico_alagoinhas_p26",
+      "name": "N. Robert",
+      "fullName": "N. Robert",
+      "age": 27,
+      "squadId": "br_atletico_alagoinhas",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.9,
+        "finishing": 1.6,
+        "dribbling": 0.6,
+        "speed": 2,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 1.1,
+        "stamina": 1.4,
+        "heading": 0.8,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.8,
+        "flair": 1,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

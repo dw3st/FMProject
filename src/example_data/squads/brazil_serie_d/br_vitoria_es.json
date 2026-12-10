@@ -1,0 +1,971 @@
+{
+  "id": "br_vitoria_es",
+  "slug": "br_vitoria_es",
+  "name": "Vitória-ES",
+  "shortName": "VIT",
+  "colors": [
+    "#0033A0",
+    "#FFFFFF"
+  ],
+  "code": "VIT",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Salvador Costa",
+    "city": "Vitória",
+    "capacity": 5800,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_vitoria_es_coach",
+    "name": "E. Coni",
+    "age": 44,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_vitoria_es_p1",
+      "name": "J. Marcondes",
+      "fullName": "J. Marcondes",
+      "age": 33,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.6,
+        "jump": 0.8,
+        "decisions": 1.4,
+        "composure": 1.6,
+        "flair": 0.2,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p2",
+      "name": "I. Vidotto",
+      "fullName": "I. Vidotto",
+      "age": 29,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.1,
+        "finishing": 0.2,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 0.3,
+        "tackling": 0.5,
+        "pressing": 0,
+        "stamina": 0.6,
+        "heading": 0.6,
+        "strength": 1.2,
+        "reflex": 1.5,
+        "jump": 1.6,
+        "decisions": 1.2,
+        "composure": 2.5,
+        "flair": 0.3,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p3",
+      "name": "B. Liziero",
+      "fullName": "B. Liziero",
+      "age": 23,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.9,
+        "jump": 0.9,
+        "decisions": 0,
+        "composure": 0,
+        "flair": 0.5,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p4",
+      "name": "H. Vinícius",
+      "fullName": "H. Vinícius",
+      "age": 24,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 0.3,
+        "acceleration": 0.9,
+        "tackling": 1,
+        "pressing": 0.9,
+        "stamina": 1.1,
+        "heading": 1.8,
+        "strength": 1.2,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.1,
+        "flair": 0.8,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p5",
+      "name": "J. Allan",
+      "fullName": "J. Allan",
+      "age": 28,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.4,
+        "finishing": 0.9,
+        "dribbling": 0.4,
+        "speed": 1.5,
+        "acceleration": 0.3,
+        "tackling": 1.1,
+        "pressing": 1.5,
+        "stamina": 0.7,
+        "heading": 1.9,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.5,
+        "flair": 0.4,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p6",
+      "name": "L. Alan",
+      "fullName": "L. Alan",
+      "age": 31,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 0.9,
+        "acceleration": 1.5,
+        "tackling": 1.5,
+        "pressing": 0.5,
+        "stamina": 1.2,
+        "heading": 1.6,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 2,
+        "flair": 0.5,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p7",
+      "name": "Y. Lucas",
+      "fullName": "Y. Lucas",
+      "age": 29,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1,
+        "finishing": 0.3,
+        "dribbling": 0.7,
+        "speed": 1.1,
+        "acceleration": 1.1,
+        "tackling": 1.2,
+        "pressing": 1,
+        "stamina": 0.9,
+        "heading": 1.4,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0.7,
+        "decisions": 2.5,
+        "composure": 2.2,
+        "flair": 0.8,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p8",
+      "name": "N. Gegê",
+      "fullName": "N. Gegê",
+      "age": 30,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.5,
+        "finishing": 0.3,
+        "dribbling": 0.2,
+        "speed": 1.3,
+        "acceleration": 0.9,
+        "tackling": 1.1,
+        "pressing": 0.9,
+        "stamina": 1.1,
+        "heading": 1.2,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.9,
+        "flair": 0.7,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p9",
+      "name": "R. Richardson",
+      "fullName": "R. Richardson",
+      "age": 22,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 1.1,
+        "finishing": 0.1,
+        "dribbling": 0.2,
+        "speed": 1.4,
+        "acceleration": 2,
+        "tackling": 0.7,
+        "pressing": 0.6,
+        "stamina": 1.2,
+        "heading": 0.6,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0,
+        "flair": 0.5,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p10",
+      "name": "B. Jair",
+      "fullName": "B. Jair",
+      "age": 25,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.6,
+        "acceleration": 0,
+        "tackling": 0.2,
+        "pressing": 0.1,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.2,
+        "flair": 0.5,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p11",
+      "name": "C. Milioransa",
+      "fullName": "C. Milioransa",
+      "age": 24,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.8,
+        "speed": 0.7,
+        "acceleration": 1.1,
+        "tackling": 0.6,
+        "pressing": 0.3,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.9,
+        "flair": 0.8,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p12",
+      "name": "V. Vareta",
+      "fullName": "V. Vareta",
+      "age": 34,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.8,
+        "speed": 1,
+        "acceleration": 0,
+        "tackling": 1.8,
+        "pressing": 0.7,
+        "stamina": 1.2,
+        "heading": 0.8,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 3.1,
+        "flair": 0.8,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p13",
+      "name": "A. Jordi",
+      "fullName": "A. Jordi",
+      "age": 28,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 2.7,
+        "vision": 1.5,
+        "finishing": 0.9,
+        "dribbling": 0.5,
+        "speed": 0.2,
+        "acceleration": 1.1,
+        "tackling": 1.3,
+        "pressing": 1.7,
+        "stamina": 1.9,
+        "heading": 1,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.9,
+        "composure": 2.3,
+        "flair": 1.2,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p14",
+      "name": "J. Kaká",
+      "fullName": "J. Kaká",
+      "age": 20,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 2.2,
+        "vision": 1.1,
+        "finishing": 1.4,
+        "dribbling": 0.6,
+        "speed": 0.3,
+        "acceleration": 0.9,
+        "tackling": 2.1,
+        "pressing": 1.4,
+        "stamina": 2.1,
+        "heading": 0.4,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.2,
+        "flair": 1.4,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p15",
+      "name": "C. Junior",
+      "fullName": "C. Junior",
+      "age": 22,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.4,
+        "finishing": 0.5,
+        "dribbling": 0.4,
+        "speed": 0.9,
+        "acceleration": 1.3,
+        "tackling": 2.1,
+        "pressing": 1.3,
+        "stamina": 2.1,
+        "heading": 1,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0.4,
+        "decisions": 0.9,
+        "composure": 0.5,
+        "flair": 1.7,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p16",
+      "name": "N. Radija",
+      "fullName": "N. Radija",
+      "age": 19,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.8,
+        "finishing": 0.5,
+        "dribbling": 0.3,
+        "speed": 0.2,
+        "acceleration": 0.3,
+        "tackling": 0.5,
+        "pressing": 1.2,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.3,
+        "flair": 0.5,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p17",
+      "name": "J. Juba",
+      "fullName": "J. Juba",
+      "age": 32,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1,
+        "finishing": 1.2,
+        "dribbling": 0.2,
+        "speed": 0,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 2.1,
+        "flair": 0.2,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p18",
+      "name": "R. Carlinhos",
+      "fullName": "R. Carlinhos",
+      "age": 24,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 2.1,
+        "finishing": 1.1,
+        "dribbling": 0.9,
+        "speed": 2.4,
+        "acceleration": 3.4,
+        "tackling": 1.2,
+        "pressing": 1.4,
+        "stamina": 1.3,
+        "heading": 1,
+        "strength": 1.2,
+        "reflex": 0.9,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.6,
+        "flair": 1.2,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p19",
+      "name": "A. Porfirio",
+      "fullName": "A. Porfirio",
+      "age": 30,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 1.2,
+        "finishing": 0.6,
+        "dribbling": 1,
+        "speed": 1.6,
+        "acceleration": 1.6,
+        "tackling": 0.4,
+        "pressing": 0.7,
+        "stamina": 1.4,
+        "heading": 0.6,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 2.6,
+        "flair": 0.7,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p20",
+      "name": "V. Tadeu",
+      "fullName": "V. Tadeu",
+      "age": 34,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.2,
+        "finishing": 0.7,
+        "dribbling": 0.3,
+        "speed": 1.4,
+        "acceleration": 1,
+        "tackling": 0.3,
+        "pressing": 0.8,
+        "stamina": 0.4,
+        "heading": 0.4,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 2.1,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p21",
+      "name": "J. Melk",
+      "fullName": "J. Melk",
+      "age": 20,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.5,
+        "finishing": 1.2,
+        "dribbling": 1.8,
+        "speed": 1.4,
+        "acceleration": 1.4,
+        "tackling": 0.8,
+        "pressing": 1.5,
+        "stamina": 1.3,
+        "heading": 0.3,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.1,
+        "flair": 1,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p22",
+      "name": "C. Weverton",
+      "fullName": "C. Weverton",
+      "age": 26,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 1,
+        "finishing": 1.3,
+        "dribbling": 0.5,
+        "speed": 1.3,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 1.3,
+        "stamina": 2.1,
+        "heading": 2.3,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.4,
+        "flair": 0.8,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p23",
+      "name": "C. Boza",
+      "fullName": "C. Boza",
+      "age": 19,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.7,
+        "finishing": 0.2,
+        "dribbling": 2.5,
+        "speed": 0.8,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0.3,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.7,
+        "flair": 1.2,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p24",
+      "name": "J. Couto",
+      "fullName": "J. Couto",
+      "age": 31,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 1.4,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.2,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.6,
+        "flair": 0.2,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p25",
+      "name": "M. Enzo",
+      "fullName": "M. Enzo",
+      "age": 20,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.7,
+        "finishing": 0.8,
+        "dribbling": 1.9,
+        "speed": 2.6,
+        "acceleration": 1.5,
+        "tackling": 0.8,
+        "pressing": 0.9,
+        "stamina": 0.6,
+        "heading": 0.6,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.6,
+        "flair": 1.5,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_vitoria_es_p26",
+      "name": "F. Mateuzinho",
+      "fullName": "F. Mateuzinho",
+      "age": 25,
+      "squadId": "br_vitoria_es",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 2.1,
+        "vision": 0.8,
+        "finishing": 1.9,
+        "dribbling": 1.5,
+        "speed": 1.6,
+        "acceleration": 2.2,
+        "tackling": 1,
+        "pressing": 0.8,
+        "stamina": 1.8,
+        "heading": 0.5,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0.8,
+        "decisions": 2.1,
+        "composure": 1.9,
+        "flair": 1.2,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

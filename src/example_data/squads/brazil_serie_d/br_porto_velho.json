@@ -1,0 +1,971 @@
+{
+  "id": "br_porto_velho",
+  "slug": "br_porto_velho",
+  "name": "Porto Velho",
+  "shortName": "POV",
+  "colors": [
+    "#0047AB",
+    "#FFFFFF"
+  ],
+  "code": "POV",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Aluízio Ferreira",
+    "city": "Porto Velho",
+    "capacity": 5000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_porto_velho_coach",
+    "name": "H. Barreto",
+    "age": 40,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_porto_velho_p1",
+      "name": "E. Aylon",
+      "fullName": "E. Aylon",
+      "age": 29,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.1,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.5,
+        "jump": 1.4,
+        "decisions": 0.9,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p2",
+      "name": "C. Kenedy",
+      "fullName": "C. Kenedy",
+      "age": 24,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.6,
+        "jump": 1.2,
+        "decisions": 0.6,
+        "composure": 0.5,
+        "flair": 0,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p3",
+      "name": "G. Rian",
+      "fullName": "G. Rian",
+      "age": 22,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0.5,
+        "decisions": 0.4,
+        "composure": 0.5,
+        "flair": 0.9,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p4",
+      "name": "S. Biro",
+      "fullName": "S. Biro",
+      "age": 32,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 1.5,
+        "pressing": 0,
+        "stamina": 0.4,
+        "heading": 0.5,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 2,
+        "flair": 0,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p5",
+      "name": "J. Joel",
+      "fullName": "J. Joel",
+      "age": 22,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 0.1,
+        "tackling": 1.8,
+        "pressing": 0.3,
+        "stamina": 0.1,
+        "heading": 0.2,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0.1,
+        "flair": 0.3,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p6",
+      "name": "S. Torrão",
+      "fullName": "S. Torrão",
+      "age": 20,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.7,
+        "finishing": 0.4,
+        "dribbling": 0,
+        "speed": 0.6,
+        "acceleration": 0.9,
+        "tackling": 1.4,
+        "pressing": 1.7,
+        "stamina": 0.6,
+        "heading": 1.8,
+        "strength": 1.5,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0,
+        "flair": 0.7,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p7",
+      "name": "E. Kaiki",
+      "fullName": "E. Kaiki",
+      "age": 33,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.3,
+        "acceleration": 1.1,
+        "tackling": 1.3,
+        "pressing": 1.9,
+        "stamina": 0.2,
+        "heading": 0.6,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0.4,
+        "decisions": 1.7,
+        "composure": 1.9,
+        "flair": 0,
+        "anticipation": 2.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p8",
+      "name": "L. Pavani",
+      "fullName": "L. Pavani",
+      "age": 26,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.1,
+        "finishing": 0.2,
+        "dribbling": 0.6,
+        "speed": 1.4,
+        "acceleration": 0,
+        "tackling": 1.6,
+        "pressing": 1,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.1,
+        "flair": 1.5,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p9",
+      "name": "R. Martins",
+      "fullName": "R. Martins",
+      "age": 19,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 0.8,
+        "acceleration": 0.6,
+        "tackling": 0.1,
+        "pressing": 0.5,
+        "stamina": 0.4,
+        "heading": 0.2,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.2,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p10",
+      "name": "M. Wenderson",
+      "fullName": "M. Wenderson",
+      "age": 19,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.7,
+        "finishing": 0.9,
+        "dribbling": 1.2,
+        "speed": 1.6,
+        "acceleration": 1.8,
+        "tackling": 1.5,
+        "pressing": 2,
+        "stamina": 1.7,
+        "heading": 0.8,
+        "strength": 1.2,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0.7,
+        "flair": 1,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p11",
+      "name": "A. Sabino",
+      "fullName": "A. Sabino",
+      "age": 30,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 1.1,
+        "finishing": 0.2,
+        "dribbling": 1.1,
+        "speed": 1.6,
+        "acceleration": 0.9,
+        "tackling": 0.8,
+        "pressing": 0.3,
+        "stamina": 1.2,
+        "heading": 0.9,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 2.1,
+        "flair": 0.7,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p12",
+      "name": "S. Vilela",
+      "fullName": "S. Vilela",
+      "age": 20,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.2,
+        "acceleration": 0,
+        "tackling": 0.7,
+        "pressing": 0.6,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.5,
+        "flair": 0.2,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p13",
+      "name": "H. Vitinho",
+      "fullName": "H. Vitinho",
+      "age": 29,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1.2,
+        "finishing": 0.2,
+        "dribbling": 0.7,
+        "speed": 1.2,
+        "acceleration": 0.3,
+        "tackling": 1.2,
+        "pressing": 2,
+        "stamina": 1.7,
+        "heading": 1.1,
+        "strength": 0.9,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 1.1,
+        "flair": 0,
+        "anticipation": 3.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p14",
+      "name": "M. Jonatan",
+      "fullName": "M. Jonatan",
+      "age": 28,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0.9,
+        "acceleration": 0.5,
+        "tackling": 0.1,
+        "pressing": 0.5,
+        "stamina": 1.3,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 2.4,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p15",
+      "name": "J. Carlos",
+      "fullName": "J. Carlos",
+      "age": 33,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.6,
+        "vision": 0.7,
+        "finishing": 0.4,
+        "dribbling": 0.5,
+        "speed": 0.7,
+        "acceleration": 1.3,
+        "tackling": 0.9,
+        "pressing": 1.2,
+        "stamina": 1.8,
+        "heading": 0,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.6,
+        "composure": 1.1,
+        "flair": 0.6,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p16",
+      "name": "V. Boza",
+      "fullName": "V. Boza",
+      "age": 24,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 1,
+        "finishing": 0.6,
+        "dribbling": 0.7,
+        "speed": 0.4,
+        "acceleration": 0.4,
+        "tackling": 0.3,
+        "pressing": 1.4,
+        "stamina": 0.4,
+        "heading": 0.5,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 0.9,
+        "flair": 0.9,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p17",
+      "name": "R. Petterson",
+      "fullName": "R. Petterson",
+      "age": 26,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 1.7,
+        "finishing": 0.3,
+        "dribbling": 0.9,
+        "speed": 0.5,
+        "acceleration": 0.1,
+        "tackling": 0.2,
+        "pressing": 0.1,
+        "stamina": 1.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.8,
+        "flair": 1.9,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p18",
+      "name": "J. Caue",
+      "fullName": "J. Caue",
+      "age": 31,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.2,
+        "speed": 0.5,
+        "acceleration": 1.6,
+        "tackling": 0.4,
+        "pressing": 0.5,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.3,
+        "flair": 0.6,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p19",
+      "name": "V. Kelven",
+      "fullName": "V. Kelven",
+      "age": 26,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 1,
+        "dribbling": 1.8,
+        "speed": 1.3,
+        "acceleration": 1.1,
+        "tackling": 0.6,
+        "pressing": 1,
+        "stamina": 1,
+        "heading": 0.6,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.2,
+        "flair": 2.4,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p20",
+      "name": "P. Albano",
+      "fullName": "P. Albano",
+      "age": 18,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.3,
+        "dribbling": 0.5,
+        "speed": 0.6,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0.9,
+        "stamina": 0.4,
+        "heading": 0.5,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.7,
+        "flair": 0,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p21",
+      "name": "L. Girotto",
+      "fullName": "L. Girotto",
+      "age": 25,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.8,
+        "dribbling": 1.1,
+        "speed": 0.7,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0.9,
+        "stamina": 0.9,
+        "heading": 1,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 0.5,
+        "flair": 0.7,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p22",
+      "name": "T. Muriel",
+      "fullName": "T. Muriel",
+      "age": 31,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.4,
+        "finishing": 0.9,
+        "dribbling": 1.6,
+        "speed": 1.9,
+        "acceleration": 1.2,
+        "tackling": 0.1,
+        "pressing": 1,
+        "stamina": 0.7,
+        "heading": 1.8,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0.3,
+        "decisions": 1.4,
+        "composure": 1.8,
+        "flair": 1.6,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p23",
+      "name": "V. Maracás",
+      "fullName": "V. Maracás",
+      "age": 21,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.7,
+        "finishing": 0.6,
+        "dribbling": 2.1,
+        "speed": 1.7,
+        "acceleration": 1.3,
+        "tackling": 0.3,
+        "pressing": 0.5,
+        "stamina": 0.7,
+        "heading": 0.3,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 1.5,
+        "flair": 3.2,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p24",
+      "name": "B. Urso",
+      "fullName": "B. Urso",
+      "age": 34,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.1,
+        "finishing": 0.1,
+        "dribbling": 1.1,
+        "speed": 1.1,
+        "acceleration": 0.2,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.1,
+        "flair": 0.9,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p25",
+      "name": "P. Eduardo",
+      "fullName": "P. Eduardo",
+      "age": 20,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.6,
+        "finishing": 0.5,
+        "dribbling": 1.3,
+        "speed": 1.4,
+        "acceleration": 0.3,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.9,
+        "flair": 1.1,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_porto_velho_p26",
+      "name": "A. Jamerson",
+      "fullName": "A. Jamerson",
+      "age": 25,
+      "squadId": "br_porto_velho",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.4,
+        "finishing": 0.7,
+        "dribbling": 1,
+        "speed": 1,
+        "acceleration": 1.6,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.4,
+        "flair": 0.7,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

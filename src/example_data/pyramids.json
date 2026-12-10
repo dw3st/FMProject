@@ -88,6 +88,16 @@
           {
             "leagueSlug": "brazil_serie_c",
             "promote": 4,
+            "relegate": 4
+          }
+        ]
+      },
+      {
+        "tier": 4,
+        "groups": [
+          {
+            "leagueSlug": "brazil_serie_d",
+            "promote": 4,
             "relegate": 0
           }
         ]

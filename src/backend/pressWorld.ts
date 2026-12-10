@@ -13,7 +13,7 @@ import {
 } from "@/Domain/press/effects";
 import { directorSpeaksToPress } from "@/Domain/responsibilities/director";
 import { buildConference, type ConferenceInput } from "@/Domain/press/questions";
-import { isRunIn, nextWinless, pickTrigger, postMatchTriggers, preMatchTriggers, zoneBoundaries } from "@/Domain/press/triggers";
+import { isKnockoutFixture, isRunIn, nextWinless, runInApplies, pickTrigger, postMatchTriggers, preMatchTriggers, zoneBoundaries } from "@/Domain/press/triggers";
 import { buildPressInviteMessage } from "@/Domain/inbox/inboxEvents";
 import type { BoardState } from "@/types/boardTypes";
 import type { Fixture, LeagueSeasonState } from "@/types/calendarTypes";
@@ -180,6 +180,7 @@ export async function pressDay(input: PressDayInput): Promise<PressDayResult> {
   // is never answerable on the match day itself; a game tomorrow gets no pre-match conference.
   const pre = await upcomingFixtures(input, [addDays(date, 2)]);
   let standings: StandingRow[] | null = null;
+  let leagueHasFormat: boolean | null = null;
   for (const f of pre) {
     const isLeague = f.competition === input.leagueSlug;
     if (isLeague && standings === null) standings = (await service.getLeagueStandings(saveId, input.leagueSlug)) ?? [];
@@ -193,10 +194,11 @@ export async function pressDay(input: PressDayInput): Promise<PressDayResult> {
       opponentIsLeader: isLeague && !!leader && leader.mp > 0 && leader.squadId === opponentId,
     });
     const stage = await stageOf(service, saveId, f.competition, f.round);
-    const knockout = !!f.knockout && (isCupSlug(f.competition) ? ["qf", "sf", "final"].includes(stage ?? "") : isContinentalSlug(f.competition));
+    const knockout = isKnockoutFixture(f, stage);
+    if (isLeague && leagueHasFormat === null) leagueHasFormat = !!(await service.getLeagueMeta(saveId, input.leagueSlug))?.format;
     // Rounds left in the club's league: from the season's round count (a rescheduled game may shift it by one).
     const roundsLeft = isLeague && input.leagueState ? input.leagueState.totalRounds - f.round + 1 : 0;
-    const runIn = isLeague && roundsLeft >= 1 && roundsLeft <= PRESS.RUN_IN_ROUNDS && isRunIn({
+    const runIn = isLeague && runInApplies(f, !!leagueHasFormat) && roundsLeft >= 1 && roundsLeft <= PRESS.RUN_IN_ROUNDS && isRunIn({
       table: table.map((r) => ({ squadId: r.squadId, points: r.pts })),
       myId: clubId, roundsLeft, boundaries: zoneBoundaries(input.leagueZones, table.length),
     });

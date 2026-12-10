@@ -1,0 +1,971 @@
+{
+  "id": "br_tirol",
+  "slug": "br_tirol",
+  "name": "Tirol",
+  "shortName": "TIR",
+  "colors": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "code": "TIR",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Presidente Vargas",
+    "city": "Fortaleza",
+    "capacity": 20600,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_tirol_coach",
+    "name": "J. Cacho",
+    "age": 59,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_tirol_p1",
+      "name": "B. Rodinei",
+      "fullName": "B. Rodinei",
+      "age": 20,
+      "squadId": "br_tirol",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.3,
+        "jump": 0.9,
+        "decisions": 0,
+        "composure": 0.7,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p2",
+      "name": "S. Xande",
+      "fullName": "S. Xande",
+      "age": 30,
+      "squadId": "br_tirol",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.4,
+        "jump": 1.2,
+        "decisions": 0.5,
+        "composure": 0.9,
+        "flair": 0.9,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p3",
+      "name": "M. Evander",
+      "fullName": "M. Evander",
+      "age": 31,
+      "squadId": "br_tirol",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.8,
+        "jump": 0.5,
+        "decisions": 1.2,
+        "composure": 0.7,
+        "flair": 0.4,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p4",
+      "name": "R. Thalis",
+      "fullName": "R. Thalis",
+      "age": 32,
+      "squadId": "br_tirol",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 1.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.3,
+        "acceleration": 1.2,
+        "tackling": 1.9,
+        "pressing": 1.6,
+        "stamina": 0.1,
+        "heading": 0.8,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 2.2,
+        "composure": 1.5,
+        "flair": 1,
+        "anticipation": 2.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p5",
+      "name": "B. Compri",
+      "fullName": "B. Compri",
+      "age": 20,
+      "squadId": "br_tirol",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.5,
+        "acceleration": 0.4,
+        "tackling": 1.3,
+        "pressing": 1.1,
+        "stamina": 1.2,
+        "heading": 1.4,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 1.3,
+        "composure": 0.1,
+        "flair": 0.3,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p6",
+      "name": "W. Neris",
+      "fullName": "W. Neris",
+      "age": 28,
+      "squadId": "br_tirol",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.8,
+        "vision": 0.7,
+        "finishing": 0.5,
+        "dribbling": 0.5,
+        "speed": 1.3,
+        "acceleration": 1.7,
+        "tackling": 1.8,
+        "pressing": 1.5,
+        "stamina": 1.2,
+        "heading": 1.7,
+        "strength": 2.1,
+        "reflex": 0.9,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 0.4,
+        "flair": 0.5,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p7",
+      "name": "R. Belezi",
+      "fullName": "R. Belezi",
+      "age": 21,
+      "squadId": "br_tirol",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 2.1,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 0.8,
+        "tackling": 2.2,
+        "pressing": 1.9,
+        "stamina": 1,
+        "heading": 1.1,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.9,
+        "flair": 0,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p8",
+      "name": "C. Luizão",
+      "fullName": "C. Luizão",
+      "age": 25,
+      "squadId": "br_tirol",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 1.1,
+        "acceleration": 0.4,
+        "tackling": 0.5,
+        "pressing": 0.2,
+        "stamina": 1.3,
+        "heading": 0.8,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.3,
+        "flair": 0.5,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p9",
+      "name": "L. Villela",
+      "fullName": "L. Villela",
+      "age": 20,
+      "squadId": "br_tirol",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1,
+        "acceleration": 0.5,
+        "tackling": 1.5,
+        "pressing": 0.4,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.3,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p10",
+      "name": "R. Edmilson",
+      "fullName": "R. Edmilson",
+      "age": 20,
+      "squadId": "br_tirol",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.9,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 0.8,
+        "acceleration": 1.8,
+        "tackling": 0.8,
+        "pressing": 1,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 0.7,
+        "flair": 0.6,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p11",
+      "name": "J. Rick",
+      "fullName": "J. Rick",
+      "age": 31,
+      "squadId": "br_tirol",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1.4,
+        "finishing": 0,
+        "dribbling": 1.1,
+        "speed": 1.2,
+        "acceleration": 1.7,
+        "tackling": 2,
+        "pressing": 0.5,
+        "stamina": 2.7,
+        "heading": 0.5,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.3,
+        "composure": 1.6,
+        "flair": 1.3,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p12",
+      "name": "A. Kanté",
+      "fullName": "A. Kanté",
+      "age": 24,
+      "squadId": "br_tirol",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 2.5,
+        "vision": 0.3,
+        "finishing": 1.2,
+        "dribbling": 0.7,
+        "speed": 1.7,
+        "acceleration": 0.8,
+        "tackling": 0.9,
+        "pressing": 1.7,
+        "stamina": 0.8,
+        "heading": 1.3,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.8,
+        "flair": 0.8,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p13",
+      "name": "I. Mosquito",
+      "fullName": "I. Mosquito",
+      "age": 30,
+      "squadId": "br_tirol",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 0.9,
+        "finishing": 0.7,
+        "dribbling": 1.2,
+        "speed": 0.3,
+        "acceleration": 1.3,
+        "tackling": 2.1,
+        "pressing": 1.7,
+        "stamina": 0.9,
+        "heading": 0.4,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 2.7,
+        "flair": 2,
+        "anticipation": 3.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p14",
+      "name": "G. Richarlison",
+      "fullName": "G. Richarlison",
+      "age": 34,
+      "squadId": "br_tirol",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 0.9,
+        "finishing": 0.5,
+        "dribbling": 1.5,
+        "speed": 1,
+        "acceleration": 1,
+        "tackling": 1.4,
+        "pressing": 1.2,
+        "stamina": 2.2,
+        "heading": 0.7,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 1.6,
+        "flair": 0.3,
+        "anticipation": 2.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p15",
+      "name": "C. Costa",
+      "fullName": "C. Costa",
+      "age": 22,
+      "squadId": "br_tirol",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.6,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 0.2,
+        "acceleration": 0.8,
+        "tackling": 0.8,
+        "pressing": 1.4,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 1.6,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 1.6,
+        "composure": 1.1,
+        "flair": 0.9,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p16",
+      "name": "L. Romano",
+      "fullName": "L. Romano",
+      "age": 26,
+      "squadId": "br_tirol",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0.7,
+        "flair": 0.5,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p17",
+      "name": "P. Olávio",
+      "fullName": "P. Olávio",
+      "age": 31,
+      "squadId": "br_tirol",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 2,
+        "vision": 1,
+        "finishing": 0.8,
+        "dribbling": 0.8,
+        "speed": 0.3,
+        "acceleration": 0.9,
+        "tackling": 0.1,
+        "pressing": 0.6,
+        "stamina": 0.2,
+        "heading": 0.2,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.2,
+        "composure": 1.8,
+        "flair": 1.4,
+        "anticipation": 2.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p18",
+      "name": "C. Cauê",
+      "fullName": "C. Cauê",
+      "age": 29,
+      "squadId": "br_tirol",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 1.7,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.1,
+        "flair": 0.7,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p19",
+      "name": "P. Ramon",
+      "fullName": "P. Ramon",
+      "age": 18,
+      "squadId": "br_tirol",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.7,
+        "finishing": 1.3,
+        "dribbling": 1,
+        "speed": 2.1,
+        "acceleration": 1.3,
+        "tackling": 0.7,
+        "pressing": 0,
+        "stamina": 1.4,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 1.7,
+        "flair": 0.8,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p20",
+      "name": "E. David",
+      "fullName": "E. David",
+      "age": 18,
+      "squadId": "br_tirol",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.2,
+        "finishing": 0.3,
+        "dribbling": 0.2,
+        "speed": 1.1,
+        "acceleration": 0.2,
+        "tackling": 0,
+        "pressing": 0.3,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.4,
+        "flair": 0.2,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p21",
+      "name": "M. Manoel",
+      "fullName": "M. Manoel",
+      "age": 32,
+      "squadId": "br_tirol",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.3,
+        "finishing": 1,
+        "dribbling": 0.9,
+        "speed": 0.9,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0.8,
+        "stamina": 0.2,
+        "heading": 0.2,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.8,
+        "flair": 0.9,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p22",
+      "name": "L. Gean",
+      "fullName": "L. Gean",
+      "age": 21,
+      "squadId": "br_tirol",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.1,
+        "dribbling": 0.3,
+        "speed": 0.4,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.9,
+        "flair": 0.4,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p23",
+      "name": "J. Emersonn",
+      "fullName": "J. Emersonn",
+      "age": 25,
+      "squadId": "br_tirol",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.2,
+        "finishing": 0.4,
+        "dribbling": 2,
+        "speed": 1.6,
+        "acceleration": 0.8,
+        "tackling": 0.2,
+        "pressing": 0.7,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 1.5,
+        "flair": 1.2,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p24",
+      "name": "R. Andrade",
+      "fullName": "R. Andrade",
+      "age": 20,
+      "squadId": "br_tirol",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 1,
+        "dribbling": 1.7,
+        "speed": 1,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.7,
+        "flair": 1.5,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p25",
+      "name": "C. Alemão",
+      "fullName": "C. Alemão",
+      "age": 19,
+      "squadId": "br_tirol",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 0.1,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0.2,
+        "strength": 0.3,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_tirol_p26",
+      "name": "M. Negueba",
+      "fullName": "M. Negueba",
+      "age": 18,
+      "squadId": "br_tirol",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.8,
+        "finishing": 1.5,
+        "dribbling": 1.6,
+        "speed": 1.1,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.6,
+        "flair": 1,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

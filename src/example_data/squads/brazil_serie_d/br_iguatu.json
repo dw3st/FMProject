@@ -1,0 +1,971 @@
+{
+  "id": "br_iguatu",
+  "slug": "br_iguatu",
+  "name": "Iguatu",
+  "shortName": "IGU",
+  "colors": [
+    "#0000C0",
+    "#FFFFFF"
+  ],
+  "code": "IGU",
+  "country": "Brazil",
+  "venue": {
+    "name": "Morenão",
+    "city": "Iguatu",
+    "capacity": 3600,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_iguatu_coach",
+    "name": "F. Maurício",
+    "age": 44,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_iguatu_p1",
+      "name": "R. Brener",
+      "fullName": "R. Brener",
+      "age": 24,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.4,
+        "jump": 1,
+        "decisions": 1,
+        "composure": 0.2,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p2",
+      "name": "M. Freitas",
+      "fullName": "M. Freitas",
+      "age": 25,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0.5,
+        "decisions": 0.9,
+        "composure": 0.1,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p3",
+      "name": "M. Betinho",
+      "fullName": "M. Betinho",
+      "age": 21,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.2,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 1.3,
+        "jump": 1.6,
+        "decisions": 0.8,
+        "composure": 0.3,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p4",
+      "name": "E. Robinho",
+      "fullName": "E. Robinho",
+      "age": 29,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 0.9,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 0.8,
+        "acceleration": 1.3,
+        "tackling": 0.8,
+        "pressing": 0.9,
+        "stamina": 0.2,
+        "heading": 1.4,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 0.9,
+        "flair": 0.2,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p5",
+      "name": "J. Santiago",
+      "fullName": "J. Santiago",
+      "age": 23,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 1.2,
+        "acceleration": 1.3,
+        "tackling": 1.4,
+        "pressing": 0.7,
+        "stamina": 0.9,
+        "heading": 1.4,
+        "strength": 2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.6,
+        "flair": 0,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p6",
+      "name": "T. Eliandro",
+      "fullName": "T. Eliandro",
+      "age": 27,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 0,
+        "tackling": 0.6,
+        "pressing": 0.4,
+        "stamina": 1,
+        "heading": 0.8,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.2,
+        "flair": 0,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p7",
+      "name": "B. Auremir",
+      "fullName": "B. Auremir",
+      "age": 26,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.8,
+        "finishing": 0.4,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 1.2,
+        "tackling": 1.4,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0.4,
+        "strength": 1.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p8",
+      "name": "K. Jadsom",
+      "fullName": "K. Jadsom",
+      "age": 19,
+      "squadId": "br_iguatu",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 1.1,
+        "finishing": 0.5,
+        "dribbling": 1.3,
+        "speed": 1.7,
+        "acceleration": 2,
+        "tackling": 1.6,
+        "pressing": 1.6,
+        "stamina": 1.5,
+        "heading": 0.3,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.1,
+        "flair": 1.5,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p9",
+      "name": "A. Roque",
+      "fullName": "A. Roque",
+      "age": 21,
+      "squadId": "br_iguatu",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.4,
+        "finishing": 0.2,
+        "dribbling": 0.3,
+        "speed": 1.3,
+        "acceleration": 2.1,
+        "tackling": 0.7,
+        "pressing": 0.8,
+        "stamina": 1.2,
+        "heading": 0.3,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.3,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p10",
+      "name": "T. Valor",
+      "fullName": "T. Valor",
+      "age": 23,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.8,
+        "flair": 0.6,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p11",
+      "name": "M. Reginaldo",
+      "fullName": "M. Reginaldo",
+      "age": 27,
+      "squadId": "br_iguatu",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1.4,
+        "finishing": 0.6,
+        "dribbling": 1.3,
+        "speed": 2.2,
+        "acceleration": 2.2,
+        "tackling": 1.2,
+        "pressing": 1.2,
+        "stamina": 1.2,
+        "heading": 0.3,
+        "strength": 1.2,
+        "reflex": 0.3,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.4,
+        "flair": 2.4,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p12",
+      "name": "W. Peglow",
+      "fullName": "W. Peglow",
+      "age": 29,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.5,
+        "finishing": 1.1,
+        "dribbling": 0.7,
+        "speed": 1.2,
+        "acceleration": 0.5,
+        "tackling": 1.9,
+        "pressing": 1.5,
+        "stamina": 1.4,
+        "heading": 1.1,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 2.1,
+        "flair": 0.7,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p13",
+      "name": "J. Renê",
+      "fullName": "J. Renê",
+      "age": 26,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 1.2,
+        "finishing": 0.2,
+        "dribbling": 0.3,
+        "speed": 1.1,
+        "acceleration": 0.9,
+        "tackling": 0.8,
+        "pressing": 2,
+        "stamina": 1.1,
+        "heading": 0.7,
+        "strength": 1.8,
+        "reflex": 0,
+        "jump": 0.5,
+        "decisions": 1.8,
+        "composure": 1.7,
+        "flair": 1,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p14",
+      "name": "I. Lime",
+      "fullName": "I. Lime",
+      "age": 23,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.3,
+        "finishing": 0,
+        "dribbling": 1.2,
+        "speed": 0.5,
+        "acceleration": 0.4,
+        "tackling": 0.2,
+        "pressing": 0.7,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 1,
+        "flair": 1.1,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p15",
+      "name": "P. Chrystian",
+      "fullName": "P. Chrystian",
+      "age": 23,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 0.5,
+        "finishing": 0.5,
+        "dribbling": 1,
+        "speed": 0.8,
+        "acceleration": 1.8,
+        "tackling": 0.2,
+        "pressing": 0.7,
+        "stamina": 1.2,
+        "heading": 0.5,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 1.3,
+        "flair": 0.7,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p16",
+      "name": "B. Welington",
+      "fullName": "B. Welington",
+      "age": 24,
+      "squadId": "br_iguatu",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.2,
+        "finishing": 0.6,
+        "dribbling": 0.3,
+        "speed": 1.5,
+        "acceleration": 0.6,
+        "tackling": 0.7,
+        "pressing": 1.2,
+        "stamina": 1.4,
+        "heading": 0.9,
+        "strength": 1.1,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 1.2,
+        "flair": 0.3,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p17",
+      "name": "R. Matos",
+      "fullName": "R. Matos",
+      "age": 27,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 2.5,
+        "finishing": 0.5,
+        "dribbling": 0.9,
+        "speed": 0.7,
+        "acceleration": 0.7,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 0.9,
+        "flair": 0,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p18",
+      "name": "W. Felipinho",
+      "fullName": "W. Felipinho",
+      "age": 24,
+      "squadId": "br_iguatu",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 0,
+        "finishing": 0.7,
+        "dribbling": 0.8,
+        "speed": 1.9,
+        "acceleration": 2.1,
+        "tackling": 0.3,
+        "pressing": 0.7,
+        "stamina": 1.8,
+        "heading": 0.2,
+        "strength": 1,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.5,
+        "flair": 0.4,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p19",
+      "name": "S. Carlinhos",
+      "fullName": "S. Carlinhos",
+      "age": 31,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 1.2,
+        "speed": 0.6,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0.3,
+        "stamina": 1.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.9,
+        "flair": 0.7,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p20",
+      "name": "V. Allyson",
+      "fullName": "V. Allyson",
+      "age": 22,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 1.5,
+        "dribbling": 0.8,
+        "speed": 1.4,
+        "acceleration": 1.5,
+        "tackling": 0.3,
+        "pressing": 1.5,
+        "stamina": 1.3,
+        "heading": 2.3,
+        "strength": 1.8,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.1,
+        "flair": 0.2,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p21",
+      "name": "L. Tarcísio",
+      "fullName": "L. Tarcísio",
+      "age": 28,
+      "squadId": "br_iguatu",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 1,
+        "finishing": 1.8,
+        "dribbling": 1.1,
+        "speed": 2,
+        "acceleration": 1.7,
+        "tackling": 0.4,
+        "pressing": 0.7,
+        "stamina": 0.9,
+        "heading": 1.2,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2.4,
+        "flair": 1.5,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p22",
+      "name": "B. Hulk",
+      "fullName": "B. Hulk",
+      "age": 32,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.7,
+        "finishing": 1.5,
+        "dribbling": 1,
+        "speed": 1.1,
+        "acceleration": 1.9,
+        "tackling": 0,
+        "pressing": 1.7,
+        "stamina": 0.9,
+        "heading": 1.6,
+        "strength": 1.9,
+        "reflex": 0.3,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 2.4,
+        "flair": 1.5,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p23",
+      "name": "M. Meirelles",
+      "fullName": "M. Meirelles",
+      "age": 19,
+      "squadId": "br_iguatu",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 1.2,
+        "finishing": 1.1,
+        "dribbling": 1.8,
+        "speed": 0.7,
+        "acceleration": 0.7,
+        "tackling": 0.4,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0.1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.5,
+        "flair": 0.9,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p24",
+      "name": "B. Noga",
+      "fullName": "B. Noga",
+      "age": 23,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.8,
+        "finishing": 1.9,
+        "dribbling": 1.9,
+        "speed": 2.3,
+        "acceleration": 2.1,
+        "tackling": 0.1,
+        "pressing": 0.9,
+        "stamina": 1.6,
+        "heading": 0.9,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 2.2,
+        "flair": 1.3,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p25",
+      "name": "A. Patrick",
+      "fullName": "A. Patrick",
+      "age": 30,
+      "squadId": "br_iguatu",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0.2,
+        "dribbling": 1.1,
+        "speed": 0.5,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.3,
+        "flair": 0.8,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_iguatu_p26",
+      "name": "D. Raí",
+      "fullName": "D. Raí",
+      "age": 25,
+      "squadId": "br_iguatu",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.9,
+        "finishing": 1,
+        "dribbling": 1.1,
+        "speed": 1.2,
+        "acceleration": 0.8,
+        "tackling": 0.6,
+        "pressing": 0,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 2.1,
+        "flair": 1.2,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

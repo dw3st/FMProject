@@ -30,6 +30,7 @@ import { ClubFinancesTable } from "@/GameInterface/Components/ClubFinancesTable"
 import type { ClubFinanceRow } from "@/Domain/aiFinance/financeRows";
 import { CupBracket, type CupBracketData } from "@/GameInterface/Components/CupBracket";
 import { ContinentalView, type ContinentalData } from "@/GameInterface/Components/ContinentalView";
+import { GroupsKnockoutView, type GroupsKnockoutData } from "@/GameInterface/Components/GroupsKnockoutView";
 import { YouthCompTab, type YouthSlugs } from "@/GameInterface/Components/YouthCompTab";
 import { cupSlugOf } from "@/Domain/cups/cupIds";
 import { CONTINENTAL_SLUGS, isContinentalSlug } from "@/Domain/continental/competitions";
@@ -565,6 +566,10 @@ export function LeagueTableScreen({ leagueSlug }: { leagueSlug?: string }) {
   // `cupError` above.
   const [continentalError, setContinentalError] = useState(false);
   const [matchEvent, setMatchEvent] = useState<MatchEvent | null>(null);
+  // A league with groups and a knockout (Série D): its view replaces the flat table. `null` = flat league
+  // (the route answered 404) or still loading; `gkError` = the fetch failed outright.
+  const [gkData, setGkData] = useState<GroupsKnockoutData | null>(null);
+  const [gkError, setGkError] = useState(false);
   const [liveStandings, setLiveStandings] = useState<StandingRow[] | null>(null);
   // True while the save's standings are in flight — the catalog fallback would show the
   // wrong clubs for a league whose membership changed in this save.
@@ -609,6 +614,26 @@ export function LeagueTableScreen({ leagueSlug }: { leagueSlug?: string }) {
       cancelled = true;
     };
   }, [session?.saveId, activeSlug]);
+
+  // Groups-knockout view of the selected league (404 = a flat league: the table above stays).
+  useEffect(() => {
+    setGkData(null);
+    setGkError(false);
+    if (!session?.saveId || !activeSlug) return;
+    let cancelled = false;
+    fetch(`/api/saves/${session.saveId}/leagues/${activeSlug}/groups-knockout`)
+      .then((r) => (r.ok ? (r.json() as Promise<GroupsKnockoutData>) : null))
+      .catch(() => {
+        if (!cancelled) setGkError(true);
+        return null;
+      })
+      .then((data) => {
+        if (!cancelled) setGkData(data);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [session?.saveId, activeSlug, currentDate]);
 
   // Fetch fixtures for the selected league
   useEffect(() => {
@@ -901,7 +926,11 @@ export function LeagueTableScreen({ leagueSlug }: { leagueSlug?: string }) {
 
             {tab === "table" ? (
               <>
-                {standingsLoading ? (
+                {gkError ? (
+                  <p className="text-destructive text-sm p-6">{t("warnings.errors.loadFailed")}</p>
+                ) : gkData ? (
+                  <GroupsKnockoutView data={gkData} myClubId={session?.clubId ?? ""} onClickSquad={(squadId) => handleClickSquad({ squadId })} />
+                ) : standingsLoading ? (
                   <p className="text-muted-foreground text-sm p-6">{t("leagues.loadingStandings")}</p>
                 ) : (
                   <StandingsTable
@@ -914,7 +943,7 @@ export function LeagueTableScreen({ leagueSlug }: { leagueSlug?: string }) {
                   />
                 )}
 
-                {(active?.zones?.length ?? 0) > 0 && (
+                {!gkData && (active?.zones?.length ?? 0) > 0 && (
                   <div className="flex items-center gap-6 text-sm text-muted-foreground flex-wrap">
                     {active!.zones!.map(z => (
                       <div key={z.id} className="flex items-center gap-2">

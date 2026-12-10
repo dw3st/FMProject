@@ -1,0 +1,971 @@
+{
+  "id": "br_central",
+  "slug": "br_central",
+  "name": "Central",
+  "shortName": "CEN",
+  "colors": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "code": "CEN",
+  "country": "Brazil",
+  "venue": {
+    "name": "Lacerdão",
+    "city": "Caruaru",
+    "capacity": 19478,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_central_coach",
+    "name": "A. Mayron",
+    "age": 45,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_central_p1",
+      "name": "D. Cachoeira",
+      "fullName": "D. Cachoeira",
+      "age": 24,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 1.7,
+        "decisions": 1.3,
+        "composure": 1.1,
+        "flair": 0,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p2",
+      "name": "Í. Jailson",
+      "fullName": "Í. Jailson",
+      "age": 34,
+      "squadId": "br_central",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1,
+        "jump": 0.2,
+        "decisions": 1.9,
+        "composure": 2.5,
+        "flair": 0.4,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p3",
+      "name": "K. Praxedes",
+      "fullName": "K. Praxedes",
+      "age": 26,
+      "squadId": "br_central",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.2,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.6,
+        "jump": 0.9,
+        "decisions": 1.3,
+        "composure": 0.6,
+        "flair": 0.5,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p4",
+      "name": "I. Mancini",
+      "fullName": "I. Mancini",
+      "age": 30,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 0.2,
+        "acceleration": 0.3,
+        "tackling": 1.6,
+        "pressing": 1.9,
+        "stamina": 0.1,
+        "heading": 1.8,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 2.2,
+        "flair": 0.6,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p5",
+      "name": "A. Baralhas",
+      "fullName": "A. Baralhas",
+      "age": 21,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 1.1,
+        "pressing": 0.4,
+        "stamina": 0,
+        "heading": 1.7,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0,
+        "flair": 0.1,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p6",
+      "name": "Í. Mathias",
+      "fullName": "Í. Mathias",
+      "age": 33,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.2,
+        "acceleration": 0.4,
+        "tackling": 1.7,
+        "pressing": 1.4,
+        "stamina": 0.4,
+        "heading": 1,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 2,
+        "flair": 0,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p7",
+      "name": "A. Gava",
+      "fullName": "A. Gava",
+      "age": 33,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.6,
+        "tackling": 0.3,
+        "pressing": 0.8,
+        "stamina": 0.1,
+        "heading": 0.8,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.4,
+        "flair": 0.4,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p8",
+      "name": "F. Halter",
+      "fullName": "F. Halter",
+      "age": 25,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 1.7,
+        "finishing": 0.1,
+        "dribbling": 0.9,
+        "speed": 2,
+        "acceleration": 1.6,
+        "tackling": 1.7,
+        "pressing": 1.2,
+        "stamina": 2,
+        "heading": 1.3,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 2.4,
+        "composure": 1,
+        "flair": 1.6,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p9",
+      "name": "P. Vanderlan",
+      "fullName": "P. Vanderlan",
+      "age": 21,
+      "squadId": "br_central",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.6,
+        "finishing": 0,
+        "dribbling": 1.2,
+        "speed": 0.9,
+        "acceleration": 1.3,
+        "tackling": 1.2,
+        "pressing": 0.7,
+        "stamina": 1.9,
+        "heading": 0.2,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1,
+        "flair": 1.1,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p10",
+      "name": "I. Telles",
+      "fullName": "I. Telles",
+      "age": 21,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0.7,
+        "acceleration": 0.7,
+        "tackling": 0.9,
+        "pressing": 0.2,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.6,
+        "flair": 0.4,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p11",
+      "name": "A. Gomez",
+      "fullName": "A. Gomez",
+      "age": 28,
+      "squadId": "br_central",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 0.6,
+        "finishing": 1.3,
+        "dribbling": 2.1,
+        "speed": 2.4,
+        "acceleration": 2.4,
+        "tackling": 1.8,
+        "pressing": 1.9,
+        "stamina": 2.6,
+        "heading": 1.1,
+        "strength": 1.6,
+        "reflex": 0.9,
+        "jump": 0.4,
+        "decisions": 1.2,
+        "composure": 2.7,
+        "flair": 1.6,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p12",
+      "name": "M. Neris",
+      "fullName": "M. Neris",
+      "age": 28,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.6,
+        "finishing": 0.4,
+        "dribbling": 0.9,
+        "speed": 0.8,
+        "acceleration": 1.1,
+        "tackling": 1.2,
+        "pressing": 1.1,
+        "stamina": 1.4,
+        "heading": 0.9,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.9,
+        "flair": 1,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p13",
+      "name": "D. Leonardo",
+      "fullName": "D. Leonardo",
+      "age": 31,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 0.2,
+        "tackling": 2,
+        "pressing": 1.5,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 1.6,
+        "flair": 0.3,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p14",
+      "name": "A. Aquino",
+      "fullName": "A. Aquino",
+      "age": 24,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 0.6,
+        "finishing": 0.4,
+        "dribbling": 1.4,
+        "speed": 0.3,
+        "acceleration": 0.7,
+        "tackling": 1.7,
+        "pressing": 0.8,
+        "stamina": 1.9,
+        "heading": 0.7,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.1,
+        "flair": 0.9,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p15",
+      "name": "R. Bessa",
+      "fullName": "R. Bessa",
+      "age": 18,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 2,
+        "finishing": 0.8,
+        "dribbling": 1.5,
+        "speed": 1.2,
+        "acceleration": 1.6,
+        "tackling": 1.1,
+        "pressing": 1.8,
+        "stamina": 2.2,
+        "heading": 0.8,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0.5,
+        "decisions": 1.7,
+        "composure": 0.6,
+        "flair": 0.9,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p16",
+      "name": "K. Cedric",
+      "fullName": "K. Cedric",
+      "age": 30,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 1.1,
+        "finishing": 1.2,
+        "dribbling": 1.3,
+        "speed": 0.8,
+        "acceleration": 1.8,
+        "tackling": 0,
+        "pressing": 1.3,
+        "stamina": 1.5,
+        "heading": 0.1,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0.7,
+        "decisions": 1.3,
+        "composure": 2.5,
+        "flair": 0.8,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p17",
+      "name": "L. Pimentinha",
+      "fullName": "L. Pimentinha",
+      "age": 22,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1,
+        "finishing": 0.6,
+        "dribbling": 1.1,
+        "speed": 1,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.1,
+        "flair": 1.3,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p18",
+      "name": "A. Dantas",
+      "fullName": "A. Dantas",
+      "age": 33,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.7,
+        "finishing": 0.7,
+        "dribbling": 0.7,
+        "speed": 1.1,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0.9,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 1.8,
+        "flair": 0.4,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p19",
+      "name": "H. Leilson",
+      "fullName": "H. Leilson",
+      "age": 29,
+      "squadId": "br_central",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.5,
+        "finishing": 1.3,
+        "dribbling": 1.2,
+        "speed": 1.7,
+        "acceleration": 1.9,
+        "tackling": 0.3,
+        "pressing": 0.6,
+        "stamina": 1.6,
+        "heading": 0.7,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 1.5,
+        "composure": 1.6,
+        "flair": 1,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p20",
+      "name": "A. Trindade",
+      "fullName": "A. Trindade",
+      "age": 31,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.7,
+        "finishing": 2.4,
+        "dribbling": 0.7,
+        "speed": 1.3,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0.7,
+        "stamina": 0.8,
+        "heading": 0.8,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2.4,
+        "flair": 1.6,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p21",
+      "name": "C. Kayky",
+      "fullName": "C. Kayky",
+      "age": 26,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.3,
+        "dribbling": 0.3,
+        "speed": 0.3,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.7,
+        "stamina": 0,
+        "heading": 0.5,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.4,
+        "flair": 0.5,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p22",
+      "name": "S. Peglow",
+      "fullName": "S. Peglow",
+      "age": 23,
+      "squadId": "br_central",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.8,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.2,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.6,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p23",
+      "name": "C. Felipinho",
+      "fullName": "C. Felipinho",
+      "age": 23,
+      "squadId": "br_central",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.8,
+        "finishing": 0.5,
+        "dribbling": 0.8,
+        "speed": 1.8,
+        "acceleration": 1.2,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.9,
+        "flair": 0.9,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p24",
+      "name": "J. Darlisson",
+      "fullName": "J. Darlisson",
+      "age": 24,
+      "squadId": "br_central",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.3,
+        "finishing": 2,
+        "dribbling": 1.4,
+        "speed": 1.9,
+        "acceleration": 1.2,
+        "tackling": 0.3,
+        "pressing": 0.7,
+        "stamina": 1.6,
+        "heading": 0.3,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0.6,
+        "decisions": 1.1,
+        "composure": 1.2,
+        "flair": 1.8,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p25",
+      "name": "C. Pucci",
+      "fullName": "C. Pucci",
+      "age": 22,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.9,
+        "finishing": 0.9,
+        "dribbling": 0.9,
+        "speed": 1.5,
+        "acceleration": 1.5,
+        "tackling": 0.1,
+        "pressing": 0.3,
+        "stamina": 1.3,
+        "heading": 0.1,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.8,
+        "flair": 0.4,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_central_p26",
+      "name": "J. Militão",
+      "fullName": "J. Militão",
+      "age": 33,
+      "squadId": "br_central",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.8,
+        "finishing": 0.7,
+        "dribbling": 1.4,
+        "speed": 1.4,
+        "acceleration": 2,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0.7,
+        "heading": 0.1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.4,
+        "flair": 1.5,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

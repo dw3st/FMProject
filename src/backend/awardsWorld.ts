@@ -83,9 +83,14 @@ export async function recordLeagueAwards(service: SaveService, saveId: string, a
   const opponentName = picked ? args.squads.find((s) => s.id === picked.opponentId)?.name : undefined;
   const goalOfSeason = picked && opponentName ? { ...picked, opponentName } : picked;
   const seasonMid = addDays(state.start, Math.floor(daysBetween(state.start, state.end) / 2));
+  // A league with a knockout stage: only the group rounds are sure for every club (Série D: 10 of 22).
+  const leagueMeta = await service.getLeagueMeta(saveId, league);
+  const totalRounds = leagueMeta?.format === "groups_knockout" && leagueMeta.groupsKnockout
+    ? leagueMeta.groupsKnockout.groupRounds.length
+    : state.totalRounds;
   const awards = computeLeagueAwards({
     league, season, closedOn: args.closedOn, country: args.country, tier: args.tier, weight: args.weight,
-    totalRounds: state.totalRounds, squads: cleared, table: args.table, managers: args.managers,
+    totalRounds, squads: cleared, table: args.table, managers: args.managers,
     targets: args.targets, tierChanges: args.tierChanges, seasonMid,
     ...(goalOfSeason ? { goalOfSeason } : {}),
   });

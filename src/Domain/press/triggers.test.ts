@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { pickTrigger, preMatchTriggers, postMatchTriggers, isRunIn, nextWinless, zoneBoundaries } from "@/Domain/press/triggers";
+import { isKnockoutFixture, runInApplies, pickTrigger, preMatchTriggers, postMatchTriggers, isRunIn, nextWinless, zoneBoundaries } from "@/Domain/press/triggers";
 
 describe("pré-jogo", () => {
   test("clássico, mata-mata, ultimato", () => {
@@ -78,5 +78,24 @@ describe("zoneBoundaries", () => {
   test("acesso e rebaixamento com from; liga sem zonas só tem o título", () => {
     expect(zoneBoundaries([{ id: "prom", from: 1, to: 3 }, { id: "rel", from: 22 }], 24)).toEqual([1, 3, 21]);
     expect(zoneBoundaries([], 10)).toEqual([1]);
+  });
+});
+
+describe("liga com mata-mata (Série D)", () => {
+  test("jogo com tieId numa liga dispara knockout e nunca run_in", () => {
+    const f = { competition: "brazil_serie_d", tieId: "r64_3", knockout: true as const };
+    expect(isKnockoutFixture(f, undefined)).toBe(true);
+    expect(runInApplies(f, true)).toBe(false);
+    expect(runInApplies({}, true)).toBe(false);
+  });
+  test("liga comum: sem knockout, run_in vale", () => {
+    expect(isKnockoutFixture({ competition: "premier_league" }, undefined)).toBe(false);
+    expect(runInApplies({}, false)).toBe(true);
+  });
+  test("copa só das quartas, continental sempre no mata-mata", () => {
+    expect(isKnockoutFixture({ competition: "cup_england", knockout: true }, "r16")).toBe(false);
+    expect(isKnockoutFixture({ competition: "cup_england", knockout: true }, "qf")).toBe(true);
+    expect(isKnockoutFixture({ competition: "ucl", knockout: true, tieId: "r16_1" }, "r16")).toBe(true);
+    expect(isKnockoutFixture({ competition: "ucl" }, "group")).toBe(false);
   });
 });

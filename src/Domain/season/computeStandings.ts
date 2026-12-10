@@ -7,7 +7,7 @@ export function computeStandings(
   fixtures: Fixture[],
   leagueSlug: string,
 ): StandingRow[] {
-  const played = fixtures.filter((f) => f.competition === leagueSlug && f.played && f.result);
+  const played = fixtures.filter((f) => f.competition === leagueSlug && f.played && f.result && !f.tieId);
 
   type Acc = {
     mp: number;

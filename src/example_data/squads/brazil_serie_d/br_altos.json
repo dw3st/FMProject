@@ -1,0 +1,971 @@
+{
+  "id": "br_altos",
+  "slug": "br_altos",
+  "name": "Altos",
+  "shortName": "ALT",
+  "colors": [
+    "#003399",
+    "#FFFFFF"
+  ],
+  "code": "ALT",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Lindolfo Monteiro",
+    "city": "Altos",
+    "capacity": 15269,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_altos_coach",
+    "name": "C. Brazão",
+    "age": 41,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_altos_p1",
+      "name": "D. Sidnney",
+      "fullName": "D. Sidnney",
+      "age": 26,
+      "squadId": "br_altos",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.8,
+        "jump": 0.5,
+        "decisions": 0.4,
+        "composure": 1.9,
+        "flair": 0.1,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p2",
+      "name": "N. Mattara",
+      "fullName": "N. Mattara",
+      "age": 28,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.7,
+        "jump": 0.7,
+        "decisions": 1.1,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p3",
+      "name": "B. Sabino",
+      "fullName": "B. Sabino",
+      "age": 30,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.8,
+        "jump": 1.2,
+        "decisions": 1.2,
+        "composure": 1.4,
+        "flair": 0,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p4",
+      "name": "R. Noveli",
+      "fullName": "R. Noveli",
+      "age": 18,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.1,
+        "acceleration": 0.3,
+        "tackling": 0.4,
+        "pressing": 1.5,
+        "stamina": 0.7,
+        "heading": 1.3,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p5",
+      "name": "F. Bruno",
+      "fullName": "F. Bruno",
+      "age": 26,
+      "squadId": "br_altos",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 1.1,
+        "tackling": 0.8,
+        "pressing": 0.9,
+        "stamina": 0.6,
+        "heading": 1.6,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.6,
+        "flair": 0.5,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p6",
+      "name": "R. Caran",
+      "fullName": "R. Caran",
+      "age": 25,
+      "squadId": "br_altos",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 0.3,
+        "acceleration": 0.6,
+        "tackling": 1.5,
+        "pressing": 0.9,
+        "stamina": 0,
+        "heading": 1.6,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.8,
+        "flair": 0.7,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p7",
+      "name": "R. Schappo",
+      "fullName": "R. Schappo",
+      "age": 25,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.4,
+        "finishing": 0.8,
+        "dribbling": 0,
+        "speed": 0.9,
+        "acceleration": 0.9,
+        "tackling": 1.6,
+        "pressing": 1.3,
+        "stamina": 0,
+        "heading": 1.2,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.4,
+        "flair": 1,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p8",
+      "name": "E. Ibañez",
+      "fullName": "E. Ibañez",
+      "age": 28,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.1,
+        "finishing": 0,
+        "dribbling": 0.8,
+        "speed": 1.6,
+        "acceleration": 1.2,
+        "tackling": 1.1,
+        "pressing": 1.2,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.4,
+        "flair": 1,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p9",
+      "name": "P. Leite",
+      "fullName": "P. Leite",
+      "age": 32,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.2,
+        "finishing": 0.2,
+        "dribbling": 0.7,
+        "speed": 0.6,
+        "acceleration": 1.1,
+        "tackling": 0.7,
+        "pressing": 1.2,
+        "stamina": 0.6,
+        "heading": 1.4,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2.2,
+        "flair": 0.5,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p10",
+      "name": "P. Ventura",
+      "fullName": "P. Ventura",
+      "age": 30,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.1,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 1.8,
+        "tackling": 0,
+        "pressing": 1.3,
+        "stamina": 0.8,
+        "heading": 0.6,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.6,
+        "flair": 0.3,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p11",
+      "name": "S. Queiróz",
+      "fullName": "S. Queiróz",
+      "age": 31,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 1.3,
+        "speed": 1.6,
+        "acceleration": 0.7,
+        "tackling": 1,
+        "pressing": 0.8,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 2.4,
+        "flair": 0,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p12",
+      "name": "V. Raul",
+      "fullName": "V. Raul",
+      "age": 23,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1.5,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 0.4,
+        "acceleration": 0.5,
+        "tackling": 0.9,
+        "pressing": 0.6,
+        "stamina": 1.3,
+        "heading": 0.7,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.1,
+        "flair": 1.1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p13",
+      "name": "D. Richarlyson",
+      "fullName": "D. Richarlyson",
+      "age": 27,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 0.3,
+        "acceleration": 0,
+        "tackling": 1.5,
+        "pressing": 0.9,
+        "stamina": 0.4,
+        "heading": 0.9,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0.7,
+        "flair": 0.6,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p14",
+      "name": "M. Brenner",
+      "fullName": "M. Brenner",
+      "age": 23,
+      "squadId": "br_altos",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.6,
+        "finishing": 0,
+        "dribbling": 0.8,
+        "speed": 0,
+        "acceleration": 0.2,
+        "tackling": 0.2,
+        "pressing": 0.6,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.4,
+        "flair": 0.8,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p15",
+      "name": "S. Ferraz",
+      "fullName": "S. Ferraz",
+      "age": 33,
+      "squadId": "br_altos",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 1.3,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0.4,
+        "acceleration": 1.1,
+        "tackling": 1.1,
+        "pressing": 1.4,
+        "stamina": 1.5,
+        "heading": 0.7,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.7,
+        "flair": 1,
+        "anticipation": 2.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p16",
+      "name": "G. Aiás",
+      "fullName": "G. Aiás",
+      "age": 21,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.9,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.3,
+        "acceleration": 0.4,
+        "tackling": 0.6,
+        "pressing": 1.1,
+        "stamina": 1.3,
+        "heading": 0.9,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 0.3,
+        "flair": 0.1,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p17",
+      "name": "D. Joaquim",
+      "fullName": "D. Joaquim",
+      "age": 33,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 1.3,
+        "finishing": 0.2,
+        "dribbling": 0.5,
+        "speed": 0.8,
+        "acceleration": 0.9,
+        "tackling": 0.1,
+        "pressing": 0.7,
+        "stamina": 1,
+        "heading": 0.8,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.2,
+        "flair": 1.5,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p18",
+      "name": "B. Crystopher",
+      "fullName": "B. Crystopher",
+      "age": 32,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 1.2,
+        "finishing": 0,
+        "dribbling": 1.2,
+        "speed": 0,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.5,
+        "flair": 1.5,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p19",
+      "name": "U. Prates",
+      "fullName": "U. Prates",
+      "age": 32,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.6,
+        "finishing": 1.6,
+        "dribbling": 1.4,
+        "speed": 1.2,
+        "acceleration": 1.2,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0.4,
+        "decisions": 1,
+        "composure": 1.9,
+        "flair": 1,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p20",
+      "name": "J. Janderson",
+      "fullName": "J. Janderson",
+      "age": 21,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.1,
+        "dribbling": 0.8,
+        "speed": 0.7,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0.7,
+        "stamina": 0.5,
+        "heading": 0.6,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 1.1,
+        "flair": 0.1,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p21",
+      "name": "H. Leandrinho",
+      "fullName": "H. Leandrinho",
+      "age": 22,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 1.9,
+        "dribbling": 0.7,
+        "speed": 0.9,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 0.6,
+        "heading": 0.4,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.5,
+        "flair": 0.8,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p22",
+      "name": "M. Bontempo",
+      "fullName": "M. Bontempo",
+      "age": 24,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.9,
+        "finishing": 3.3,
+        "dribbling": 2.5,
+        "speed": 1.7,
+        "acceleration": 1.8,
+        "tackling": 0.1,
+        "pressing": 1.6,
+        "stamina": 1.3,
+        "heading": 1.3,
+        "strength": 1.5,
+        "reflex": 0.6,
+        "jump": 0.9,
+        "decisions": 1.3,
+        "composure": 3.1,
+        "flair": 2,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p23",
+      "name": "R. Kayon",
+      "fullName": "R. Kayon",
+      "age": 34,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.6,
+        "vision": 0.7,
+        "finishing": 1.7,
+        "dribbling": 1.8,
+        "speed": 1.8,
+        "acceleration": 1.6,
+        "tackling": 0.6,
+        "pressing": 1.3,
+        "stamina": 1.7,
+        "heading": 1,
+        "strength": 0.7,
+        "reflex": 0.6,
+        "jump": 0.3,
+        "decisions": 2,
+        "composure": 2.1,
+        "flair": 1.6,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p24",
+      "name": "E. Paulino",
+      "fullName": "E. Paulino",
+      "age": 20,
+      "squadId": "br_altos",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 1.2,
+        "finishing": 2.3,
+        "dribbling": 2.1,
+        "speed": 1.4,
+        "acceleration": 1.4,
+        "tackling": 0.4,
+        "pressing": 1.1,
+        "stamina": 1.2,
+        "heading": 0.6,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 1.8,
+        "flair": 1.4,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p25",
+      "name": "L. Vilar",
+      "fullName": "L. Vilar",
+      "age": 20,
+      "squadId": "br_altos",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.2,
+        "finishing": 1.1,
+        "dribbling": 1.6,
+        "speed": 1.6,
+        "acceleration": 1.4,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0.6,
+        "flair": 1.4,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_altos_p26",
+      "name": "M. Oberdan",
+      "fullName": "M. Oberdan",
+      "age": 23,
+      "squadId": "br_altos",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.6,
+        "finishing": 0.7,
+        "dribbling": 1.5,
+        "speed": 2,
+        "acceleration": 0.9,
+        "tackling": 0.4,
+        "pressing": 0.1,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 0.9,
+        "flair": 0.7,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "id": "br_sampaio_correa_rj",
+  "slug": "br_sampaio_correa_rj",
+  "name": "Sampaio Corrêa-RJ",
+  "shortName": "SCR",
+  "colors": [
+    "#0000E2",
+    "#FFFFFF"
+  ],
+  "code": "SCR",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Lourival Gomes",
+    "city": "Saquarema",
+    "capacity": 5000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_sampaio_correa_rj_coach",
+    "name": "M. Gegê",
+    "age": 47,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_sampaio_correa_rj_p1",
+      "name": "A. Davó",
+      "fullName": "A. Davó",
+      "age": 20,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.4,
+        "jump": 0.7,
+        "decisions": 0,
+        "composure": 0.5,
+        "flair": 0,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p2",
+      "name": "S. Arcanjo",
+      "fullName": "S. Arcanjo",
+      "age": 19,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.8,
+        "jump": 1.2,
+        "decisions": 0.6,
+        "composure": 0,
+        "flair": 0.6,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p3",
+      "name": "J. Donato",
+      "fullName": "J. Donato",
+      "age": 27,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.4,
+        "jump": 0.4,
+        "decisions": 1.2,
+        "composure": 1.1,
+        "flair": 0,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p4",
+      "name": "A. Wanderson",
+      "fullName": "A. Wanderson",
+      "age": 24,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 1.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 1.1,
+        "tackling": 0.5,
+        "pressing": 0.3,
+        "stamina": 0.7,
+        "heading": 1.5,
+        "strength": 2.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.4,
+        "flair": 0.1,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p5",
+      "name": "P. Railson",
+      "fullName": "P. Railson",
+      "age": 19,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 0.8,
+        "acceleration": 2,
+        "tackling": 1.7,
+        "pressing": 1.8,
+        "stamina": 0.7,
+        "heading": 1.9,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 0.6,
+        "composure": 0,
+        "flair": 0.9,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p6",
+      "name": "E. Smith",
+      "fullName": "E. Smith",
+      "age": 22,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0.3,
+        "acceleration": 0.4,
+        "tackling": 1.5,
+        "pressing": 0,
+        "stamina": 1.1,
+        "heading": 1,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.1,
+        "flair": 0,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p7",
+      "name": "M. Kevyn",
+      "fullName": "M. Kevyn",
+      "age": 19,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.9,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 0.6,
+        "tackling": 1.5,
+        "pressing": 0,
+        "stamina": 0.2,
+        "heading": 0.8,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p8",
+      "name": "R. Filipe",
+      "fullName": "R. Filipe",
+      "age": 30,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 1.5,
+        "speed": 2.1,
+        "acceleration": 2,
+        "tackling": 1,
+        "pressing": 1.7,
+        "stamina": 0.8,
+        "heading": 0.9,
+        "strength": 0.7,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 2.2,
+        "composure": 1.2,
+        "flair": 1.2,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p9",
+      "name": "M. Welliton",
+      "fullName": "M. Welliton",
+      "age": 29,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 1.4,
+        "speed": 2,
+        "acceleration": 2.1,
+        "tackling": 2.2,
+        "pressing": 1.7,
+        "stamina": 1.6,
+        "heading": 1.4,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.9,
+        "flair": 0.9,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p10",
+      "name": "T. Freire",
+      "fullName": "T. Freire",
+      "age": 25,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 1.2,
+        "finishing": 0.5,
+        "dribbling": 0.9,
+        "speed": 1.1,
+        "acceleration": 1.8,
+        "tackling": 1.9,
+        "pressing": 1.6,
+        "stamina": 1.5,
+        "heading": 0.1,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.5,
+        "flair": 1.4,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p11",
+      "name": "R. Tiepo",
+      "fullName": "R. Tiepo",
+      "age": 32,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 1.4,
+        "acceleration": 0.5,
+        "tackling": 0.7,
+        "pressing": 1.4,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.9,
+        "flair": 0,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p12",
+      "name": "D. Joaquim",
+      "fullName": "D. Joaquim",
+      "age": 30,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.2,
+        "tackling": 0.8,
+        "pressing": 1,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.6,
+        "flair": 0,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p13",
+      "name": "I. Barra",
+      "fullName": "I. Barra",
+      "age": 31,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 1.2,
+        "pressing": 1.1,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 1.2,
+        "flair": 0.4,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p14",
+      "name": "S. Erick",
+      "fullName": "S. Erick",
+      "age": 29,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 0.3,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 1.5,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.7,
+        "flair": 0.3,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p15",
+      "name": "K. Guth",
+      "fullName": "K. Guth",
+      "age": 29,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 0.2,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 2.1,
+        "flair": 0.1,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p16",
+      "name": "K. Kauã",
+      "fullName": "K. Kauã",
+      "age": 23,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0,
+        "acceleration": 1,
+        "tackling": 0.7,
+        "pressing": 0.6,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.2,
+        "flair": 0.9,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p17",
+      "name": "K. Lodi",
+      "fullName": "K. Lodi",
+      "age": 32,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 1.7,
+        "finishing": 1.3,
+        "dribbling": 1.2,
+        "speed": 0.4,
+        "acceleration": 1.6,
+        "tackling": 0,
+        "pressing": 0.8,
+        "stamina": 0.6,
+        "heading": 0.8,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.4,
+        "composure": 1.6,
+        "flair": 1.1,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p18",
+      "name": "S. Magrão",
+      "fullName": "S. Magrão",
+      "age": 32,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 1.4,
+        "finishing": 0.3,
+        "dribbling": 1.1,
+        "speed": 0.9,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 1.2,
+        "heading": 0.9,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 3.2,
+        "flair": 0.3,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p19",
+      "name": "W. Jefinho",
+      "fullName": "W. Jefinho",
+      "age": 24,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 2,
+        "vision": 0.5,
+        "finishing": 0.8,
+        "dribbling": 1,
+        "speed": 2.3,
+        "acceleration": 1.4,
+        "tackling": 0,
+        "pressing": 1,
+        "stamina": 1.2,
+        "heading": 0.6,
+        "strength": 0.3,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.8,
+        "flair": 1,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p20",
+      "name": "M. Helder",
+      "fullName": "M. Helder",
+      "age": 34,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 1.2,
+        "dribbling": 0.1,
+        "speed": 0.2,
+        "acceleration": 0.3,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0,
+        "heading": 0.8,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.6,
+        "flair": 0.1,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p21",
+      "name": "W. Clemente",
+      "fullName": "W. Clemente",
+      "age": 26,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.7,
+        "finishing": 0.2,
+        "dribbling": 0.6,
+        "speed": 1.3,
+        "acceleration": 1.3,
+        "tackling": 0,
+        "pressing": 1.5,
+        "stamina": 1.3,
+        "heading": 0.8,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0.5,
+        "flair": 0.9,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p22",
+      "name": "G. Brey",
+      "fullName": "G. Brey",
+      "age": 19,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.6,
+        "dribbling": 0,
+        "speed": 0.6,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0.3,
+        "flair": 0.5,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p23",
+      "name": "L. Ely",
+      "fullName": "L. Ely",
+      "age": 33,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.9,
+        "finishing": 0.6,
+        "dribbling": 1.3,
+        "speed": 1.3,
+        "acceleration": 1.8,
+        "tackling": 0.3,
+        "pressing": 0,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.8,
+        "flair": 1.2,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p24",
+      "name": "R. Mezenga",
+      "fullName": "R. Mezenga",
+      "age": 24,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.6,
+        "finishing": 0.8,
+        "dribbling": 1.3,
+        "speed": 1.2,
+        "acceleration": 0.3,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 0.7,
+        "flair": 1.4,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p25",
+      "name": "K. Inocêncio",
+      "fullName": "K. Inocêncio",
+      "age": 25,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.7,
+        "finishing": 1.3,
+        "dribbling": 1.8,
+        "speed": 1.7,
+        "acceleration": 1.6,
+        "tackling": 0,
+        "pressing": 0.8,
+        "stamina": 1.6,
+        "heading": 0.5,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.9,
+        "flair": 2,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_sampaio_correa_rj_p26",
+      "name": "E. Gassova",
+      "fullName": "E. Gassova",
+      "age": 28,
+      "squadId": "br_sampaio_correa_rj",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.8,
+        "vision": 1.3,
+        "finishing": 2.1,
+        "dribbling": 0.8,
+        "speed": 1.5,
+        "acceleration": 2,
+        "tackling": 0,
+        "pressing": 0.8,
+        "stamina": 2.1,
+        "heading": 0.3,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 2.8,
+        "composure": 2.6,
+        "flair": 1.2,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

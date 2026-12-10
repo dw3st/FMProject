@@ -13,6 +13,7 @@ Spec: `docs/superpowers/specs/2026-09-25-espn-roster-import-design.md`.
 | `data_process/espn/leagueMap.json` | Nosso slug ↔ código de liga da ESPN (34 ligas hoje) |
 | `data_process/espn/clubOverrides.json` | `espnTeamId → squadId` quando o nome não casa sozinho |
 | `data_process/espn/playerOverrides.json` | `espnAthleteId → playerId` |
+| `data_process/curated/brazilSerieD.json` | Os 96 clubes da Série D (fonte do `applySerieD.ts`); `brazilClubStates.json`, o estado (UF) dos clubes das Séries A, B e C |
 
 `src/example_data/squads`, `leagueData.json`, `leagueSchedules.json`, `pyramids.json`, `databases.json`,
 `logoIndex.json` e `logos/espn/` são saída de `importEspn.ts`. Não edite à mão.
@@ -31,6 +32,7 @@ bun scripts/applyPlayerCorrections.ts  # correções manuais (posição natural,
 bun scripts/applyClubNameCorrections.ts  # nomes de exibição dos clubes (acentos, sem sufixos) — ver abaixo
 bun scripts/applyCoaches.ts            # técnico atual (Wikidata + correções manuais) — ver "Técnicos"
 bun scripts/applyMentalAttributes.ts   # atributos mentais que faltam (derivados) — `.claude/rules/game/mental.md`
+bun scripts/brazil/applySerieD.ts      # Série D: 96 elencos gerados, liga, calendário, pirâmide nível 4, clubStates — `.claude/rules/game/serie-d.md`
 # opcional, rede: escudos do TheSportsDB para clubes que seguem sem escudo (ver "Escudos no front")
 # bun scripts/fetchTheSportsDBBadges.ts && bun scripts/applyTsdbBadges.ts
 rm -rf src/Data/squads src/Data/logos/espn

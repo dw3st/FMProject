@@ -1,0 +1,971 @@
+{
+  "id": "br_uniao_rondonopolis",
+  "slug": "br_uniao_rondonopolis",
+  "name": "União Rondonópolis",
+  "shortName": "URO",
+  "colors": [
+    "#C8102E",
+    "#FFFFFF"
+  ],
+  "code": "URO",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Engenheiro Luthero Lopes",
+    "city": "Rondonópolis",
+    "capacity": 19000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_uniao_rondonopolis_coach",
+    "name": "G. Foguinho",
+    "age": 54,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_uniao_rondonopolis_p1",
+      "name": "E. Militão",
+      "fullName": "E. Militão",
+      "age": 31,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 0.3,
+        "decisions": 0.9,
+        "composure": 0.9,
+        "flair": 0,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p2",
+      "name": "K. Sam",
+      "fullName": "K. Sam",
+      "age": 28,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.6,
+        "jump": 1.3,
+        "decisions": 1,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p3",
+      "name": "J. Dener",
+      "fullName": "J. Dener",
+      "age": 22,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.2,
+        "speed": 0.5,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.3,
+        "jump": 0.9,
+        "decisions": 0.5,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p4",
+      "name": "L. Azzi",
+      "fullName": "L. Azzi",
+      "age": 31,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1.4,
+        "finishing": 0.2,
+        "dribbling": 0.7,
+        "speed": 1.2,
+        "acceleration": 1.6,
+        "tackling": 1.6,
+        "pressing": 1.9,
+        "stamina": 1.8,
+        "heading": 1.6,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0.3,
+        "decisions": 2.1,
+        "composure": 2.4,
+        "flair": 2.1,
+        "anticipation": 2.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p5",
+      "name": "K. Viery",
+      "fullName": "K. Viery",
+      "age": 28,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 1.3,
+        "acceleration": 0.8,
+        "tackling": 2.1,
+        "pressing": 1.5,
+        "stamina": 0.7,
+        "heading": 1.3,
+        "strength": 0.6,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.5,
+        "flair": 0.4,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p6",
+      "name": "A. Leandrinho",
+      "fullName": "A. Leandrinho",
+      "age": 28,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.3,
+        "finishing": 0.5,
+        "dribbling": 0.8,
+        "speed": 1.2,
+        "acceleration": 0.5,
+        "tackling": 1.2,
+        "pressing": 1.5,
+        "stamina": 0.4,
+        "heading": 2.5,
+        "strength": 1.5,
+        "reflex": 0.6,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.6,
+        "flair": 0.2,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p7",
+      "name": "I. Dell",
+      "fullName": "I. Dell",
+      "age": 28,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.7,
+        "acceleration": 0.2,
+        "tackling": 1,
+        "pressing": 0.9,
+        "stamina": 0.8,
+        "heading": 1.6,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.4,
+        "flair": 0.3,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p8",
+      "name": "E. Vágner",
+      "fullName": "E. Vágner",
+      "age": 25,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 2,
+        "vision": 0.3,
+        "finishing": 0.9,
+        "dribbling": 0.9,
+        "speed": 1.7,
+        "acceleration": 1.1,
+        "tackling": 1.1,
+        "pressing": 0.9,
+        "stamina": 1.6,
+        "heading": 0.8,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.7,
+        "flair": 0.3,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p9",
+      "name": "G. Stefanello",
+      "fullName": "G. Stefanello",
+      "age": 24,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.3,
+        "finishing": 0.1,
+        "dribbling": 1,
+        "speed": 1.6,
+        "acceleration": 1.3,
+        "tackling": 0.7,
+        "pressing": 0.9,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.5,
+        "flair": 0.8,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p10",
+      "name": "C. Grando",
+      "fullName": "C. Grando",
+      "age": 22,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.7,
+        "finishing": 0.1,
+        "dribbling": 0.9,
+        "speed": 1,
+        "acceleration": 1.6,
+        "tackling": 1.1,
+        "pressing": 0.8,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.9,
+        "flair": 0.7,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p11",
+      "name": "A. Natan",
+      "fullName": "A. Natan",
+      "age": 33,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 0,
+        "finishing": 0.4,
+        "dribbling": 0.6,
+        "speed": 1.1,
+        "acceleration": 0.9,
+        "tackling": 0.8,
+        "pressing": 0.9,
+        "stamina": 1.4,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 1.8,
+        "flair": 0,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p12",
+      "name": "S. Caíque",
+      "fullName": "S. Caíque",
+      "age": 33,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.2,
+        "finishing": 0.3,
+        "dribbling": 0.1,
+        "speed": 0.3,
+        "acceleration": 0.7,
+        "tackling": 1.1,
+        "pressing": 1.7,
+        "stamina": 1.2,
+        "heading": 2,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 2.3,
+        "flair": 0.2,
+        "anticipation": 2.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p13",
+      "name": "N. Robinho",
+      "fullName": "N. Robinho",
+      "age": 24,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.7,
+        "finishing": 0.2,
+        "dribbling": 0.1,
+        "speed": 1,
+        "acceleration": 0.8,
+        "tackling": 1,
+        "pressing": 1.7,
+        "stamina": 1,
+        "heading": 0.9,
+        "strength": 2.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.4,
+        "flair": 0.9,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p14",
+      "name": "S. Mantuan",
+      "fullName": "S. Mantuan",
+      "age": 22,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 1.7,
+        "finishing": 1.3,
+        "dribbling": 0.5,
+        "speed": 1.6,
+        "acceleration": 1,
+        "tackling": 1.5,
+        "pressing": 1.3,
+        "stamina": 2.5,
+        "heading": 0.6,
+        "strength": 0.8,
+        "reflex": 0.9,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.7,
+        "flair": 0.5,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p15",
+      "name": "R. Fermino",
+      "fullName": "R. Fermino",
+      "age": 29,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.6,
+        "finishing": 1.2,
+        "dribbling": 0.3,
+        "speed": 1.3,
+        "acceleration": 0.6,
+        "tackling": 1.2,
+        "pressing": 0.9,
+        "stamina": 1.1,
+        "heading": 0.2,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.4,
+        "flair": 1.3,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p16",
+      "name": "T. Soares",
+      "fullName": "T. Soares",
+      "age": 28,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.3,
+        "tackling": 0.3,
+        "pressing": 0.2,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.1,
+        "flair": 0.1,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p17",
+      "name": "T. Jampierre",
+      "fullName": "T. Jampierre",
+      "age": 30,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 1.5,
+        "finishing": 0.4,
+        "dribbling": 1.2,
+        "speed": 0.5,
+        "acceleration": 1.6,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.4,
+        "heading": 0.1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.3,
+        "composure": 0.7,
+        "flair": 1.7,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p18",
+      "name": "S. Douglas",
+      "fullName": "S. Douglas",
+      "age": 19,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 0,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0,
+        "flair": 0.7,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p19",
+      "name": "W. Hugo",
+      "fullName": "W. Hugo",
+      "age": 29,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1.9,
+        "finishing": 1.2,
+        "dribbling": 1.4,
+        "speed": 1.9,
+        "acceleration": 1.6,
+        "tackling": 0.1,
+        "pressing": 1,
+        "stamina": 1.8,
+        "heading": 0.3,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.3,
+        "composure": 2.1,
+        "flair": 1.7,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p20",
+      "name": "I. Lepu",
+      "fullName": "I. Lepu",
+      "age": 30,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.1,
+        "finishing": 1.8,
+        "dribbling": 0.6,
+        "speed": 1,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 1.5,
+        "stamina": 1.2,
+        "heading": 1,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 2.5,
+        "flair": 0.5,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p21",
+      "name": "G. Guimarães",
+      "fullName": "G. Guimarães",
+      "age": 18,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.5,
+        "dribbling": 0.2,
+        "speed": 1.2,
+        "acceleration": 1.4,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0.6,
+        "heading": 1.7,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 1.5,
+        "flair": 0,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p22",
+      "name": "C. Gava",
+      "fullName": "C. Gava",
+      "age": 24,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 1.1,
+        "finishing": 1.7,
+        "dribbling": 1.5,
+        "speed": 1.7,
+        "acceleration": 1.4,
+        "tackling": 0,
+        "pressing": 0.8,
+        "stamina": 1,
+        "heading": 1.7,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.9,
+        "flair": 1.5,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p23",
+      "name": "T. Fasson",
+      "fullName": "T. Fasson",
+      "age": 32,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.4,
+        "finishing": 1.3,
+        "dribbling": 0.5,
+        "speed": 0.7,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 2.3,
+        "flair": 1.3,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p24",
+      "name": "J. Espíndola",
+      "fullName": "J. Espíndola",
+      "age": 19,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.2,
+        "finishing": 0,
+        "dribbling": 1.9,
+        "speed": 1.4,
+        "acceleration": 1.4,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 1.6,
+        "heading": 0,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 0.9,
+        "flair": 1.5,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p25",
+      "name": "V. Evanilson",
+      "fullName": "V. Evanilson",
+      "age": 20,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.8,
+        "finishing": 0.9,
+        "dribbling": 1.9,
+        "speed": 1.3,
+        "acceleration": 1.9,
+        "tackling": 0,
+        "pressing": 0.9,
+        "stamina": 0.3,
+        "heading": 1.1,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.5,
+        "flair": 1.4,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_uniao_rondonopolis_p26",
+      "name": "M. Elber",
+      "fullName": "M. Elber",
+      "age": 28,
+      "squadId": "br_uniao_rondonopolis",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.5,
+        "dribbling": 0.7,
+        "speed": 0,
+        "acceleration": 0.7,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 2.6,
+        "flair": 0.3,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

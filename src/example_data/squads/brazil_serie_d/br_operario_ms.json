@@ -1,0 +1,971 @@
+{
+  "id": "br_operario_ms",
+  "slug": "br_operario_ms",
+  "name": "Operário-MS",
+  "shortName": "OPE",
+  "colors": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "code": "OPE",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Municipal de Campo Grande",
+    "city": "Campo Grande",
+    "capacity": 8000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_operario_ms_coach",
+    "name": "R. Campos",
+    "age": 41,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_operario_ms_p1",
+      "name": "B. Tchê",
+      "fullName": "B. Tchê",
+      "age": 25,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.2,
+        "jump": 1.1,
+        "decisions": 0.9,
+        "composure": 0.5,
+        "flair": 0.1,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p2",
+      "name": "Y. Assunção",
+      "fullName": "Y. Assunção",
+      "age": 20,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0.6,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.1,
+        "tackling": 0.4,
+        "pressing": 0.2,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.6,
+        "jump": 1.9,
+        "decisions": 0.6,
+        "composure": 0.4,
+        "flair": 0.7,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p3",
+      "name": "R. Victorio",
+      "fullName": "R. Victorio",
+      "age": 29,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.7,
+        "jump": 0.3,
+        "decisions": 1.1,
+        "composure": 1.1,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p4",
+      "name": "M. Bitello",
+      "fullName": "M. Bitello",
+      "age": 29,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.2,
+        "acceleration": 0,
+        "tackling": 0.6,
+        "pressing": 0.5,
+        "stamina": 0.1,
+        "heading": 0.9,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 1.2,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p5",
+      "name": "W. Pinheiro",
+      "fullName": "W. Pinheiro",
+      "age": 21,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 0,
+        "tackling": 0.2,
+        "pressing": 0.2,
+        "stamina": 0,
+        "heading": 1.1,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.5,
+        "flair": 0,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p6",
+      "name": "M. Cacá",
+      "fullName": "M. Cacá",
+      "age": 20,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.9,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.6,
+        "acceleration": 1.4,
+        "tackling": 1.2,
+        "pressing": 1.3,
+        "stamina": 1.6,
+        "heading": 1.9,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.3,
+        "flair": 0.3,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p7",
+      "name": "R. Cunha",
+      "fullName": "R. Cunha",
+      "age": 34,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.3,
+        "acceleration": 0.9,
+        "tackling": 1.4,
+        "pressing": 1.3,
+        "stamina": 0.6,
+        "heading": 1.3,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.5,
+        "flair": 0.6,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p8",
+      "name": "D. Eriki",
+      "fullName": "D. Eriki",
+      "age": 28,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 1.2,
+        "acceleration": 1.9,
+        "tackling": 0.4,
+        "pressing": 1.8,
+        "stamina": 1.3,
+        "heading": 0.8,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.3,
+        "composure": 1.1,
+        "flair": 0,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p9",
+      "name": "D. Welliton",
+      "fullName": "D. Welliton",
+      "age": 23,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0.2,
+        "speed": 1.2,
+        "acceleration": 1.7,
+        "tackling": 1.8,
+        "pressing": 1,
+        "stamina": 1.8,
+        "heading": 0.1,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p10",
+      "name": "J. Welington",
+      "fullName": "J. Welington",
+      "age": 23,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 0.8,
+        "tackling": 0.5,
+        "pressing": 1.6,
+        "stamina": 1.2,
+        "heading": 0.1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 0.9,
+        "flair": 1.1,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p11",
+      "name": "E. Muralha",
+      "fullName": "E. Muralha",
+      "age": 34,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 1.5,
+        "finishing": 0,
+        "dribbling": 1.1,
+        "speed": 0.9,
+        "acceleration": 2,
+        "tackling": 1.5,
+        "pressing": 0.6,
+        "stamina": 0.1,
+        "heading": 0.2,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.5,
+        "flair": 1.1,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p12",
+      "name": "H. Paulista",
+      "fullName": "H. Paulista",
+      "age": 26,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 1.7,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 0.4,
+        "acceleration": 0,
+        "tackling": 1.6,
+        "pressing": 2.4,
+        "stamina": 1.6,
+        "heading": 1.5,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 1.5,
+        "composure": 1.2,
+        "flair": 0.8,
+        "anticipation": 3.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p13",
+      "name": "N. Rodrigues",
+      "fullName": "N. Rodrigues",
+      "age": 30,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.4,
+        "finishing": 0.5,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 0.9,
+        "tackling": 1.4,
+        "pressing": 1.4,
+        "stamina": 1.7,
+        "heading": 0.8,
+        "strength": 1.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 2.3,
+        "flair": 0,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p14",
+      "name": "N. Lui",
+      "fullName": "N. Lui",
+      "age": 25,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1.2,
+        "finishing": 1.3,
+        "dribbling": 1.8,
+        "speed": 1.4,
+        "acceleration": 1.1,
+        "tackling": 1.3,
+        "pressing": 1.4,
+        "stamina": 1.8,
+        "heading": 0.2,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.7,
+        "flair": 0.7,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p15",
+      "name": "B. Junior",
+      "fullName": "B. Junior",
+      "age": 19,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 2.1,
+        "vision": 1.4,
+        "finishing": 0.3,
+        "dribbling": 0.3,
+        "speed": 1.9,
+        "acceleration": 1.6,
+        "tackling": 1.3,
+        "pressing": 1.4,
+        "stamina": 1.8,
+        "heading": 0.6,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 0.3,
+        "flair": 1,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p16",
+      "name": "N. Filipe",
+      "fullName": "N. Filipe",
+      "age": 19,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 1,
+        "finishing": 1.2,
+        "dribbling": 0.1,
+        "speed": 1.3,
+        "acceleration": 1.5,
+        "tackling": 0.8,
+        "pressing": 2,
+        "stamina": 1.3,
+        "heading": 0.6,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 1.4,
+        "composure": 0.4,
+        "flair": 0.5,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p17",
+      "name": "T. Xande",
+      "fullName": "T. Xande",
+      "age": 20,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.8,
+        "vision": 1,
+        "finishing": 0.5,
+        "dribbling": 0.6,
+        "speed": 0.4,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 1.3,
+        "heading": 0.5,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 0.2,
+        "flair": 0.3,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p18",
+      "name": "J. Bessa",
+      "fullName": "J. Bessa",
+      "age": 30,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.8,
+        "dribbling": 0.1,
+        "speed": 0,
+        "acceleration": 0.3,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 0.8,
+        "flair": 0.6,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p19",
+      "name": "J. Tailson",
+      "fullName": "J. Tailson",
+      "age": 23,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0,
+        "finishing": 0.5,
+        "dribbling": 1.3,
+        "speed": 0,
+        "acceleration": 1.1,
+        "tackling": 0.6,
+        "pressing": 1.4,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.8,
+        "flair": 0.7,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p20",
+      "name": "U. Prado",
+      "fullName": "U. Prado",
+      "age": 31,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 1.6,
+        "dribbling": 1.3,
+        "speed": 0.6,
+        "acceleration": 0.2,
+        "tackling": 0,
+        "pressing": 1,
+        "stamina": 0.6,
+        "heading": 1.1,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 2.1,
+        "flair": 1.1,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p21",
+      "name": "V. Couto",
+      "fullName": "V. Couto",
+      "age": 24,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0.9,
+        "dribbling": 0.7,
+        "speed": 1.1,
+        "acceleration": 1.3,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 1.1,
+        "heading": 1.5,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.5,
+        "flair": 0.9,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p22",
+      "name": "A. Naressi",
+      "fullName": "A. Naressi",
+      "age": 22,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 1.4,
+        "dribbling": 0.6,
+        "speed": 0.8,
+        "acceleration": 0.6,
+        "tackling": 0.3,
+        "pressing": 0.6,
+        "stamina": 0.8,
+        "heading": 0.9,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 1.9,
+        "flair": 0.3,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p23",
+      "name": "M. Marcelina",
+      "fullName": "M. Marcelina",
+      "age": 19,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.1,
+        "finishing": 0.3,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0,
+        "flair": 0.7,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p24",
+      "name": "B. Lacerda",
+      "fullName": "B. Lacerda",
+      "age": 24,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.7,
+        "dribbling": 1.6,
+        "speed": 1.1,
+        "acceleration": 1.2,
+        "tackling": 0.7,
+        "pressing": 0.6,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.3,
+        "flair": 1,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p25",
+      "name": "J. Clóvis",
+      "fullName": "J. Clóvis",
+      "age": 18,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.6,
+        "finishing": 0.2,
+        "dribbling": 0.8,
+        "speed": 0.4,
+        "acceleration": 1.2,
+        "tackling": 0,
+        "pressing": 1.1,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 0.4,
+        "flair": 0.8,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_operario_ms_p26",
+      "name": "W. Barba",
+      "fullName": "W. Barba",
+      "age": 29,
+      "squadId": "br_operario_ms",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0.4,
+        "dribbling": 0.4,
+        "speed": 0.6,
+        "acceleration": 0.3,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 1,
+        "flair": 0.4,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

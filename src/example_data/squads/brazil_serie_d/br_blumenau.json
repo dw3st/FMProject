@@ -1,0 +1,971 @@
+{
+  "id": "br_blumenau",
+  "slug": "br_blumenau",
+  "name": "Blumenau",
+  "shortName": "BLU",
+  "colors": [
+    "#831D1C",
+    "#FFFFFF"
+  ],
+  "code": "BLU",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Monumental do Sesi",
+    "city": "Blumenau",
+    "capacity": 6000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_blumenau_coach",
+    "name": "V. Schappo",
+    "age": 57,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_blumenau_p1",
+      "name": "E. Lui",
+      "fullName": "E. Lui",
+      "age": 31,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.2,
+        "jump": 0.8,
+        "decisions": 0.7,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p2",
+      "name": "D. Preis",
+      "fullName": "D. Preis",
+      "age": 32,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.3,
+        "jump": 0.4,
+        "decisions": 1.4,
+        "composure": 0.3,
+        "flair": 0.4,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p3",
+      "name": "F. Khensane",
+      "fullName": "F. Khensane",
+      "age": 26,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p4",
+      "name": "T. Rato",
+      "fullName": "T. Rato",
+      "age": 25,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.2,
+        "acceleration": 1,
+        "tackling": 1.8,
+        "pressing": 1.2,
+        "stamina": 1.4,
+        "heading": 1.7,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 2.1,
+        "flair": 0.8,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p5",
+      "name": "M. Lourenço",
+      "fullName": "M. Lourenço",
+      "age": 20,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 2,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 1.2,
+        "tackling": 2.3,
+        "pressing": 1.3,
+        "stamina": 0.9,
+        "heading": 1.1,
+        "strength": 2.4,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 0.9,
+        "flair": 0,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p6",
+      "name": "M. Matheus",
+      "fullName": "M. Matheus",
+      "age": 29,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.2,
+        "finishing": 0.3,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.2,
+        "tackling": 0.7,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 1.1,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.7,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p7",
+      "name": "M. Rodrigo",
+      "fullName": "M. Rodrigo",
+      "age": 30,
+      "squadId": "br_blumenau",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.1,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 1.1,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2.2,
+        "flair": 0.4,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p8",
+      "name": "M. Mycael",
+      "fullName": "M. Mycael",
+      "age": 34,
+      "squadId": "br_blumenau",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.6,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0.6,
+        "acceleration": 1.7,
+        "tackling": 0.5,
+        "pressing": 0.8,
+        "stamina": 0.5,
+        "heading": 0.4,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.4,
+        "composure": 2,
+        "flair": 0.8,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p9",
+      "name": "B. Ricardo",
+      "fullName": "B. Ricardo",
+      "age": 34,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 1.3,
+        "finishing": 0.7,
+        "dribbling": 0.4,
+        "speed": 1.5,
+        "acceleration": 1.1,
+        "tackling": 1.5,
+        "pressing": 1.5,
+        "stamina": 1.8,
+        "heading": 0.5,
+        "strength": 1.4,
+        "reflex": 0.3,
+        "jump": 0,
+        "decisions": 2.6,
+        "composure": 2.6,
+        "flair": 0.8,
+        "anticipation": 2.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p10",
+      "name": "D. Ederson",
+      "fullName": "D. Ederson",
+      "age": 29,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 0.6,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.3,
+        "flair": 0.4,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p11",
+      "name": "A. Kawann",
+      "fullName": "A. Kawann",
+      "age": 34,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0.9,
+        "speed": 0.8,
+        "acceleration": 1,
+        "tackling": 0.6,
+        "pressing": 0.3,
+        "stamina": 1.2,
+        "heading": 0.6,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.4,
+        "flair": 1.9,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p12",
+      "name": "D. Maílton",
+      "fullName": "D. Maílton",
+      "age": 19,
+      "squadId": "br_blumenau",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.8,
+        "pressing": 0.8,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.1,
+        "composure": 0.1,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p13",
+      "name": "I. Neymar",
+      "fullName": "I. Neymar",
+      "age": 25,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 1.6,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 0,
+        "acceleration": 0.8,
+        "tackling": 0.9,
+        "pressing": 1.7,
+        "stamina": 0.2,
+        "heading": 0.4,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.3,
+        "composure": 0.9,
+        "flair": 2,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p14",
+      "name": "A. Luccas",
+      "fullName": "A. Luccas",
+      "age": 34,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 1.2,
+        "speed": 0.8,
+        "acceleration": 1.2,
+        "tackling": 1,
+        "pressing": 1.2,
+        "stamina": 1.3,
+        "heading": 0.2,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.8,
+        "flair": 1.4,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p15",
+      "name": "A. Raí",
+      "fullName": "A. Raí",
+      "age": 23,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1.5,
+        "finishing": 0.9,
+        "dribbling": 0.8,
+        "speed": 1,
+        "acceleration": 0.6,
+        "tackling": 1.3,
+        "pressing": 0.2,
+        "stamina": 1.9,
+        "heading": 0.7,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 0.8,
+        "flair": 0.1,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p16",
+      "name": "M. Bonifacio",
+      "fullName": "M. Bonifacio",
+      "age": 18,
+      "squadId": "br_blumenau",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 0.8,
+        "finishing": 0.6,
+        "dribbling": 0.4,
+        "speed": 1.3,
+        "acceleration": 0.7,
+        "tackling": 0.2,
+        "pressing": 1,
+        "stamina": 1.6,
+        "heading": 0,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.4,
+        "flair": 1.1,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p17",
+      "name": "D. Bento",
+      "fullName": "D. Bento",
+      "age": 28,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.6,
+        "vision": 1.6,
+        "finishing": 1.4,
+        "dribbling": 1.3,
+        "speed": 1.1,
+        "acceleration": 0.7,
+        "tackling": 0.1,
+        "pressing": 0.6,
+        "stamina": 0.8,
+        "heading": 1.1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 2.3,
+        "flair": 1.5,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p18",
+      "name": "J. Negueba",
+      "fullName": "J. Negueba",
+      "age": 32,
+      "squadId": "br_blumenau",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1,
+        "finishing": 0.4,
+        "dribbling": 1.2,
+        "speed": 1.9,
+        "acceleration": 1.5,
+        "tackling": 0.4,
+        "pressing": 0.7,
+        "stamina": 0.4,
+        "heading": 1,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.3,
+        "composure": 1.6,
+        "flair": 0.8,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p19",
+      "name": "R. Betao",
+      "fullName": "R. Betao",
+      "age": 22,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.1,
+        "dribbling": 1,
+        "speed": 0.7,
+        "acceleration": 1.7,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.1,
+        "flair": 0.4,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p20",
+      "name": "A. Vitinho",
+      "fullName": "A. Vitinho",
+      "age": 34,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 1.5,
+        "dribbling": 0.9,
+        "speed": 1,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 1.1,
+        "stamina": 0.8,
+        "heading": 0.6,
+        "strength": 1,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 2.2,
+        "flair": 0.9,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p21",
+      "name": "H. Marcao",
+      "fullName": "H. Marcao",
+      "age": 32,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.3,
+        "finishing": 1.2,
+        "dribbling": 0.9,
+        "speed": 1.6,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 1,
+        "stamina": 0.5,
+        "heading": 1.3,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 2.3,
+        "flair": 0.2,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p22",
+      "name": "J. Campos",
+      "fullName": "J. Campos",
+      "age": 23,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0,
+        "finishing": 1.7,
+        "dribbling": 1.1,
+        "speed": 0.9,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 1,
+        "stamina": 1.4,
+        "heading": 1.4,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.1,
+        "composure": 1.4,
+        "flair": 1.5,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p23",
+      "name": "O. Curcio",
+      "fullName": "O. Curcio",
+      "age": 18,
+      "squadId": "br_blumenau",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.8,
+        "finishing": 0.6,
+        "dribbling": 0.8,
+        "speed": 0.9,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0,
+        "flair": 0.8,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p24",
+      "name": "D. Papagaio",
+      "fullName": "D. Papagaio",
+      "age": 23,
+      "squadId": "br_blumenau",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.9,
+        "speed": 0.4,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1,
+        "flair": 0.6,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p25",
+      "name": "R. Rocha",
+      "fullName": "R. Rocha",
+      "age": 28,
+      "squadId": "br_blumenau",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1.3,
+        "finishing": 0.3,
+        "dribbling": 0.9,
+        "speed": 2,
+        "acceleration": 1.1,
+        "tackling": 0.6,
+        "pressing": 1.1,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.6,
+        "flair": 0.5,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_blumenau_p26",
+      "name": "A. Roger",
+      "fullName": "A. Roger",
+      "age": 29,
+      "squadId": "br_blumenau",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.5,
+        "finishing": 0.8,
+        "dribbling": 0.9,
+        "speed": 1,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0.3,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.3,
+        "flair": 0.8,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 265642,
+    "commercial": 151876,
+    "total": 417518,
+    "budget": 351035,
+    "followers": 238476
+  }
+}

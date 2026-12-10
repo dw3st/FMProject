@@ -178,7 +178,7 @@ import { isFriendlyDay } from "@/Domain/friendlies/friendlies";
 import { buildFriendlyMessage, buildMentalityMessage, buildNaturalizationMessage } from "@/Domain/inbox/inboxEvents";
 import { advanceMentoring } from "@/Domain/personality/mentoring";
 import { advanceCupStages, countryByLeague, createCountryCup, cupPrizeBase, playerCupSlug } from "@/backend/cupWorld";
-import { playerContinentalSlug } from "@/backend/continentalWorld";
+import { clubLevel, playerContinentalSlug } from "@/backend/continentalWorld";
 import { applyMatchEve } from "@/Domain/season/generateRestDays";
 import { engineReferee, ensureAssignments, ensureTomorrow, recordRefereeDay, rolloverReferees, varLookup } from "@/backend/refereeWorld";
 import { fixtureKey } from "@/Domain/referees/assign";
@@ -186,6 +186,7 @@ import { withRefereeLog, withWeatherLog } from "@/Domain/advanceDay/matches";
 import { matchWeatherOf } from "@/backend/stadiumData";
 import { ensureYouthCompetitions, playYouthDay, regenerateYouthComps } from "@/backend/youthCompWorld";
 import { advanceCallUps, callUpEligibleIds } from "@/Domain/youthComps/callUps";
+import { isYouthCompSlug } from "@/Domain/youthComps/youthCompIds";
 import { coachCallUpsToday, coachMondaySquad } from "@/backend/youthCoachWorld";
 import { settleGoals } from "@/Domain/youth/youthGoals";
 import { competitionName } from "@/Domain/world/labels";
@@ -233,6 +234,9 @@ import {
   seasonDefiningYear,
 } from "@/backend/continentalWorld";
 import { advanceIntercontinental, ensureIntercontinental, ICC_SLUG, playerIntercontinentalSlug } from "@/backend/intercontinentalWorld";
+import { advanceGroupsKnockoutStages } from "@/backend/groupsKnockoutWorld";
+import { ensurePyramidLeagues } from "@/backend/newLeagueWorld";
+import { groupsKnockoutFinalOrder, reorderRows } from "@/Domain/groupsKnockout/finalOrder";
 import { ICC } from "@/Domain/intercontinental/iccConfig";
 import { yieldToEventLoop } from "@/backend/yieldToEventLoop";
 
@@ -769,12 +773,13 @@ export async function advanceOneDay(
             return n;
           };
 
-          // Continental second leg with no aggregate yet: the first-leg round's advanceContinental
+          // Second leg (continental or groups-knockout league) with no aggregate yet: the first-leg round's advance
           // step normally writes it the day the first leg completes, but a failure there (or a
           // stale round file) would leave the engine to decide extra time/penalties off the wrong
           // total. Compute it from the played first leg before kicking this leg off.
           let fixture = rawFixture;
-          if (isContinentalSlug(leagueSlug) && fixture.leg === 2 && fixture.aggregate === undefined) {
+          if (fixture.tieId && fixture.leg === 2 && fixture.aggregate === undefined) {
+            const legScope = isContinentalSlug(leagueSlug) ? "continental" : "groupsKnockout";
             const leg1Round = await saveService.getRound(saveId, leagueSlug, fixture.round - 1);
             const leg1Fixture = leg1Round?.fixtures.find((f) => f.tieId === fixture.tieId && f.played);
             if (leg1Fixture) {
@@ -783,21 +788,21 @@ export async function advanceOneDay(
                 const patchIdx = updatedFixtures.findIndex((f) => f.id === fixture.id);
                 if (patchIdx !== -1) updatedFixtures[patchIdx] = fixture;
                 logError(
-                  "continental",
+                  legScope,
                   `save ${saveId}: ${fixture.id} (tie ${fixture.tieId}) had no aggregate before kickoff — computed it from the first leg (${leg1Fixture.id})`,
                 );
               } catch (err) {
                 // Corrupt data (e.g. a mismatched tieId pairing) must not brick every future
                 // advance — play the leg as-is (no aggregate) rather than throwing the whole day.
                 logError(
-                  "continental",
+                  legScope,
                   `save ${saveId}: ${fixture.id} (tie ${fixture.tieId ?? "?"}) failed to compute its aggregate from leg 1 (${leg1Fixture.id}) — playing without it`,
                   err,
                 );
               }
             } else {
               logError(
-                "continental",
+                legScope,
                 `save ${saveId}: ${fixture.id} (tie ${fixture.tieId ?? "?"}) is a second leg with no played first leg to compute the aggregate from`,
               );
             }
@@ -1351,6 +1356,16 @@ export async function advanceOneDay(
     const continentalPlayed = new Map<string, number[]>();
     for (const [slug, rounds] of roundUpdates) if (isContinentalSlug(slug)) continentalPlayed.set(slug, [...rounds.keys()]);
     const continentalChanges = await advanceContinentalStages(saveService, saveId, continentalPlayed);
+
+    // ── Groups-knockout leagues (Série D): groups end → seeds and first stage, leg 1 → aggregate, leg 2 → next
+    // stage / champion (`advanceGroupsKnockout`). Round robin leagues are skipped inside. ─────────────────────
+    const leaguePlayed = new Map(
+      [...roundUpdates].filter(([slug]) => !isKnockoutComp(slug) && !isYouthCompSlug(slug)).map(([slug, rounds]) => [slug, [...rounds.keys()]]),
+    );
+    // The champion it returns is only kept in the league meta: the title is credited once, at the country rollover,
+    // where step 1 puts the knockout order (champion first) on the final table and the 1st of the table gets
+    // `league:<slug>`, the manager's title points and the champion news like any league winner.
+    if (leaguePlayed.size > 0) await advanceGroupsKnockoutStages(saveService, saveId, leaguePlayed);
 
     // ── Intercontinental Cup (`.claude/rules/game/intercontinental.md`): today's results move the bracket on; the
     // first day of December generates the year's edition (never in the start-kit pre-simulation). ──
@@ -2551,16 +2566,56 @@ export async function advanceOneDay(
         saveId, country: unit.country, leagues: unit.leagues, lastDay: currentDate,
       });
 
-      // 1. Final tables on the OLD membership.
+      // 0. A pyramid league added to the world after the save was made joins now (`newLeagueWorld.ts`): its squads
+      //    are copied, it plays no game this season and its clubs are ordered by strength for the moves below.
+      const createdLeagues = new Set<string>();
+      if (unit.country && unit.pyramid) {
+        try {
+          const endingYear = updatedActiveLeagues[stateIdx(unit.leagues[0]!)]!.year;
+          const created = await ensurePyramidLeagues(saveService, saveId, unit.country, endingYear, {
+            date: currentDate, applyManagers: (fn) => managerTracker.apply(fn),
+          });
+          if (created.length > 0) {
+            const fresh = (await saveService.getMeta(saveId))?.activeLeagues ?? [];
+            for (const slug of created) {
+              const st = fresh.find((l) => l.leagueSlug === slug);
+              if (!st) continue;
+              updatedActiveLeagues.push(st);
+              unit.leagues.push(slug);
+              createdLeagues.add(slug);
+            }
+            index = await saveService.getSquadIndex(saveId);
+            logSeason("New pyramid league joins the save", { saveId, country: unit.country, leagues: created });
+          }
+        } catch (e) {
+          logError("season", `save ${saveId}: failed to create the missing ${unit.country} pyramid leagues`, e);
+        }
+      }
+
+      // 1. Final tables on the OLD membership. A groups-knockout league ends in its knockout order (champion first).
       const oldTeams = new Map<string, LeagueTeam[]>();
       const fixturesByLeague = new Map<string, Fixture[]>();
       const standings: Record<string, StandingRow[]> = {};
       for (const slug of unit.leagues) {
         const teams = index.inLeague(slug);
-        const fixtures = await saveService.getAllFixturesForLeague(saveId, slug);
+        const fixtures = createdLeagues.has(slug) ? [] : await saveService.getAllFixturesForLeague(saveId, slug);
         oldTeams.set(slug, teams);
         fixturesByLeague.set(slug, fixtures);
         standings[slug] = teams.length > 0 ? computeStandings(teams, fixtures, slug) : [];
+        const lmeta = createdLeagues.has(slug) ? null : await saveService.getLeagueMeta(saveId, slug);
+        if (createdLeagues.has(slug) || (lmeta?.format === "groups_knockout" && lmeta.groupsKnockout)) {
+          const levelById = new Map<string, number>();
+          const levelOf = (id: string) => levelById.get(id) ?? 0;
+          if (createdLeagues.has(slug) || !fixtures.some((f) => f.played)) {
+            for (const sq of await saveService.getSquadsInLeague(saveId, slug)) {
+              try { levelById.set(sq.id, clubLevel(sq)); } catch { /* no full XI: bottom */ }
+            }
+          }
+          const order = lmeta?.groupsKnockout
+            ? groupsKnockoutFinalOrder(lmeta.groupsKnockout, fixtures, levelOf)
+            : teams.map((t) => t.squadId).sort((a, b) => levelOf(b) - levelOf(a) || a.localeCompare(b));
+          standings[slug] = reorderRows(standings[slug]!, order);
+        }
       }
 
       // 2. Plan the moves. Each seat whose club plays in the unit (old membership) gets its move and title.
@@ -2612,19 +2667,23 @@ export async function advanceOneDay(
           squadsInLeague: await saveService.getSquadsInLeague(saveId, slug),
           humanClubIds: humanClubs,
         });
-        await saveService.writeLeagueSeasonArchive(saveId, transition.archive);
+        // A league created today played no season: its squads are reset (aged) like the others, nothing is archived
+        // and no history, award, title, prize or manager season is written for it.
+        const createdToday = createdLeagues.has(slug);
+        if (!createdToday) await saveService.writeLeagueSeasonArchive(saveId, transition.archive);
         // Only the newest archive keeps the per-player season logs (read on the rollover day only):
         // the older one drops them (~20 MB a season over the world, 2026-11-16 soak).
-        {
+        if (!createdToday) {
           const prev = await saveService.readLeagueSeasonArchive(saveId, slug, state.year - 1);
           if (prev && Object.keys(prev.playerLogs).length > 0) {
             await saveService.writeLeagueSeasonArchive(saveId, { ...prev, playerLogs: {} });
           }
         }
         // History rows of the closed season (the squads are already reset: logs come from the archive).
-        {
+        if (!createdToday) {
           const season = seasonLabel(state.year, state.start, state.end);
           const table = standings[slug] ?? [];
+          // A groups-knockout league: row 1 is the knockout champion (step 1 reordered it), with its group games played.
           const championId = table.length > 0 && table[0]!.mp > 0 ? table[0]!.squadId : null;
           if (championId) newsCollector?.champions.push({ competition: slug, squadId: championId });
           // Season awards (`.claude/rules/game/awards.md`): the managers who ran the season and the
@@ -2746,7 +2805,7 @@ export async function advanceOneDay(
         // own broadcasting THIS (ending) season, at the position it just finished.
         for (const { squad } of refs) {
           const tablePos = table.findIndex((r) => r.squadId === squad.id);
-          const leaguePrizeAmount = tablePos >= 0
+          const leaguePrizeAmount = tablePos >= 0 && !createdToday
             ? leaguePrize(squad.finances?.broadcasting ?? 0, tablePos + 1, table.length)
             : 0;
 
@@ -2800,8 +2859,9 @@ export async function advanceOneDay(
               ds.rollover.followersChange = { before: human.followersBefore, after: followersAfter, leagueSlug: slug };
             }
             // The board judges the season: objective, league title, promotion/relegation; a happy
-            // board pays a bonus, an angry one may sack the manager (sacking enabled only).
-            if (ds.board) {
+            // board pays a bonus, an angry one may sack the manager (sacking enabled only). Never on a league
+            // created today: it played no season, its table is all zero.
+            if (ds.board && !createdToday) {
               const president = isPresident(await saveService.getSquadById(saveId, ds.clubId ?? ""), ds.seatId);
               const row = tablePos >= 0 ? table[tablePos]! : null;
               const position = row && row.mp > 0 ? tablePos + 1 : null;

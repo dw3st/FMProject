@@ -10238,5 +10238,14 @@
       "note": "Managers' clubs show the real count; the others (with ~) are an estimate from the stadium, the club's size and its followers."
     }
   },
-  "squadCompare": {"title":"Comparison","pin":"Pin to compare","unpin":"Stop comparing","pinned":"Comparing with {{name}}: rest the pointer on another player of the same line.","release":"Stop"}
+  "squadCompare": {"title":"Comparison","pin":"Pin to compare","unpin":"Stop comparing","pinned":"Comparing with {{name}}: rest the pointer on another player of the same line.","release":"Stop"},
+  "groupsKnockout": {
+    "group": "Group {{name}}",
+    "stage": {
+      "r64": "Round of 64",
+      "r32": "Round of 32"
+    },
+    "qualifyNote": "The top {{count}} of each group go to the knockout",
+    "promotedNote": "The {{count}} semi-finalists go up to Série C"
+  }
 }

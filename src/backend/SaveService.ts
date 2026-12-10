@@ -10,7 +10,7 @@ import { readdir } from "fs/promises";
 import { FileSystemDAL } from "@/backend/dal/FileSystemDAL";
 import type { NewsItem } from "@/types/newsTypes";
 import type { ISaveDAL, SquadFile } from "@/backend/dal/ISaveDAL";
-import { generateLeagueCalendar } from "@/Domain/season/generateCalendar";
+import { buildSeasonCalendar } from "@/Domain/season/buildSeasonCalendar";
 import { countryBlockedDays } from "@/Domain/national/fifaCalendar";
 import { LEAGUE_SCHEDULE_CONFIGS } from "@/Domain/season/leagueScheduleConfig";
 import { DEFAULT_TACTICAL_STYLE } from "@/types/tacticsTypes";
@@ -1037,7 +1037,11 @@ export class SaveService {
         // The league stops in the FIFA windows and its confederation's summer tournament
         // (`.claude/rules/game/national-teams.md`).
         const blocked = countryBlockedDays(leagueEntry.country, `${year}-01-01`, `${year + 1}-12-31`);
-        const { meta, rounds, dateIndex } = generateLeagueCalendar(config, teamIds, year, { blocked });
+        // The round robin keeps its unshuffled order at career start; a groups-knockout league draws its groups.
+        const { meta, rounds, dateIndex } = buildSeasonCalendar(config, teamIds, year, {
+          blocked,
+          shuffleKey: config.format ? `${id}:${config.slug}:${year}` : undefined,
+        });
 
         await this.dal.writeLeagueMeta(id, meta);
         for (const round of rounds) {
@@ -1129,41 +1133,16 @@ export class SaveService {
       const homeGames = Math.max(0, paths.length - 1);
       for (const p of paths) {
         const raw   = (await Bun.file(`${srcDir}/${p}`).json()) as Squad;
-        fillSquadMentalInPlace(raw);
         const clubSlug = p.replace(".json", "");
 
         const isPlayerClub = !!human && league === body.leagueSlug && clubSlug === human.clubId;
         if (isPlayerClub) playerSquadId = raw.id;
-        const srcFin = raw.finances;
+        const leagueEnd = activeLeagues.find((l) => l.leagueSlug === league)?.end
+          ?? defaultSeasonEnd(playerLeagueStart ?? "2026-08-01");
         // The player's club always starts at 0 — the initial balance is the ledger's own
         // broadcasting entry (applyBroadcasting, right after createSave returns), never a
         // client-supplied figure. See .claude/rules/game/finances.md.
-        const budget = isPlayerClub ? 0 : (srcFin?.budget ?? 0);
-
-        const squad: Squad = {
-          ...raw,
-          players: raw.players.map((pl) => ({
-            ...pl,
-            seasonLog: pl.seasonLog ?? emptySeasonLog(),
-          })),
-          finances: {
-            broadcasting: srcFin?.broadcasting ?? 0,
-            commercial:   srcFin?.commercial ?? 0,
-            total:        srcFin?.total ?? 0,
-            budget,
-            followers:    srcFin?.followers ?? 0,
-          },
-        };
-        // Wage factor (`.claude/rules/AI-clubs/finance.md` → wages): computed once here from the
-        // real league size, then reused every day until the next season rollover carries it
-        // forward. wageRevenueBasis is the revenue this factor was set against — the season
-        // rollover (advanceDay.ts) and the AI wage cap (aiClubFinance) both read it back so they
-        // agree with the factor on the same league-size assumption.
-        const wageRevenueBasis = clubAnnualRevenue(squad, homeGames);
-        squad.wageFactor = clubWageFactor(wageRevenueBasis, squadCurveBill(squad.players));
-        squad.wageRevenueBasis = wageRevenueBasis;
-        const leagueEnd = activeLeagues.find((l) => l.leagueSlug === league)?.end
-          ?? defaultSeasonEnd(playerLeagueStart ?? "2026-08-01");
+        const squad = prepareWorldSquad(raw, { homeGames, leagueEnd, zeroBudget: isPlayerClub });
         // Only the human club simulates staff (`.claude/rules/game/staff.md`): every role near its
         // implicit tier stars, contracts of 1-3 seasons, generated from the save id.
         if (isPlayerClub) {
@@ -1182,14 +1161,11 @@ export class SaveService {
           const { startingFacilities } = await import("@/backend/facilityWorld");
           squad.facilities = await startingFacilities(squad, league);
         }
-        // Every player starts with a fixed-wage contract ending on his league's season end
-        // (`.claude/rules/game/contracts.md`); wages are summed from these from now on.
-        const contracted = withContracts(squad, leagueEnd);
 
         // Morale (`.claude/rules/game/morale.md`): human club only — everyone at 65, nothing open.
-        await this.dal.writeSquad(id, league, clubSlug, isPlayerClub ? initClubMorale(contracted) : contracted);
+        await this.dal.writeSquad(id, league, clubSlug, isPlayerClub ? initClubMorale(squad) : squad);
         this.squadIndexCache.delete(id);
-        squadCache.set(squad.id, contracted);
+        squadCache.set(squad.id, squad);
         copied++;
       }
     }
@@ -1395,3 +1371,36 @@ export class SaveService {
 }
 
 export const saveService = new SaveService();
+
+/**
+ * A world squad (from `${DATA_DIR}/squads`) prepared for a save: mental attributes filled, season logs, the
+ * finances normalised, the wage factor against the league size (`.claude/rules/AI-clubs/finance.md` → wages:
+ * computed once here, carried forward at every rollover; `wageRevenueBasis` is the revenue it was set against) and
+ * a fixed-wage contract for every player ending on the league's season end (`.claude/rules/game/contracts.md`).
+ * Used by `createSave` and by `ensurePyramidLeagues` (a league added to the world after the save was made).
+ */
+export function prepareWorldSquad(
+  raw: Squad,
+  ctx: { homeGames: number; leagueEnd: string; zeroBudget?: boolean },
+): Squad {
+  fillSquadMentalInPlace(raw);
+  const srcFin = raw.finances;
+  const squad: Squad = {
+    ...raw,
+    players: raw.players.map((pl) => ({
+      ...pl,
+      seasonLog: pl.seasonLog ?? emptySeasonLog(),
+    })),
+    finances: {
+      broadcasting: srcFin?.broadcasting ?? 0,
+      commercial:   srcFin?.commercial ?? 0,
+      total:        srcFin?.total ?? 0,
+      budget:       ctx.zeroBudget ? 0 : (srcFin?.budget ?? 0),
+      followers:    srcFin?.followers ?? 0,
+    },
+  };
+  const wageRevenueBasis = clubAnnualRevenue(squad, ctx.homeGames);
+  squad.wageFactor = clubWageFactor(wageRevenueBasis, squadCurveBill(squad.players));
+  squad.wageRevenueBasis = wageRevenueBasis;
+  return withContracts(squad, ctx.leagueEnd);
+}
