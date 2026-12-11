@@ -337,3 +337,14 @@ seleções da confederação). Ver `.claude/rules/game/national-teams.md`.
 - **Copa nova no dia da final:** criada depois da virada do Brasil, ela passa pela remarcação das ligas do Brasil no mesmo dia. Os torneios de base contam as duas datas de cada fase; uma base gerada antes da copa nova é coberta pelo adiamento do dia.
 - **Título depois da virada:** quando a liga do campeão já virou para um ano depois do da copa, o título entra direto na temporada que acabou de fechar (linha do histórico do clube e linha de cada jogador do elenco com temporada lá, `applyLateCupTitle`); senão, `pendingTitles` como sempre. Os pontos do técnico não mudam.
 - **Caixa de entrada:** sorteio, eliminação e título de copa ficam em `DaySeat.deferred.cup` e saem depois do `clearInbox` do assento.
+
+## Supercopa do Brasil
+
+`cup_super_brazil` (`src/Domain/cups/supercup.ts`, + teste; E/S `createSupercup` e `playerSupercupSlug` em `cupWorld.ts`): um jogo só, em campo neutro, em 24/01 (`kind: "cup"`, uma fase `final`, sem `format`).
+
+- **Quem joga** (`supercupClubs`): o campeão da Série A da temporada anterior (arquivo da liga) contra o campeão da Copa do Brasil (`championId` da copa que acabou); o mesmo clube nos dois = o vice da Série A entra; faltando alguém (primeira temporada), os dois melhores da Série A por `clubLevel`. Nunca o mesmo clube duas vezes.
+- **Quando nasce:** no `createSave` (o ano da temporada do Brasil, os dois melhores) e na regeneração da Copa do Brasil no avanço do dia (o ano da copa nova), logo depois de `createCountryCup`; a edição anterior é arquivada (`buildCupArchive`). Não nasce se 24/01 já passou da data do save.
+- Não entra na regeneração das copas nacionais (`slug !== cupSlugOf(país)`) nem em `playerCupSlug`. Entra no calendário do técnico (`GET /api/saves/:id`), no avanço rápido, no `match-setup` e na véspera dos jogos quando o clube é um dos dois. A data conta como ocupada para os dois clubes nos torneios de base. Com VAR.
+- **Prêmio:** só o campeão, `SUPERCUP_PRIZE_SHARE` (0,02) × a TV média da Série A (`supercupPrize`); o vice não recebe. Título `cup:cup_super_brazil` (títulos pendentes), 20 pontos de técnico × o peso do país (`MANAGERS.POINTS.SUPERCUP`, `supercupPoints`).
+- Nome: "Supercopa do Brasil" (`competitionName`).
+- Teste: `bun test src/Domain/cups/supercup.test.ts src/backend/supercup.advanceDay.test.ts`.

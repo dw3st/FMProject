@@ -25,6 +25,8 @@ export const CUP_STAGE_SHARE: Record<CupStageName, number> = {
   final: 0.04, // winning the final (champion)
 };
 export const CUP_RUNNER_UP_SHARE = 0.02;
+/** Supercopa do Brasil: the winner only, fraction of the Série A mean broadcasting. */
+export const SUPERCUP_PRIZE_SHARE = 0.02;
 
 export const CONTINENTAL_PRIZE: Record<
   ContinentalSlug,

@@ -5,6 +5,7 @@
  */
 import { isContinentalSlug } from "@/Domain/continental/competitions";
 import { cupSlugOf, isCupSlug } from "@/Domain/cups/cupIds";
+import { SUPERCUP_SLUG } from "@/Domain/cups/supercup";
 import type { CupStageName } from "@/types/calendarTypes";
 
 /** Top divisions with VAR (league slug → country of the cup). */
@@ -21,7 +22,7 @@ export const VAR_LEAGUES: Readonly<Record<string, string>> = {
   of_major_league_soccer: "USA",
 };
 
-const VAR_CUPS = new Set(Object.values(VAR_LEAGUES).map(cupSlugOf));
+const VAR_CUPS = new Set([...Object.values(VAR_LEAGUES).map(cupSlugOf), SUPERCUP_SLUG]);
 const VAR_CUP_STAGES: ReadonlySet<CupStageName> = new Set(["qf", "sf", "final"]);
 
 export interface VarFixture {

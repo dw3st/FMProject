@@ -21,6 +21,8 @@ import { withAggregate } from "@/Domain/continental/knockout";
 import type { CupEntrant } from "@/Domain/cups/cupDraw";
 import { CONTINENTAL_SLUGS } from "@/Domain/continental/competitions";
 import { logError } from "@/Logger";
+import { generateSupercup, SUPERCUP, SUPERCUP_SLUG, supercupClubs } from "@/Domain/cups/supercup";
+import { buildCupArchive } from "@/Domain/cups/cupRollover";
 
 /** leagueSlug → country, from the leagueData catalog. */
 export function countryByLeague(catalog: LeagueDataEntry[]): Map<string, string> {
@@ -293,4 +295,60 @@ export async function playerCupSlug(leagueSlug: string): Promise<string | null> 
   const { getLeagueData } = await import("@/backend/advanceDay");
   const country = (await getLeagueData()).find((l) => l.slug === leagueSlug)?.country;
   return country ? cupSlugOf(country) : null;
+}
+
+/**
+ * Supercopa do Brasil of `year` (final on 24/01): the Série A champion of `year − 1` (archive) against the Copa do
+ * Brasil champion (`cupChampion`), filled with the two best Série A clubs by `clubLevel` when one is missing (first
+ * season). Archives the previous edition. Null (nothing written) when the date is before `minDate`, the edition
+ * already exists, or there are not two clubs.
+ */
+export async function createSupercup(a: {
+  service: SaveService;
+  saveId: string;
+  year: number;
+  index: SquadIndex;
+  catalog: LeagueDataEntry[];
+  pyramids: Pyramids;
+  cupChampion: string | null;
+  minDate?: string;
+}): Promise<LeagueCalendarResult | null> {
+  const date = `${a.year}-${SUPERCUP.DATE}`;
+  if (a.minDate && date < a.minDate) return null;
+  const old = await a.service.getLeagueMeta(a.saveId, SUPERCUP_SLUG);
+  if (old && old.year >= a.year) return null;
+  const { clubLevel, topLeagueOf } = await import("@/backend/continentalWorld");
+  const serieA = topLeagueOf(SUPERCUP.COUNTRY, a.catalog, a.pyramids);
+  if (!serieA) return null;
+  const standings = (await a.service.readLeagueSeasonArchive(a.saveId, serieA, a.year - 1))?.standings ?? [];
+  const input = {
+    serieAChampion: standings[0]?.squadId ?? null,
+    serieARunnerUp: standings[1]?.squadId ?? null,
+    cupChampion: a.cupChampion,
+  };
+  let clubs = supercupClubs({ ...input, fallbackTop2: [] });
+  if (!clubs) {
+    const levels: { id: string; level: number }[] = [];
+    for (const t of a.index.inLeague(serieA)) {
+      const squad = await a.service.getSquadById(a.saveId, t.squadId);
+      if (squad) levels.push({ id: t.squadId, level: clubLevel(squad) });
+    }
+    levels.sort((x, y) => y.level - x.level || x.id.localeCompare(y.id, undefined, { numeric: true }));
+    clubs = supercupClubs({ ...input, fallbackTop2: levels.slice(0, 2).map((l) => l.id) });
+  }
+  if (!clubs) return null;
+  if (old) {
+    const nameOf = (id: string) => ({ name: a.index.byId(id)?.name ?? id, coachId: null, coachName: "" });
+    await a.service.writeLeagueSeasonArchive(a.saveId, buildCupArchive(old, nameOf));
+  }
+  const cup = generateSupercup({ year: a.year, clubs, tiers: { [clubs[0]]: 1, [clubs[1]]: 1 } });
+  await writeCup(a.service, a.saveId, cup);
+  return cup;
+}
+
+/** The Supercopa slug when `clubId` plays the current edition, else null. */
+export async function playerSupercupSlug(service: SaveService, saveId: string, clubId: string | null | undefined): Promise<string | null> {
+  if (!clubId) return null;
+  const meta = await service.getLeagueMeta(saveId, SUPERCUP_SLUG);
+  return meta?.cup?.stages.some((s) => s.entrants.includes(clubId)) ? SUPERCUP_SLUG : null;
 }

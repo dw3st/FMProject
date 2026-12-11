@@ -1,6 +1,6 @@
 import type { CupStageName, ContinentalSlug, ContinentalStageName } from "@/types/calendarTypes";
 import type { ContinentalEvent } from "@/Domain/continental/continentalProgress";
-import { AI_PRIZE_SHARE, CONTINENTAL_PRIZE, CUP_RUNNER_UP_SHARE, CUP_STAGE_SHARE, LEAGUE_PRIZE } from "@/Domain/finance/prizeConfig";
+import { AI_PRIZE_SHARE, CONTINENTAL_PRIZE, CUP_RUNNER_UP_SHARE, CUP_STAGE_SHARE, LEAGUE_PRIZE, SUPERCUP_PRIZE_SHARE } from "@/Domain/finance/prizeConfig";
 import { AI_FINANCE_CONFIG } from "@/Domain/aiFinance/aiFinanceConfig";
 
 /**
@@ -25,6 +25,11 @@ export function cupStagePrize(tier1MeanBroadcasting: number, stage: CupStageName
 /** Cup: prize for losing the final (runner-up). */
 export function cupRunnerUpPrize(tier1MeanBroadcasting: number): number {
   return Math.round(tier1MeanBroadcasting * CUP_RUNNER_UP_SHARE);
+}
+
+/** Supercopa do Brasil: the winner's prize (the loser gets nothing). */
+export function supercupPrize(tier1MeanBroadcasting: number): number {
+  return Math.round(tier1MeanBroadcasting * SUPERCUP_PRIZE_SHARE);
 }
 
 /** Continental: amount for one event kind, for the given competition. */

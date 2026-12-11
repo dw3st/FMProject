@@ -1291,6 +1291,19 @@ export class SaveService {
           console.error(`Failed to generate national cup for ${country}:`, e);
         }
       }
+      // Supercopa do Brasil (24/01 of the Brazil season): the two best Série A clubs in the first season.
+      const brazil = activeLeagues.filter((l) => countryOf.get(l.leagueSlug) === "Brazil");
+      if (brazil.length > 0) {
+        try {
+          const { createSupercup } = await import("@/backend/cupWorld");
+          await createSupercup({
+            service: this, saveId: id, year: Math.min(...brazil.map((l) => l.year)), index, catalog, pyramids,
+            cupChampion: null, ...(meta.currentDate ? { minDate: meta.currentDate } : {}),
+          });
+        } catch (e) {
+          logError("cups", `save ${id}: failed to generate the Supercopa do Brasil`, e);
+        }
+      }
     } catch (e) {
       console.error("Failed to generate national cups:", e);
     }

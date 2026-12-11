@@ -12,6 +12,7 @@ import { topLeagueOf } from "@/backend/continentalWorld";
 import { countryBlockedDays } from "@/Domain/national/fifaCalendar";
 import { CONTINENTAL_SLUGS, continentalClubIds } from "@/Domain/continental/competitions";
 import { cupSlugOf } from "@/Domain/cups/cupIds";
+import { SUPERCUP_SLUG } from "@/Domain/cups/supercup";
 import { computeStandings } from "@/Domain/season/computeStandings";
 import { YOUTH_COMP } from "@/Domain/youthComps/youthCompConfig";
 import { youthCompAgeOf, youthCompSlugOf } from "@/Domain/youthComps/youthCompIds";
@@ -88,6 +89,9 @@ async function busyByClubOf(
     const dates = cm.stages.flatMap((s) => s.dates);
     for (const club of continentalClubIds(cm)) for (const d of dates) busy.get(club)?.add(d);
   }
+  // The Supercopa do Brasil: its date is busy for its two clubs.
+  const supercup = (await service.getLeagueMeta(saveId, SUPERCUP_SLUG))?.cup;
+  for (const st of supercup?.stages ?? []) for (const club of st.entrants) busy.get(club)?.add(st.date);
   return busy;
 }
 
@@ -396,6 +400,8 @@ export async function playYouthDay(args: {
         if (!cm) continue;
         list.push({ clubs: new Set(continentalClubIds(cm)), dates: new Set(cm.stages.flatMap((s) => s.dates)) });
       }
+      const supercup = (await service.getLeagueMeta(saveId, SUPERCUP_SLUG))?.cup;
+      for (const st of supercup?.stages ?? []) list.push({ clubs: new Set(st.entrants), dates: new Set([st.date]) });
       continental = list;
     }
     return continental;

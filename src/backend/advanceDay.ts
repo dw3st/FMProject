@@ -161,7 +161,7 @@ import {
   naturalFinancialTier,
 } from "@/Domain/aiFinance/aiClubFinance";
 import {
-  aiBudgetWithPrize, continentalPrize, continentalStagePrizesFromEvents, cupRunnerUpPrize, cupStagePrize, leaguePrize,
+  aiBudgetWithPrize, continentalPrize, continentalStagePrizesFromEvents, cupRunnerUpPrize, cupStagePrize, leaguePrize, supercupPrize,
 } from "@/Domain/finance/prizes";
 import { applyMoney, type LedgerEntry } from "@/Domain/finance/ledger";
 import { sanitizeFollowedLeagues } from "@/Domain/advanceDay/simMode";
@@ -178,7 +178,8 @@ import { pruneFriendlies, type SeatFriendly } from "@/Domain/friendlies/seatFrie
 import { isFriendlyDay } from "@/Domain/friendlies/friendlies";
 import { buildFriendlyMessage, buildMentalityMessage, buildNaturalizationMessage } from "@/Domain/inbox/inboxEvents";
 import { advanceMentoring } from "@/Domain/personality/mentoring";
-import { advanceCupStages, countryByLeague, createCountryCup, cupPrizeBase, playerCupSlug } from "@/backend/cupWorld";
+import { advanceCupStages, countryByLeague, createCountryCup, createSupercup, cupPrizeBase, playerCupSlug, playerSupercupSlug } from "@/backend/cupWorld";
+import { isSupercupSlug, SUPERCUP } from "@/Domain/cups/supercup";
 import { clubLevel, playerContinentalSlug } from "@/backend/continentalWorld";
 import { applyMatchEve } from "@/Domain/season/generateRestDays";
 import { engineReferee, ensureAssignments, ensureTomorrow, recordRefereeDay, rolloverReferees, varLookup } from "@/backend/refereeWorld";
@@ -197,7 +198,7 @@ import { impliedStars, staffEffectsOf, staffPayOf } from "@/Domain/staff/staff";
 import { isContinentalSlug, competitionsOf, continentalClubIds } from "@/Domain/continental/competitions";
 import { withAggregate } from "@/Domain/continental/knockout";
 import { addPendingTitle, closeSeasonForPlayers, seasonLabel } from "@/Domain/history/history";
-import { continentalPoints, cupPoints, leaguePoints, promotionPoints } from "@/Domain/managers/managers";
+import { continentalPoints, cupPoints, leaguePoints, promotionPoints, supercupPoints } from "@/Domain/managers/managers";
 import { createAiManagerDesk, createManagerTracker } from "@/backend/managerWorld";
 import { recordLeagueAwards, recordSeasonGoals, runWorldCeremony } from "@/backend/awardsWorld";
 import { tierFactor } from "@/Domain/awards/awardsConfig";
@@ -1549,7 +1550,8 @@ export async function advanceOneDay(
           standingExtra(loserSeat, cupStanding.loser);
         }
 
-        const winnerPrize = cupStagePrize(base, stage);
+        const supercup = isSupercupSlug(cSlug);
+        const winnerPrize = supercup ? supercupPrize(base) : cupStagePrize(base, stage);
         const paidToWinner = await awardClubPrize(winnerId, winnerPrize, `${label} · ${stage}`, { competition: cSlug, stage });
         if (paidToWinner > 0) cupPrizeAwardedTo.set(winnerId, (cupPrizeAwardedTo.get(winnerId) ?? 0) + paidToWinner);
 
@@ -1567,9 +1569,9 @@ export async function advanceOneDay(
           await managerTracker.credit({
             season: seasonLabel(cupMeta.year, cupMeta.start, cupMeta.end), kind: "cup", competition: cSlug,
             squadId: winnerId,
-            points: cupPoints(await managerTracker.weightOf(cupMeta.cup.country, seasonLabel(cupMeta.year, cupMeta.start, cupMeta.end))),
+            points: (supercup ? supercupPoints : cupPoints)(await managerTracker.weightOf(cupMeta.cup.country, seasonLabel(cupMeta.year, cupMeta.start, cupMeta.end))),
           });
-          const loserPrize = cupRunnerUpPrize(base);
+          const loserPrize = supercup ? 0 : cupRunnerUpPrize(base);
           const paidToLoser = await awardClubPrize(loserId, loserPrize, `${label} · runner-up`, { competition: cSlug, stage: "runner_up" });
           if (paidToLoser > 0) cupPrizeAwardedTo.set(loserId, (cupPrizeAwardedTo.get(loserId) ?? 0) + paidToLoser);
         }
@@ -3388,6 +3390,13 @@ export async function advanceOneDay(
           service: saveService, saveId, country: c.country, year: c.year, window: c.window,
           index, countryOf, pyramids,
         });
+        // The next Supercopa do Brasil (24/01): Série A champion against the Copa champion just crowned.
+        if (c.country === SUPERCUP.COUNTRY) {
+          await createSupercup({
+            service: saveService, saveId, year: c.year, index, catalog, pyramids,
+            cupChampion: old.cup?.championId ?? null, minDate: currentDate,
+          });
+        }
       }
     }
 
@@ -4549,7 +4558,7 @@ export const advanceDayRoutes = {
     if (!meta) return Response.json({ error: "save not found" }, { status: 404 });
     if (!meta.clubId || meta.unemployed) return Response.json({ error: "noClub" }, { status: 409 });
     const club = meta.clubId;
-    const slugs = [meta.leagueSlug, await playerCupSlug(meta.leagueSlug), await playerContinentalSlug(saveService, saveId, club), await playerIntercontinentalSlug(saveService, saveId, club)]
+    const slugs = [meta.leagueSlug, await playerCupSlug(meta.leagueSlug), await playerSupercupSlug(saveService, saveId, club), await playerContinentalSlug(saveService, saveId, club), await playerIntercontinentalSlug(saveService, saveId, club)]
       .filter((x): x is string => !!x);
     const dates: string[] = [];
     for (const slug of slugs) {
