@@ -32,8 +32,8 @@ export interface ChangelogEntry {
 export const changelog: ChangelogEntry[] = [
   {
     version: "12.61",
-    date: "2026-12-10",
-    time: "18:00",
+    date: "2026-12-11",
+    time: "01:13",
     items: [
       { tab: "formation", pt: "A escalação salva D agora aparece nos atalhos da partida. E e F podem ser liberadas com pontos de conquista (300 e 600).", en: "Saved line-up D now shows among the match shortcuts. E and F can be unlocked with achievement points (300 and 600)." },
       { tab: "formation", pt: "Tela de Formação mais enxuta: estilos de jogo numa tabela, cada jogada ensaiada e cada escalação salva numa linha, e as táticas da conta recolhidas.", en: "Leaner Formation screen: playing styles in a table, each rehearsed routine and each saved line-up on one row, and the account tactics folded away." },
