@@ -1,10 +1,11 @@
 import { describe, expect, test } from "bun:test";
 import { buildGroupsKnockoutSeason } from "@/Domain/groupsKnockout/season";
 import { STATE_ORDER } from "@/Domain/groupsKnockout/groupsDraw";
+import { countryBlockedDays } from "@/Domain/national/fifaCalendar";
 import type { LeagueScheduleConfig } from "@/Domain/season/leagueScheduleConfig";
 
 const config: LeagueScheduleConfig = {
-  slug: "brazil_serie_d", seasonStartMMDD: "02-05", seasonEndMMDD: "11-23", crossYear: false,
+  slug: "brazil_serie_d", seasonStartMMDD: "04-04", seasonEndMMDD: "09-12", crossYear: false,
   matchDays: [3, 6, 0], baseWeekOffset: 2, format: "groups_knockout",
 };
 const ids = Array.from({ length: 96 }, (_, i) => `c${i}`);
@@ -51,5 +52,25 @@ describe("buildGroupsKnockoutSeason", () => {
     const all = res.rounds.flatMap((r) => r.fixtures);
     expect(all.every((f) => f.competition === "brazil_serie_d" && !f.played)).toBe(true);
     expect(new Set(all.map((f) => f.id)).size).toBe(all.length);
+  });
+
+  test("the 22 dates fit the CBF window (Apr 4 – Sep 12) around Brazil's blocked days, 3+ days apart", () => {
+    const bad: string[] = [];
+    for (let year = 2027; year <= 2032; year++) {
+      const blocked = countryBlockedDays("Brazil", `${year}-01-01`, `${year}-12-31`);
+      const r = buildGroupsKnockoutSeason(config, ids, year, { stateOf, shuffleKey: `s:${year}`, blocked });
+      const dates = [
+        ...r.rounds.slice(0, 10).map((x) => x.fixtures[0]!.date),
+        ...r.meta.groupsKnockout!.stages.flatMap((s) => s.dates),
+      ];
+      expect(dates).toHaveLength(22);
+      let prev = "";
+      for (const d of dates) {
+        const gap = prev ? (Date.parse(d) - Date.parse(prev)) / 86_400_000 : 99;
+        if (d < `${year}-04-04` || d > `${year}-09-12` || blocked.has(d) || gap < 3) bad.push(`${year} ${d}`);
+        prev = d;
+      }
+    }
+    expect(bad).toEqual([]);
   });
 });

@@ -143,7 +143,7 @@ const lsPath = join(DATA, "leagueSchedules.json");
 const lsEol = eolOf(readText(lsPath));
 const schedules = readJson<LeagueScheduleConfig[]>(lsPath).filter((s) => s.slug !== SLUG);
 const dSchedule = {
-  slug: SLUG, seasonStartMMDD: "02-05", seasonEndMMDD: "11-23", crossYear: false, matchDays: [3, 6, 0], baseWeekOffset: 3,
+  slug: SLUG, seasonStartMMDD: "04-04", seasonEndMMDD: "09-12", crossYear: false, matchDays: [3, 6, 0], baseWeekOffset: 3,
   format: "groups_knockout",
 } as LeagueScheduleConfig;
 const cSched = schedules.findIndex((s) => s.slug === "brazil_serie_c");

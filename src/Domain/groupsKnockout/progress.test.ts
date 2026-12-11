@@ -5,7 +5,7 @@ import { STATE_ORDER } from "@/Domain/groupsKnockout/groupsDraw";
 import type { Fixture, LeagueSeasonMeta } from "@/types/calendarTypes";
 
 const config = {
-  slug: "brazil_serie_d", seasonStartMMDD: "02-05", seasonEndMMDD: "11-23", crossYear: false,
+  slug: "brazil_serie_d", seasonStartMMDD: "04-04", seasonEndMMDD: "09-12", crossYear: false,
   matchDays: [3, 6, 0], baseWeekOffset: 2, format: "groups_knockout" as const,
 };
 const ids = Array.from({ length: 96 }, (_, i) => `c${String(i).padStart(2, "0")}`);
