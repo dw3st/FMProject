@@ -291,13 +291,13 @@ describe("own-club renewal starts from the current wage (12.28.5)", () => {
     }
   });
 
-  test("a breakout lifts the cap to +100% and is reported (0a3f6cd5)", () => {
+  test("a breakout lifts the cap to +50% and is reported (0a3f6cd5)", () => {
     const p = withWage(2_000);
     const s = club(5_000_000, [p, ...mates]);
     const b = demandBreakdown(p, s, END, { renewal: true, breakout: ["prodigy"] });
-    expect(b.renewalCap).toBe(1);
+    expect(b.renewalCap).toBe(0.5);
     expect(b.renewalBreakout).toEqual(["prodigy"]);
-    expect(b.demand).toBeLessThanOrEqual(4_000);
+    expect(b.demand).toBeLessThanOrEqual(3_000);
     expect(b.demand).toBeGreaterThan(Math.round(2_000 * 1.15));
     expect(demandBreakdown(p, s, END, { renewal: true, breakout: [] }).renewalCap).toBe(0.15);
   });
@@ -305,7 +305,8 @@ describe("own-club renewal starts from the current wage (12.28.5)", () => {
   test("breakouts come from the star and a running award", () => {
     expect(renewalBreakouts({}, "gold")).toEqual(["top25"]);
     expect(renewalBreakouts({}, "blue")).toEqual(["form"]);
-    expect(renewalBreakouts({ awardBoost: { season: "2027", league: "x", mult: 1.1 } }, "green")).toEqual(["prodigy", "award"]);
+    expect(renewalBreakouts({ awardBoost: { season: "2027", league: "x", mult: 1.12 } }, "green")).toEqual(["prodigy", "award"]);
+    expect(renewalBreakouts({ awardBoost: { season: "2027", league: "x", mult: 1.1 } })).toEqual([]);
     expect(renewalBreakouts({})).toEqual([]);
   });
 

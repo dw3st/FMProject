@@ -148,7 +148,7 @@ export function freeVeteranMult(age: number): number {
   return 1 - clamp((age - C.FREE_VETERAN_FROM) * C.FREE_VETERAN_PER_YEAR, 0, C.FREE_VETERAN_MAX);
 }
 
-/** Why a renewal asks past the tier cap: his star (green prodigy, blue form, gold world top 25) or a season award. */
+/** Why a renewal asks past the tier cap: his star (green prodigy, blue form, gold world top 25) or an individual season award. */
 export type RenewalBreakout = "prodigy" | "form" | "top25" | "award";
 
 /** The breakouts of a player, from his world star (`computeStars`) and a running award boost. */
@@ -157,7 +157,7 @@ export function renewalBreakouts(player: Pick<RosterPlayer, "awardBoost">, star?
   if (star === "gold") out.push("top25");
   if (star === "blue") out.push("form");
   if (star === "green") out.push("prodigy");
-  if (player.awardBoost) out.push("award");
+  if (player.awardBoost && player.awardBoost.mult >= C.AWARD_BREAKOUT_MIN_MULT) out.push("award");
   return out;
 }
 

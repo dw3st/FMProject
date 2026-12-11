@@ -197,7 +197,7 @@ Report de tester. Lógica pura em `src/Domain/contracts/productivity.ts` (`PRODU
 
 ## Renovação de quem estourou (12.33)
 
-Report de tester. Na renovação no próprio clube, o teto de aumento sobe para `RENEWAL_BREAKOUT_CAP` (+100%) quando ele estourou (`renewalBreakouts`): estrela verde (prodígio), azul (ótima fase), dourada (top 25 do mundo, `getStarPlayers`) ou um prêmio individual em vigor (`awardBoost`). O pedido de hoje continua o mesmo; só o limite muda. A rota `demand` devolve `renewalBreakout` (lista separada por vírgula) e a janela diz o motivo ("até +100% sobre o salário atual, porque virou prodígio"). O diretor não usa (renova pela regra da IA).
+Report de tester. Na renovação no próprio clube, o teto de aumento sobe para `RENEWAL_BREAKOUT_CAP` (+50% desde a 12.62.1, report do usuário; antes +100%) quando ele estourou (`renewalBreakouts`): estrela verde (prodígio), azul (ótima fase), dourada (top 25 do mundo, `getStarPlayers`) ou um prêmio individual em vigor (`awardBoost` com `mult` ≥ `AWARD_BREAKOUT_MIN_MULT` 1,12: a seleção da temporada não conta). O pedido de hoje continua o mesmo; só o limite muda. A rota `demand` devolve `renewalBreakout` (lista separada por vírgula) e a janela diz o motivo ("até +50% sobre o salário atual, porque virou prodígio"). O diretor não usa (renova pela regra da IA).
 
 ## Reposição sem livre ruim (12.60.2)
 

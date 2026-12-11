@@ -31,6 +31,14 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.62.1",
+    date: "2026-12-11",
+    items: [],
+    fixes: [
+      { tab: "squad", pt: "Renovação: quem estourou na temporada pede no máximo 50% a mais que o salário atual (antes, o dobro), e estar só na seleção da temporada não conta mais como estouro.", en: "Renewals: a player who broke out this season asks at most 50% over his current wage (it was double), and being only in the team of the season no longer counts as a breakout." },
+    ],
+  },
+  {
     version: "12.62",
     date: "2026-12-11",
     time: "12:50",
