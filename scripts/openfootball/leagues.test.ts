@@ -1,3 +1,4 @@
+import { readFileSync } from "fs";
 import { describe, expect, test } from "bun:test";
 import { CALENDAR_YEAR, CONTINENT, OVERLAP, buildCountryEntry, formatSchedules, keptLeagues, scheduleFor } from "@/../scripts/openfootball/leagues";
 import type { SeedLeague } from "@/../scripts/openfootball/types";
@@ -54,5 +55,10 @@ describe("formatSchedules", () => {
       '  { "slug": "brazil_serie_a", "seasonStartMMDD": "02-05", "seasonEndMMDD": "12-07", "crossYear": false, "matchDays": [3, 6, 0], "baseWeekOffset": 0 }\n' +
       ']\n',
     );
+  });
+  test("grava midweekUntil depois dos outros campos (ida e volta do arquivo real)", () => {
+    const raw = readFileSync("src/example_data/leagueSchedules.json", "utf8").replace(/\r\n/g, "\n");
+    expect(raw).toContain('"midweekUntil": "03-07"');
+    expect(formatSchedules(JSON.parse(raw))).toBe(raw);
   });
 });

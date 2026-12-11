@@ -71,6 +71,7 @@ export function formatSchedules(entries: LeagueScheduleConfig[]): string {
     `  { "slug": ${`${JSON.stringify(e.slug)},`.padEnd(17)} "seasonStartMMDD": ${JSON.stringify(e.seasonStartMMDD)}, ` +
     `"seasonEndMMDD": ${JSON.stringify(e.seasonEndMMDD)}, "crossYear": ${`${e.crossYear},`.padEnd(6)} ` +
     `"matchDays": ${`[${e.matchDays.join(", ")}],`.padEnd(10)} "baseWeekOffset": ${e.baseWeekOffset}` +
-    `${e.format ? `, "format": ${JSON.stringify(e.format)}` : ""} }`;
+    `${e.format ? `, "format": ${JSON.stringify(e.format)}` : ""}` +
+    `${e.midweekUntil ? `, "midweekUntil": ${JSON.stringify(e.midweekUntil)}` : ""} }`;
   return `[\n${entries.map(line).join(",\n")}\n]\n`;
 }

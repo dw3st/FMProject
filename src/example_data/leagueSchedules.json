@@ -4,7 +4,7 @@
   { "slug": "la_liga",        "seasonStartMMDD": "08-15", "seasonEndMMDD": "05-17", "crossYear": true,  "matchDays": [5, 6, 0], "baseWeekOffset": 2 },
   { "slug": "serie_a",        "seasonStartMMDD": "08-16", "seasonEndMMDD": "05-18", "crossYear": true,  "matchDays": [6, 0],    "baseWeekOffset": 3 },
   { "slug": "ligue_1",        "seasonStartMMDD": "08-15", "seasonEndMMDD": "05-16", "crossYear": true,  "matchDays": [5, 6, 0], "baseWeekOffset": 4 },
-  { "slug": "brazil_serie_a", "seasonStartMMDD": "01-27", "seasonEndMMDD": "12-01", "midweekUntil": "03-07", "crossYear": false, "matchDays": [3, 6, 0], "baseWeekOffset": 0 },
+  { "slug": "brazil_serie_a", "seasonStartMMDD": "01-27", "seasonEndMMDD": "12-01", "crossYear": false, "matchDays": [3, 6, 0], "baseWeekOffset": 0, "midweekUntil": "03-07" },
   { "slug": "brazil_serie_b", "seasonStartMMDD": "03-20", "seasonEndMMDD": "11-27", "crossYear": false, "matchDays": [3, 6, 0], "baseWeekOffset": 1 },
   { "slug": "brazil_serie_c", "seasonStartMMDD": "04-04", "seasonEndMMDD": "10-31", "crossYear": false, "matchDays": [3, 6, 0], "baseWeekOffset": 2 },
   { "slug": "brazil_serie_d", "seasonStartMMDD": "04-04", "seasonEndMMDD": "09-12", "crossYear": false, "matchDays": [3, 6, 0], "baseWeekOffset": 3, "format": "groups_knockout" },
