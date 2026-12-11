@@ -31,6 +31,18 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.62",
+    date: "2026-12-11",
+    time: "12:50",
+    items: [
+      { tab: "leagues", pt: "Calendário da CBF nas quatro séries: a Série A vai de 27 de janeiro a 1º de dezembro, só com jogos no meio da semana até março; a B, de março a novembro; a C e a D começam em abril.", en: "The CBF calendar in the four séries: Série A runs from 27 January to 1 December, with midweek games only until March; Série B from March to November; Séries C and D start in April." },
+      { tab: "leagues", pt: "Copa do Brasil com 128 clubes: quatro fases em jogo único, depois ida e volta da quinta fase até a semifinal e final em campo neutro em 5 de dezembro. A aba Copa mostra as fases e os confrontos de ida e volta.", en: "Copa do Brasil with 128 clubs: four single-game rounds, then two legs from the round of 32 to the semi-finals and a final at a neutral venue on 5 December. The Cup tab shows the rounds and the two-legged ties." },
+      { tab: "leagues", pt: "Supercopa do Brasil em 24 de janeiro: o campeão da Série A contra o campeão da Copa do Brasil, em jogo único.", en: "Supercopa do Brasil on 24 January: the Série A champion against the Copa do Brasil champion, in a single game." },
+      { tab: "market", pt: "Janelas de transferência fixas no Brasil: de 4 de janeiro a 2 de março e de 19 de julho a 10 de setembro.", en: "Fixed transfer windows in Brazil: from 4 January to 2 March and from 19 July to 10 September." },
+      { tab: "general", pt: "Carreiras nas ligas que seguem o ano começam em 6 de janeiro.", en: "Careers in leagues that follow the calendar year start on 6 January." },
+    ],
+  },
+  {
     version: "12.61",
     date: "2026-12-11",
     time: "01:13",
@@ -7388,7 +7400,6 @@ export const CURRENT_VERSION = latest.version;
  */
 export const upcoming: ChangelogText[] = [
   { pt: "Estilo de jogo próprio para os clubes de cada país (a Bundesliga mais pressão e jogo direto)", en: "A playing style of their own for each country's clubs (the Bundesliga pressing more and playing more direct)" },
-  { pt: "Calendário real do futebol brasileiro", en: "The real Brazilian football calendar" },
   { pt: "Campeonatos estaduais", en: "State championships" },
   { pt: "Correções e ajustes pedidos pelos testers", en: "Fixes and tweaks asked for by testers" },
 ];

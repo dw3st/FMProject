@@ -201,3 +201,11 @@ Ideia de tester (Fabio). Com a janela do clube humano fechada, `POST /transfers`
 ## Troca com a janela fechada (12.14.1)
 
 Pedido do usuário. Uma troca (`swapPlayerId`) também vale com a janela do comprador fechada: o dinheiro que o clube humano paga sai na hora, o jogador dele fica no elenco marcado (`deferredTo` = o vendedor; não entra em outra troca, 409 `committed`) e, no dia em que a janela abre (`applyDueDeferredTransfers`), o alvo chega e o jogador da troca vai ao vendedor pela venda de sempre (`completeHumanSale`, com o dinheiro que o vendedor devia, `DeferredTransfer.cashIn`). A janela do vendedor não conta nesse caso. Se o jogador da troca saiu do clube (ou o técnico trocou de clube) antes, o negócio cai e o dinheiro volta (`deferred_cancelled`). Testes em `deferredTransfer.test.ts`.
+
+## Janelas fixas do Brasil (12.62)
+
+O Brasil não deriva as janelas da Série A (que agora vai de janeiro a dezembro): `WINDOWS.FIXED.Brazil`
+(`src/Domain/market/windowConfig.ts`, `FixedWindow`) dá as datas da CBF, iguais todo ano: pré-temporada 01-04 a 03-02,
+meio 07-19 a 09-10. `marketWindowWorld.ts` usa `fixedWindowStatus` (`src/Domain/market/windows.ts`, `fixedWindows`) para um país com janelas fixas, e `humanWindowStatus` recebe a tabela (`fixed`); as
+demais regras (comprador, carência de 30 dias da carreira nova, prazo das propostas, inscrição) não mudam. Testes:
+`bun test src/Domain/market/windows.test.ts src/backend/marketWindowWorld.test.ts`.

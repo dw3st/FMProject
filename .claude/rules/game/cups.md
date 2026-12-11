@@ -331,6 +331,35 @@ leituras de "jogos de hoje" (`getFixturesForDate`).
 A geração das datas da copa também evita os dias bloqueados do país (`countryBlockedDays`: datas FIFA e o torneio de
 seleções da confederação). Ver `.claude/rules/game/national-teams.md`.
 
+## Copa do Brasil no formato da CBF (12.62)
+
+Spec `docs/superpowers/specs/2026-12-11-brazil-calendar-estaduais-design.md` (entrega A). Só o Brasil
+(`cup_brazil`, `CupMetaData.format: "brazil"`); as outras copas seguem a regra de cima.
+
+- **128 clubes** (`src/Domain/cups/brazilCup.ts`, constantes `BRAZIL_CUP`; E/S `createBrazilCup` em `cupWorld.ts`):
+  - 1ª fase: 64 clubes de fora das Séries A–C (Série D e abaixo), os 5º a 68º por força do elenco (`clubLevel`);
+  - 2ª fase: os 32 vencedores + a Série C (20) + 4 convidados (os 4 mais fortes de fora das séries);
+  - 3ª fase: os 28 vencedores + a Série B (20); 4ª fase: 24 → 12;
+  - 5ª fase (`r32`): os 12 vencedores + a Série A (20).
+  Quem entra numa fase fica em `cup.entries` (rodada → ids); `brazilCupEntrants` separa os convidados da 1ª fase.
+  Contagens que não fecham (outro mundo) = `generateBrazilCup` devolve null e o país cai na copa comum.
+- **Fases** (13 rodadas): 1ª a 4ª em jogo único (o clube de nível mais baixo manda); `r32`, oitavas, quartas e semifinal
+  em ida e volta (`CupStage.rounds`/`dates`, `tieId`, agregado e pênaltis como as continentais, `twoLegFixtures`); final
+  em jogo único, campo neutro. Cada fase é sorteada quando a anterior termina (`drawNextBrazilStage`, a volta decide no
+  agregado, `tieWinner`), com os que entram nela.
+- **Datas** (`brazilCupDates`): 1ª fase em 06/01, ida da 5ª fase em 24/02 e final em 05/12 (fixas, só fogem de um dia
+  bloqueado de seleção); as fases 2–4 espalhadas entre elas e as pernas de `r32` à semifinal espalhadas até a final, 7+
+  dias entre ida e volta, quarta-feira de preferência, evitando os jogos de liga e continentais dos clubes do Brasil.
+- **Quando nasce:** no `createSave` e, depois, no dia da final (ou quando a última data passa: `cupReadyToRoll`), que cai
+  depois da virada do Brasil (a Série A acaba em 01/12): a copa velha é arquivada e a nova, do ano seguinte, criada no
+  mesmo dia, junto da Supercopa. As carreiras de ano civil começam em 06/01 para pegar a 1ª fase.
+- **Tela** (aba Copa de Ligas, `CupBracket`, `src/Domain/cups/cupView.ts`): fase a fase com as duas datas de uma fase de
+  ida e volta, a série que entra em cada fase (`cupStageEntryTier`) e cada confronto com ida, volta e agregado.
+- **Prêmios, títulos, caixa de entrada:** os de sempre por fase vencida (a volta decide); título e técnico como em
+  "Copa do Brasil: remarcação, título e caixa de entrada" abaixo.
+- Teste: `bun test src/Domain/cups/brazilCup.test.ts src/Domain/cups/cupView.test.ts src/Domain/cups/cupTieWindows.test.ts
+  src/backend/brazilCup.advanceDay.test.ts`; temporada inteira: `bun scripts/serie-d-season.ts`.
+
 ## Copa do Brasil: remarcação, título e caixa de entrada
 
 - **Janelas de remarcação por perna** (`cupTieWindows`): numa fase de ida e volta, a ida vai do início da copa até 2 dias antes da volta; a volta, de 3 dias depois da ida até 2 dias antes da fase seguinte. `resolveFixtureConflicts` também mantém as duas pernas de um confronto na ordem (pelo `tieId`).
