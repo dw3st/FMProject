@@ -17,6 +17,13 @@
  *     (fixtures dated before today, so a clash the rescheduler still fixes does not count);
  *   - the Copa do Brasil reaches 128 clubs and crowns a champion (the run goes on past the rollover until the
  *     12-05 final is decided, at most 20 days), the Supercopa do Brasil is played (champion set).
+ * And the estaduais (12.63):
+ *   - one `est_<uf>` of the start year for every state with at least SEMIFINALISTS clubs in the Brazil leagues and the
+ *     pool (`estadualParticipants`), none for the others; their games enter the same-day clash scan;
+ *   - each one crowns a champion by 03-07;
+ *   - at the Brazil rollover: 32 Série D clubs down to the pool (2 per group of the closed season), 32 pool clubs up;
+ *   - next year's estaduais created after the rollover, inside the creation window (`estaduaisCreationYear`, before
+ *     their first date); the run goes on until they exist (at most 20 days).
  * The save is deleted at the end (also on failure). Exit code 1 on any FAIL.
  *
  * Works with or without a start kit (the kit only covers the Aug→Feb pre-simulation; the Série D starts in Feb).
@@ -43,8 +50,6 @@ const MAX_DAYS = 500;
 const CUP = "cup_brazil";
 const SUPERCUP = "cup_super_brazil";
 const BRAZIL_LEAGUES = ["brazil_serie_a", "brazil_serie_b", "brazil_serie_c", LEAGUE_D];
-/** Competitions where a Brazilian club may play on the same day: the double-booking scan. */
-const CLASH_SLUGS = [...BRAZIL_LEAGUES, CUP, SUPERCUP, "lib", "sud", "icc"];
 /** Days the run may go on after the Brazil rollover, waiting for the Copa do Brasil final (12-05). */
 const AFTER_ROLLOVER_MAX = 20;
 const GROUP_ROUNDS = 10;
@@ -56,6 +61,16 @@ const { runBufferedDay } = await import("@/backend/advanceDay");
 const { applyRandomStartKit } = await import("@/backend/startKits");
 const { applyBroadcasting } = await import("@/backend/FinancialService");
 const { RUNTIME_DATA_DIR } = await import("@/backend/runtimeDir");
+const { ESTADUAIS } = await import("@/Domain/estaduais/config");
+const { estadualSlugOf } = await import("@/Domain/estaduais/ids");
+const { STATE_NAMES } = await import("@/Domain/estaduais/names");
+const { clubStateOf } = await import("@/Domain/world/clubStates");
+const { estaduaisCreationWindow } = await import("@/Domain/estaduais/creation");
+const POOL = ESTADUAIS.POOL_SLUG;
+const UFS = Object.keys(STATE_NAMES).sort();
+const EST_SLUGS = UFS.map((uf) => estadualSlugOf(uf));
+/** Competitions where a Brazilian club may play on the same day: the double-booking scan. */
+const CLASH_SLUGS = [...BRAZIL_LEAGUES, CUP, SUPERCUP, "lib", "sud", "icc", ...EST_SLUGS];
 type Fixture = import("@/types/calendarTypes").Fixture;
 
 type LeagueEntry = { slug: string; name: string; standings: Array<{ squadId: string; name?: string; colors?: [string, string] }> };
@@ -101,13 +116,42 @@ async function rounds(saveId: string, slug: string): Promise<Map<number, Fixture
   return out;
 }
 
-async function membership(saveId: string): Promise<{ c: Set<string>; d: Set<string> }> {
+async function membership(saveId: string): Promise<{ c: Set<string>; d: Set<string>; pool: Set<string> }> {
   const index = await plain().getSquadIndex(saveId);
   return {
     c: new Set(index.inLeague(LEAGUE_C).map((t) => t.squadId)),
     d: new Set(index.inLeague(LEAGUE_D).map((t) => t.squadId)),
+    pool: new Set(index.inLeague(POOL).map((t) => t.squadId)),
   };
 }
+
+/**
+ * States that must have an estadual: the code's rule (`estadualParticipants`) caps each state at MAX_CLUBS and skips a
+ * state with fewer than SEMIFINALISTS clubs, so the set is every state with that many Brazil clubs (Séries A–D + pool).
+ */
+async function expectedEstaduais(saveId: string): Promise<Set<string>> {
+  const index = await plain().getSquadIndex(saveId);
+  const perState = new Map<string, number>();
+  for (const slug of [...BRAZIL_LEAGUES, POOL]) {
+    for (const t of index.inLeague(slug)) {
+      const uf = clubStateOf(t.squadId);
+      if (uf) perState.set(uf, (perState.get(uf) ?? 0) + 1);
+    }
+  }
+  return new Set([...perState].filter(([, n]) => n >= ESTADUAIS.SEMIFINALISTS).map(([uf]) => uf));
+}
+
+/** UFs whose `est_<uf>` meta is a state championship of `year`. */
+async function estaduaisOfYear(saveId: string, year: number): Promise<Set<string>> {
+  const out = new Set<string>();
+  for (const uf of UFS) {
+    const m = await plain().getLeagueMeta(saveId, estadualSlugOf(uf));
+    if (m?.kind === "state" && m.state && m.year === year) out.add(uf);
+  }
+  return out;
+}
+
+const setDiff = (a: Set<string>, b: Set<string>) => [...a].filter((x) => !b.has(x));
 
 const lastDate = (fx: readonly Fixture[]) => fx.reduce((m, f) => (f.date > m ? f.date : m), "");
 
@@ -134,7 +178,7 @@ async function scanBrazil(saveId: string, today: string): Promise<void> {
     const c = await competition(saveId, slug);
     if (!c) continue;
     const { meta, fixtures } = c;
-    if (slug !== "lib" && slug !== "sud" && slug !== "icc") {
+    if (slug !== "lib" && slug !== "sud" && slug !== "icc" && !slug.startsWith("est_")) {
       windowsSeen.set(`${slug} ${meta.year}`, `${meta.start}..${meta.end}`);
       for (const f of fixtures) {
         if (f.date < meta.start || f.date > meta.end) outOfWindow.add(`${slug} ${meta.year} r${f.round} ${f.date} ${f.home}-${f.away} (window ${meta.start}..${meta.end})`);
@@ -195,6 +239,25 @@ try {
   const super0 = await plain().getLeagueMeta(saveId, SUPERCUP);
   check(!!super0 && super0.start === `${startYear}-01-24`, `${SUPERCUP} ${super0?.year} on ${super0?.start}`);
   const supercupYear = super0?.year ?? startYear;
+  // Estaduais of the start year: one per state with enough clubs, created with the career.
+  const expectedEst = await expectedEstaduais(saveId);
+  const estStart = await estaduaisOfYear(saveId, startYear);
+  const estMissing = setDiff(expectedEst, estStart);
+  const estExtra = setDiff(estStart, expectedEst);
+  check(expectedEst.size > 0 && estMissing.length === 0 && estExtra.length === 0,
+    `estaduais ${startYear}: ${estStart.size} created, ${expectedEst.size} expected (states with ≥ ${ESTADUAIS.SEMIFINALISTS} clubs)${estMissing.length ? `; missing ${estMissing.join(",")}` : ""}${estExtra.length ? `; extra ${estExtra.join(",")}` : ""}`);
+  const estChampionDay = new Map<string, string>();
+  const trackEstaduais = async (date: string) => {
+    for (const uf of estStart) {
+      if (estChampionDay.has(uf)) continue;
+      const m = await plain().getLeagueMeta(saveId, estadualSlugOf(uf));
+      if (m?.year === startYear && m.state?.championId) estChampionDay.set(uf, date);
+    }
+  };
+  const nextEstYear = startYear + 1;
+  let nextEstCreatedOn = "";
+  let nextEst = new Set<string>();
+  let expectedNextEst = new Set<string>();
   const cupClubsSeen = new Set<string>();
   let cupChampion: string | null = null;
   let supercupChampion: string | null = null;
@@ -229,7 +292,7 @@ try {
   let afterRollover = 0;
   let rolloverDate = "";
   let rolloverState: {
-    after: { c: Set<string>; d: Set<string> };
+    after: { c: Set<string>; d: Set<string>; pool: Set<string> };
     fresh: import("@/types/calendarTypes").LeagueSeasonMeta | null;
     newRounds: Map<number, Fixture[]>;
   } | null = null;
@@ -252,10 +315,16 @@ try {
     const today = metaAfter!.currentDate!;
     await scanBrazil(saveId, today);
     await trackCups(date);
+    if (date <= `${startYear}-03-31`) await trackEstaduais(date);
     if (rolledOver) {
-      // After the rollover: only the cups, until the Copa do Brasil final is decided.
+      // After the rollover: only the cups and the next estaduais, until the Copa do Brasil final is decided and the
+      // next year's estaduais exist.
       afterRollover++;
-      if (cupChampion || afterRollover >= AFTER_ROLLOVER_MAX) break;
+      if (!nextEstCreatedOn) {
+        nextEst = await estaduaisOfYear(saveId, nextEstYear);
+        if (nextEst.size > 0) nextEstCreatedOn = date;
+      }
+      if ((cupChampion && nextEstCreatedOn) || afterRollover >= AFTER_ROLLOVER_MAX) break;
       continue;
     }
     const yearNow = metaAfter!.activeLeagues?.find((l) => l.leagueSlug === LEAGUE_D)?.year;
@@ -264,7 +333,10 @@ try {
       rolloverDate = date;
       console.log(`Rollover on ${date} (Série D year ${startYear} → ${yearNow})\n`);
       rolloverState = { after: await membership(saveId), fresh: await plain().getLeagueMeta(saveId, LEAGUE_D), newRounds: await rounds(saveId, LEAGUE_D) };
-      if (UNTIL || cupChampion) break;
+      expectedNextEst = await expectedEstaduais(saveId);
+      nextEst = await estaduaisOfYear(saveId, nextEstYear);
+      if (nextEst.size > 0) nextEstCreatedOn = date;
+      if (UNTIL || (cupChampion && nextEstCreatedOn)) break;
       continue;
     }
 
@@ -314,6 +386,13 @@ try {
   check(weekendEarlyA.size === 0, `no Série A fixture on a weekend up to 03-07 (${weekendEarlyA.size})${weekendEarlyA.size ? `: ${[...weekendEarlyA].slice(0, 5).join("; ")}` : ""}`);
   check(clashes.size === 0, `no club with two games on the same day (${clashes.size})${clashes.size ? `: ${[...clashes].slice(0, 5).join("; ")}` : ""}`);
   if (!UNTIL || UNTIL > `${supercupYear}-01-25`) check(!!supercupChampion, `${SUPERCUP} ${supercupYear} played (champion ${supercupChampion})`);
+  if (!UNTIL || UNTIL > `${startYear}-03-08`) {
+    const noChamp = [...estStart].filter((uf) => !estChampionDay.has(uf));
+    const late = [...estChampionDay].filter(([, d]) => d > `${startYear}-${ESTADUAIS.END_MMDD}`);
+    const lastChamp = [...estChampionDay.values()].sort().at(-1) ?? "";
+    check(estStart.size > 0 && noChamp.length === 0 && late.length === 0,
+      `every estadual ${startYear} crowned a champion by ${ESTADUAIS.END_MMDD} (${estChampionDay.size}/${estStart.size}, last ${lastChamp})${noChamp.length ? `; none: ${noChamp.join(",")}` : ""}${late.length ? `; late: ${late.map(([u, d]) => `${u} ${d}`).join(",")}` : ""}`);
+  }
   if (!UNTIL) {
     check(cupClubsSeen.size === 128, `${CUP} ${cupYear}: 128 distinct clubs in its fixtures (${cupClubsSeen.size})`);
     check(!!cupChampion, `${CUP} ${cupYear} champion (${cupChampion}${cupFinalDay ? `, decided ${cupFinalDay}` : ""}; rollover ${rolloverDate})`);
@@ -342,6 +421,27 @@ try {
       check(down.length === 4, `4 former Série C clubs in ${LEAGUE_D} (${down.length}: ${down.join(", ")})`);
       check(after.c.size === 20, `Série C has 20 clubs (${after.c.size})`);
       check(after.d.size === 96, `Série D has 96 clubs (${after.d.size})`);
+
+      // Exchange with the estaduais pool: 2 per group of the closed season down, 32 pool clubs up.
+      const downToPool = [...after.pool].filter((id) => before.d.has(id));
+      check(downToPool.length === ESTADUAIS.EXCHANGE, `${ESTADUAIS.EXCHANGE} Série D clubs down to the pool (${downToPool.length})`);
+      const downSet = new Set(downToPool);
+      const perGroup = gk.groups.map((g) => g.clubs.filter((id) => downSet.has(id)).length);
+      check(gk.groups.length === 16 && perGroup.every((n) => n === ESTADUAIS.RELEGATED_PER_GROUP),
+        `${ESTADUAIS.RELEGATED_PER_GROUP} down from each Série D group (${perGroup.join(",")})`);
+      const upFromPool = [...after.d].filter((id) => before.pool.has(id));
+      check(upFromPool.length === ESTADUAIS.EXCHANGE, `${ESTADUAIS.EXCHANGE} pool clubs up to the Série D (${upFromPool.length})`);
+      check(after.pool.size === before.pool.size, `pool keeps its size (${before.pool.size} → ${after.pool.size})`);
+
+      // Next year's estaduais: created after the rollover, inside the creation window, before their first date.
+      const nMissing = setDiff(expectedNextEst, nextEst);
+      const nExtra = setDiff(nextEst, expectedNextEst);
+      check(!!nextEstCreatedOn && nMissing.length === 0 && nExtra.length === 0,
+        `estaduais ${nextEstYear}: ${nextEst.size} created on ${nextEstCreatedOn || "never"}, ${expectedNextEst.size} expected${nMissing.length ? `; missing ${nMissing.join(",")}` : ""}${nExtra.length ? `; extra ${nExtra.join(",")}` : ""}`);
+      if (nextEstCreatedOn) {
+        check(nextEstCreatedOn >= rolloverDate && estaduaisCreationWindow(nextEstCreatedOn) && nextEstCreatedOn < `${nextEstYear}-${ESTADUAIS.START_MMDD}`,
+          `estaduais ${nextEstYear} created on ${nextEstCreatedOn} (rollover ${rolloverDate}, before ${nextEstYear}-${ESTADUAIS.START_MMDD}, Copa do Brasil final ${cupFinalDay})`);
+      }
 
       const fresh = rolloverState.fresh;
       const fgk = fresh?.groupsKnockout;
