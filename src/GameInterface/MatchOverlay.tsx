@@ -34,7 +34,7 @@ export function MatchOverlay({ kind, score, kitColorA, kitColorB, penaltiesScore
   const subtitle =
     kind === "halfTime" ? t("matchOverlay.secondHalfStarting")
     : kind === "extraTime" ? t("matchOverlay.extraTimeStarting")
-    : penaltiesScore ? t("matchOverlay.penaltiesScore", { a: penaltiesScore.A, b: penaltiesScore.B })
+    : penaltiesScore ? t("matchOverlay.afterPenalties")
     : t("matchOverlay.matchOver");
 
   return (
@@ -83,6 +83,19 @@ export function MatchOverlay({ kind, score, kitColorA, kitColorB, penaltiesScore
               {score.B}
             </span>
           </div>
+
+          {kind === "matchEnd" && penaltiesScore && (
+            <div className="flex flex-col items-center gap-1">
+              <span className="font-display font-bold uppercase tracking-[0.08em] text-[13px] text-muted-foreground">
+                {t("matchOverlay.penaltiesLabel")}
+              </span>
+              <div className="flex items-center gap-4 font-display font-black tabular-nums text-3xl leading-none">
+                <span style={{ color: a }}>{penaltiesScore.A}</span>
+                <span className="text-xl font-bold text-muted-foreground/40">–</span>
+                <span style={{ color: b }}>{penaltiesScore.B}</span>
+              </div>
+            </div>
+          )}
 
           <p className="text-[13px] sm:text-sm font-bold tracking-[0.08em] text-muted-foreground uppercase m-0 text-center max-w-sm leading-relaxed font-display">
             {subtitle}

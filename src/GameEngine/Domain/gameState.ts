@@ -238,7 +238,7 @@ export const PRESENTATION_DURATION = 4;
 /** Game-seconds per extra-time half (15 min). */
 const ET_HALF_DURATION = 900;
 /** Real seconds between presented penalty kicks. */
-const PENALTY_KICK_INTERVAL = 1.5;
+const PENALTY_KICK_INTERVAL = 2.6;
 /** Share of the half-time energy recovery granted in the break before extra time. */
 const ET_BREAK_RECOVERY_SCALE = 0.5;
 

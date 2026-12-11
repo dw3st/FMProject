@@ -3869,7 +3869,9 @@
     "secondHalfStarting": "Segundo tempo iniciando em breve…",
     "extraTimeStarting": "Prorrogação começando em breve…",
     "matchOver": "Partida encerrada",
-    "penaltiesScore": "Pênaltis {{a}}–{{b}}"
+    "penaltiesScore": "Pênaltis {{a}}–{{b}}",
+    "penaltiesLabel": "Pênaltis",
+    "afterPenalties": "Decidido nos pênaltis"
   },
   "goalOverlay": {
     "goal": "GOL!",
