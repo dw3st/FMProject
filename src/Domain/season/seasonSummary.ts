@@ -5,6 +5,7 @@
  */
 import { isContinentalSlug } from "@/Domain/continental/competitions";
 import { isCupSlug } from "@/Domain/cups/cupIds";
+import { isSupercupSlug } from "@/Domain/cups/supercup";
 import type { LedgerEntry } from "@/Domain/finance/ledger";
 import type { ClubSeasonRow } from "@/types/clubHistoryTypes";
 import type { AttendanceRow } from "@/types/facilityTypes";
@@ -60,9 +61,11 @@ export function entriesAtClub(entries: LedgerEntry[]): LedgerEntry[] {
 
 /** How far the club went in the national cup, read from the stage prizes it was paid. */
 export function cupRun(entries: LedgerEntry[], titles: string[]): SeasonRun | undefined {
-  const won = titles.find((t) => t.startsWith("cup:"));
+  const won = titles.find((t) => t.startsWith("cup:") && !isSupercupSlug(t.slice(4)));
   if (won) return { competition: won.slice(4), stage: "champion" };
-  const prizes = entries.filter((e) => e.kind === "prize" && e.ref?.competition && isCupSlug(e.ref.competition));
+  const prizes = entries.filter(
+    (e) => e.kind === "prize" && e.ref?.competition && isCupSlug(e.ref.competition) && !isSupercupSlug(e.ref.competition),
+  );
   if (prizes.length === 0) return undefined;
   const competition = prizes[0]!.ref!.competition!;
   const stages = prizes.map((e) => e.ref?.stage ?? "");
