@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
 import type { RosterPlayer } from "@/types/playerTypes";
+import { Icon } from "@/GameInterface/Icons";
 import type { SetPieceRoutine, SetPieceTakersSave, SetPieceTarget } from "@/types/tacticsTypes";
 import { ROUTINE_LIMITS } from "@/GameEngine/Domain/SetPieces";
-import { OptionChips } from "@/GameInterface/ui/OptionChips";
 import { Button } from "@/GameInterface/ui/Button";
 import { getMainRole } from "@/Domain/roles";
 import { MAX_TAKERS_PER_DUTY } from "@/Domain/tactics/setPieceTakers";
@@ -150,49 +150,53 @@ export function SetPieceTakersPanel({ saveId, players, url }: { saveId: string; 
                 {t(`tactics.routines.${restart}`)}
               </div>
               {list.length === 0 && <p className="text-sm text-muted-foreground m-0 mb-2">{t("tactics.routines.none")}</p>}
-              <div className="flex flex-col gap-3">
+              {/* One line per routine (report afa99984, mock 2): name, target, how many go up, remove. */}
+              {list.length > 0 && <div className="flex flex-col divide-y divide-border/50 rounded-md border border-border">
                 {list.map((routine, i) => {
                   const name = t("tactics.routines.routine", { n: i + 1 });
                   const patch = (r: Partial<SetPieceRoutine>) => setRoutines(restart, list.map((x, k) => (k === i ? { ...x, ...r } : x)));
                   return (
-                    <div key={i} className="rounded-md border border-border p-3 flex flex-col gap-2">
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="font-display font-bold uppercase text-base leading-none">{name}</span>
-                        <Button variant="danger" onClick={() => setRoutines(restart, list.filter((_, k) => k !== i))}>
-                          {t("tactics.routines.remove")}
-                        </Button>
-                      </div>
-                      <OptionChips
+                    <div key={i} className="flex items-center gap-2 px-3 py-2 text-sm">
+                      <span className="font-display font-bold uppercase tracking-[0.08em] text-sm whitespace-nowrap w-20 shrink-0">{name}</span>
+                      <select
                         aria-label={`${name} · ${t("tactics.routines.target")}`}
-                        options={TARGETS.map((key) => ({ key, label: t(`tactics.routines.targets.${key}`) }))}
+                        className="min-w-0 flex-1 h-8 px-2 rounded border border-border bg-card text-sm cursor-pointer focus:border-primary outline-none"
                         value={routine.target}
-                        onChange={(target) => patch({ target })}
-                      />
-                      <div className="flex items-center gap-2 text-sm">
-                        <span className="text-muted-foreground">{t("tactics.routines.attackers")}</span>
-                        <button
-                          type="button"
-                          aria-label={t("tactics.routines.fewer")}
-                          className="h-8 w-8 rounded border border-border bg-card text-base font-semibold cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
-                          disabled={routine.attackers <= ROUTINE_LIMITS.MIN_ATTACKERS}
-                          onClick={() => patch({ attackers: routine.attackers - 1 })}
-                        >−</button>
-                        <span className="w-6 text-center font-display font-bold tabular-nums text-base">{routine.attackers}</span>
-                        <button
-                          type="button"
-                          aria-label={t("tactics.routines.more")}
-                          className="h-8 w-8 rounded border border-border bg-card text-base font-semibold cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
-                          disabled={routine.attackers >= ROUTINE_LIMITS.MAX_ATTACKERS}
-                          onClick={() => patch({ attackers: routine.attackers + 1 })}
-                        >+</button>
-                        <span className="text-muted-foreground">{t("tactics.routines.stayBack", { count: 10 - routine.attackers })}</span>
-                      </div>
+                        onChange={(e) => patch({ target: e.target.value as SetPieceTarget })}
+                      >
+                        {TARGETS.map((key) => <option key={key} value={key}>{t(`tactics.routines.targets.${key}`)}</option>)}
+                      </select>
+                      <span className="text-muted-foreground whitespace-nowrap" title={t("tactics.routines.stayBack", { count: 10 - routine.attackers })}>
+                        {t("tactics.routines.attackers")}
+                      </span>
+                      <button
+                        type="button"
+                        aria-label={t("tactics.routines.fewer")}
+                        className="h-8 w-8 shrink-0 rounded border border-border bg-card text-base font-semibold cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+                        disabled={routine.attackers <= ROUTINE_LIMITS.MIN_ATTACKERS}
+                        onClick={() => patch({ attackers: routine.attackers - 1 })}
+                      >−</button>
+                      <span className="w-5 text-center font-display font-bold tabular-nums text-base">{routine.attackers}</span>
+                      <button
+                        type="button"
+                        aria-label={t("tactics.routines.more")}
+                        className="h-8 w-8 shrink-0 rounded border border-border bg-card text-base font-semibold cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+                        disabled={routine.attackers >= ROUTINE_LIMITS.MAX_ATTACKERS}
+                        onClick={() => patch({ attackers: routine.attackers + 1 })}
+                      >+</button>
+                      <button
+                        type="button"
+                        aria-label={`${name} · ${t("tactics.routines.remove")}`}
+                        title={t("tactics.routines.remove")}
+                        className="h-8 w-8 shrink-0 rounded text-destructive hover:bg-destructive/10 cursor-pointer flex items-center justify-center"
+                        onClick={() => setRoutines(restart, list.filter((_, k) => k !== i))}
+                      ><Icon name="close" size={16} /></button>
                     </div>
                   );
                 })}
-              </div>
+              </div>}
               {list.length < ROUTINE_LIMITS.MAX && (
-                <div className="mt-3">
+                <div className="mt-2">
                   <Button variant="secondary" onClick={() => setRoutines(restart, [...list, NEW_ROUTINE])}>
                     {t("tactics.routines.add")}
                   </Button>

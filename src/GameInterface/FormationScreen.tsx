@@ -1,6 +1,7 @@
 import { attrDisplay } from "@/Domain/attributes";
 import { useState, useEffect, useMemo, type MouseEvent as ReactMouseEvent } from "react";
 import { createPortal } from "react-dom";
+import { TABLE_CELL, TABLE_STYLE } from "@/GameInterface/ui/leagueTableStyle";
 import { useTranslation } from "react-i18next";
 import { ScreenTitle } from "@/GameInterface/ui/ScreenTitle";
 import { ScreenContainer } from "@/GameInterface/ui/ScreenContainer";
@@ -211,6 +212,7 @@ function FormationBoard({ national, nationalTeamId }: { national: boolean; natio
   const [tacticsUpdating, setTacticsUpdating] = useState(false);
   const [saveStatus, setSaveStatus] = useState<"idle" | "saving" | "saved">("idle");
   const [selectedSlotIdx, setSelectedSlotIdx] = useState<number | null>(null);
+  const [sideTab, setSideTab] = useState<"players" | "instructions">("players");
   const [lineupReady, setLineupReady] = useState(false);
   /** Per-slot player instructions (role variant / pressing), index = slot. */
   const [slotInstructions, setSlotInstructions] = useState<(SlotInstruction | null)[]>([]);
@@ -219,6 +221,32 @@ function FormationBoard({ national, nationalTeamId }: { national: boolean; natio
   /** Saved lineups (#84). */
   const [lineupPresets, setLineupPresets] = useState<LineupPresets>({});
   const [presetBusy, setPresetBusy] = useState(false);
+  // E and F slots for the match, unlocked with achievement points (report cb533464).
+  const [presetSlots, setPresetSlots] = useState<{ unlocked: LineupPresetKey[]; points: number | null }>({ unlocked: [], points: null });
+  useEffect(() => {
+    if (!session) return;
+    fetch(`/api/saves/${session.saveId}/preset-slots`)
+      .then((r) => (r.ok ? (r.json() as Promise<{ unlocked: LineupPresetKey[]; points: number }>) : null))
+      .then((d) => { if (d) setPresetSlots({ unlocked: d.unlocked, points: d.points }); })
+      .catch(() => undefined);
+  }, [session?.saveId]);
+  async function handleUnlockPreset(key: LineupPresetKey) {
+    if (!session) return;
+    setPresetBusy(true);
+    try {
+      const res = await fetch(`/api/saves/${session.saveId}/preset-slots`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ key }),
+      });
+      if (res.ok) {
+        const d = (await res.json()) as { unlocked: LineupPresetKey[]; points: number };
+        setPresetSlots({ unlocked: d.unlocked, points: d.points });
+      }
+    } finally {
+      setPresetBusy(false);
+    }
+  }
   const [presetError, setPresetError] = useState(false);
   const [presetSwaps, setPresetSwaps] = useState<{ key: LineupPresetKey; lines: PresetSwapLine[] } | null>(null);
 
@@ -973,36 +1001,52 @@ function FormationBoard({ national, nationalTeamId }: { national: boolean; natio
                 instructionTag={editing ? undefined : (i) => instructionShort(slotInstructions[i])}
                 marked={editing ? undefined : (i) => markedSlots.has(i)}
               />
-              {!editing && (
-                <div className="card-arcade rounded-md p-4 mt-3">
-                  <h3 className="font-display font-black uppercase text-xl leading-none m-0 mb-3">
-                    {t("instructions.title")}
-                    {selectedSlotIdx !== null && slots[selectedSlotIdx] && (
-                      <span className={`ml-2 ${getDetailedPositionColor(slots[selectedSlotIdx]!.role)}`}>
-                        {slots[selectedSlotIdx]!.role}
-                      </span>
-                    )}
-                  </h3>
-                  {selectedSlotIdx !== null && slots[selectedSlotIdx] ? (
-                    <SlotInstructionChips
-                      role={slots[selectedSlotIdx]!.role}
-                      instruction={slotInstructions[selectedSlotIdx]}
-                      onChange={(next) => handleInstruction(selectedSlotIdx, next)}
-                    />
-                  ) : (
-                    <p className="text-sm text-muted-foreground m-0">{t("instructions.pickSlot")}</p>
-                  )}
-                  {instructionError && (
-                    <p className="text-sm text-destructive m-0 mt-2">{t("instructions.errors.saveFailed")}</p>
-                  )}
-                </div>
-              )}
             </div>
 
             {/* Squad Panel — absolute inside cell so pitch dictates row height. Starters and bench side by side
                 (tester report): drag one onto the other to swap, one line per player. */}
             <div className="lg:col-span-5 lg:relative">
               <div className="card-arcade rounded-md p-4 flex flex-col lg:absolute lg:inset-0 overflow-hidden">
+                {/* Players or the clicked slot's instructions (report 6497ecb4). */}
+                {!editing && (
+                  <div className="mb-3 shrink-0">
+                    <SegmentedTabs
+                      compact
+                      fill
+                      aria-label={t("formations.sidePanel")}
+                      active={sideTab}
+                      onChange={(k) => setSideTab(k as "players" | "instructions")}
+                      tabs={[
+                        { key: "players", label: t("formations.sidePlayers") },
+                        { key: "instructions", label: t("instructions.title") },
+                      ]}
+                    />
+                  </div>
+                )}
+                {sideTab === "instructions" && !editing ? (
+                  <div className="flex-1 min-h-0 overflow-y-auto">
+                    <h3 className="font-display font-black uppercase text-xl leading-none m-0 mb-3 shrink-0">
+                      {t("instructions.title")}
+                      {selectedSlotIdx !== null && slots[selectedSlotIdx] && (
+                        <span className={`ml-2 ${getDetailedPositionColor(slots[selectedSlotIdx]!.role)}`}>
+                          {slots[selectedSlotIdx]!.role}
+                        </span>
+                      )}
+                    </h3>
+                    {selectedSlotIdx !== null && slots[selectedSlotIdx] ? (
+                      <SlotInstructionChips
+                        role={slots[selectedSlotIdx]!.role}
+                        instruction={slotInstructions[selectedSlotIdx]}
+                        onChange={(next) => handleInstruction(selectedSlotIdx, next)}
+                      />
+                    ) : (
+                      <p className="text-sm text-muted-foreground m-0">{t("instructions.pickSlot")}</p>
+                    )}
+                    {instructionError && (
+                      <p className="text-sm text-destructive m-0 mt-2">{t("instructions.errors.saveFailed")}</p>
+                    )}
+                  </div>
+                ) : (<>
                 {selectedSlotIdx !== null ? (
                   <p className="text-sm text-primary mb-3 px-2 py-1.5 bg-primary/10 rounded-lg border border-primary/30 m-0 shrink-0">
                     {t("formations.selectPlayerForSlot")} <span className="font-bold">{slots[selectedSlotIdx]?.role ?? selectedSlotIdx + 1}</span>
@@ -1095,6 +1139,7 @@ function FormationBoard({ national, nationalTeamId }: { national: boolean; natio
                     </div>
                   </div>
                 </div>
+                </>)}
               </div>
             </div>
           </div>
@@ -1112,6 +1157,9 @@ function FormationBoard({ national, nationalTeamId }: { national: boolean; natio
             onRename={handleRenamePreset}
             onCopy={handleCopyPreset}
             onImport={handleImportPreset}
+            unlocked={presetSlots.unlocked}
+            points={presetSlots.points}
+            onUnlock={(key) => void handleUnlockPreset(key)}
           />
 
           {/* Assistant rotation (club only) */}
@@ -1145,56 +1193,44 @@ function FormationBoard({ national, nationalTeamId }: { national: boolean; natio
 
           {/* Tactical Style */}
           <div className="card-arcade rounded-md p-5">
-            <h3 className="font-display font-black uppercase text-xl leading-none m-0 mb-6">
+            <h3 className="font-display font-black uppercase text-xl leading-none m-0 mb-4">
               {t("tactics.tacticalStyle")}
             </h3>
-            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
-              {TACTICAL_STYLE_OPTIONS.map((opt) => {
-                const isActive = activeStyle === opt.value;
-                const meta = getTacticalStyleMeta(opt.value, t as never);
-                return (
-                  <button
-                    key={opt.value}
-                    type="button"
-                    onClick={() => handleStyleChange(opt.value)}
-                    disabled={tacticsUpdating}
-                    className={`text-left p-4 rounded-md border-2 transition-all duration-200 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed ${
-                      isActive
-                        ? "bg-primary/10 border-primary"
-                        : "bg-secondary/30 border-border/50 hover:border-primary/40 hover:bg-primary/5"
-                    }`}
-                  >
-                    <div className="flex items-center justify-between mb-2">
-                      <span className={`font-bold text-sm uppercase font-display tracking-[0.08em] ${isActive ? "text-primary" : "text-foreground"}`}>
-                        {meta.label}
-                      </span>
-                      {isActive && (
-                        <span className="text-[13px] px-2 py-0.5 rounded bg-primary text-primary-foreground font-bold uppercase tracking-[0.08em] font-display">
-                          {t("common.active")}
-                        </span>
-                      )}
-                    </div>
-                    <p className="text-sm text-muted-foreground leading-relaxed mb-3 m-0">
-                      {meta.description}
-                    </p>
-                    <div className="space-y-1.5">
-                      {meta.strengths.map((s) => (
-                        <div key={s} className="flex items-start gap-1.5 text-sm text-chart-2/90">
-                          <Icon name="check-circle" className="w-3 h-3 shrink-0 mt-0.5" />
-                          <span>{s}</span>
-                        </div>
-                      ))}
-                      {meta.weaknesses.map((w) => (
-                        <div key={w} className="flex items-start gap-1.5 text-sm text-destructive/80">
-                          <Icon name="xcircle" className="w-3 h-3 shrink-0 mt-0.5" />
-                          <span>{w}</span>
-                        </div>
-                      ))}
-                    </div>
-                  </button>
-                );
-              })}
-            </div>
+            {/* One row per style (report 308dad50, option 1B): strengths and weaknesses, description on hover. */}
+            <table className={`${TABLE_STYLE.shell} w-full`}>
+              <thead className={TABLE_STYLE.head}>
+                <tr>
+                  <th className={`${TABLE_CELL.head} text-left`}>{t("tactics.styleColumn")}</th>
+                  <th className={`${TABLE_CELL.head} text-left`}>{t("tactics.strengthsColumn")}</th>
+                  <th className={`${TABLE_CELL.head} text-left`}>{t("tactics.weaknessesColumn")}</th>
+                </tr>
+              </thead>
+              <tbody className={TABLE_STYLE.body}>
+                {TACTICAL_STYLE_OPTIONS.map((opt) => {
+                  const isActive = activeStyle === opt.value;
+                  const meta = getTacticalStyleMeta(opt.value, t as never);
+                  const pick = () => { if (!tacticsUpdating) handleStyleChange(opt.value); };
+                  return (
+                    <tr
+                      key={opt.value}
+                      title={meta.description}
+                      tabIndex={0}
+                      aria-selected={isActive}
+                      onClick={pick}
+                      onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } }}
+                      className={`${TABLE_STYLE.row} ${TABLE_STYLE.rowClickable} ${isActive ? TABLE_STYLE.rowHighlight : ""} ${tacticsUpdating ? "opacity-50" : ""}`}
+                    >
+                      <td className={`${TABLE_CELL.body} whitespace-nowrap`}>
+                        <span className={`font-display font-bold uppercase tracking-[0.08em] text-sm ${isActive ? "text-primary" : "text-foreground"}`}>{meta.label}</span>
+                        {isActive && <span className="ml-2 text-sm text-primary">{t("common.active")}</span>}
+                      </td>
+                      <td className={`${TABLE_CELL.body} text-sm text-chart-2`}>{meta.strengths.join(" · ")}</td>
+                      <td className={`${TABLE_CELL.body} text-sm text-destructive`}>{meta.weaknesses.join(" · ")}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
           </div>
 
           {!national && <FamiliarityBars familiarity={squad?.styleFamiliarity} current={activeStyle} />}

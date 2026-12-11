@@ -645,3 +645,7 @@ on the legacy clock, 3 on the full clock):
   once per evaluation (`passCfgFor`, `scorePassToReceiverBreakdown(..., passCfg)`);
 - mark assignment: the defender × opponent cost matrix computed once for the greedy pass and the swap-improve;
 - crowd grid: rows copied from a zero row.
+
+## Atalhos de tática D, E e F (12.61)
+
+Os atalhos embaixo do campo listam A, B, C e D, mais E e F quando liberadas com pontos de conquista (`match-setup` → `presetSlots`). Ver `.claude/rules/tatics.md`.

@@ -35,6 +35,9 @@ export const changelog: ChangelogEntry[] = [
     date: "2026-12-10",
     time: "18:00",
     items: [
+      { tab: "formation", pt: "A escalação salva D agora aparece nos atalhos da partida. E e F podem ser liberadas com pontos de conquista (300 e 600).", en: "Saved line-up D now shows among the match shortcuts. E and F can be unlocked with achievement points (300 and 600)." },
+      { tab: "formation", pt: "Tela de Formação mais enxuta: estilos de jogo numa tabela, cada jogada ensaiada e cada escalação salva numa linha, e as táticas da conta recolhidas.", en: "Leaner Formation screen: playing styles in a table, each rehearsed routine and each saved line-up on one row, and the account tactics folded away." },
+      { tab: "formation", pt: "Ao lado do campo, a aba Instruções mostra as instruções do jogador clicado, sem precisar rolar a tela.", en: "Next to the pitch, the Instructions tab shows the clicked player's instructions, with no scrolling." },
       { tab: "finances", pt: "Clubes que cedem jogadores para Copa do Mundo, Eurocopa e Copa América recebem uma compensação por jogador e por dia de convocação, paga quando eles voltam.", en: "Clubs that release players to the World Cup, the Euro and the Copa América get paid per player and per day of the call-up, when the players come back." },
     ],
     fixes: [
