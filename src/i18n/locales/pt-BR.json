@@ -3164,6 +3164,9 @@
     "neutral": "campo neutro",
     "loading": "Carregando…",
     "knockoutNote": "Mata-mata: prorrogação e pênaltis se empatar",
+    "legDates": "ida {{first}} · volta {{second}}",
+    "entryLeague": "Entram os clubes do {{league}}",
+    "entryTier": "Entram os clubes da {{tier}}ª divisão",
     "stage": {
       "preliminary": "Fase preliminar",
       "phase1": "1ª fase",

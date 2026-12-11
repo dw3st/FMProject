@@ -3167,6 +3167,9 @@
     "neutral": "neutral venue",
     "loading": "Loading…",
     "knockoutNote": "Knockout: extra time and penalties if level",
+    "legDates": "1st leg {{first}} · 2nd leg {{second}}",
+    "entryLeague": "{{league}} clubs join",
+    "entryTier": "Tier {{tier}} clubs join",
     "stage": {
       "preliminary": "Preliminary round",
       "phase1": "First round",
