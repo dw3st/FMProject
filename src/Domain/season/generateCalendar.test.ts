@@ -256,3 +256,44 @@ describe("generateLeagueCalendar fixture draw (11.0)", () => {
     }
   });
 });
+
+describe("generateLeagueCalendar midweekUntil (Brazilian state championships)", () => {
+  const teams = Array.from({ length: 20 }, (_, i) => `t${i}`);
+  const base = { slug: "x", seasonStartMMDD: "01-27", seasonEndMMDD: "12-01", crossYear: false, matchDays: [3, 6, 0], baseWeekOffset: 3 };
+  const config = { ...base, midweekUntil: "03-07" };
+  const dow = (d: string) => new Date(d + "T12:00:00Z").getUTCDay();
+  const dayMs = (d: string) => Date.parse(d + "T12:00:00Z");
+  const datesOf = (c: typeof base, blocked?: ReadonlySet<string>) =>
+    generateLeagueCalendar(c, teams, 2027, blocked ? { blocked } : {}).rounds.map((r) => r.fixtures[0]!.date);
+  const blocked = new Set([
+    "2027-02-03", "2027-02-04", "2027-02-17", "2027-02-25",
+    ...Array.from({ length: 9 }, (_, i) => `2027-03-${String(22 + i).padStart(2, "0")}`),
+  ]);
+
+  const checkRule = (dates: string[]) => {
+    expect(dates.length).toBe(38);
+    expect(dates[0]! >= "2027-01-27").toBe(true);
+    expect(dates.at(-1)! <= "2027-12-01").toBe(true);
+    for (let i = 1; i < dates.length; i++) expect(dayMs(dates[i]!) - dayMs(dates[i - 1]!)).toBeGreaterThanOrEqual(3 * 86_400_000);
+    const before = dates.filter((d) => d <= "2027-03-07");
+    expect(before.length).toBeGreaterThan(0);
+    for (const d of before) expect([3, 4]).toContain(dow(d));
+    expect(dates.some((d) => d > "2027-03-07" && (dow(d) === 6 || dow(d) === 0))).toBe(true);
+  };
+
+  test("rounds on or before the cutoff are Wednesday or Thursday", () => {
+    checkRule(datesOf(config));
+  });
+
+  test("the same with blocked days: midweek before the cutoff, never on a blocked day", () => {
+    const dates = datesOf(config, blocked);
+    checkRule(dates);
+    for (const d of dates) expect(blocked.has(d)).toBe(false);
+  });
+
+  test("without midweekUntil the calendar is the one of before", () => {
+    expect(datesOf(base)).toEqual(["2027-01-30","2027-02-07","2027-02-17","2027-02-24","2027-03-03","2027-03-13","2027-03-21","2027-03-28","2027-04-07","2027-04-14","2027-04-24","2027-05-02","2027-05-09","2027-05-19","2027-05-26","2027-06-05","2027-06-12","2027-06-20","2027-06-30","2027-07-07","2027-07-14","2027-07-24","2027-08-01","2027-08-08","2027-08-18","2027-08-25","2027-09-04","2027-09-12","2027-09-19","2027-09-29","2027-10-06","2027-10-16","2027-10-23","2027-10-31","2027-11-10","2027-11-17","2027-11-27","2027-12-01"]);
+    const fifa = countryBlockedDays("Brazil", "2027-01-01", "2028-12-31");
+    expect(datesOf(base, fifa)).toEqual(["2027-01-30","2027-02-06","2027-02-13","2027-02-20","2027-02-27","2027-03-06","2027-03-13","2027-03-20","2027-04-07","2027-04-14","2027-04-21","2027-04-28","2027-05-05","2027-05-12","2027-05-19","2027-05-26","2027-06-02","2027-06-06","2027-06-26","2027-06-30","2027-07-07","2027-07-14","2027-07-21","2027-07-28","2027-08-04","2027-08-11","2027-08-18","2027-08-25","2027-09-01","2027-09-19","2027-09-26","2027-10-03","2027-10-10","2027-10-27","2027-11-03","2027-11-10","2027-11-14","2027-12-01"]);
+  });
+});
