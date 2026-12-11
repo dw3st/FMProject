@@ -34,6 +34,14 @@ describe("cup and continental runs", () => {
     expect(cupRun([entry("2027-11-01", "prize", 10, { competition: "cup_brazil", stage: "final" })], [])?.stage).toBe("champion");
     expect(cupRun([], ["cup:cup_brazil"])).toEqual({ competition: "cup_brazil", stage: "champion" });
   });
+  test("the Supercopa never counts as the national cup run", () => {
+    const e = [
+      entry("2027-01-24", "prize", 10, { competition: "cup_super_brazil", stage: "final" }),
+      entry("2027-03-01", "prize", 10, { competition: "cup_brazil", stage: "r32" }),
+    ];
+    expect(cupRun(e, ["cup:cup_super_brazil"])).toEqual({ competition: "cup_brazil", stage: "r16" });
+    expect(cupRun([e[0]!], ["cup:cup_super_brazil"])).toBeUndefined();
+  });
   test("no cup prize: nothing to show", () => {
     expect(cupRun([entry("2027-03-01", "prize", 10, { competition: "brazil_serie_a", position: 2 })], [])).toBeUndefined();
   });

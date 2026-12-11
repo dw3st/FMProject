@@ -12,6 +12,10 @@ export const LEAGUE_PRIZE = { MERIT_SHARE: 0.2, CHAMPION_SHARE: 0.05 } as const;
 /** Cup: fraction of the country's tier-1 mean broadcasting paid for WINNING a stage. */
 export const CUP_STAGE_SHARE: Record<CupStageName, number> = {
   preliminary: 0.003,
+  phase1: 0.003,
+  phase2: 0.003,
+  phase3: 0.003,
+  phase4: 0.005,
   r128: 0.003,
   r64: 0.003,
   r32: 0.005,
@@ -21,6 +25,8 @@ export const CUP_STAGE_SHARE: Record<CupStageName, number> = {
   final: 0.04, // winning the final (champion)
 };
 export const CUP_RUNNER_UP_SHARE = 0.02;
+/** Supercopa do Brasil: the winner only, fraction of the Série A mean broadcasting. */
+export const SUPERCUP_PRIZE_SHARE = 0.02;
 
 export const CONTINENTAL_PRIZE: Record<
   ContinentalSlug,

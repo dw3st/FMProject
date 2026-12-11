@@ -20,7 +20,7 @@ import { parseManagerFace } from "@/Domain/faces/managerFace";
 import { requireAuth, requireSeat } from "@/backend/auth/middleware";
 import { getLeagueData } from "@/backend/advanceDay";
 import { sanitizeFollowedLeagues } from "@/Domain/advanceDay/simMode";
-import { playerCupSlug } from "@/backend/cupWorld";
+import { playerCupSlug, playerSupercupSlug } from "@/backend/cupWorld";
 import { playerContinentalSlug } from "@/backend/continentalWorld";
 import { playerIntercontinentalSlug } from "@/backend/intercontinentalWorld";
 import { saveCompatibility } from "@/Domain/saveVersion";
@@ -153,13 +153,17 @@ export const saveRoutes = {
                 (f) => f.home === myId || f.away === myId,
               )
             : [];
+          const supercupSlug = await playerSupercupSlug(saveService, id, myId);
+          const supercupFixtures = supercupSlug
+            ? (await saveService.getAllFixturesForLeague(id, supercupSlug)).filter((f) => f.home === myId || f.away === myId)
+            : [];
           const iccSlug = await playerIntercontinentalSlug(saveService, id, myId);
           const iccFixtures = iccSlug
             ? (await saveService.getAllFixturesForLeague(id, iccSlug)).filter((f) => f.home === myId || f.away === myId)
             : [];
           // His national team's games (Etapa 41b), with the club's id on the national side.
           const national = myId ? await playerNationalCalendar(saveService, id, auth.seatId, myId) : { teamId: null, fixtures: [], teamNames: {} };
-          const fullCalendar = [...calendar, ...cupFixtures, ...continentalFixtures, ...iccFixtures, ...national.fixtures].sort((a, b) =>
+          const fullCalendar = [...calendar, ...cupFixtures, ...supercupFixtures, ...continentalFixtures, ...iccFixtures, ...national.fixtures].sort((a, b) =>
             a.date.localeCompare(b.date),
           );
           const country = (await getLeagueData()).find((l) => l.slug === meta.leagueSlug)?.country;

@@ -74,6 +74,27 @@ const msToIso = (ms: number) => new Date(ms).toISOString().slice(0, 10);
 const shiftIso = (d: string, days: number) => msToIso(isoToMs(d) + days * DAY_MS);
 const isMatchDay = (d: string, matchDays: number[]) => matchDays.includes(new Date(isoToMs(d)).getUTCDay());
 
+/** Wednesday and Thursday: the only days of a round on or before `midweekUntil`. */
+const MIDWEEK_ONLY = [3, 4];
+
+/**
+ * Pure: the days of week a round may be played on `d`. With `cutoff` (ISO, from `midweekUntil`), rounds on or
+ * before it are midweek only (Wed/Thu, the state championships take the weekends); later ones use `matchDays`.
+ */
+export function allowedMatchDays(d: string, matchDays: number[], cutoff?: string): number[] {
+  return cutoff && d <= cutoff ? MIDWEEK_ONLY : matchDays;
+}
+
+/** Pure: the nearest day to `target` (within ±3, earlier first on a tie) allowed by `allowedMatchDays`. */
+function snapAllowed(target: string, matchDays: number[], cutoff: string): string {
+  for (let k = 0; k <= 3; k++) {
+    for (const d of k === 0 ? [target] : [shiftIso(target, -k), shiftIso(target, k)]) {
+      if (isMatchDay(d, allowedMatchDays(d, matchDays, cutoff))) return d;
+    }
+  }
+  return target;
+}
+
 /**
  * Pure: pull round dates (ordered by round) into [start, end] and keep them strictly increasing.
  * A date past its limit moves to the latest match day on or before the limit (the limit itself
@@ -81,14 +102,15 @@ const isMatchDay = (d: string, matchDays: number[]) => matchDays.includes(new Da
  * or after the floor (the floor itself if that would overrun the next round). Dates already inside
  * the window and in order are untouched.
  */
-function fitRoundsToWindow(dates: string[], start: string, end: string, matchDays: number[]): string[] {
+function fitRoundsToWindow(dates: string[], start: string, end: string, matchDays: number[], cutoff?: string): string[] {
   const out = [...dates];
+  const ok = (d: string) => isMatchDay(d, allowedMatchDays(d, matchDays, cutoff));
   const latestMatchDayOnOrBefore = (limit: string) => {
-    for (let k = 0; k < 7; k++) if (isMatchDay(shiftIso(limit, -k), matchDays)) return shiftIso(limit, -k);
+    for (let k = 0; k < 7; k++) if (ok(shiftIso(limit, -k))) return shiftIso(limit, -k);
     return limit;
   };
   const earliestMatchDayOnOrAfter = (floor: string) => {
-    for (let k = 0; k < 7; k++) if (isMatchDay(shiftIso(floor, k), matchDays)) return shiftIso(floor, k);
+    for (let k = 0; k < 7; k++) if (ok(shiftIso(floor, k))) return shiftIso(floor, k);
     return floor;
   };
   for (let i = out.length - 1; i >= 0; i--) {
@@ -124,16 +146,21 @@ export function placeRoundsAroundBlocks(
   end: string,
   config: Pick<LeagueScheduleConfig, "matchDays" | "baseWeekOffset">,
   blocked: ReadonlySet<string>,
+  /** ISO day: rounds on or before it are Wednesday/Thursday only (`midweekUntil`). */
+  midweekCutoff?: string,
 ): string[] {
   const free: string[] = [];
   for (let d = start; d <= end; d = shiftIso(d, 1)) if (!blocked.has(d)) free.push(d);
   if (free.length === 0 || rounds === 0) return [];
   const isFree = (d: string) => d >= start && d <= end && !blocked.has(d);
   const gapOk = (d: string, prev: string | null) => prev === null || isoToMs(d) - isoToMs(prev) >= MIN_ROUND_GAP * DAY_MS;
+  // Before the cutoff only Wed/Thu are allowed in any tier.
+  const early = (d: string) => !!midweekCutoff && d <= midweekCutoff;
+  const midweekOnly = (d: string) => MIDWEEK_ONLY.includes(new Date(isoToMs(d)).getUTCDay());
   const tiers: ((d: string) => boolean)[] = [
-    (d) => isMatchDay(d, config.matchDays),
-    (d) => MIDWEEK.includes(new Date(isoToMs(d)).getUTCDay()),
-    () => true,
+    (d) => isMatchDay(d, allowedMatchDays(d, config.matchDays, midweekCutoff)),
+    (d) => (early(d) ? midweekOnly(d) : MIDWEEK.includes(new Date(isoToMs(d)).getUTCDay())),
+    (d) => !early(d) || midweekOnly(d),
   ];
   // Greedy over the first `span` free days; null when the rounds do not fit before `end`.
   const forward = (span: number): string[] | null => {
@@ -155,7 +182,7 @@ export function placeRoundsAroundBlocks(
       }
       if (!pick) {
         let d: string = prev ? shiftIso(prev, MIN_ROUND_GAP) : start;
-        while (d <= end && !isFree(d)) d = shiftIso(d, 1);
+        while (d <= end && !(isFree(d) && tiers[2]!(d))) d = shiftIso(d, 1);
         if (d > end) return null;
         pick = d;
       }
@@ -207,12 +234,24 @@ export function generateLeagueCalendar(
   const intervalMs = totalRounds > 1 ? (endMs - startMs) / (totalRounds - 1) : 0;
 
   const usedDates = new Set<string>();
+  // Rounds on or before this day are midweek only (state championships, `midweekUntil`).
+  const midweekCutoff = config.midweekUntil ? `${year}-${config.midweekUntil}` : undefined;
 
   function roundDate(roundNumber: number): string {
     // Linear interpolation target
     let target = new Date(startMs + intervalMs * (roundNumber - 1));
     // Apply baseWeekOffset to stagger this league relative to others
     target.setDate(target.getDate() + config.baseWeekOffset);
+    if (midweekCutoff) {
+      let isoDate = snapAllowed(target.toISOString().slice(0, 10), config.matchDays, midweekCutoff);
+      let safety = 0;
+      while ((usedDates.has(isoDate) || !isMatchDay(isoDate, allowedMatchDays(isoDate, config.matchDays, midweekCutoff))) && safety < 14) {
+        isoDate = shiftIso(isoDate, 1);
+        safety++;
+      }
+      usedDates.add(isoDate);
+      return isoDate;
+    }
     // Snap to nearest valid match day
     target = snapToMatchDay(target, config.matchDays);
     // Avoid date collision with another round of the same league
@@ -233,12 +272,13 @@ export function generateLeagueCalendar(
   const blocked = opts.blocked;
   const anyBlocked = !!blocked && [...blocked].some((d) => d >= seasonStart && d <= seasonEnd);
   const roundDates = anyBlocked
-    ? placeRoundsAroundBlocks(totalRounds, seasonStart, seasonEnd, config, blocked!)
+    ? placeRoundsAroundBlocks(totalRounds, seasonStart, seasonEnd, config, blocked!, midweekCutoff)
     : fitRoundsToWindow(
       Array.from({ length: totalRounds }, (_, i) => roundDate(i + 1)),
       seasonStart,
       seasonEnd,
       config.matchDays,
+      midweekCutoff,
     );
 
   // Build all fixtures grouped by round

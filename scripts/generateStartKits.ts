@@ -2,7 +2,7 @@
  * Offline start-kit generator.
  *
  * Builds N pre-computed worlds where the early-starting (European) leagues are fully
- * simulated up to the Brazilian kickoff (2027-02-05) — matches, AI training, transfers,
+ * simulated up to the start of a calendar-year career (2027-01-06, `careerStartFor`) — matches, AI training, transfers,
  * development — using the SAME pipeline as a normal day advance (presimulatePreStart).
  * Each kit is snapshotted into src/Data/startKits/kit-{n}/ and a new Brazilian career
  * copies one at random (see src/backend/startKits.ts), so the world feels fully
@@ -80,7 +80,7 @@ async function validateWorldMatchesExampleData(): Promise<void> {
 
 await validateWorldMatchesExampleData();
 
-// A real Brazilian club so currentDate resolves to the Brazilian season start.
+// A real Brazilian club so currentDate resolves to the calendar-year career start (2027-01-06).
 // The kit world is club-agnostic apart from this one club being excluded from AI
 // transfer-out during the pre-period (negligible across 150+ clubs).
 const leagueData = (await Bun.file(fileURLToPath(new URL("../src/Data/leagueData.json", import.meta.url))).json()) as Array<{

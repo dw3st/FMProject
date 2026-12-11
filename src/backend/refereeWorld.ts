@@ -2,6 +2,7 @@
  * Referees I/O (`.claude/rules/game/referees.md`): the world pool (`saves/{id}/referees/pool.json`), the day's
  * appointments and the season stats (`state.json`), the season archives. All logic is pure in `src/Domain/referees`.
  */
+import { cupStageOfRound } from "@/Domain/cups/cupProgress";
 import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import countriesRaw from "@/Data/countries.json";
@@ -122,7 +123,7 @@ async function dayMatches(service: SaveService, saveId: string, date: string): P
     if (isCupSlug(f.competition)) {
       const cup = metas.get(f.competition)?.cup;
       if (!cup) continue;
-      const stageIndex = Math.max(0, cup.stages.findIndex((s) => s.round === f.round));
+      const stageIndex = Math.max(0, cup.stages.findIndex((s) => s.round === f.round || s.rounds?.includes(f.round) === true));
       const topTier = Math.min(cup.tiers[f.home] ?? 3, cup.tiers[f.away] ?? 3);
       out.push({ ...base, importance: matchImportance({ kind: "cup", stageIndex, stageCount: cup.stages.length, topTier }), country: cup.country });
       continue;
@@ -186,7 +187,7 @@ export function varLookup(service: SaveService, saveId: string): (f: Pick<Fixtur
     if (!isCupSlug(f.competition)) return hasVar({ competition: f.competition });
     let m = cupMetas.get(f.competition);
     if (!m) { m = service.getLeagueMeta(saveId, f.competition); cupMetas.set(f.competition, m); }
-    const stage = (await m)?.cup?.stages.find((s) => s.round === f.round)?.name ?? null;
+    const stage = cupStageOfRound((await m)?.cup, f.round)?.name ?? null;
     return hasVar({ competition: f.competition, cupStage: stage });
   };
 }

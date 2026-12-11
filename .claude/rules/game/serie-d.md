@@ -1,7 +1,7 @@
 # Série D do Brasileirão (grupos e mata-mata)
 
 Spec: `docs/superpowers/specs/2026-12-08-brazil-serie-d-design.md`. Plano: `docs/superpowers/plans/2026-12-08-brazil-serie-d.md`.
-Etapa 1 de 3 do futebol brasileiro real (2: calendário real da CBF; 3: estaduais). Versão **12.60**. Sem mecânica nova
+Etapa 1 de 3 do futebol brasileiro real (2: calendário real da CBF, 12.62; 3: estaduais). Versão **12.60**. Sem mecânica nova
 de partida: nada em `/test` nem `/lab`.
 
 ## Regra
@@ -19,7 +19,7 @@ de partida: nada em `/test` nem `/lab`.
   chamado pelo avanço do dia para cada rodada jogada da liga): grupos completos → semeadura e 32 avos; ida completa →
   agregado na volta; volta completa → próxima fase (semifinalistas, finalistas e campeão gravados na meta). Cada fase
   é sorteada no dia em que a volta anterior (ou a última rodada de grupo) termina.
-- **Datas:** as do calendário de hoje (02-05 a 11-23, como as outras séries): 22 datas pelos dias livres
+- **Datas:** o calendário da CBF (12.62, `leagueSchedules.json`): 04-04 a 09-12; 22 datas pelos dias livres
   (`placeRoundsAroundBlocks`). Um jogo de grupo remarcado por causa de uma copa nunca vai para menos de 2 dias antes da
   primeira ida do mata-mata (`leagueRescheduleWindow`); jogos do mata-mata (com `tieId`) nunca são remarcados.
 - **Tabelas:** a tabela da liga ignora os jogos do mata-mata (`computeStandings`). Na virada a tabela final segue a
@@ -86,8 +86,17 @@ bun test src/Domain/groupsKnockout scripts/brazil src/backend/groupsKnockout.adv
 ## Limitações
 
 - Diretoria, torcida e demissão leem a tabela corrida de 96 clubes.
-- A Copa do Brasil ganha 96 participantes a mais (a etapa 2 a redimensiona).
 - Ninguém cai da Série D até os estaduais (etapa 3).
-- Datas reais da CBF só na etapa 2.
 - Os clubes novos da Série D não têm escudo (brasão de cores).
 - Os dias de folga dos jogos do mata-mata não são semeados na criação da temporada (as datas existem, os confrontos não).
+
+## Calendário da CBF (12.62)
+
+Spec `docs/superpowers/specs/2026-12-11-brazil-calendar-estaduais-design.md` (entrega A). As quatro séries têm as datas
+da CBF em `src/example_data/leagueSchedules.json`: Série A 01-27 a 12-01, com rodadas só às quartas e quintas até 03-07
+(`midweekUntil`, `generateLeagueCalendar`: os estaduais ocupam os fins de semana); Série B 03-20 a 11-27; Série C 04-04 a
+10-31; Série D 04-04 a 09-12. Carreiras em ligas de ano civil começam em 06/01 (`careerStartFor`). A Copa do Brasil com
+128 clubes e a Supercopa do Brasil estão em `.claude/rules/game/cups.md`; as janelas fixas do Brasil em
+`.claude/rules/game/transfer-windows.md`. `bun scripts/serie-d-season.ts` confere tudo numa temporada (janelas de cada
+competição, a Série A sem fim de semana até 03-07, nenhum clube com dois jogos no dia, a copa com 128 clubes e campeão,
+a Supercopa jogada).

@@ -1,6 +1,7 @@
 import type { LeagueData } from "@/types/playerTypes";
 import type { Continent, CountryEntry } from "@/types/worldTypes";
 import { cupSlugOf, isCupSlug } from "@/Domain/cups/cupIds";
+import { SUPERCUP_SLUG } from "@/Domain/cups/supercup";
 import { nationalityFlagCode } from "@/Domain/world/nationalityFlag";
 
 export const CONTINENT_ORDER: Continent[] = ["Europe", "South America", "North America", "Asia", "Africa", "Oceania", "Other"];
@@ -70,6 +71,7 @@ const CUP_NAMES: Record<string, string> = {
 };
 
 function cupName(slug: string, leagues: LeagueData[], lang: string): string | null {
+  if (slug === SUPERCUP_SLUG) return "Supercopa do Brasil";
   const league = leagues.find((l) => l.country && cupSlugOf(l.country) === slug);
   if (!league?.country) return null;
   if (CUP_NAMES[league.country]) return CUP_NAMES[league.country]!;

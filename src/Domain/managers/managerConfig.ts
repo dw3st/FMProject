@@ -7,6 +7,8 @@ export const MANAGERS = {
     LEAGUE_LOWER: 40,
     /** National cup (× country weight). */
     CUP: 50,
+    /** Supercopa do Brasil (× country weight). */
+    SUPERCUP: 20,
     /** Champions League / Libertadores. */
     CONTINENTAL_PRIMARY: 150,
     /** Europa League / Sul-Americana. */

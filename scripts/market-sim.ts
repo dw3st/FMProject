@@ -36,7 +36,8 @@ import { overallAvg } from "@/Domain/playerRating";
 import { dailyMarketTick, initMarketState } from "@/Domain/transfer/marketRotation";
 import { earlyRenewalDue, earlyRenewals } from "@/Domain/contracts/earlyRenewal";
 import { mulberry32 } from "@/Domain/rng";
-import { windowStatus, isDeadlineRush, type SeasonDates } from "@/Domain/market/windows";
+import { fixedWindowStatus, windowStatus, isDeadlineRush, type SeasonDates } from "@/Domain/market/windows";
+import { WINDOWS } from "@/Domain/market/windowConfig";
 import { LEAGUE_SCHEDULE_CONFIGS, leagueSeasonEnd, leagueSeasonStart } from "@/Domain/season/leagueScheduleConfig";
 import { clubLevel } from "@/backend/continentalWorld";
 import { objectiveFor } from "@/Domain/boardFans/boardFans";
@@ -154,8 +155,9 @@ const statusOfLeague = (slug: string, date: string) => {
   const key = country || slug;
   let st = winCache.get(key);
   if (!st) {
+    const fixed = country ? WINDOWS.FIXED[country] : undefined;
     const top = (country && topLeague(country)) || slug;
-    st = windowStatus(seasonOf(top, parseInt(date.slice(0, 4), 10) - 1), date);
+    st = fixed ? fixedWindowStatus(fixed, date) : windowStatus(seasonOf(top, parseInt(date.slice(0, 4), 10) - 1), date);
     winCache.set(key, st);
   }
   return st;

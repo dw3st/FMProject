@@ -1,3 +1,4 @@
+import { cupStageOfRound } from "@/Domain/cups/cupProgress";
 import type { Fixture, LeagueSeasonMeta } from "@/types/calendarTypes";
 import type { LiveStage } from "@/types/rivalsTypes";
 
@@ -5,7 +6,7 @@ import type { LiveStage } from "@/types/rivalsTypes";
 export function liveStageOf(meta: LeagueSeasonMeta | null | undefined, fixture: Pick<Fixture, "round" | "leg" | "home">): LiveStage | null {
   if (!meta) return null;
   if (meta.cup) {
-    const stage = meta.cup.stages.find((s) => s.round === fixture.round);
+    const stage = cupStageOfRound(meta.cup, fixture.round);
     return stage ? { kind: "cup", stage: stage.name } : null;
   }
   if (meta.continental) {

@@ -1,6 +1,6 @@
 {
   "kit": "kit-5",
-  "simulatedDays": 174,
+  "simulatedDays": 144,
   "leaguesCaughtUp": [
     "premier_league",
     "bundesliga",
@@ -61,5 +61,5 @@
     "of_south_african_psl"
   ],
   "transfers": 0,
-  "targetDate": "2027-02-05"
+  "targetDate": "2027-01-06"
 }

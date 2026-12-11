@@ -21,6 +21,11 @@ export function cupPoints(weight: number): number {
   return Math.round(MANAGERS.POINTS.CUP * weight);
 }
 
+/** Supercopa do Brasil title (× country weight). */
+export function supercupPoints(weight: number): number {
+  return Math.round(MANAGERS.POINTS.SUPERCUP * weight);
+}
+
 export function continentalPoints(slug: string): number {
   if (!isContinentalSlug(slug)) return 0;
   return CONTINENTAL[slug].primary ? MANAGERS.POINTS.CONTINENTAL_PRIMARY : MANAGERS.POINTS.CONTINENTAL_SECONDARY;

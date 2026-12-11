@@ -27,7 +27,7 @@ import type { ManagerBan } from "@/Domain/referees/managerBan";
 import type { buildFacilityMessage } from "@/Domain/facilities/facilityMessages";
 import type { buildSponsorMessage } from "@/Domain/sponsors/sponsorMessages";
 import type {
-  buildBoardMessage, buildContinentalMessage, buildContractMessage, buildFriendlyMessage, buildInjuryMessage, buildRetirementMessage,
+  buildBoardMessage, buildContinentalMessage, buildCupMessage, buildContractMessage, buildFriendlyMessage, buildInjuryMessage, buildRetirementMessage,
   buildSeasonMessage, buildTransferNegotiationMessage, buildYouthMessage,
 } from "@/Domain/inbox/inboxEvents";
 import { metaForSeat } from "@/Domain/seats/seats";
@@ -77,6 +77,8 @@ export interface DaySeat {
     awards: AwardsInboxMessage[];
     negotiation: Msg<typeof buildTransferNegotiationMessage>[];
     continental: Msg<typeof buildContinentalMessage>[];
+    /** National cup news (draw, eliminated, champion), emitted after the day's `clearInbox`. */
+    cup: Msg<typeof buildCupMessage>[];
     season: Msg<typeof buildSeasonMessage>[];
     negativeBalance: Msg<typeof buildSeasonMessage> | null;
   };
@@ -152,7 +154,7 @@ export function newDaySeat(args: {
     scouting: null,
     deferred: {
       injury: [], friendly: [], mentality: [], naturalization: [], contract: [], youth: [], facility: [], sponsor: [], retirement: [], clubRecords: [], awards: [],
-      negotiation: [], continental: [], season: [], negativeBalance: null,
+      negotiation: [], continental: [], cup: [], season: [], negativeBalance: null,
     },
     managerEarned: 0,
     rollover: {

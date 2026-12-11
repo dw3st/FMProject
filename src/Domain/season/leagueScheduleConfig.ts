@@ -13,6 +13,8 @@ export interface LeagueScheduleConfig {
   matchDays:       number[];
   /** Days to offset from season start before placing round 1, staggers leagues so they don't all play on same day */
   baseWeekOffset:  number;
+  /** "MM-DD": rounds on or before this day of the season's year are played midweek (Wed/Thu) only. */
+  midweekUntil?: string;
   /** Absent = double round robin. */
   format?: LeagueFormat;
 }

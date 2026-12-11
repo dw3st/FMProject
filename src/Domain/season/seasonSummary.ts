@@ -5,6 +5,7 @@
  */
 import { isContinentalSlug } from "@/Domain/continental/competitions";
 import { isCupSlug } from "@/Domain/cups/cupIds";
+import { isSupercupSlug } from "@/Domain/cups/supercup";
 import type { LedgerEntry } from "@/Domain/finance/ledger";
 import type { ClubSeasonRow } from "@/types/clubHistoryTypes";
 import type { AttendanceRow } from "@/types/facilityTypes";
@@ -20,7 +21,7 @@ export const SEASON_SUMMARY = {
 } as const;
 
 /** Cup stages in playing order: winning one means the club reached the next. */
-const CUP_ORDER: SeasonRunStage[] = ["preliminary", "r128", "r64", "r32", "r16", "qf", "sf", "final"];
+const CUP_ORDER: SeasonRunStage[] = ["preliminary", "phase1", "phase2", "phase3", "phase4", "r128", "r64", "r32", "r16", "qf", "sf", "final"];
 /** Continental stages reached, lowest first. */
 const CONTINENTAL_ORDER: SeasonRunStage[] = ["group", "r16", "qf", "sf", "final"];
 
@@ -60,9 +61,11 @@ export function entriesAtClub(entries: LedgerEntry[]): LedgerEntry[] {
 
 /** How far the club went in the national cup, read from the stage prizes it was paid. */
 export function cupRun(entries: LedgerEntry[], titles: string[]): SeasonRun | undefined {
-  const won = titles.find((t) => t.startsWith("cup:"));
+  const won = titles.find((t) => t.startsWith("cup:") && !isSupercupSlug(t.slice(4)));
   if (won) return { competition: won.slice(4), stage: "champion" };
-  const prizes = entries.filter((e) => e.kind === "prize" && e.ref?.competition && isCupSlug(e.ref.competition));
+  const prizes = entries.filter(
+    (e) => e.kind === "prize" && e.ref?.competition && isCupSlug(e.ref.competition) && !isSupercupSlug(e.ref.competition),
+  );
   if (prizes.length === 0) return undefined;
   const competition = prizes[0]!.ref!.competition!;
   const stages = prizes.map((e) => e.ref?.stage ?? "");

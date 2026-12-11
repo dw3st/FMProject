@@ -44,15 +44,26 @@ export function scheduleStageDates(
 /**
  * Where the ties of each cup stage may be moved to, by round: from the start of the cup to two days before the next
  * stage, so a moved tie is played and the next draw done before that stage. The final may go up to the end of the cup.
+ *
+ * A two-leg stage (`rounds`/`dates`, the Copa do Brasil) has a window per leg: leg 1 up to two days before leg 2, leg 2
+ * from three days after leg 1 up to two days before the next stage. `resolveFixtureConflicts` also keeps the two legs
+ * of a tie in order (by `tieId`).
  */
 export function cupTieWindows(
-  stages: ReadonlyArray<{ round: number; date: string }>, start: string, end: string,
+  stages: ReadonlyArray<{ round: number; date: string; rounds?: number[]; dates?: string[] }>, start: string, end: string,
 ): Record<number, { start: string; end: string }> {
-  const sorted = [...stages].sort((a, b) => a.date.localeCompare(b.date));
+  const first = (s: { date: string; dates?: string[] }) => s.dates?.[0] ?? s.date;
+  const sorted = [...stages].sort((a, b) => first(a).localeCompare(first(b)));
   const out: Record<number, { start: string; end: string }> = {};
   sorted.forEach((s, i) => {
     const next = sorted[i + 1];
-    out[s.round] = { start, end: next ? addDays(next.date, -2) : end };
+    const stageEnd = next ? addDays(first(next), -2) : end;
+    if (s.rounds && s.dates && s.rounds.length === 2 && s.dates.length === 2) {
+      out[s.rounds[0]!] = { start, end: addDays(s.dates[1]!, -2) };
+      out[s.rounds[1]!] = { start: addDays(s.dates[0]!, 3), end: stageEnd };
+    } else {
+      out[s.round] = { start, end: stageEnd };
+    }
   });
   return out;
 }

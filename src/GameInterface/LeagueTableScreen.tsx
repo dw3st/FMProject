@@ -19,7 +19,7 @@ import { useGameSave } from "@/GameInterface/GameSaveProvider";
 import { ClubLogo, squadLogoUrl } from "@/GameInterface/Components/ClubLogo";
 import { ratingTextClass10 } from "@/GameInterface/scoreColors";
 import { computeStandings } from "@/Domain/season/computeStandings";
-import { countryDisplayName, leagueLabel, competitionName } from "@/Domain/world/labels";
+import { countryDisplayName, leagueLabel, competitionName, leaguesOfCountry } from "@/Domain/world/labels";
 import { MAX_FOLLOWED_LEAGUES } from "@/Domain/advanceDay/simMode";
 import { updateFollowedLeagues } from "@/GameInterface/gameSession";
 import { Icon } from "@/GameInterface/Icons";
@@ -33,6 +33,8 @@ import { ContinentalView, type ContinentalData } from "@/GameInterface/Component
 import { GroupsKnockoutView, type GroupsKnockoutData } from "@/GameInterface/Components/GroupsKnockoutView";
 import { YouthCompTab, type YouthSlugs } from "@/GameInterface/Components/YouthCompTab";
 import { cupSlugOf } from "@/Domain/cups/cupIds";
+import { SUPERCUP_SLUG } from "@/Domain/cups/supercup";
+import { BRAZIL_CUP } from "@/Domain/cups/brazilCup";
 import { CONTINENTAL_SLUGS, isContinentalSlug } from "@/Domain/continental/competitions";
 import countriesRaw from "@/Data/countries.json";
 import { RESULT_PILL } from "@/GameInterface/formColors";
@@ -555,6 +557,10 @@ export function LeagueTableScreen({ leagueSlug }: { leagueSlug?: string }) {
   // True once the cup fetch has failed outright (network error) — distinct from a 404, so the
   // panel shows a real error instead of looking stuck on "Loading…" forever.
   const [cupError, setCupError] = useState(false);
+  // Brazil: the Supercopa do Brasil next to the Copa do Brasil inside the Cup tab. `null` = none this
+  // season (404) or not fetched; `cupPick` = which of the two the tab shows.
+  const [superData, setSuperData] = useState<CupBracketData | null>(null);
+  const [cupPick, setCupPick] = useState<"cup" | "super">("cup");
   // Which of the 4 continental competitions is selected inside the Continental tab.
   const [continentalSlug, setContinentalSlug] = useState<ContinentalSlug | null>(null);
   const [continentalSlugTouched, setContinentalSlugTouched] = useState(false);
@@ -697,6 +703,30 @@ export function LeagueTableScreen({ leagueSlug }: { leagueSlug?: string }) {
       cancelled = true;
     };
   }, [tab, session?.saveId, cupSlug]);
+
+  // The Supercopa do Brasil, fetched with the Cup tab of a Brazilian league; a 404 hides the option.
+  const isBrazilCup = active?.country === BRAZIL_CUP.COUNTRY;
+  useEffect(() => {
+    setSuperData(null);
+    setCupPick("cup");
+    if (tab !== "cup" || !isBrazilCup || !session?.saveId) return;
+    let cancelled = false;
+    fetch(`/api/saves/${session.saveId}/cups/${SUPERCUP_SLUG}`)
+      .then((r) => (r.ok ? (r.json() as Promise<CupBracketData>) : null))
+      .catch(() => null)
+      .then((data) => {
+        if (!cancelled) setSuperData(data);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [tab, session?.saveId, isBrazilCup]);
+
+  // League of a pyramid tier of the cup's country (the catalog keeps each country's leagues in tier order).
+  const tierLeagueName = (tier: number): string | null => {
+    const league = active?.country ? leaguesOfCountry(leagues, active.country)[tier - 1] : undefined;
+    return league ? competitionName(league.slug, leagues, i18n.language) : null;
+  };
 
   // Youth competitions of the country: the "Youth" tab only exists when it has one; switching to a
   // country without them drops back to the table (same as the Cup tab).
@@ -967,15 +997,30 @@ export function LeagueTableScreen({ leagueSlug }: { leagueSlug?: string }) {
                 </div>
               )
             ) : tab === "cup" ? (
-              cupError ? (
-                <p className="text-destructive text-sm p-6">{t("warnings.errors.loadFailed")}</p>
-              ) : cupMissing ? (
-                <p className="text-muted-foreground text-sm p-6">{t("cups.none")}</p>
-              ) : cupData ? (
-                <CupBracket data={cupData} myClubId={session?.clubId ?? ""} />
-              ) : (
-                <p className="text-muted-foreground text-sm p-6">{t("cups.loading")}</p>
-              )
+              <div className="space-y-4">
+                {superData && cupSlug && (
+                  <SegmentedTabs
+                    compact
+                    tabs={[
+                      { key: "cup" as const, label: competitionName(cupSlug, leagues, i18n.language) },
+                      { key: "super" as const, label: competitionName(SUPERCUP_SLUG, leagues, i18n.language) },
+                    ]}
+                    active={cupPick}
+                    onChange={setCupPick}
+                  />
+                )}
+                {cupPick === "super" && superData ? (
+                  <CupBracket data={superData} myClubId={session?.clubId ?? ""} />
+                ) : cupError ? (
+                  <p className="text-destructive text-sm p-6">{t("warnings.errors.loadFailed")}</p>
+                ) : cupMissing ? (
+                  <p className="text-muted-foreground text-sm p-6">{t("cups.none")}</p>
+                ) : cupData ? (
+                  <CupBracket data={cupData} myClubId={session?.clubId ?? ""} tierLeagueName={tierLeagueName} />
+                ) : (
+                  <p className="text-muted-foreground text-sm p-6">{t("cups.loading")}</p>
+                )}
+              </div>
             ) : tab === "continental" ? (
               <div className="space-y-4">
                 <SegmentedTabs

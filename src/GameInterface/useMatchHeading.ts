@@ -1,3 +1,4 @@
+import { cupStageOfRound } from "@/Domain/cups/cupProgress";
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import type { Fixture, LeagueSeasonMeta } from "@/types/calendarTypes";
@@ -37,7 +38,7 @@ export function useMatchHeading(saveId: string | undefined, fixture: Fixture | n
   }, [saveId, competition]);
 
   if (!fixture) return null;
-  const cupStage = meta?.cup?.stages.find((s) => s.round === fixture.round)?.name;
+  const cupStage = cupStageOfRound(meta?.cup, fixture.round)?.name;
   const continentalStage = meta?.continental?.stages.find((s) => s.rounds.includes(fixture.round))?.name;
   const continentalGroup = clubId ? meta?.continental?.groups.find((g) => g.clubs.includes(clubId))?.name : undefined;
   return matchHeading(

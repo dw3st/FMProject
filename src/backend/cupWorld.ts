@@ -14,9 +14,15 @@ import { pyramidByLeague, tierOfLeague } from "@/Domain/season/countryRollover";
 import { cupSlugOf, isCupSlug } from "@/Domain/cups/cupIds";
 import { generateCup } from "@/Domain/cups/generateCup";
 import { cupChampion, drawNextStage, stageComplete } from "@/Domain/cups/cupProgress";
+import {
+  BRAZIL_CUP, brazilCupChampion, drawNextBrazilStage, generateBrazilCup, isBrazilFormat, type BrazilCupClubs,
+} from "@/Domain/cups/brazilCup";
+import { withAggregate } from "@/Domain/continental/knockout";
 import type { CupEntrant } from "@/Domain/cups/cupDraw";
 import { CONTINENTAL_SLUGS } from "@/Domain/continental/competitions";
 import { logError } from "@/Logger";
+import { generateSupercup, SUPERCUP, SUPERCUP_SLUG, supercupClubs } from "@/Domain/cups/supercup";
+import { buildCupArchive } from "@/Domain/cups/cupRollover";
 
 /** leagueSlug → country, from the leagueData catalog. */
 export function countryByLeague(catalog: LeagueDataEntry[]): Map<string, string> {
@@ -114,6 +120,11 @@ export async function createCountryCup(args: {
   const clubs = countryClubs(args.country, args.index, args.countryOf, args.pyramids);
   const leagues = [...args.countryOf].filter(([, c]) => c === args.country).map(([s]) => s);
   const continentalSlugs = await continentalSlugsOf(args.service, args.saveId, args.country);
+  if (args.country === BRAZIL_CUP.COUNTRY) {
+    const brazil = await createBrazilCup(args, clubs, [...leagues, ...continentalSlugs]);
+    if (brazil) return brazil;
+    // A save without Série D (or another shape the format doesn't fit) keeps the generic cup.
+  }
   const blocked = countryBlockedDays(args.country, args.window.start, args.window.end);
   const cup = generateCup({
     country: args.country,
@@ -127,6 +138,45 @@ export async function createCountryCup(args: {
     ]),
     blockedDates: blocked,
     seedKey: `${args.saveId}:${args.year}:${args.country}`,
+  });
+  if (!cup) return null;
+  await writeCup(args.service, args.saveId, cup);
+  return cup.meta;
+}
+
+/**
+ * The Copa do Brasil (`brazilCup.ts`): Séries A, B and C by pyramid tier, everyone else in Brazil (Série D and
+ * below) ranked by squad strength (`clubLevel`, best first). Its dates are the CBF's (06/01–05/12), not the leagues'
+ * window. Null when the clubs don't fit the format.
+ */
+async function createBrazilCup(
+  args: { service: SaveService; saveId: string; year: number },
+  clubs: CupEntrant[],
+  busySlugs: string[],
+): Promise<LeagueSeasonMeta | null> {
+  const byTier = (t: number) => clubs.filter((c) => c.tier === t).map((c) => c.id);
+  const rest = clubs.filter((c) => c.tier > 3);
+  // Dynamic import: continentalWorld imports this module.
+  const { clubLevel } = await import("@/backend/continentalWorld");
+  const levels = new Map<string, number>();
+  for (const c of rest) {
+    const squad = await args.service.getSquadById(args.saveId, c.id);
+    let level = 0;
+    try { level = squad ? clubLevel(squad) : 0; } catch { level = 0; }
+    levels.set(c.id, level);
+  }
+  const others = [...rest]
+    .sort((a, b) => (levels.get(b.id)! - levels.get(a.id)!) || a.id.localeCompare(b.id))
+    .map((c) => c.id);
+  const brazilClubs: BrazilCupClubs = { serieA: byTier(1), serieB: byTier(2), serieC: byTier(3), others };
+  const blocked = countryBlockedDays(BRAZIL_CUP.COUNTRY, `${args.year}-01-01`, `${args.year}-12-31`);
+  const cup = generateBrazilCup({
+    year: args.year,
+    clubs: brazilClubs,
+    tiers: Object.fromEntries(clubs.map((c) => [c.id, c.tier])),
+    busyDates: await leagueBusyDates(args.service, args.saveId, busySlugs),
+    blockedDates: blocked,
+    seedKey: `${args.saveId}:${args.year}:${BRAZIL_CUP.COUNTRY}`,
   });
   if (!cup) return null;
   await writeCup(args.service, args.saveId, cup);
@@ -148,6 +198,10 @@ export async function advanceCupStages(
     let meta = await service.getLeagueMeta(saveId, slug);
     if (!meta?.cup) continue;
     const rounds = [...roundsUnsorted].sort((a, b) => a - b);
+    if (isBrazilFormat(meta)) {
+      changes.push(...(await advanceBrazilCup(service, saveId, meta, rounds)));
+      continue;
+    }
     for (const round of rounds) {
       const fixtures = (await service.getRound(saveId, slug, round))?.fixtures ?? [];
       if (fixtures.length > 0 && fixtures.every((f) => f.played) && !stageComplete(fixtures)) {
@@ -174,9 +228,127 @@ export async function advanceCupStages(
   return changes;
 }
 
+/**
+ * Copa do Brasil after a day's games: a complete first leg writes the aggregate on its second leg; a decided stage
+ * (single leg, or a second leg on aggregate) draws the next one (both legs of a two-leg stage); the final crowns the
+ * champion. The date index already lists all 13 rounds, so only the round files and the meta are written.
+ */
+async function advanceBrazilCup(
+  service: SaveService,
+  saveId: string,
+  start: LeagueSeasonMeta,
+  rounds: number[],
+): Promise<Array<{ slug: string; drawnRound?: number; championId?: string }>> {
+  const changes: Array<{ slug: string; drawnRound?: number; championId?: string }> = [];
+  const slug = start.leagueSlug;
+  let meta = start;
+  for (const round of rounds) {
+    const fixtures = (await service.getRound(saveId, slug, round))?.fixtures ?? [];
+    const stage = meta.cup!.stages.find((s) => s.round === round || s.rounds?.includes(round));
+    if (!stage) continue;
+    const twoLeg = !!stage.rounds && stage.rounds.length > 1;
+    const isLeg1 = twoLeg && stage.rounds![0] === round;
+
+    if (isLeg1) {
+      if (fixtures.length > 0 && fixtures.every((f) => f.played && f.result)) {
+        const leg2Round = stage.rounds![1]!;
+        const leg2 = await service.getRound(saveId, slug, leg2Round);
+        if (leg2) {
+          const updated = leg2.fixtures.map((f) => {
+            if (f.played || f.aggregate !== undefined) return f;
+            const l1 = fixtures.find((x) => x.tieId === f.tieId);
+            return l1 ? withAggregate(f, l1) : f;
+          });
+          await service.writeRound(saveId, slug, leg2Round, { ...leg2, fixtures: updated });
+        }
+      }
+      continue;
+    }
+
+    if (!twoLeg && fixtures.length > 0 && fixtures.every((f) => f.played) && !stageComplete(fixtures)) {
+      logError("cups", `save ${saveId}: ${slug} round ${round} finished with a level, undecided tie`, {
+        fixtureIds: fixtures.filter((f) => f.result && f.result.home === f.result.away).map((f) => f.id),
+      });
+    }
+    const previous = twoLeg ? (await service.getRound(saveId, slug, stage.rounds![0]!))?.fixtures : undefined;
+    const next = drawNextBrazilStage(meta, round, fixtures, `${saveId}:${meta.year}:${meta.cup!.country}`, previous);
+    if (next) {
+      meta = next.meta;
+      for (const r of next.rounds) await service.writeRound(saveId, slug, r.round, r);
+      await service.writeLeagueMeta(saveId, meta);
+      // The draw news names the first (or only) round of the new stage.
+      changes.push({ slug, drawnRound: next.rounds[0]!.round });
+      continue;
+    }
+    const champ = brazilCupChampion(meta, fixtures);
+    if (champ && meta.cup!.championId !== champ) {
+      meta = { ...meta, cup: { ...meta.cup!, championId: champ } };
+      await service.writeLeagueMeta(saveId, meta);
+      changes.push({ slug, championId: champ });
+    }
+  }
+  return changes;
+}
+
 /** Cup slug of the player's country (from the leagueData catalog), or null. */
 export async function playerCupSlug(leagueSlug: string): Promise<string | null> {
   const { getLeagueData } = await import("@/backend/advanceDay");
   const country = (await getLeagueData()).find((l) => l.slug === leagueSlug)?.country;
   return country ? cupSlugOf(country) : null;
+}
+
+/**
+ * Supercopa do Brasil of `year` (final on 24/01): the Série A champion of `year − 1` (archive) against the Copa do
+ * Brasil champion (`cupChampion`), filled with the two best Série A clubs by `clubLevel` when one is missing (first
+ * season). Archives the previous edition. Null (nothing written) when the date is before `minDate`, the edition
+ * already exists, or there are not two clubs.
+ */
+export async function createSupercup(a: {
+  service: SaveService;
+  saveId: string;
+  year: number;
+  index: SquadIndex;
+  catalog: LeagueDataEntry[];
+  pyramids: Pyramids;
+  cupChampion: string | null;
+  minDate?: string;
+}): Promise<LeagueCalendarResult | null> {
+  const date = `${a.year}-${SUPERCUP.DATE}`;
+  if (a.minDate && date < a.minDate) return null;
+  const old = await a.service.getLeagueMeta(a.saveId, SUPERCUP_SLUG);
+  if (old && old.year >= a.year) return null;
+  const { clubLevel, topLeagueOf } = await import("@/backend/continentalWorld");
+  const serieA = topLeagueOf(SUPERCUP.COUNTRY, a.catalog, a.pyramids);
+  if (!serieA) return null;
+  const standings = (await a.service.readLeagueSeasonArchive(a.saveId, serieA, a.year - 1))?.standings ?? [];
+  const input = {
+    serieAChampion: standings[0]?.squadId ?? null,
+    serieARunnerUp: standings[1]?.squadId ?? null,
+    cupChampion: a.cupChampion,
+  };
+  let clubs = supercupClubs({ ...input, fallbackTop2: [] });
+  if (!clubs) {
+    const levels: { id: string; level: number }[] = [];
+    for (const t of a.index.inLeague(serieA)) {
+      const squad = await a.service.getSquadById(a.saveId, t.squadId);
+      if (squad) levels.push({ id: t.squadId, level: clubLevel(squad) });
+    }
+    levels.sort((x, y) => y.level - x.level || x.id.localeCompare(y.id, undefined, { numeric: true }));
+    clubs = supercupClubs({ ...input, fallbackTop2: levels.slice(0, 2).map((l) => l.id) });
+  }
+  if (!clubs) return null;
+  if (old) {
+    const nameOf = (id: string) => ({ name: a.index.byId(id)?.name ?? id, coachId: null, coachName: "" });
+    await a.service.writeLeagueSeasonArchive(a.saveId, buildCupArchive(old, nameOf));
+  }
+  const cup = generateSupercup({ year: a.year, clubs, tiers: { [clubs[0]]: 1, [clubs[1]]: 1 } });
+  await writeCup(a.service, a.saveId, cup);
+  return cup;
+}
+
+/** The Supercopa slug when `clubId` plays the current edition, else null. */
+export async function playerSupercupSlug(service: SaveService, saveId: string, clubId: string | null | undefined): Promise<string | null> {
+  if (!clubId) return null;
+  const meta = await service.getLeagueMeta(saveId, SUPERCUP_SLUG);
+  return meta?.cup?.stages.some((s) => s.entrants.includes(clubId)) ? SUPERCUP_SLUG : null;
 }

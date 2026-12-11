@@ -22,7 +22,7 @@ describe("groups-knockout league on disk", () => {
     const slug = "test_gk";
     const ids = (await saveService.getSquadIndex(saveId)).inLeague("premier_league").slice(0, 12).map((e) => e.squadId);
     const season = buildGroupsKnockoutSeason(
-      { slug, seasonStartMMDD: "02-05", seasonEndMMDD: "11-23", crossYear: false, matchDays: [3, 6, 0], baseWeekOffset: 0, format: "groups_knockout" },
+      { slug, seasonStartMMDD: "04-04", seasonEndMMDD: "09-12", crossYear: false, matchDays: [3, 6, 0], baseWeekOffset: 0, format: "groups_knockout" },
       ids, 2027, { stateOf: () => "SP", shuffleKey: "k" },
     );
     const gk = season.meta.groupsKnockout!;

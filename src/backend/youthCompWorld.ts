@@ -12,6 +12,7 @@ import { topLeagueOf } from "@/backend/continentalWorld";
 import { countryBlockedDays } from "@/Domain/national/fifaCalendar";
 import { CONTINENTAL_SLUGS, continentalClubIds } from "@/Domain/continental/competitions";
 import { cupSlugOf } from "@/Domain/cups/cupIds";
+import { SUPERCUP_SLUG } from "@/Domain/cups/supercup";
 import { computeStandings } from "@/Domain/season/computeStandings";
 import { YOUTH_COMP } from "@/Domain/youthComps/youthCompConfig";
 import { youthCompAgeOf, youthCompSlugOf } from "@/Domain/youthComps/youthCompIds";
@@ -78,13 +79,19 @@ async function busyByClubOf(
     busy.get(f.away)?.add(f.date);
   }
   const cup = await service.getLeagueMeta(saveId, cupSlugOf(country));
-  for (const st of cup?.cup?.stages ?? []) for (const s of busy.values()) s.add(st.date);
+  // Every cup date, both legs of a two-leg stage included. A youth comp generated before a new Copa do Brasil was
+  // created (it is created on its final day, after the Brazil rollover) does not know its dates: the day's
+  // postponement covers that.
+  for (const st of cup?.cup?.stages ?? []) for (const d of st.dates ?? [st.date]) for (const s of busy.values()) s.add(d);
   for (const slug of CONTINENTAL_SLUGS) {
     const cm = (await service.getLeagueMeta(saveId, slug))?.continental;
     if (!cm) continue;
     const dates = cm.stages.flatMap((s) => s.dates);
     for (const club of continentalClubIds(cm)) for (const d of dates) busy.get(club)?.add(d);
   }
+  // The Supercopa do Brasil: its date is busy for its two clubs.
+  const supercup = (await service.getLeagueMeta(saveId, SUPERCUP_SLUG))?.cup;
+  for (const st of supercup?.stages ?? []) for (const club of st.entrants) busy.get(club)?.add(st.date);
   return busy;
 }
 
@@ -380,7 +387,7 @@ export async function playYouthDay(args: {
     let s = cupDates.get(country);
     if (!s) {
       const cup = await service.getLeagueMeta(saveId, cupSlugOf(country));
-      s = new Set((cup?.cup?.stages ?? []).map((st) => st.date));
+      s = new Set((cup?.cup?.stages ?? []).flatMap((st) => st.dates ?? [st.date]));
       cupDates.set(country, s);
     }
     return s;
@@ -393,6 +400,8 @@ export async function playYouthDay(args: {
         if (!cm) continue;
         list.push({ clubs: new Set(continentalClubIds(cm)), dates: new Set(cm.stages.flatMap((s) => s.dates)) });
       }
+      const supercup = (await service.getLeagueMeta(saveId, SUPERCUP_SLUG))?.cup;
+      for (const st of supercup?.stages ?? []) list.push({ clubs: new Set(st.entrants), dates: new Set([st.date]) });
       continental = list;
     }
     return continental;

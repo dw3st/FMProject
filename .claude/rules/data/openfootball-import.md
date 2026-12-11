@@ -64,14 +64,21 @@ O calendário de todas as ligas fica em `src/example_data/leagueSchedules.json`,
 Essas datas ("2025"/"02-05", "2024-25"/"08-15") são do mundo **intermediário** que este importador
 produz sozinho. `scripts/importEspn.ts` roda em seguida e avança a temporada de todo o mundo em 2 anos
 (`bumpSeason`: "2024-25" → "2026-27", "2025" → "2027"), então o mundo final e os startKits gerados
-sobre ele usam 2026-27/2027, com a carreira começando em **2027-02-05**.
+sobre ele usam 2026-27/2027.
 
-O motivo das datas fixas são os startKits. Um kit pré-simula o mundo, dia a dia, do início mais cedo
-(08-15, as europeias, na temporada 2026-27) até a data de início do Brasileirão (**2027-02-05** no
-mundo final). Uma carreira nova cuja liga começa depois do início do mundo recebe um kit aleatório
-(`src/backend/startKits.ts`). Se uma liga de ano civil começasse antes de 02-05, a carreira nasceria
-com rodadas dessa liga no passado sem jogar. Por isso todas as ligas de ano civil começam exatamente
-em 02-05, e só as europeias têm rodadas jogadas dentro do kit.
+**Início da carreira (12.62):** uma carreira numa liga de ano civil começa em **06/01** (`careerStartFor`,
+`CALENDAR_YEAR_CAREER_START_MMDD`, `src/Domain/season/careerStart.ts`), **2027-01-06** no mundo final, o dia da
+primeira fase da Copa do Brasil; as ligas europeias começam no próprio início. As ligas de ano civil continuam
+começando em 02-05, salvo as quatro séries do Brasil, com o calendário da CBF em `leagueSchedules.json`
+(A 01-27 a 12-01, rodadas só no meio da semana até 03-07 com `midweekUntil`; B 03-20 a 11-27; C 04-04 a 10-31; D 04-04 a
+09-12; `.claude/rules/game/serie-d.md`). Nenhuma liga de ano civil pode começar antes de 06/01: a carreira nasceria com
+rodadas no passado sem jogar.
+
+O motivo da data fixa são os startKits. Um kit pré-simula o mundo, dia a dia, do início mais cedo (08-15, as
+europeias, na temporada 2026-27) até **2027-01-06** (`scripts/generateStartKits.ts` cria a carreira com um clube da
+Série A; o `targetDate` do manifesto de cada kit). Uma carreira nova cuja liga começa depois do início do mundo recebe
+um kit aleatório (`src/backend/startKits.ts`). Só as europeias têm rodadas jogadas dentro do kit. Mudou a data de início
+ou um calendário de liga? Regenere os kits (`bun run kits:generate 5`).
 
 ---
 

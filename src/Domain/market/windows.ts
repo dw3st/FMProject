@@ -1,5 +1,5 @@
 import { addDays, daysBetween } from "@/Domain/dates";
-import { WINDOWS } from "@/Domain/market/windowConfig";
+import { WINDOWS, type FixedWindow } from "@/Domain/market/windowConfig";
 
 /**
  * Transfer windows (`.claude/rules/game/transfer-windows.md`). Pure: nothing is stored, every
@@ -73,9 +73,8 @@ export interface WindowStatus {
   next?: TransferWindow;
 }
 
-/** Is a window open on `date`, until when / when does the next one open. */
-export function windowStatus(season: SeasonDates, date: string): WindowStatus {
-  const all = windowsAround(season);
+/** Status over a sorted list of windows: the one open on `date`, or the next to open. */
+function statusOver(all: TransferWindow[], date: string): WindowStatus {
   const current = all.find((w) => w.open <= date && date <= w.close);
   const next = all.find((w) => w.open > date);
   return current
@@ -83,14 +82,39 @@ export function windowStatus(season: SeasonDates, date: string): WindowStatus {
     : { open: false, ...(next ? { opensOn: next.open, next } : {}) };
 }
 
+/** Is a window open on `date`, until when / when does the next one open. */
+export function windowStatus(season: SeasonDates, date: string): WindowStatus {
+  return statusOver(windowsAround(season), date);
+}
+
+/** Windows of a fixed-window country around `date` (previous, this and next year), sorted by open date. */
+export function fixedWindows(table: readonly FixedWindow[], date: string): TransferWindow[] {
+  const year = parseInt(date.slice(0, 4), 10);
+  const out: TransferWindow[] = [];
+  for (const y of [year - 1, year, year + 1]) {
+    for (const w of table) out.push({ kind: w.kind, open: `${y}-${w.open}`, close: `${y}-${w.close}` });
+  }
+  return out.sort((a, b) => (a.open < b.open ? -1 : a.open > b.open ? 1 : 0));
+}
+
+/** Same as `windowStatus`, for a country with fixed windows (`WINDOWS.FIXED`). */
+export function fixedWindowStatus(table: readonly FixedWindow[], date: string): WindowStatus {
+  return statusOver(fixedWindows(table, date), date);
+}
+
 /** D1: a new career's club trades for ARRIVAL_GRACE_DAYS from the career start. */
 function inArrivalGrace(careerStart: string | undefined, date: string): boolean {
   return !!careerStart && date >= careerStart && date < addDays(careerStart, WINDOWS.ARRIVAL_GRACE_DAYS);
 }
 
-/** Status of the human club: its country's window, opened by the arrival grace. */
-export function humanWindowStatus(season: SeasonDates | null, date: string, careerStart?: string): WindowStatus {
-  const base: WindowStatus = season ? windowStatus(season, date) : { open: true };
+/**
+ * Status of the human club: its country's window, opened by the arrival grace. `fixed` = the
+ * country's fixed windows (`WINDOWS.FIXED`), used instead of the season.
+ */
+export function humanWindowStatus(
+  season: SeasonDates | null, date: string, careerStart?: string, fixed?: readonly FixedWindow[],
+): WindowStatus {
+  const base: WindowStatus = fixed ? fixedWindowStatus(fixed, date) : season ? windowStatus(season, date) : { open: true };
   if (base.open || !inArrivalGrace(careerStart, date)) return base;
   const graceEnd = addDays(careerStart!, WINDOWS.ARRIVAL_GRACE_DAYS - 1);
   return { ...base, open: true, until: graceEnd };

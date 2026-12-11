@@ -3,8 +3,9 @@ import type { Fixture } from "@/types/calendarTypes";
 import type { Squad, StandingRow } from "@/types/playerTypes";
 import type { ClubRecordBroken } from "@/types/clubHistoryTypes";
 import {
-  applySeason, applyTransfer, clubMatchesOf, emptyClubHistory, type ClubPlayerRow,
+  addClubSeasonTitle, applySeason, applyTransfer, clubMatchesOf, emptyClubHistory, type ClubPlayerRow,
 } from "@/Domain/clubHistory/clubHistory";
+import { addTitleToClosedSeason } from "@/Domain/history/history";
 import { CONTINENTAL_SLUGS } from "@/Domain/continental/competitions";
 import { cupSlugOf } from "@/Domain/cups/cupIds";
 
@@ -114,4 +115,27 @@ export async function recordTransferHistory(
   if (sold.history !== sellerHist) await service.writeClubHistory(saveId, sold.history);
   out.push({ squadId: t.seller.id, broken: sold.broken });
   return out;
+}
+
+/**
+ * A cup title decided after the club's season was closed (the Copa do Brasil final, days after the Brazil rollover):
+ * written straight into the closed season (club history row, and the history row of every player of the squad who has
+ * one at the club that season). False when the club has no row for that season (the caller keeps the pending-title
+ * path).
+ */
+export async function applyLateCupTitle(args: {
+  service: SaveService; saveId: string; squadId: string; season: string; title: string;
+}): Promise<boolean> {
+  const { service, saveId, squadId, season, title } = args;
+  const current = await service.getClubHistory(saveId, squadId);
+  if (!current) return false;
+  const squad = await service.getSquadById(saveId, squadId);
+  const players = squad?.players ?? [];
+  const updated = players.map((p) => addTitleToClosedSeason(p, squadId, season, title));
+  const gotIt = players.filter((p, i) => updated[i] !== p).map((p) => p.id);
+  const history = addClubSeasonTitle(current, season, title, gotIt);
+  if (!history) return false;
+  if (history !== current) await service.writeClubHistory(saveId, history);
+  if (squad && gotIt.length > 0) await service.saveSquadById(saveId, { ...squad, players: updated });
+  return true;
 }
