@@ -20,6 +20,7 @@ import { openTotal } from "@/Domain/bets/bets";
 import { mulberry32, seedFrom } from "@/Domain/rng";
 import { YOUTH } from "@/Domain/youth/youthConfig";
 import type { AchievementsState } from "@/types/achievementTypes";
+import { PRESET_UNLOCK_PRICE, isUnlockablePreset, matchPresetKeys } from "@/Domain/tactics/lineupPresets";
 import type { RetiredPlayer, Squad } from "@/types/playerTypes";
 
 type Req = Request & { params: Record<string, string> };
@@ -225,6 +226,37 @@ export const achievementRoutes = {
       const next = { ...state, decor };
       await saveService.writeAchievements(saveId, next, auth.seatId);
       return Response.json(await view(saveId, auth.seatId, next));
+    });
+  },
+
+  /**
+   * Saved-lineup slots for the match (12.61): `GET` the unlocked ones, the points and the prices; `POST { key }`
+   * unlocks E or F for the career with achievement points. 400 `invalidSlot`, 409 `alreadyUnlocked`, `notEnoughPoints`.
+   */
+  "/api/saves/:saveId/preset-slots": async (req: Req) => {
+    const saveId = req.params.saveId!;
+    const auth = requireSeat(req, saveId);
+    if (auth instanceof Response) return auth;
+    const viewOf = (state: AchievementsState) => ({
+      unlocked: state.presetSlots ?? [],
+      matchKeys: matchPresetKeys(state.presetSlots),
+      points: pointsBalance(state),
+      prices: PRESET_UNLOCK_PRICE,
+    });
+    if (req.method === "GET") return Response.json(viewOf(await saveService.getAchievements(saveId, auth.seatId)));
+    if (req.method !== "POST") return bad("method not allowed", 405);
+    const body = (await req.json().catch(() => null)) as { key?: unknown } | null;
+    const key = body?.key;
+    if (!isUnlockablePreset(key)) return bad("invalidSlot");
+    const slot = key as "E" | "F";
+    return withSaveLock(saveId, async () => {
+      const state = await saveService.getAchievements(saveId, auth.seatId);
+      if ((state.presetSlots ?? []).includes(slot)) return bad("alreadyUnlocked", 409);
+      const price = PRESET_UNLOCK_PRICE[slot]!;
+      if (pointsBalance(state) < price) return bad("notEnoughPoints", 409);
+      const next: AchievementsState = { ...state, spent: state.spent + price, presetSlots: [...(state.presetSlots ?? []), slot] };
+      await saveService.writeAchievements(saveId, next, auth.seatId);
+      return Response.json(viewOf(next));
     });
   },
 

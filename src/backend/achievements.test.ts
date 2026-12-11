@@ -177,4 +177,26 @@ describe("achievements", () => {
     expect(row.clubName).toBe(other.name);
     expect(row.href).toContain("legend_ret_old_2027");
   }, 120_000);
+  test("preset slots: E and F unlocked with points, once", async () => {
+    const handler = apiRoutes["/api/saves/:saveId/preset-slots" as keyof typeof apiRoutes] as (r: Request) => Promise<Response>;
+    const slots = (method: string, body?: unknown) => handler(Object.assign(
+      new Request(`http://localhost/api/saves/${saveId}/preset-slots`, {
+        method, headers: { cookie: `fs_session=${token}`, "content-type": "application/json" },
+        ...(body !== undefined ? { body: JSON.stringify(body) } : {}),
+      }),
+      { params: { saveId } },
+    ));
+    const s0 = emptyAchievements();
+    await saveService.writeAchievements(saveId, { ...s0, unlocked: {}, campaign: { points: 400, seen: [] } }, seatId);
+    expect((await slots("POST", { key: "D" })).status).toBe(400);
+    expect((await slots("POST", { key: "F" })).status).toBe(409);
+    const ok = await slots("POST", { key: "E" });
+    expect(ok.status).toBe(200);
+    const view = await ok.json() as { unlocked: string[]; matchKeys: string[]; points: number };
+    expect(view.unlocked).toEqual(["E"]);
+    expect(view.matchKeys).toEqual(["A", "B", "C", "D", "E"]);
+    expect(view.points).toBe(100);
+    expect((await slots("POST", { key: "E" })).status).toBe(409);
+    expect((await saveService.getAchievements(saveId, seatId)).presetSlots).toEqual(["E"]);
+  });
 });

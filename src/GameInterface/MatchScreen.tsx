@@ -373,6 +373,7 @@ export function MatchScreen() {
   const [userFormations, setUserFormations] = useState<UserFormation[]>([]);
   /** Tactic shortcuts (11.0): the saved line-ups, the last use (the wait between two changes) and the one in use. */
   const [presets, setPresets] = useState<LineupPresets | undefined>(undefined);
+  const [presetSlots, setPresetSlots] = useState<LineupPresetKey[]>([]);
   const [shortcutUse, setShortcutUse] = useState<ShortcutUse | null>(null);
   const [activeShortcut, setActiveShortcut] = useState<LineupPresetKey | null>(null);
   const [heatmapOpen, setHeatmapOpen] = useState<boolean>(readHeatmapOpen);
@@ -621,6 +622,7 @@ export function MatchScreen() {
           aiStyle?: import("@/types/tacticsTypes").TacticalStyle;
           /** League table position of each club (league matches only), next to the crests. */
           tablePositions?: Record<string, number>;
+          presetSlots?: LineupPresetKey[];
         };
       })
       .then((data) => {
@@ -659,7 +661,8 @@ export function MatchScreen() {
           myInstrRef.current = { instructions: data.myTactics?.teamInstructions, mentalityLevel: data.myTactics?.mentality };
           savedTacticsRef.current = { style, axesOverride: data.myTactics?.axesOverride, ...myInstrRef.current };
           setPresets(data.myTactics?.lineupPresets);
-          setActiveShortcut(presetInUse(data.myTactics?.lineupPresets, data.myTactics?.formation ?? "", data.myLineup ?? []));
+          setPresetSlots(data.presetSlots ?? []);
+          setActiveShortcut(presetInUse(data.myTactics?.lineupPresets, data.myTactics?.formation ?? "", data.myLineup ?? [], data.presetSlots ?? []));
           setLiveTactics({ style, axesOverride: data.myTactics?.axesOverride, ...myInstrRef.current });
           initRatings([]);
           initStats([]);
@@ -680,8 +683,9 @@ export function MatchScreen() {
         }
 
         const tactics = data.myTactics;
-        setUserFormations(userFormationsOf(tactics, t));
+        setUserFormations(userFormationsOf(tactics, t, data.presetSlots ?? []));
         setPresets(tactics.lineupPresets);
+        setPresetSlots(data.presetSlots ?? []);
         // A snapshot of this very match (same save, day and fixture) means the page was reloaded
         // mid-match (#64): rebuild from it instead of kicking off again. Any other snapshot is
         // stale and gets dropped by `loadMatchSnapshot`.
@@ -2719,6 +2723,7 @@ export function MatchScreen() {
             <div className="contents phone:hidden">
             <MatchTacticsBar
               presets={presets}
+              unlocked={presetSlots}
               active={activeShortcut}
               lastUse={shortcutUse}
               minute={matchMinute(gameState)}

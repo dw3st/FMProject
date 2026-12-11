@@ -75,6 +75,7 @@ export const LOBBY_GUARDED_PATHS = [
   "/api/saves/:saveId/youth/trials/:trialId",
   "/api/saves/:saveId/youth/trials/sign",
   "/api/saves/:saveId/achievements/shop/created",
+  "/api/saves/:saveId/preset-slots",
   "/api/saves/:saveId/achievements/shop/legend",
   "/api/saves/:saveId/legends/:retiredId/hire",
 ] as const;

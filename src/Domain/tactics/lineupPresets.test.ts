@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test";
 import type { RosterPlayer } from "@/types/playerTypes";
-import { LINEUP_PRESET_KEYS, MATCH_PRESET_KEYS, copyPreset, exportPreset, firstFreeSlot, importPreset, isMatchPreset, rememberedLineup } from "@/Domain/tactics/lineupPresets";
+import { LINEUP_PRESET_KEYS, MATCH_PRESET_KEYS, matchPresetKeys, isUnlockablePreset, copyPreset, exportPreset, firstFreeSlot, importPreset, isMatchPreset, rememberedLineup } from "@/Domain/tactics/lineupPresets";
 import type { LineupPreset } from "@/types/tacticsTypes";
 import {
   applyLineupPreset, buildLineupPreset, cleanPresetName, parseLineupPresets, PRESET_NAME_MAX, presetDisplayName, type PresetReplacement,
@@ -255,9 +255,15 @@ describe("spare slots, copies and codes (11.2)", () => {
 
   test("six slots, three of them offered in a match; the first free one", () => {
     expect(LINEUP_PRESET_KEYS).toEqual(["A", "B", "C", "D", "E", "F"]);
-    expect(MATCH_PRESET_KEYS).toEqual(["A", "B", "C"]);
-    expect(isMatchPreset("C")).toBe(true);
-    expect(isMatchPreset("D")).toBe(false);
+    expect(MATCH_PRESET_KEYS).toEqual(["A", "B", "C", "D"]);
+    expect(isMatchPreset("D")).toBe(true);
+    expect(isMatchPreset("E")).toBe(false);
+    expect(isMatchPreset("E", ["E"])).toBe(true);
+    expect(matchPresetKeys(["F"])).toEqual(["A", "B", "C", "D", "F"]);
+    expect(matchPresetKeys(["F", "E", "A" as never])).toEqual(["A", "B", "C", "D", "E", "F"]);
+    expect(isUnlockablePreset("E")).toBe(true);
+    expect(isUnlockablePreset("D")).toBe(false);
+    expect(isUnlockablePreset("toString")).toBe(false);
     expect(firstFreeSlot({ A: base, B: base })).toBe("C");
     expect(firstFreeSlot({ A: base, B: base, C: base, D: base, E: base, F: base })).toBeNull();
     expect(parseLineupPresets({ F: base }).ok).toBe(true);

@@ -168,6 +168,8 @@ export interface AchievementsState {
   };
   /** Shop purchases, oldest first (the history on the shop tab). */
   purchases?: ShopPurchase[];
+  /** Saved-lineup slots unlocked for the match with points (E, F; 12.61), kept for the whole career. */
+  presetSlots?: ("E" | "F")[];
   /** Points from the campaign (titles, stages, objective, awards): total and the events counted, by key. */
   campaign?: { points: number; seen: string[] };
   profile: ManagerProfile;
