@@ -1,0 +1,971 @@
+{
+  "id": "br_luminense",
+  "slug": "br_luminense",
+  "name": "Luminense",
+  "shortName": "LUM",
+  "colors": [
+    "#0B8A3E",
+    "#F2C200"
+  ],
+  "code": "LUM",
+  "country": "Brazil",
+  "venue": {
+    "name": "Arena Charlles Muller",
+    "city": "Paço do Lumiar",
+    "capacity": 500,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_luminense_coach",
+    "name": "A. MT",
+    "age": 41,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_luminense_p1",
+      "name": "M. Jardel",
+      "fullName": "M. Jardel",
+      "age": 20,
+      "squadId": "br_luminense",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.2,
+        "jump": 0.9,
+        "decisions": 0.5,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p2",
+      "name": "C. Bernardo",
+      "fullName": "C. Bernardo",
+      "age": 34,
+      "squadId": "br_luminense",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.9,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.7,
+        "flair": 0,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p3",
+      "name": "J. Alano",
+      "fullName": "J. Alano",
+      "age": 27,
+      "squadId": "br_luminense",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.6,
+        "jump": 0.8,
+        "decisions": 0.5,
+        "composure": 1.5,
+        "flair": 0.5,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p4",
+      "name": "I. Túlio",
+      "fullName": "I. Túlio",
+      "age": 25,
+      "squadId": "br_luminense",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.3,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0.6,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p5",
+      "name": "Í. Tales",
+      "fullName": "Í. Tales",
+      "age": 27,
+      "squadId": "br_luminense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.4,
+        "tackling": 1,
+        "pressing": 0.5,
+        "stamina": 0,
+        "heading": 1.4,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 0.9,
+        "flair": 0.1,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p6",
+      "name": "K. Noguiera",
+      "fullName": "K. Noguiera",
+      "age": 28,
+      "squadId": "br_luminense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.3,
+        "acceleration": 1.2,
+        "tackling": 0.9,
+        "pressing": 0.7,
+        "stamina": 0.6,
+        "heading": 0.4,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 2.1,
+        "flair": 0.3,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p7",
+      "name": "W. Kauan",
+      "fullName": "W. Kauan",
+      "age": 32,
+      "squadId": "br_luminense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.2,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 1.3,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 1.9,
+        "flair": 0,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p8",
+      "name": "I. Jemmes",
+      "fullName": "I. Jemmes",
+      "age": 19,
+      "squadId": "br_luminense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.9,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0.9,
+        "stamina": 1.5,
+        "heading": 0.3,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.7,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p9",
+      "name": "D. Furtado",
+      "fullName": "D. Furtado",
+      "age": 19,
+      "squadId": "br_luminense",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.5,
+        "acceleration": 1.6,
+        "tackling": 0.9,
+        "pressing": 1.5,
+        "stamina": 1.4,
+        "heading": 0.2,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.4,
+        "flair": 0.6,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p10",
+      "name": "B. Luizão",
+      "fullName": "B. Luizão",
+      "age": 21,
+      "squadId": "br_luminense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 1.5,
+        "acceleration": 0.9,
+        "tackling": 2.1,
+        "pressing": 1.9,
+        "stamina": 1.4,
+        "heading": 0.4,
+        "strength": 1.3,
+        "reflex": 0.4,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 0.3,
+        "flair": 1.3,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p11",
+      "name": "J. Belezi",
+      "fullName": "J. Belezi",
+      "age": 24,
+      "squadId": "br_luminense",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 0.8,
+        "acceleration": 1.2,
+        "tackling": 0.4,
+        "pressing": 1.5,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 0.2,
+        "flair": 0.3,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p12",
+      "name": "G. Fintelman",
+      "fullName": "G. Fintelman",
+      "age": 20,
+      "squadId": "br_luminense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.6,
+        "pressing": 1.8,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 0,
+        "flair": 0.1,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p13",
+      "name": "D. Acácio",
+      "fullName": "D. Acácio",
+      "age": 23,
+      "squadId": "br_luminense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.5,
+        "pressing": 0.3,
+        "stamina": 0.5,
+        "heading": 0.4,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.3,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p14",
+      "name": "G. Mezenga",
+      "fullName": "G. Mezenga",
+      "age": 32,
+      "squadId": "br_luminense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1.4,
+        "finishing": 0.5,
+        "dribbling": 0.5,
+        "speed": 1.4,
+        "acceleration": 1.2,
+        "tackling": 0.6,
+        "pressing": 1,
+        "stamina": 1.6,
+        "heading": 0.1,
+        "strength": 0.4,
+        "reflex": 0.1,
+        "jump": 0.2,
+        "decisions": 2.4,
+        "composure": 1.7,
+        "flair": 0.1,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p15",
+      "name": "R. Dalberto",
+      "fullName": "R. Dalberto",
+      "age": 34,
+      "squadId": "br_luminense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 2.3,
+        "vision": 2,
+        "finishing": 2.2,
+        "dribbling": 1.5,
+        "speed": 1.4,
+        "acceleration": 1.3,
+        "tackling": 2.1,
+        "pressing": 1.7,
+        "stamina": 1.8,
+        "heading": 1.8,
+        "strength": 2.3,
+        "reflex": 0.9,
+        "jump": 0.1,
+        "decisions": 3,
+        "composure": 2.9,
+        "flair": 2.1,
+        "anticipation": 2.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p16",
+      "name": "W. Nathan",
+      "fullName": "W. Nathan",
+      "age": 33,
+      "squadId": "br_luminense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 2.5,
+        "vision": 1.9,
+        "finishing": 2,
+        "dribbling": 1.9,
+        "speed": 1.2,
+        "acceleration": 0.8,
+        "tackling": 1.5,
+        "pressing": 1,
+        "stamina": 1.3,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 1,
+        "jump": 0.8,
+        "decisions": 2,
+        "composure": 1.7,
+        "flair": 1.4,
+        "anticipation": 2.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p17",
+      "name": "F. Trevisol",
+      "fullName": "F. Trevisol",
+      "age": 25,
+      "squadId": "br_luminense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.8,
+        "vision": 1.5,
+        "finishing": 0.1,
+        "dribbling": 0.9,
+        "speed": 0.4,
+        "acceleration": 1.2,
+        "tackling": 0.1,
+        "pressing": 0,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.1,
+        "flair": 1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p18",
+      "name": "A. Bezerra",
+      "fullName": "A. Bezerra",
+      "age": 22,
+      "squadId": "br_luminense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 1.1,
+        "finishing": 0.4,
+        "dribbling": 0.3,
+        "speed": 1.1,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.1,
+        "flair": 0.9,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p19",
+      "name": "A. Naressi",
+      "fullName": "A. Naressi",
+      "age": 33,
+      "squadId": "br_luminense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0.8,
+        "speed": 0,
+        "acceleration": 0.1,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.6,
+        "flair": 1.6,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p20",
+      "name": "A. Evangelista",
+      "fullName": "A. Evangelista",
+      "age": 18,
+      "squadId": "br_luminense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.1,
+        "finishing": 1.1,
+        "dribbling": 0.2,
+        "speed": 0,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 1.8,
+        "stamina": 0.4,
+        "heading": 0.4,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.9,
+        "flair": 0.8,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p21",
+      "name": "J. Pedroso",
+      "fullName": "J. Pedroso",
+      "age": 34,
+      "squadId": "br_luminense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.9,
+        "dribbling": 0.8,
+        "speed": 0.8,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0.5,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.7,
+        "flair": 0.9,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p22",
+      "name": "R. Ventura",
+      "fullName": "R. Ventura",
+      "age": 25,
+      "squadId": "br_luminense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.8,
+        "finishing": 1.3,
+        "dribbling": 0.4,
+        "speed": 0.4,
+        "acceleration": 1,
+        "tackling": 0.3,
+        "pressing": 1.2,
+        "stamina": 0.8,
+        "heading": 0.1,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.6,
+        "flair": 1.2,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p23",
+      "name": "G. Donato",
+      "fullName": "G. Donato",
+      "age": 28,
+      "squadId": "br_luminense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.1,
+        "finishing": 0.2,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1,
+        "flair": 0.3,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p24",
+      "name": "K. Muniz",
+      "fullName": "K. Muniz",
+      "age": 22,
+      "squadId": "br_luminense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 1,
+        "finishing": 0.6,
+        "dribbling": 0.7,
+        "speed": 0.6,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.1,
+        "flair": 0.2,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p25",
+      "name": "F. Grohe",
+      "fullName": "F. Grohe",
+      "age": 25,
+      "squadId": "br_luminense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0.8,
+        "speed": 0,
+        "acceleration": 0.2,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.5,
+        "flair": 0.4,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_luminense_p26",
+      "name": "T. Inocêncio",
+      "fullName": "T. Inocêncio",
+      "age": 32,
+      "squadId": "br_luminense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.4,
+        "finishing": 0.7,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.7,
+        "flair": 0,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

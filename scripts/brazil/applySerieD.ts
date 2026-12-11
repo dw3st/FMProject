@@ -160,6 +160,8 @@ if (!brazil) throw new Error("applySerieD: no Brazilian pyramid");
 brazil.levels = brazil.levels.filter((lv) => !lv.groups.some((g) => g.leagueSlug === SLUG));
 const tierC = brazil.levels.find((lv) => lv.groups.some((g) => g.leagueSlug === "brazil_serie_c"));
 if (!tierC) throw new Error("applySerieD: Série C not in the pyramid");
+// Levels below the Série D (the estaduais pool) are rewritten by applyEstaduais, which runs after this script.
+brazil.levels = brazil.levels.filter((lv) => lv.tier <= tierC.tier);
 for (const g of tierC.groups) if (g.leagueSlug === "brazil_serie_c") g.relegate = 4;
 brazil.levels.push({ tier: tierC.tier + 1, groups: [{ leagueSlug: SLUG, promote: 4, relegate: 0 }] });
 writeLike(pyPath, `${JSON.stringify(pyramids, null, 2)}\n`, pyEol);

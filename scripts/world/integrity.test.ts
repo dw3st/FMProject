@@ -100,3 +100,33 @@ describe("checkWorldIntegrity — HTML entities", () => {
     expect(() => run()).toThrow(/undecoded HTML entity/);
   });
 });
+
+describe("checkWorldIntegrity — pool league", () => {
+  function poolWorld(zones: IntegrityLeague["zones"]) {
+    const dir = mkdtempSync(join(tmpdir(), "integrity-pool-"));
+    for (const slug of ["top", "pool"]) mkdirSync(join(dir, slug), { recursive: true });
+    writeFileSync(join(dir, "top", "a.json"), JSON.stringify(baseSquad("a")));
+    writeFileSync(join(dir, "pool", "b.json"), JSON.stringify(baseSquad("b")));
+    const leagueData: IntegrityLeague[] = [
+      { slug: "top", country: "Testland", zones: [{ id: "rel", fromEnd: 1 }] as never, standings: [{ squadId: "a" }] },
+      { slug: "pool", country: "Testland", zones, standings: [{ squadId: "b" }] },
+    ];
+    const pyramids = { Testland: { country: "Testland", levels: [
+      { tier: 1, groups: [{ leagueSlug: "top", promote: 0, relegate: 1 }] },
+      { tier: 2, groups: [{ leagueSlug: "pool", promote: 1, relegate: 0 }] },
+    ] } } as never;
+    const run = () => checkWorldIntegrity({
+      leagueData, schedules: [{ slug: "top" }, { slug: "pool", format: "pool" }], countries: COUNTRIES, pyramids, squadsDir: dir,
+      mayHaveHandZones: () => false,
+    });
+    return { dir, run };
+  }
+  test("a pool promotes without a prom zone", () => {
+    const { dir, run } = poolWorld(undefined);
+    try { expect(() => run()).not.toThrow(); } finally { rmSync(dir, { recursive: true, force: true }); }
+  });
+  test("a pool with zones is rejected", () => {
+    const { dir, run } = poolWorld([{ id: "prom", from: 1, to: 1 }] as never);
+    try { expect(() => run()).toThrow(/pool league/); } finally { rmSync(dir, { recursive: true, force: true }); }
+  });
+});

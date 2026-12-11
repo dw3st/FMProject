@@ -1,0 +1,971 @@
+{
+  "id": "br_galo_maringa",
+  "slug": "br_galo_maringa",
+  "name": "Galo Maringá",
+  "shortName": "GAL",
+  "colors": [
+    "#111111",
+    "#FFFFFF"
+  ],
+  "code": "GAL",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Willie Davids",
+    "city": "Maringá",
+    "capacity": 16000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_galo_maringa_coach",
+    "name": "S. Kayzer",
+    "age": 53,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_galo_maringa_p1",
+      "name": "C. Preis",
+      "fullName": "C. Preis",
+      "age": 27,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.2,
+        "jump": 0.8,
+        "decisions": 0.4,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p2",
+      "name": "Z. Robozão",
+      "fullName": "Z. Robozão",
+      "age": 29,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.5,
+        "jump": 1,
+        "decisions": 1,
+        "composure": 1.2,
+        "flair": 0.2,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p3",
+      "name": "B. Kauã",
+      "fullName": "B. Kauã",
+      "age": 30,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.9,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 2.1,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p4",
+      "name": "L. Ewandro",
+      "fullName": "L. Ewandro",
+      "age": 20,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 0,
+        "tackling": 0.6,
+        "pressing": 0.9,
+        "stamina": 0.9,
+        "heading": 1.2,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.9,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p5",
+      "name": "H. Ananias",
+      "fullName": "H. Ananias",
+      "age": 20,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.6,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0.2,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.2,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p6",
+      "name": "B. Jandrei",
+      "fullName": "B. Jandrei",
+      "age": 34,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 1,
+        "acceleration": 1.8,
+        "tackling": 1.2,
+        "pressing": 0.5,
+        "stamina": 0.8,
+        "heading": 2,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.2,
+        "flair": 0.4,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p7",
+      "name": "K. Mendonça",
+      "fullName": "K. Mendonça",
+      "age": 18,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 1,
+        "tackling": 1.3,
+        "pressing": 1.2,
+        "stamina": 0.1,
+        "heading": 1.2,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.4,
+        "flair": 0.4,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p8",
+      "name": "J. Taliari",
+      "fullName": "J. Taliari",
+      "age": 24,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.1,
+        "finishing": 0.8,
+        "dribbling": 0.5,
+        "speed": 0.6,
+        "acceleration": 1.5,
+        "tackling": 1.3,
+        "pressing": 1.1,
+        "stamina": 0.5,
+        "heading": 0.1,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.8,
+        "flair": 0.8,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p9",
+      "name": "C. Calegari",
+      "fullName": "C. Calegari",
+      "age": 22,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.6,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.3,
+        "acceleration": 1.9,
+        "tackling": 0.9,
+        "pressing": 1.3,
+        "stamina": 1,
+        "heading": 0.4,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.7,
+        "flair": 0.5,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p10",
+      "name": "A. Guerreiro",
+      "fullName": "A. Guerreiro",
+      "age": 23,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.6,
+        "vision": 1.1,
+        "finishing": 0.1,
+        "dribbling": 1.2,
+        "speed": 1,
+        "acceleration": 2.2,
+        "tackling": 1.7,
+        "pressing": 1.2,
+        "stamina": 2.4,
+        "heading": 0,
+        "strength": 1.6,
+        "reflex": 0,
+        "jump": 0.5,
+        "decisions": 2,
+        "composure": 0.4,
+        "flair": 1.1,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p11",
+      "name": "V. Cardoso",
+      "fullName": "V. Cardoso",
+      "age": 19,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 0.8,
+        "acceleration": 0.9,
+        "tackling": 0.9,
+        "pressing": 0.3,
+        "stamina": 0.8,
+        "heading": 0.3,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.9,
+        "flair": 0.2,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p12",
+      "name": "A. Jonny",
+      "fullName": "A. Jonny",
+      "age": 34,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.3,
+        "acceleration": 0.7,
+        "tackling": 1.3,
+        "pressing": 1.1,
+        "stamina": 1.7,
+        "heading": 0.6,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p13",
+      "name": "G. Ribeiro",
+      "fullName": "G. Ribeiro",
+      "age": 31,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 1.1,
+        "acceleration": 0.6,
+        "tackling": 1.1,
+        "pressing": 1,
+        "stamina": 1.5,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.5,
+        "flair": 0.7,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p14",
+      "name": "D. Cedric",
+      "fullName": "D. Cedric",
+      "age": 23,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.9,
+        "finishing": 0.3,
+        "dribbling": 1.1,
+        "speed": 0.4,
+        "acceleration": 0.8,
+        "tackling": 0.3,
+        "pressing": 1.3,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.9,
+        "flair": 1.1,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p15",
+      "name": "D. Vilela",
+      "fullName": "D. Vilela",
+      "age": 30,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.4,
+        "pressing": 0,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.1,
+        "flair": 0.9,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p16",
+      "name": "K. Murillo",
+      "fullName": "K. Murillo",
+      "age": 25,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 1.5,
+        "finishing": 0.9,
+        "dribbling": 0.3,
+        "speed": 1.2,
+        "acceleration": 0.4,
+        "tackling": 0.8,
+        "pressing": 0.9,
+        "stamina": 1.2,
+        "heading": 0.6,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.6,
+        "flair": 0.8,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p17",
+      "name": "R. Rodrigão",
+      "fullName": "R. Rodrigão",
+      "age": 27,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 1.8,
+        "finishing": 1.1,
+        "dribbling": 1,
+        "speed": 0,
+        "acceleration": 0.9,
+        "tackling": 0.4,
+        "pressing": 0.3,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 2.1,
+        "flair": 1,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p18",
+      "name": "M. Ortiz",
+      "fullName": "M. Ortiz",
+      "age": 18,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.6,
+        "finishing": 1.1,
+        "dribbling": 1.2,
+        "speed": 1.3,
+        "acceleration": 1,
+        "tackling": 0.2,
+        "pressing": 0.3,
+        "stamina": 1.8,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.6,
+        "flair": 0.6,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p19",
+      "name": "N. Dias",
+      "fullName": "N. Dias",
+      "age": 31,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.7,
+        "dribbling": 0.5,
+        "speed": 1.2,
+        "acceleration": 0.3,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 2.1,
+        "flair": 0.8,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p20",
+      "name": "M. Kenji",
+      "fullName": "M. Kenji",
+      "age": 32,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.4,
+        "finishing": 0.9,
+        "dribbling": 1.7,
+        "speed": 0.7,
+        "acceleration": 1.3,
+        "tackling": 0.1,
+        "pressing": 1.1,
+        "stamina": 0.7,
+        "heading": 1.6,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.9,
+        "flair": 1.1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p21",
+      "name": "W. Iran",
+      "fullName": "W. Iran",
+      "age": 23,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.5,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 1.1,
+        "heading": 0.4,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 1.2,
+        "flair": 0.1,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p22",
+      "name": "M. Strefezza",
+      "fullName": "M. Strefezza",
+      "age": 18,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.9,
+        "finishing": 1.5,
+        "dribbling": 0.2,
+        "speed": 0.7,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 1.2,
+        "heading": 0.8,
+        "strength": 2,
+        "reflex": 0.3,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 0.8,
+        "flair": 0.7,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p23",
+      "name": "E. Brey",
+      "fullName": "E. Brey",
+      "age": 25,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 1.8,
+        "finishing": 1,
+        "dribbling": 0.6,
+        "speed": 1.7,
+        "acceleration": 2,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 1.7,
+        "heading": 0.8,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.3,
+        "flair": 0.8,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p24",
+      "name": "P. Bento",
+      "fullName": "P. Bento",
+      "age": 23,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 1.1,
+        "dribbling": 0,
+        "speed": 0.5,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p25",
+      "name": "I. Donato",
+      "fullName": "I. Donato",
+      "age": 32,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.6,
+        "finishing": 0.1,
+        "dribbling": 0.5,
+        "speed": 0.6,
+        "acceleration": 1.3,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.7,
+        "flair": 0.5,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galo_maringa_p26",
+      "name": "L. Caito",
+      "fullName": "L. Caito",
+      "age": 29,
+      "squadId": "br_galo_maringa",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.4,
+        "finishing": 0.2,
+        "dribbling": 0.9,
+        "speed": 0.7,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.8,
+        "flair": 0.5,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

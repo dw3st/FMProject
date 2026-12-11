@@ -1,0 +1,971 @@
+{
+  "id": "br_pantanal",
+  "slug": "br_pantanal",
+  "name": "Pantanal",
+  "shortName": "PAN",
+  "colors": [
+    "#FF0000",
+    "#008000"
+  ],
+  "code": "PAN",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Vicentão",
+    "city": "Ladário",
+    "capacity": 3500,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_pantanal_coach",
+    "name": "U. Estêvão",
+    "age": 58,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_pantanal_p1",
+      "name": "A. Leonai",
+      "fullName": "A. Leonai",
+      "age": 31,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 1.4,
+        "decisions": 1,
+        "composure": 0.9,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p2",
+      "name": "L. Tubarão",
+      "fullName": "L. Tubarão",
+      "age": 23,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.4,
+        "jump": 0.3,
+        "decisions": 0.3,
+        "composure": 0.1,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p3",
+      "name": "M. Kennedy",
+      "fullName": "M. Kennedy",
+      "age": 18,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.2,
+        "jump": 0.7,
+        "decisions": 0,
+        "composure": 0.5,
+        "flair": 0.2,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p4",
+      "name": "N. Guga",
+      "fullName": "N. Guga",
+      "age": 20,
+      "squadId": "br_pantanal",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 0.7,
+        "tackling": 0.4,
+        "pressing": 0.6,
+        "stamina": 0.6,
+        "heading": 0.3,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.7,
+        "flair": 0,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p5",
+      "name": "R. Ícaro",
+      "fullName": "R. Ícaro",
+      "age": 25,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0.4,
+        "acceleration": 1.3,
+        "tackling": 1,
+        "pressing": 1.6,
+        "stamina": 1.3,
+        "heading": 2,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 0.9,
+        "flair": 0.4,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p6",
+      "name": "L. Fintelman",
+      "fullName": "L. Fintelman",
+      "age": 29,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.3,
+        "acceleration": 1.4,
+        "tackling": 1.5,
+        "pressing": 1.8,
+        "stamina": 1.1,
+        "heading": 1.5,
+        "strength": 1.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 1.7,
+        "flair": 0.5,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p7",
+      "name": "D. Alysson",
+      "fullName": "D. Alysson",
+      "age": 18,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 1.2,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 1,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p8",
+      "name": "E. Cacho",
+      "fullName": "E. Cacho",
+      "age": 32,
+      "squadId": "br_pantanal",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1.4,
+        "finishing": 0.4,
+        "dribbling": 1.5,
+        "speed": 1.8,
+        "acceleration": 2.5,
+        "tackling": 0.4,
+        "pressing": 1.3,
+        "stamina": 1.4,
+        "heading": 0.5,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.3,
+        "flair": 1.4,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p9",
+      "name": "H. Kallyel",
+      "fullName": "H. Kallyel",
+      "age": 21,
+      "squadId": "br_pantanal",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.8,
+        "vision": 1.3,
+        "finishing": 1.2,
+        "dribbling": 1.4,
+        "speed": 2.1,
+        "acceleration": 3,
+        "tackling": 1.3,
+        "pressing": 1.5,
+        "stamina": 2,
+        "heading": 0.8,
+        "strength": 1.3,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 2.2,
+        "flair": 1.9,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p10",
+      "name": "K. Veiga",
+      "fullName": "K. Veiga",
+      "age": 22,
+      "squadId": "br_pantanal",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 1.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.2,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 1,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 0.3,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p11",
+      "name": "V. Garcia",
+      "fullName": "V. Garcia",
+      "age": 30,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 1.3,
+        "finishing": 0.2,
+        "dribbling": 0.6,
+        "speed": 0.5,
+        "acceleration": 0.5,
+        "tackling": 1.1,
+        "pressing": 0.5,
+        "stamina": 1,
+        "heading": 0.7,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 2,
+        "flair": 0.4,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p12",
+      "name": "C. Ramon",
+      "fullName": "C. Ramon",
+      "age": 33,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1.6,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 1.2,
+        "acceleration": 0.4,
+        "tackling": 1.9,
+        "pressing": 0.9,
+        "stamina": 1.4,
+        "heading": 1.4,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 2.1,
+        "composure": 1.4,
+        "flair": 0.6,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p13",
+      "name": "I. Mingotti",
+      "fullName": "I. Mingotti",
+      "age": 20,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.5,
+        "finishing": 0.5,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 0.6,
+        "tackling": 1.1,
+        "pressing": 1.5,
+        "stamina": 1.5,
+        "heading": 0.5,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.6,
+        "flair": 0,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p14",
+      "name": "D. Ulisses",
+      "fullName": "D. Ulisses",
+      "age": 32,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 1.4,
+        "finishing": 1.2,
+        "dribbling": 0.6,
+        "speed": 1.5,
+        "acceleration": 1.2,
+        "tackling": 1.2,
+        "pressing": 0.8,
+        "stamina": 1.6,
+        "heading": 1.2,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.4,
+        "composure": 1.3,
+        "flair": 1,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p15",
+      "name": "O. Pulga",
+      "fullName": "O. Pulga",
+      "age": 21,
+      "squadId": "br_pantanal",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.9,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.5,
+        "flair": 0.9,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p16",
+      "name": "J. Esteves",
+      "fullName": "J. Esteves",
+      "age": 29,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.6,
+        "finishing": 0.1,
+        "dribbling": 0.4,
+        "speed": 0.4,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0.9,
+        "stamina": 0.6,
+        "heading": 0.3,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.4,
+        "flair": 1,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p17",
+      "name": "A. Fermino",
+      "fullName": "A. Fermino",
+      "age": 18,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 2.3,
+        "finishing": 0.9,
+        "dribbling": 1.6,
+        "speed": 1.1,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.8,
+        "stamina": 0.9,
+        "heading": 0.5,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0.3,
+        "flair": 1.9,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p18",
+      "name": "H. Natanael",
+      "fullName": "H. Natanael",
+      "age": 32,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.5,
+        "finishing": 0.3,
+        "dribbling": 1.1,
+        "speed": 1.9,
+        "acceleration": 2,
+        "tackling": 0.1,
+        "pressing": 0.7,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 2.7,
+        "flair": 0.7,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p19",
+      "name": "L. Wingert",
+      "fullName": "L. Wingert",
+      "age": 27,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 1.2,
+        "finishing": 0.8,
+        "dribbling": 1.8,
+        "speed": 0.1,
+        "acceleration": 1.4,
+        "tackling": 0.8,
+        "pressing": 0.6,
+        "stamina": 1.7,
+        "heading": 0.3,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 2,
+        "composure": 1.9,
+        "flair": 1.5,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p20",
+      "name": "E. Vágner",
+      "fullName": "E. Vágner",
+      "age": 33,
+      "squadId": "br_pantanal",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.5,
+        "dribbling": 1.8,
+        "speed": 1,
+        "acceleration": 1.7,
+        "tackling": 0.7,
+        "pressing": 1,
+        "stamina": 1,
+        "heading": 1.2,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 1.6,
+        "composure": 2.3,
+        "flair": 1.7,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p21",
+      "name": "Z. Barcelos",
+      "fullName": "Z. Barcelos",
+      "age": 34,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.4,
+        "dribbling": 0.5,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.5,
+        "heading": 1.1,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.5,
+        "flair": 0.1,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p22",
+      "name": "R. Fabinho",
+      "fullName": "R. Fabinho",
+      "age": 33,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.6,
+        "finishing": 1.5,
+        "dribbling": 1.2,
+        "speed": 1.3,
+        "acceleration": 1.5,
+        "tackling": 0.5,
+        "pressing": 1,
+        "stamina": 0.7,
+        "heading": 1.4,
+        "strength": 2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.9,
+        "flair": 1.7,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p23",
+      "name": "M. André",
+      "fullName": "M. André",
+      "age": 26,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.4,
+        "finishing": 0.9,
+        "dribbling": 0.4,
+        "speed": 0.9,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.3,
+        "flair": 0.9,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p24",
+      "name": "T. Kayky",
+      "fullName": "T. Kayky",
+      "age": 31,
+      "squadId": "br_pantanal",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.3,
+        "dribbling": 1,
+        "speed": 1.1,
+        "acceleration": 1.2,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 2.2,
+        "flair": 0.6,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p25",
+      "name": "R. Veneno",
+      "fullName": "R. Veneno",
+      "age": 34,
+      "squadId": "br_pantanal",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.3,
+        "finishing": 0.6,
+        "dribbling": 1.3,
+        "speed": 1.8,
+        "acceleration": 1.7,
+        "tackling": 0.2,
+        "pressing": 0.6,
+        "stamina": 1.3,
+        "heading": 0.4,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 2.3,
+        "flair": 1.4,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_pantanal_p26",
+      "name": "V. Chaves",
+      "fullName": "V. Chaves",
+      "age": 24,
+      "squadId": "br_pantanal",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.4,
+        "finishing": 1.3,
+        "dribbling": 1.6,
+        "speed": 1.7,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.3,
+        "flair": 1.3,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

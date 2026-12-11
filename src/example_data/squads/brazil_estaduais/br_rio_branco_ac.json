@@ -1,0 +1,971 @@
+{
+  "id": "br_rio_branco_ac",
+  "slug": "br_rio_branco_ac",
+  "name": "Rio Branco-AC",
+  "shortName": "RIO",
+  "colors": [
+    "#C8102E",
+    "#FFFFFF"
+  ],
+  "code": "RIO",
+  "country": "Brazil",
+  "venue": {
+    "name": "Arena da Floresta",
+    "city": "Rio Branco",
+    "capacity": 13784,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_rio_branco_ac_coach",
+    "name": "D. Tormena",
+    "age": 43,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_rio_branco_ac_p1",
+      "name": "J. Marcelina",
+      "fullName": "J. Marcelina",
+      "age": 31,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.6,
+        "jump": 0.8,
+        "decisions": 0.9,
+        "composure": 1.2,
+        "flair": 0.8,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p2",
+      "name": "K. Alisson",
+      "fullName": "K. Alisson",
+      "age": 21,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.8,
+        "jump": 1,
+        "decisions": 0,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p3",
+      "name": "B. Heron",
+      "fullName": "B. Heron",
+      "age": 30,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0.8,
+        "decisions": 0.8,
+        "composure": 1.3,
+        "flair": 0.9,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p4",
+      "name": "N. Abdias",
+      "fullName": "N. Abdias",
+      "age": 32,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 1,
+        "finishing": 0.1,
+        "dribbling": 1.1,
+        "speed": 1.6,
+        "acceleration": 1,
+        "tackling": 2,
+        "pressing": 1.8,
+        "stamina": 0.9,
+        "heading": 1.6,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 2.2,
+        "composure": 1.6,
+        "flair": 1.3,
+        "anticipation": 2.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p5",
+      "name": "R. Allano",
+      "fullName": "R. Allano",
+      "age": 26,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 0.9,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 1.2,
+        "acceleration": 0.9,
+        "tackling": 0.9,
+        "pressing": 1.7,
+        "stamina": 0.6,
+        "heading": 1.2,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.7,
+        "flair": 0.7,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p6",
+      "name": "M. Gean",
+      "fullName": "M. Gean",
+      "age": 28,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.9,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.4,
+        "acceleration": 0,
+        "tackling": 0.4,
+        "pressing": 0.4,
+        "stamina": 0.4,
+        "heading": 1.6,
+        "strength": 1.5,
+        "reflex": 0.5,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p7",
+      "name": "C. Bessa",
+      "fullName": "C. Bessa",
+      "age": 33,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 1.3,
+        "finishing": 0.1,
+        "dribbling": 0.1,
+        "speed": 1.1,
+        "acceleration": 1.8,
+        "tackling": 0.7,
+        "pressing": 1.1,
+        "stamina": 1.6,
+        "heading": 1.2,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 2.2,
+        "flair": 0.2,
+        "anticipation": 2.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p8",
+      "name": "R. Vava",
+      "fullName": "R. Vava",
+      "age": 33,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 1.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 0.8,
+        "tackling": 0.2,
+        "pressing": 1.1,
+        "stamina": 0,
+        "heading": 0.5,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 0.7,
+        "flair": 0,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p9",
+      "name": "C. Richarlyson",
+      "fullName": "C. Richarlyson",
+      "age": 20,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.3,
+        "finishing": 0.7,
+        "dribbling": 0.5,
+        "speed": 1.4,
+        "acceleration": 1,
+        "tackling": 1,
+        "pressing": 0.2,
+        "stamina": 1.5,
+        "heading": 0.7,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0.6,
+        "flair": 0.7,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p10",
+      "name": "R. Arthur",
+      "fullName": "R. Arthur",
+      "age": 28,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 0.6,
+        "tackling": 0.9,
+        "pressing": 0.3,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.4,
+        "flair": 0,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p11",
+      "name": "T. Leilson",
+      "fullName": "T. Leilson",
+      "age": 26,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.3,
+        "acceleration": 1.3,
+        "tackling": 1.3,
+        "pressing": 0.9,
+        "stamina": 0.8,
+        "heading": 0.2,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.4,
+        "flair": 0.1,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p12",
+      "name": "F. Kauan",
+      "fullName": "F. Kauan",
+      "age": 21,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0.4,
+        "dribbling": 0,
+        "speed": 1,
+        "acceleration": 0,
+        "tackling": 1.3,
+        "pressing": 1.7,
+        "stamina": 0.8,
+        "heading": 1.4,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.3,
+        "flair": 0.1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p13",
+      "name": "C. Leozinho",
+      "fullName": "C. Leozinho",
+      "age": 19,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.2,
+        "speed": 0.6,
+        "acceleration": 0.8,
+        "tackling": 1,
+        "pressing": 1.7,
+        "stamina": 1.3,
+        "heading": 0.4,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p14",
+      "name": "N. Vanderson",
+      "fullName": "N. Vanderson",
+      "age": 25,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 0.4,
+        "acceleration": 0.7,
+        "tackling": 1.6,
+        "pressing": 0.7,
+        "stamina": 0.2,
+        "heading": 0,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.9,
+        "flair": 0.2,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p15",
+      "name": "C. Murillo",
+      "fullName": "C. Murillo",
+      "age": 21,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.6,
+        "vision": 1.4,
+        "finishing": 0.5,
+        "dribbling": 0.3,
+        "speed": 0.7,
+        "acceleration": 0.2,
+        "tackling": 0.8,
+        "pressing": 1.3,
+        "stamina": 1.4,
+        "heading": 0.5,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 0.6,
+        "flair": 0.3,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p16",
+      "name": "J. Veiga",
+      "fullName": "J. Veiga",
+      "age": 20,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.5,
+        "finishing": 0.3,
+        "dribbling": 0.7,
+        "speed": 0.9,
+        "acceleration": 1.3,
+        "tackling": 0.7,
+        "pressing": 0.7,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.5,
+        "flair": 1.4,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p17",
+      "name": "M. Blade",
+      "fullName": "M. Blade",
+      "age": 19,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1.1,
+        "finishing": 0.7,
+        "dribbling": 0.2,
+        "speed": 0.4,
+        "acceleration": 0.1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.2,
+        "heading": 0.1,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 0.6,
+        "composure": 0.5,
+        "flair": 0.2,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p18",
+      "name": "C. Silvinho",
+      "fullName": "C. Silvinho",
+      "age": 31,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.4,
+        "finishing": 0.8,
+        "dribbling": 0.4,
+        "speed": 0.9,
+        "acceleration": 0.7,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.4,
+        "flair": 0.8,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p19",
+      "name": "M. Lázaro",
+      "fullName": "M. Lázaro",
+      "age": 31,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.6,
+        "finishing": 0.4,
+        "dribbling": 0.5,
+        "speed": 1.1,
+        "acceleration": 1.6,
+        "tackling": 0,
+        "pressing": 0.7,
+        "stamina": 0.8,
+        "heading": 0.7,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 1.8,
+        "flair": 0.6,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p20",
+      "name": "R. Pucci",
+      "fullName": "R. Pucci",
+      "age": 23,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 1.1,
+        "dribbling": 0,
+        "speed": 1,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 0,
+        "heading": 0.7,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 1.4,
+        "flair": 0.2,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p21",
+      "name": "D. Marquinho",
+      "fullName": "D. Marquinho",
+      "age": 33,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.7,
+        "finishing": 0.8,
+        "dribbling": 0,
+        "speed": 0.9,
+        "acceleration": 0.3,
+        "tackling": 1.1,
+        "pressing": 0.9,
+        "stamina": 0.3,
+        "heading": 1.3,
+        "strength": 1.4,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 2.2,
+        "flair": 0,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p22",
+      "name": "C. Vitinho",
+      "fullName": "C. Vitinho",
+      "age": 21,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.3,
+        "finishing": 1.9,
+        "dribbling": 0.1,
+        "speed": 0.6,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0.6,
+        "heading": 0.2,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.2,
+        "flair": 0.3,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p23",
+      "name": "A. Aylon",
+      "fullName": "A. Aylon",
+      "age": 21,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0.8,
+        "dribbling": 1.3,
+        "speed": 0.7,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.6,
+        "flair": 0.8,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p24",
+      "name": "É. Moroso",
+      "fullName": "É. Moroso",
+      "age": 27,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.6,
+        "finishing": 0.3,
+        "dribbling": 1.5,
+        "speed": 0.7,
+        "acceleration": 0.8,
+        "tackling": 0.7,
+        "pressing": 0.6,
+        "stamina": 0.2,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.8,
+        "flair": 0.3,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p25",
+      "name": "I. André",
+      "fullName": "I. André",
+      "age": 24,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 1.1,
+        "speed": 0.2,
+        "acceleration": 0.7,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.2,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_rio_branco_ac_p26",
+      "name": "A. Xande",
+      "fullName": "A. Xande",
+      "age": 34,
+      "squadId": "br_rio_branco_ac",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.9,
+        "finishing": 0.7,
+        "dribbling": 1.5,
+        "speed": 0.2,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 1.7,
+        "flair": 0.8,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

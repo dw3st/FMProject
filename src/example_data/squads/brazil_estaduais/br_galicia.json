@@ -1,0 +1,971 @@
+{
+  "id": "br_galicia",
+  "slug": "br_galicia",
+  "name": "Galícia",
+  "shortName": "GAL",
+  "colors": [
+    "#1F4FA0",
+    "#FFFFFF"
+  ],
+  "code": "GAL",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Roberto Santos",
+    "city": "Salvador",
+    "capacity": 32157,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_galicia_coach",
+    "name": "W. Guilherme",
+    "age": 46,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_galicia_p1",
+      "name": "A. Conte",
+      "fullName": "A. Conte",
+      "age": 23,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.7,
+        "jump": 1.1,
+        "decisions": 0.8,
+        "composure": 0.7,
+        "flair": 0,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p2",
+      "name": "D. Frigeri",
+      "fullName": "D. Frigeri",
+      "age": 22,
+      "squadId": "br_galicia",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.8,
+        "jump": 0.9,
+        "decisions": 0.2,
+        "composure": 0.3,
+        "flair": 0.2,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p3",
+      "name": "K. Indio",
+      "fullName": "K. Indio",
+      "age": 30,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.2,
+        "jump": 0.6,
+        "decisions": 1,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p4",
+      "name": "A. Werik",
+      "fullName": "A. Werik",
+      "age": 20,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1.5,
+        "finishing": 0.3,
+        "dribbling": 0.9,
+        "speed": 0.9,
+        "acceleration": 1.6,
+        "tackling": 1.4,
+        "pressing": 2.3,
+        "stamina": 1.3,
+        "heading": 1.6,
+        "strength": 1.6,
+        "reflex": 0.3,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.7,
+        "flair": 1.4,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p5",
+      "name": "J. Windson",
+      "fullName": "J. Windson",
+      "age": 28,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.9,
+        "finishing": 0.3,
+        "dribbling": 0,
+        "speed": 0.6,
+        "acceleration": 0,
+        "tackling": 1.4,
+        "pressing": 1.9,
+        "stamina": 1.4,
+        "heading": 0.7,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 0.6,
+        "flair": 1.6,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p6",
+      "name": "M. Ibañez",
+      "fullName": "M. Ibañez",
+      "age": 19,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 1.1,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 0.7,
+        "acceleration": 1.2,
+        "tackling": 0.9,
+        "pressing": 0.6,
+        "stamina": 0.2,
+        "heading": 2.3,
+        "strength": 1.5,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0,
+        "flair": 1.2,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p7",
+      "name": "R. Clayton",
+      "fullName": "R. Clayton",
+      "age": 25,
+      "squadId": "br_galicia",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.8,
+        "vision": 1.2,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 0.8,
+        "acceleration": 1.2,
+        "tackling": 1.8,
+        "pressing": 1.1,
+        "stamina": 0,
+        "heading": 1.5,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.2,
+        "composure": 1.7,
+        "flair": 0.9,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p8",
+      "name": "W. Denis",
+      "fullName": "W. Denis",
+      "age": 33,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0.8,
+        "speed": 0.9,
+        "acceleration": 0.4,
+        "tackling": 0.4,
+        "pressing": 1,
+        "stamina": 1.6,
+        "heading": 0.2,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.7,
+        "flair": 0.5,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p9",
+      "name": "J. Robinho",
+      "fullName": "J. Robinho",
+      "age": 23,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0.6,
+        "acceleration": 0.2,
+        "tackling": 0.7,
+        "pressing": 1,
+        "stamina": 0.9,
+        "heading": 0.8,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 0.7,
+        "flair": 0.2,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p10",
+      "name": "R. Barreto",
+      "fullName": "R. Barreto",
+      "age": 22,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.6,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.3,
+        "acceleration": 1.1,
+        "tackling": 0.2,
+        "pressing": 0.5,
+        "stamina": 0.9,
+        "heading": 0.7,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0,
+        "flair": 0.1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p11",
+      "name": "Y. Welliton",
+      "fullName": "Y. Welliton",
+      "age": 25,
+      "squadId": "br_galicia",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 1.1,
+        "speed": 1.1,
+        "acceleration": 1.1,
+        "tackling": 1.3,
+        "pressing": 1.3,
+        "stamina": 1.5,
+        "heading": 0.8,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1,
+        "flair": 1.4,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p12",
+      "name": "D. Nem",
+      "fullName": "D. Nem",
+      "age": 21,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 1.1,
+        "tackling": 1.1,
+        "pressing": 1.5,
+        "stamina": 0.7,
+        "heading": 0.2,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.1,
+        "composure": 0,
+        "flair": 0.3,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p13",
+      "name": "C. Carné",
+      "fullName": "C. Carné",
+      "age": 18,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1,
+        "finishing": 0.2,
+        "dribbling": 0.2,
+        "speed": 0.6,
+        "acceleration": 0.4,
+        "tackling": 1.1,
+        "pressing": 0.7,
+        "stamina": 0.2,
+        "heading": 0.3,
+        "strength": 1.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.7,
+        "flair": 0.6,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p14",
+      "name": "T. Vaz",
+      "fullName": "T. Vaz",
+      "age": 25,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 0.1,
+        "flair": 0.3,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p15",
+      "name": "C. Filipe",
+      "fullName": "C. Filipe",
+      "age": 23,
+      "squadId": "br_galicia",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 1.1,
+        "speed": 0,
+        "acceleration": 0.5,
+        "tackling": 0.8,
+        "pressing": 1,
+        "stamina": 1.8,
+        "heading": 0.3,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.9,
+        "flair": 1.1,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p16",
+      "name": "C. Alexsander",
+      "fullName": "C. Alexsander",
+      "age": 31,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1.2,
+        "finishing": 0,
+        "dribbling": 1.1,
+        "speed": 0.8,
+        "acceleration": 1,
+        "tackling": 1.2,
+        "pressing": 1.7,
+        "stamina": 1.8,
+        "heading": 0.9,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0.3,
+        "decisions": 1.9,
+        "composure": 1.7,
+        "flair": 1.4,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p17",
+      "name": "W. Giulio",
+      "fullName": "W. Giulio",
+      "age": 21,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1.3,
+        "finishing": 1.3,
+        "dribbling": 0.9,
+        "speed": 0.2,
+        "acceleration": 0,
+        "tackling": 0.1,
+        "pressing": 0.1,
+        "stamina": 1.1,
+        "heading": 0.8,
+        "strength": 0.8,
+        "reflex": 0.3,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.2,
+        "flair": 0.2,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p18",
+      "name": "K. Paquetá",
+      "fullName": "K. Paquetá",
+      "age": 29,
+      "squadId": "br_galicia",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 1.2,
+        "finishing": 1.9,
+        "dribbling": 2.1,
+        "speed": 2,
+        "acceleration": 1.8,
+        "tackling": 0.3,
+        "pressing": 1.7,
+        "stamina": 1.1,
+        "heading": 1.2,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0.6,
+        "decisions": 1.8,
+        "composure": 2.1,
+        "flair": 2.3,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p19",
+      "name": "J. Guilherme",
+      "fullName": "J. Guilherme",
+      "age": 20,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.5,
+        "finishing": 0.3,
+        "dribbling": 0.3,
+        "speed": 1.9,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 1.3,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 0.1,
+        "flair": 0.3,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p20",
+      "name": "T. Marcondes",
+      "fullName": "T. Marcondes",
+      "age": 32,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.7,
+        "dribbling": 0.1,
+        "speed": 1,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1.3,
+        "heading": 0.2,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.9,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p21",
+      "name": "D. Santana",
+      "fullName": "D. Santana",
+      "age": 24,
+      "squadId": "br_galicia",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 1.7,
+        "dribbling": 0,
+        "speed": 1.2,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 1.2,
+        "stamina": 0.6,
+        "heading": 0.8,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.4,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p22",
+      "name": "W. Cauê",
+      "fullName": "W. Cauê",
+      "age": 28,
+      "squadId": "br_galicia",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.4,
+        "dribbling": 0,
+        "speed": 0.3,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0.7,
+        "stamina": 0.8,
+        "heading": 1.1,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 2.1,
+        "flair": 0.5,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p23",
+      "name": "S. Xande",
+      "fullName": "S. Xande",
+      "age": 32,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 1,
+        "finishing": 1.2,
+        "dribbling": 2.3,
+        "speed": 1.3,
+        "acceleration": 1.7,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 1.2,
+        "heading": 0.7,
+        "strength": 0.7,
+        "reflex": 0.5,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2.3,
+        "flair": 1.5,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p24",
+      "name": "M. Choco",
+      "fullName": "M. Choco",
+      "age": 18,
+      "squadId": "br_galicia",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.2,
+        "finishing": 0.7,
+        "dribbling": 1.4,
+        "speed": 0.8,
+        "acceleration": 1.5,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 1,
+        "heading": 0.1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.3,
+        "flair": 1,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p25",
+      "name": "K. Pirani",
+      "fullName": "K. Pirani",
+      "age": 32,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0,
+        "finishing": 1.1,
+        "dribbling": 1.4,
+        "speed": 1.7,
+        "acceleration": 1.8,
+        "tackling": 0,
+        "pressing": 1.1,
+        "stamina": 1.4,
+        "heading": 0.2,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 2.1,
+        "flair": 1.1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_galicia_p26",
+      "name": "D. Pereira",
+      "fullName": "D. Pereira",
+      "age": 25,
+      "squadId": "br_galicia",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0.8,
+        "dribbling": 1,
+        "speed": 0.6,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 1.4,
+        "flair": 0.8,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

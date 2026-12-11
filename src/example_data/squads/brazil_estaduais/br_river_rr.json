@@ -1,0 +1,971 @@
+{
+  "id": "br_river_rr",
+  "slug": "br_river_rr",
+  "name": "River-RR",
+  "shortName": "RIV",
+  "colors": [
+    "#0B8A3E",
+    "#FFFFFF"
+  ],
+  "code": "RIV",
+  "country": "Brazil",
+  "venue": {
+    "name": "Canarinho",
+    "city": "Boa Vista",
+    "capacity": 4556,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_river_rr_coach",
+    "name": "J. Alano",
+    "age": 57,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_river_rr_p1",
+      "name": "W. Joaquim",
+      "fullName": "W. Joaquim",
+      "age": 26,
+      "squadId": "br_river_rr",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 1.1,
+        "decisions": 0.8,
+        "composure": 1.2,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p2",
+      "name": "K. Raylison",
+      "fullName": "K. Raylison",
+      "age": 21,
+      "squadId": "br_river_rr",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.8,
+        "jump": 0.4,
+        "decisions": 0.6,
+        "composure": 0,
+        "flair": 1,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p3",
+      "name": "K. Mourão",
+      "fullName": "K. Mourão",
+      "age": 32,
+      "squadId": "br_river_rr",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.3,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.1,
+        "jump": 1.2,
+        "decisions": 1.8,
+        "composure": 2,
+        "flair": 0,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p4",
+      "name": "H. Erison",
+      "fullName": "H. Erison",
+      "age": 25,
+      "squadId": "br_river_rr",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 1.4,
+        "tackling": 1.1,
+        "pressing": 0.7,
+        "stamina": 1.3,
+        "heading": 0.8,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1,
+        "flair": 0.2,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p5",
+      "name": "K. Ivaldo",
+      "fullName": "K. Ivaldo",
+      "age": 28,
+      "squadId": "br_river_rr",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.4,
+        "finishing": 0.6,
+        "dribbling": 0,
+        "speed": 0.5,
+        "acceleration": 1.6,
+        "tackling": 2.4,
+        "pressing": 1.4,
+        "stamina": 0.6,
+        "heading": 2.4,
+        "strength": 1.9,
+        "reflex": 1.3,
+        "jump": 0,
+        "decisions": 2.3,
+        "composure": 0.8,
+        "flair": 0.2,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p6",
+      "name": "M. Stabelini",
+      "fullName": "M. Stabelini",
+      "age": 34,
+      "squadId": "br_river_rr",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 1.2,
+        "pressing": 0.4,
+        "stamina": 0.2,
+        "heading": 0.7,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1,
+        "flair": 0.3,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p7",
+      "name": "S. Luiz",
+      "fullName": "S. Luiz",
+      "age": 19,
+      "squadId": "br_river_rr",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 1.1,
+        "acceleration": 1.1,
+        "tackling": 1.8,
+        "pressing": 0.2,
+        "stamina": 1.2,
+        "heading": 1.3,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.4,
+        "flair": 0.3,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p8",
+      "name": "R. Thiago",
+      "fullName": "R. Thiago",
+      "age": 28,
+      "squadId": "br_river_rr",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.9,
+        "acceleration": 0.5,
+        "tackling": 0.2,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.2,
+        "flair": 1,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p9",
+      "name": "C. Militão",
+      "fullName": "C. Militão",
+      "age": 34,
+      "squadId": "br_river_rr",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.9,
+        "finishing": 0.3,
+        "dribbling": 0.8,
+        "speed": 1.5,
+        "acceleration": 0.8,
+        "tackling": 0.1,
+        "pressing": 0.7,
+        "stamina": 1.1,
+        "heading": 0.3,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.4,
+        "flair": 1.2,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p10",
+      "name": "M. Shinyashiki",
+      "fullName": "M. Shinyashiki",
+      "age": 33,
+      "squadId": "br_river_rr",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.6,
+        "flair": 0.2,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p11",
+      "name": "J. Romarinho",
+      "fullName": "J. Romarinho",
+      "age": 29,
+      "squadId": "br_river_rr",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 1,
+        "tackling": 0.7,
+        "pressing": 0.7,
+        "stamina": 1.1,
+        "heading": 0.1,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1,
+        "flair": 0.3,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p12",
+      "name": "A. Vanderlan",
+      "fullName": "A. Vanderlan",
+      "age": 23,
+      "squadId": "br_river_rr",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 1.3,
+        "pressing": 0.7,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 0.3,
+        "flair": 0.1,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p13",
+      "name": "F. Áfrico",
+      "fullName": "F. Áfrico",
+      "age": 25,
+      "squadId": "br_river_rr",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 0,
+        "tackling": 1.8,
+        "pressing": 0.5,
+        "stamina": 0.7,
+        "heading": 0.6,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.4,
+        "flair": 0.2,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p14",
+      "name": "C. Feijão",
+      "fullName": "C. Feijão",
+      "age": 24,
+      "squadId": "br_river_rr",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.5,
+        "finishing": 0.9,
+        "dribbling": 0,
+        "speed": 0.9,
+        "acceleration": 0.1,
+        "tackling": 0.9,
+        "pressing": 0.5,
+        "stamina": 1,
+        "heading": 0.3,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p15",
+      "name": "E. Walter",
+      "fullName": "E. Walter",
+      "age": 31,
+      "squadId": "br_river_rr",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 1.4,
+        "finishing": 0,
+        "dribbling": 0.9,
+        "speed": 1.4,
+        "acceleration": 0.7,
+        "tackling": 1,
+        "pressing": 0.9,
+        "stamina": 1.7,
+        "heading": 0.7,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 1.8,
+        "flair": 0.6,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p16",
+      "name": "A. Garcia",
+      "fullName": "A. Garcia",
+      "age": 27,
+      "squadId": "br_river_rr",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.6,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p17",
+      "name": "M. Allef",
+      "fullName": "M. Allef",
+      "age": 31,
+      "squadId": "br_river_rr",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 2,
+        "vision": 1.6,
+        "finishing": 0.7,
+        "dribbling": 0.7,
+        "speed": 1.1,
+        "acceleration": 1.6,
+        "tackling": 0.2,
+        "pressing": 1.3,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.6,
+        "composure": 2.4,
+        "flair": 1.6,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p18",
+      "name": "L. Gomez",
+      "fullName": "L. Gomez",
+      "age": 19,
+      "squadId": "br_river_rr",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 2.1,
+        "finishing": 1.8,
+        "dribbling": 2.1,
+        "speed": 2.3,
+        "acceleration": 1.5,
+        "tackling": 0.6,
+        "pressing": 0.8,
+        "stamina": 1.9,
+        "heading": 1.4,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 1.5,
+        "flair": 1.6,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p19",
+      "name": "H. Allanzinho",
+      "fullName": "H. Allanzinho",
+      "age": 29,
+      "squadId": "br_river_rr",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 1.3,
+        "acceleration": 1.4,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.2,
+        "heading": 0.1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.5,
+        "flair": 0.9,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p20",
+      "name": "J. Cacho",
+      "fullName": "J. Cacho",
+      "age": 20,
+      "squadId": "br_river_rr",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.1,
+        "finishing": 0.3,
+        "dribbling": 0.4,
+        "speed": 0,
+        "acceleration": 0.2,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0.8,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p21",
+      "name": "R. Caike",
+      "fullName": "R. Caike",
+      "age": 32,
+      "squadId": "br_river_rr",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.7,
+        "finishing": 1.2,
+        "dribbling": 1.6,
+        "speed": 0.6,
+        "acceleration": 1.5,
+        "tackling": 0,
+        "pressing": 0.7,
+        "stamina": 0.9,
+        "heading": 0.8,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0.3,
+        "decisions": 1.5,
+        "composure": 2.1,
+        "flair": 1.8,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p22",
+      "name": "J. Melk",
+      "fullName": "J. Melk",
+      "age": 33,
+      "squadId": "br_river_rr",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1,
+        "dribbling": 0.8,
+        "speed": 0.7,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1.5,
+        "heading": 1.6,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.7,
+        "flair": 1.1,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p23",
+      "name": "K. Blade",
+      "fullName": "K. Blade",
+      "age": 23,
+      "squadId": "br_river_rr",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 1,
+        "finishing": 0.4,
+        "dribbling": 1.5,
+        "speed": 0.9,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0.7,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.9,
+        "flair": 0.9,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p24",
+      "name": "M. Jádson",
+      "fullName": "M. Jádson",
+      "age": 24,
+      "squadId": "br_river_rr",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0,
+        "finishing": 0.3,
+        "dribbling": 1,
+        "speed": 0.8,
+        "acceleration": 0,
+        "tackling": 0.1,
+        "pressing": 0.3,
+        "stamina": 0.4,
+        "heading": 0.2,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.9,
+        "flair": 0.5,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p25",
+      "name": "R. Baggio",
+      "fullName": "R. Baggio",
+      "age": 29,
+      "squadId": "br_river_rr",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.8,
+        "finishing": 1.9,
+        "dribbling": 0.3,
+        "speed": 0.7,
+        "acceleration": 1.3,
+        "tackling": 1,
+        "pressing": 0.9,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 0.8,
+        "flair": 0.5,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_river_rr_p26",
+      "name": "P. França",
+      "fullName": "P. França",
+      "age": 29,
+      "squadId": "br_river_rr",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.7,
+        "dribbling": 0.1,
+        "speed": 0.5,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

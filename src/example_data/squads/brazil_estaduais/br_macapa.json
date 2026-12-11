@@ -1,0 +1,971 @@
+{
+  "id": "br_macapa",
+  "slug": "br_macapa",
+  "name": "Macapá",
+  "shortName": "MAC",
+  "colors": [
+    "#1A4FA0",
+    "#FFFFFF"
+  ],
+  "code": "MAC",
+  "country": "Brazil",
+  "venue": {
+    "name": "Zerão",
+    "city": "Macapá",
+    "capacity": 13680,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_macapa_coach",
+    "name": "B. Kauan",
+    "age": 44,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_macapa_p1",
+      "name": "C. Mayk",
+      "fullName": "C. Mayk",
+      "age": 21,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.3,
+        "jump": 1.1,
+        "decisions": 0.4,
+        "composure": 0.3,
+        "flair": 0.5,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p2",
+      "name": "R. Pierre",
+      "fullName": "R. Pierre",
+      "age": 32,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0.6,
+        "decisions": 0.6,
+        "composure": 1.2,
+        "flair": 0.7,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p3",
+      "name": "M. Wesley",
+      "fullName": "M. Wesley",
+      "age": 30,
+      "squadId": "br_macapa",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1,
+        "jump": 0.8,
+        "decisions": 1.4,
+        "composure": 1.3,
+        "flair": 0.7,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p4",
+      "name": "G. Rodolfo",
+      "fullName": "G. Rodolfo",
+      "age": 25,
+      "squadId": "br_macapa",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.2,
+        "acceleration": 1.1,
+        "tackling": 2.2,
+        "pressing": 1.1,
+        "stamina": 0.8,
+        "heading": 1.5,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.3,
+        "flair": 1.8,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p5",
+      "name": "T. Veneno",
+      "fullName": "T. Veneno",
+      "age": 21,
+      "squadId": "br_macapa",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.6,
+        "acceleration": 0,
+        "tackling": 0.4,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0.4,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.3,
+        "flair": 0.5,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p6",
+      "name": "P. Romano",
+      "fullName": "P. Romano",
+      "age": 19,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.8,
+        "pressing": 0.5,
+        "stamina": 0.9,
+        "heading": 1,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 0.8,
+        "flair": 0.5,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p7",
+      "name": "N. Trevisol",
+      "fullName": "N. Trevisol",
+      "age": 19,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.2,
+        "pressing": 0.2,
+        "stamina": 0,
+        "heading": 0.6,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.2,
+        "flair": 0.2,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p8",
+      "name": "L. Geovane",
+      "fullName": "L. Geovane",
+      "age": 34,
+      "squadId": "br_macapa",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.9,
+        "finishing": 0.6,
+        "dribbling": 0.2,
+        "speed": 1.3,
+        "acceleration": 1.4,
+        "tackling": 0.4,
+        "pressing": 0.4,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.7,
+        "flair": 1,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p9",
+      "name": "A. Ruan",
+      "fullName": "A. Ruan",
+      "age": 31,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.5,
+        "tackling": 0.3,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 1.3,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p10",
+      "name": "L. Matheus",
+      "fullName": "L. Matheus",
+      "age": 19,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 1.4,
+        "finishing": 0.1,
+        "dribbling": 1,
+        "speed": 1.1,
+        "acceleration": 1.5,
+        "tackling": 1.2,
+        "pressing": 1.6,
+        "stamina": 1.7,
+        "heading": 0.3,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 0.2,
+        "flair": 0.6,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p11",
+      "name": "S. Carlão",
+      "fullName": "S. Carlão",
+      "age": 20,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.3,
+        "acceleration": 1.1,
+        "tackling": 0.6,
+        "pressing": 0.9,
+        "stamina": 1.3,
+        "heading": 0.5,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 0.7,
+        "flair": 0.5,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p12",
+      "name": "G. Jefinho",
+      "fullName": "G. Jefinho",
+      "age": 30,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.8,
+        "vision": 1.2,
+        "finishing": 0.8,
+        "dribbling": 0.8,
+        "speed": 1.6,
+        "acceleration": 1.6,
+        "tackling": 1.4,
+        "pressing": 2.2,
+        "stamina": 3.2,
+        "heading": 1,
+        "strength": 1.8,
+        "reflex": 0.4,
+        "jump": 0.7,
+        "decisions": 3.1,
+        "composure": 0.8,
+        "flair": 0.5,
+        "anticipation": 2.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p13",
+      "name": "K. Gava",
+      "fullName": "K. Gava",
+      "age": 23,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.3,
+        "tackling": 1.6,
+        "pressing": 1,
+        "stamina": 0.7,
+        "heading": 1.1,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 1.4,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p14",
+      "name": "M. Sampaio",
+      "fullName": "M. Sampaio",
+      "age": 25,
+      "squadId": "br_macapa",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.9,
+        "finishing": 0.5,
+        "dribbling": 0,
+        "speed": 0.9,
+        "acceleration": 0.4,
+        "tackling": 0.4,
+        "pressing": 0.3,
+        "stamina": 1.2,
+        "heading": 0.2,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.1,
+        "composure": 1.3,
+        "flair": 0.5,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p15",
+      "name": "V. Jefferson",
+      "fullName": "V. Jefferson",
+      "age": 23,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p16",
+      "name": "B. Léo",
+      "fullName": "B. Léo",
+      "age": 24,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.6,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.4,
+        "acceleration": 1.6,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.1,
+        "flair": 0.6,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p17",
+      "name": "T. Francisco",
+      "fullName": "T. Francisco",
+      "age": 29,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 1.5,
+        "finishing": 0.6,
+        "dribbling": 1.2,
+        "speed": 1,
+        "acceleration": 1.7,
+        "tackling": 0.5,
+        "pressing": 1.1,
+        "stamina": 0.8,
+        "heading": 0.5,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 2.2,
+        "flair": 2,
+        "anticipation": 2.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p18",
+      "name": "J. Giovane",
+      "fullName": "J. Giovane",
+      "age": 21,
+      "squadId": "br_macapa",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0.2,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p19",
+      "name": "K. Anacker",
+      "fullName": "K. Anacker",
+      "age": 29,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.4,
+        "finishing": 0.7,
+        "dribbling": 0.7,
+        "speed": 1.3,
+        "acceleration": 1.6,
+        "tackling": 0,
+        "pressing": 1.1,
+        "stamina": 1.8,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.2,
+        "composure": 1.9,
+        "flair": 0.1,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p20",
+      "name": "C. André",
+      "fullName": "C. André",
+      "age": 25,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.5,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 0.8,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.7,
+        "flair": 0.1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p21",
+      "name": "S. John",
+      "fullName": "S. John",
+      "age": 32,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1,
+        "dribbling": 0,
+        "speed": 0.9,
+        "acceleration": 0.3,
+        "tackling": 0,
+        "pressing": 0.7,
+        "stamina": 0.2,
+        "heading": 1,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 2,
+        "flair": 0.7,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p22",
+      "name": "H. Luidy",
+      "fullName": "H. Luidy",
+      "age": 18,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.2,
+        "finishing": 1.6,
+        "dribbling": 0.8,
+        "speed": 0.9,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 0.8,
+        "heading": 1.2,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.6,
+        "flair": 0.7,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p23",
+      "name": "C. Erison",
+      "fullName": "C. Erison",
+      "age": 18,
+      "squadId": "br_macapa",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.6,
+        "finishing": 0.4,
+        "dribbling": 1.4,
+        "speed": 1.1,
+        "acceleration": 1.5,
+        "tackling": 0.1,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.9,
+        "flair": 0.8,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p24",
+      "name": "R. Danilo",
+      "fullName": "R. Danilo",
+      "age": 24,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1.3,
+        "finishing": 0.9,
+        "dribbling": 0.9,
+        "speed": 1.1,
+        "acceleration": 1.3,
+        "tackling": 0.7,
+        "pressing": 0.2,
+        "stamina": 1.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 0.5,
+        "flair": 1.3,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p25",
+      "name": "V. Rodinei",
+      "fullName": "V. Rodinei",
+      "age": 23,
+      "squadId": "br_macapa",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0.9,
+        "dribbling": 0.9,
+        "speed": 1.3,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.1,
+        "flair": 0.5,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_macapa_p26",
+      "name": "N. Gaúcho",
+      "fullName": "N. Gaúcho",
+      "age": 24,
+      "squadId": "br_macapa",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 1.1,
+        "finishing": 1.8,
+        "dribbling": 2,
+        "speed": 1.6,
+        "acceleration": 1.2,
+        "tackling": 0.4,
+        "pressing": 0.7,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.5,
+        "flair": 1.9,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

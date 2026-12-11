@@ -1,0 +1,971 @@
+{
+  "id": "br_varzea_grande",
+  "slug": "br_varzea_grande",
+  "name": "Várzea Grande",
+  "shortName": "VAR",
+  "colors": [
+    "#CC0000",
+    "#000000"
+  ],
+  "code": "VAR",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Dito Souza",
+    "city": "Várzea Grande",
+    "capacity": 2600,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_varzea_grande_coach",
+    "name": "D. Caetano",
+    "age": 60,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_varzea_grande_p1",
+      "name": "W. Alves",
+      "fullName": "W. Alves",
+      "age": 26,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.5,
+        "jump": 0.7,
+        "decisions": 0.7,
+        "composure": 0.2,
+        "flair": 0,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p2",
+      "name": "F. Góes",
+      "fullName": "F. Góes",
+      "age": 32,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.1,
+        "jump": 1.2,
+        "decisions": 1.5,
+        "composure": 0.7,
+        "flair": 0,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p3",
+      "name": "B. Meurer",
+      "fullName": "B. Meurer",
+      "age": 26,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 0.7,
+        "decisions": 0.9,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p4",
+      "name": "S. Adryan",
+      "fullName": "S. Adryan",
+      "age": 27,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0.1,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p5",
+      "name": "W. Brayann",
+      "fullName": "W. Brayann",
+      "age": 24,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.7,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 0.5,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p6",
+      "name": "N. Vaz",
+      "fullName": "N. Vaz",
+      "age": 22,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 0,
+        "tackling": 0.9,
+        "pressing": 0.4,
+        "stamina": 0,
+        "heading": 0.3,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.3,
+        "flair": 0.3,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p7",
+      "name": "C. Oliveira",
+      "fullName": "C. Oliveira",
+      "age": 23,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 0.1,
+        "tackling": 0.8,
+        "pressing": 1.3,
+        "stamina": 0.6,
+        "heading": 1.2,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.3,
+        "flair": 0,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p8",
+      "name": "V. Fasson",
+      "fullName": "V. Fasson",
+      "age": 31,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0.4,
+        "acceleration": 0.5,
+        "tackling": 0.6,
+        "pressing": 1.3,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.1,
+        "flair": 0.2,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p9",
+      "name": "D. Sá",
+      "fullName": "D. Sá",
+      "age": 19,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.9,
+        "acceleration": 1.4,
+        "tackling": 1.2,
+        "pressing": 1,
+        "stamina": 1,
+        "heading": 0.5,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.2,
+        "flair": 0.6,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p10",
+      "name": "C. Natan",
+      "fullName": "C. Natan",
+      "age": 20,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1,
+        "finishing": 0.3,
+        "dribbling": 1.8,
+        "speed": 1.9,
+        "acceleration": 2,
+        "tackling": 0.9,
+        "pressing": 1.6,
+        "stamina": 1.7,
+        "heading": 0.8,
+        "strength": 0.7,
+        "reflex": 0.6,
+        "jump": 0.1,
+        "decisions": 1.3,
+        "composure": 1,
+        "flair": 1.6,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p11",
+      "name": "A. Furtado",
+      "fullName": "A. Furtado",
+      "age": 21,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 0,
+        "tackling": 0.4,
+        "pressing": 0.8,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.3,
+        "flair": 0,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p12",
+      "name": "A. Evander",
+      "fullName": "A. Evander",
+      "age": 32,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0.9,
+        "speed": 1.5,
+        "acceleration": 0.9,
+        "tackling": 1.9,
+        "pressing": 1.7,
+        "stamina": 1.3,
+        "heading": 1.3,
+        "strength": 2,
+        "reflex": 0.5,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.9,
+        "flair": 0.6,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p13",
+      "name": "K. Mateus",
+      "fullName": "K. Mateus",
+      "age": 18,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1,
+        "acceleration": 0.5,
+        "tackling": 1.3,
+        "pressing": 1.1,
+        "stamina": 1.5,
+        "heading": 0.9,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 0.5,
+        "flair": 0,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p14",
+      "name": "J. Melk",
+      "fullName": "J. Melk",
+      "age": 18,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 0,
+        "acceleration": 0.5,
+        "tackling": 0.5,
+        "pressing": 0.5,
+        "stamina": 1.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.7,
+        "flair": 0.5,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p15",
+      "name": "T. Stabelini",
+      "fullName": "T. Stabelini",
+      "age": 18,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1.1,
+        "finishing": 0,
+        "dribbling": 1.5,
+        "speed": 0.9,
+        "acceleration": 1.4,
+        "tackling": 0.9,
+        "pressing": 0.9,
+        "stamina": 1.6,
+        "heading": 0.7,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0,
+        "flair": 1.1,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p16",
+      "name": "T. Fabricio",
+      "fullName": "T. Fabricio",
+      "age": 31,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.8,
+        "finishing": 0.2,
+        "dribbling": 0.2,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.8,
+        "pressing": 0.5,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1,
+        "flair": 0.2,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p17",
+      "name": "S. Batista",
+      "fullName": "S. Batista",
+      "age": 26,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 1.4,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.6,
+        "pressing": 0,
+        "stamina": 0.8,
+        "heading": 0.7,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.3,
+        "composure": 1.3,
+        "flair": 0.9,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p18",
+      "name": "L. Ythallo",
+      "fullName": "L. Ythallo",
+      "age": 28,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.3,
+        "flair": 0,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p19",
+      "name": "R. Hayner",
+      "fullName": "R. Hayner",
+      "age": 30,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.8,
+        "finishing": 0.1,
+        "dribbling": 0.9,
+        "speed": 1.1,
+        "acceleration": 1.9,
+        "tackling": 0.2,
+        "pressing": 0.3,
+        "stamina": 1.3,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.5,
+        "composure": 2.2,
+        "flair": 1.4,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p20",
+      "name": "T. Brener",
+      "fullName": "T. Brener",
+      "age": 27,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.4,
+        "finishing": 0.9,
+        "dribbling": 1.1,
+        "speed": 0.1,
+        "acceleration": 0.7,
+        "tackling": 0,
+        "pressing": 0.3,
+        "stamina": 1.1,
+        "heading": 1.1,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.2,
+        "flair": 0.5,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p21",
+      "name": "R. Savio",
+      "fullName": "R. Savio",
+      "age": 27,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 1,
+        "finishing": 1.2,
+        "dribbling": 1.1,
+        "speed": 1.7,
+        "acceleration": 1.3,
+        "tackling": 0.3,
+        "pressing": 0.8,
+        "stamina": 1.3,
+        "heading": 1.5,
+        "strength": 1.9,
+        "reflex": 0.4,
+        "jump": 0.2,
+        "decisions": 1.9,
+        "composure": 2,
+        "flair": 1.6,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p22",
+      "name": "R. Tiago",
+      "fullName": "R. Tiago",
+      "age": 28,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.5,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 0,
+        "heading": 0.2,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.2,
+        "flair": 0.3,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p23",
+      "name": "V. Jean",
+      "fullName": "V. Jean",
+      "age": 19,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 0.4,
+        "finishing": 1.3,
+        "dribbling": 2,
+        "speed": 1.8,
+        "acceleration": 0.8,
+        "tackling": 0.8,
+        "pressing": 0.9,
+        "stamina": 0.7,
+        "heading": 0.5,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 2,
+        "flair": 1.6,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p24",
+      "name": "I. Welington",
+      "fullName": "I. Welington",
+      "age": 19,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.2,
+        "dribbling": 1.4,
+        "speed": 0.5,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 1.1,
+        "flair": 1.6,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p25",
+      "name": "M. Franco",
+      "fullName": "M. Franco",
+      "age": 33,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.8,
+        "finishing": 0.3,
+        "dribbling": 2,
+        "speed": 1.4,
+        "acceleration": 1.6,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 0.5,
+        "heading": 0.3,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 2.5,
+        "flair": 2.3,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_varzea_grande_p26",
+      "name": "G. Jacy",
+      "fullName": "G. Jacy",
+      "age": 24,
+      "squadId": "br_varzea_grande",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0,
+        "finishing": 0.5,
+        "dribbling": 1.5,
+        "speed": 2,
+        "acceleration": 1.7,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0.7,
+        "reflex": 0.7,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.9,
+        "flair": 0.7,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

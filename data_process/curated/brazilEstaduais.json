@@ -1,0 +1,1797 @@
+{
+  "season": "2026",
+  "clubs": [
+    {
+      "id": "br_capivariano",
+      "name": "Capivariano",
+      "shortName": "CAP",
+      "city": "Capivari",
+      "state": "SP",
+      "colors": [
+        "#C8102E",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Arena Capivari",
+        "capacity": 7314
+      }
+    },
+    {
+      "id": "br_primavera_sp",
+      "name": "Primavera-SP",
+      "shortName": "PRI",
+      "city": "Indaiatuba",
+      "state": "SP",
+      "colors": [
+        "#C8102E",
+        "#111111"
+      ],
+      "venue": {
+        "name": "Estádio Ítalo Mário Limongi",
+        "capacity": 7820
+      }
+    },
+    {
+      "id": "br_bangu",
+      "name": "Bangu",
+      "shortName": "BAN",
+      "city": "Rio de Janeiro",
+      "state": "RJ",
+      "colors": [
+        "#C8102E",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Proletário Guilherme da Silveira",
+        "capacity": 9024
+      }
+    },
+    {
+      "id": "br_boavista_rj",
+      "name": "Boavista-RJ",
+      "shortName": "BOA",
+      "city": "Saquarema",
+      "state": "RJ",
+      "colors": [
+        "#00843D",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Elcyr Resende",
+        "capacity": 4315
+      }
+    },
+    {
+      "id": "br_urt",
+      "name": "URT",
+      "shortName": "URT",
+      "city": "Patos de Minas",
+      "state": "MG",
+      "colors": [
+        "#1F4E9C",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Arena DB",
+        "capacity": 5000
+      }
+    },
+    {
+      "id": "br_north",
+      "name": "North",
+      "shortName": "NOR",
+      "city": "Montes Claros",
+      "state": "MG",
+      "colors": [
+        "#1F4E9C",
+        "#111111"
+      ],
+      "venue": {
+        "name": "Arena Credinor",
+        "capacity": 5000
+      }
+    },
+    {
+      "id": "br_itabirito",
+      "name": "Itabirito",
+      "shortName": "ITA",
+      "city": "Itabirito",
+      "state": "MG",
+      "colors": [
+        "#00843D",
+        "#C9A227"
+      ],
+      "venue": {
+        "name": "Estádio Castor Cifuentes",
+        "capacity": 5160
+      }
+    },
+    {
+      "id": "br_foz_do_iguacu",
+      "name": "Foz do Iguaçu",
+      "shortName": "FOZ",
+      "city": "Foz do Iguaçu",
+      "state": "PR",
+      "colors": [
+        "#1F4E9C",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio do ABC",
+        "capacity": 12000
+      }
+    },
+    {
+      "id": "br_andraus",
+      "name": "Andraus",
+      "shortName": "AND",
+      "city": "Campo Largo",
+      "state": "PR",
+      "colors": [
+        "#1F4E9C",
+        "#F2C200"
+      ],
+      "venue": {
+        "name": "Estádio Atílio Gionédis",
+        "capacity": 2000
+      }
+    },
+    {
+      "id": "br_galo_maringa",
+      "name": "Galo Maringá",
+      "shortName": "GAL",
+      "city": "Maringá",
+      "state": "PR",
+      "colors": [
+        "#111111",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Willie Davids",
+        "capacity": 16000
+      }
+    },
+    {
+      "id": "br_camboriu",
+      "name": "Camboriú",
+      "shortName": "CAM",
+      "city": "Camboriú",
+      "state": "SC",
+      "colors": [
+        "#00843D",
+        "#F28C28"
+      ],
+      "venue": {
+        "name": "Estádio Roberto Santos Garcia",
+        "capacity": 3000
+      }
+    },
+    {
+      "id": "br_concordia",
+      "name": "Concórdia",
+      "shortName": "CON",
+      "city": "Concórdia",
+      "state": "SC",
+      "colors": [
+        "#00843D",
+        "#C8102E"
+      ],
+      "venue": {
+        "name": "Estádio Domingos Machado de Lima",
+        "capacity": 5000
+      }
+    },
+    {
+      "id": "br_carlos_renaux",
+      "name": "Carlos Renaux",
+      "shortName": "CAR",
+      "city": "Brusque",
+      "state": "SC",
+      "colors": [
+        "#1F4E9C",
+        "#C8102E"
+      ],
+      "venue": {
+        "name": "Estádio Augusto Bauer",
+        "capacity": 6000
+      }
+    },
+    {
+      "id": "br_novo_hamburgo",
+      "name": "Novo Hamburgo",
+      "shortName": "NOV",
+      "city": "Novo Hamburgo",
+      "state": "RS",
+      "colors": [
+        "#1E3A8A",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio do Vale",
+        "capacity": 5196
+      }
+    },
+    {
+      "id": "br_monsoon",
+      "name": "Monsoon",
+      "shortName": "MON",
+      "city": "Porto Alegre",
+      "state": "RS",
+      "colors": [
+        "#111111",
+        "#C9A227"
+      ],
+      "venue": {
+        "name": "Estádio do Vale",
+        "capacity": 5196
+      }
+    },
+    {
+      "id": "br_avenida",
+      "name": "Avenida",
+      "shortName": "AVE",
+      "city": "Santa Cruz do Sul",
+      "state": "RS",
+      "colors": [
+        "#00843D",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio dos Eucaliptos",
+        "capacity": 3600
+      }
+    },
+    {
+      "id": "br_internacional_de_santa_maria",
+      "name": "Internacional de Santa Maria",
+      "shortName": "INT",
+      "city": "Santa Maria",
+      "state": "RS",
+      "colors": [
+        "#C8102E",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Presidente Vargas",
+        "capacity": 12000
+      }
+    },
+    {
+      "id": "br_jequie",
+      "name": "Jequié",
+      "shortName": "JEQ",
+      "city": "Jequié",
+      "state": "BA",
+      "colors": [
+        "#1E4FA8",
+        "#F2C500"
+      ],
+      "venue": {
+        "name": "Estádio Waldomiro Borges",
+        "capacity": 5000
+      }
+    },
+    {
+      "id": "br_barcelona_de_ilheus",
+      "name": "Barcelona de Ilhéus",
+      "shortName": "BAR",
+      "city": "Ilhéus",
+      "state": "BA",
+      "colors": [
+        "#7A1F2B",
+        "#1E3F8F"
+      ],
+      "venue": {
+        "name": "Arena Cajueiro",
+        "capacity": 7000
+      }
+    },
+    {
+      "id": "br_galicia",
+      "name": "Galícia",
+      "shortName": "GAL",
+      "city": "Salvador",
+      "state": "BA",
+      "colors": [
+        "#1F4FA0",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Roberto Santos",
+        "capacity": 32157
+      }
+    },
+    {
+      "id": "br_bahia_de_feira",
+      "name": "Bahia de Feira",
+      "shortName": "BAH",
+      "city": "Feira de Santana",
+      "state": "BA",
+      "colors": [
+        "#1E3F9A",
+        "#D7262E"
+      ],
+      "venue": {
+        "name": "Arena Cajueiro",
+        "capacity": 7000
+      }
+    },
+    {
+      "id": "br_vitoria_das_tabocas",
+      "name": "Vitória das Tabocas",
+      "shortName": "VIT",
+      "city": "Vitória de Santo Antão",
+      "state": "PE",
+      "colors": [
+        "#D21F2B",
+        "#1E3F9A"
+      ],
+      "venue": {
+        "name": "Estádio Severino Cândido Carneiro",
+        "capacity": 10991
+      }
+    },
+    {
+      "id": "br_jaguar",
+      "name": "Jaguar",
+      "shortName": "JAG",
+      "city": "Jaboatão dos Guararapes",
+      "state": "PE",
+      "colors": [
+        "#C8102E",
+        "#1E3F9A"
+      ],
+      "venue": {
+        "name": "Estádio Municipal Gileno de Carli",
+        "capacity": 5459
+      }
+    },
+    {
+      "id": "br_horizonte",
+      "name": "Horizonte",
+      "shortName": "HOR",
+      "city": "Horizonte",
+      "state": "CE",
+      "colors": [
+        "#F2C500",
+        "#1E3F9A"
+      ],
+      "venue": {
+        "name": "Estádio Domingão",
+        "capacity": 10500
+      }
+    },
+    {
+      "id": "br_maranguape",
+      "name": "Maranguape",
+      "shortName": "MAR",
+      "city": "Maranguape",
+      "state": "CE",
+      "colors": [
+        "#118C3C",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Moraisão",
+        "capacity": 5000
+      }
+    },
+    {
+      "id": "br_quixada",
+      "name": "Quixadá",
+      "shortName": "QUI",
+      "city": "Quixadá",
+      "state": "CE",
+      "colors": [
+        "#1E4FA8",
+        "#1A8A3C"
+      ],
+      "venue": {
+        "name": "Estádio José Antônio Abílio de Lima",
+        "capacity": 5000
+      }
+    },
+    {
+      "id": "br_murici",
+      "name": "Murici",
+      "shortName": "MUR",
+      "city": "Murici",
+      "state": "AL",
+      "colors": [
+        "#1A8A3C",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio José Gomes da Costa",
+        "capacity": 4000
+      }
+    },
+    {
+      "id": "br_cruzeiro_al",
+      "name": "Cruzeiro-AL",
+      "shortName": "CRU",
+      "city": "Arapiraca",
+      "state": "AL",
+      "colors": [
+        "#1E3F9A",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Municipal Coaracy da Mata Fonseca",
+        "capacity": 12000
+      }
+    },
+    {
+      "id": "br_coruripe",
+      "name": "Coruripe",
+      "shortName": "COR",
+      "city": "Coruripe",
+      "state": "AL",
+      "colors": [
+        "#118C3C",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Gerson Amaral",
+        "capacity": 7000
+      }
+    },
+    {
+      "id": "br_penedense",
+      "name": "Penedense",
+      "shortName": "PEN",
+      "city": "Penedo",
+      "state": "AL",
+      "colors": [
+        "#C8102E",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Alfredo Leahy",
+        "capacity": 6000
+      }
+    },
+    {
+      "id": "br_america_de_propria",
+      "name": "América de Propriá",
+      "shortName": "AME",
+      "city": "Propriá",
+      "state": "SE",
+      "colors": [
+        "#118C3C",
+        "#C8102E"
+      ],
+      "venue": {
+        "name": "Estádio Durval Feitosa",
+        "capacity": 3000
+      }
+    },
+    {
+      "id": "br_guarany_se",
+      "name": "Guarany-SE",
+      "shortName": "GUA",
+      "city": "Porto da Folha",
+      "state": "SE",
+      "colors": [
+        "#1A8A3C",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Caio Feitosa",
+        "capacity": 3000
+      }
+    },
+    {
+      "id": "br_falcon",
+      "name": "Falcon",
+      "shortName": "FAL",
+      "city": "Barra dos Coqueiros",
+      "state": "SE",
+      "colors": [
+        "#5B2A86",
+        "#D4A017"
+      ],
+      "venue": {
+        "name": "Arena Batistão",
+        "capacity": 15575
+      }
+    },
+    {
+      "id": "br_atletico_gloriense",
+      "name": "Atlético Gloriense",
+      "shortName": "ATL",
+      "city": "Nossa Senhora da Glória",
+      "state": "SE",
+      "colors": [
+        "#118C3C",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Editon Oliveira",
+        "capacity": 2000
+      }
+    },
+    {
+      "id": "br_dorense",
+      "name": "Dorense",
+      "shortName": "DOR",
+      "city": "Nossa Senhora das Dores",
+      "state": "SE",
+      "colors": [
+        "#FFFFFF",
+        "#C8102E"
+      ],
+      "venue": {
+        "name": "Estádio Ariston Azevedo",
+        "capacity": 3000
+      }
+    },
+    {
+      "id": "br_desportiva_aracaju",
+      "name": "Desportiva Aracaju",
+      "shortName": "DES",
+      "city": "Aracaju",
+      "state": "SE",
+      "colors": [
+        "#F2C500",
+        "#1E3F9A"
+      ],
+      "venue": {
+        "name": "Estádio Adolfo Rollemberg",
+        "capacity": 3000
+      }
+    },
+    {
+      "id": "br_campinense",
+      "name": "Campinense",
+      "shortName": "CAM",
+      "city": "Campina Grande",
+      "state": "PB",
+      "colors": [
+        "#C8102E",
+        "#111111"
+      ],
+      "venue": {
+        "name": "Estádio Governador Ernani Sátyro",
+        "capacity": 20000
+      }
+    },
+    {
+      "id": "br_nacional_de_patos",
+      "name": "Nacional de Patos",
+      "shortName": "NAC",
+      "city": "Patos",
+      "state": "PB",
+      "colors": [
+        "#118C3C",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio José Cavalcanti",
+        "capacity": 8000
+      }
+    },
+    {
+      "id": "br_esporte_de_patos",
+      "name": "Esporte de Patos",
+      "shortName": "ESP",
+      "city": "Patos",
+      "state": "PB",
+      "colors": [
+        "#C8102E",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio José Cavalcanti",
+        "capacity": 8000
+      }
+    },
+    {
+      "id": "br_atletico_cajazeirense",
+      "name": "Atlético Cajazeirense",
+      "shortName": "ATL",
+      "city": "Cajazeiras",
+      "state": "PB",
+      "colors": [
+        "#4FA3DC",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Perpétuo Corrêa Lima",
+        "capacity": 10000
+      }
+    },
+    {
+      "id": "br_confianca_pb",
+      "name": "Confiança-PB",
+      "shortName": "CON",
+      "city": "Sapé",
+      "state": "PB",
+      "colors": [
+        "#C8102E",
+        "#111111"
+      ],
+      "venue": {
+        "name": "Toca do Papão",
+        "capacity": 1500
+      }
+    },
+    {
+      "id": "br_pombal",
+      "name": "Pombal",
+      "shortName": "POM",
+      "city": "Pombal",
+      "state": "PB",
+      "colors": [
+        "#1E3F9A",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Pereirão",
+        "capacity": 4000
+      }
+    },
+    {
+      "id": "br_qfc",
+      "name": "QFC",
+      "shortName": "QFC",
+      "city": "Parnamirim",
+      "state": "RN",
+      "colors": [
+        "#1E3F9A",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Complexo Esportivo Francisco Ribeiro",
+        "capacity": 3000
+      }
+    },
+    {
+      "id": "br_potiguar_de_mossoro",
+      "name": "Potiguar de Mossoró",
+      "shortName": "POT",
+      "city": "Mossoró",
+      "state": "RN",
+      "colors": [
+        "#C8102E",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio O Fião",
+        "capacity": 1550
+      }
+    },
+    {
+      "id": "br_santa_cruz_rn",
+      "name": "Santa Cruz-RN",
+      "shortName": "SAN",
+      "city": "Natal",
+      "state": "RN",
+      "colors": [
+        "#C8102E",
+        "#111111"
+      ],
+      "venue": {
+        "name": "Estádio Domição",
+        "capacity": 2000
+      }
+    },
+    {
+      "id": "br_globo",
+      "name": "Globo",
+      "shortName": "GLO",
+      "city": "Ceará-Mirim",
+      "state": "RN",
+      "colors": [
+        "#F2C500",
+        "#C8102E"
+      ],
+      "venue": {
+        "name": "Estádio Barrettão",
+        "capacity": 10000
+      }
+    },
+    {
+      "id": "br_potyguar_seridoense",
+      "name": "Potyguar Seridoense",
+      "shortName": "POT",
+      "city": "Currais Novos",
+      "state": "RN",
+      "colors": [
+        "#C8102E",
+        "#111111"
+      ],
+      "venue": {
+        "name": "Estádio Coronel José Bezerra",
+        "capacity": 2000
+      }
+    },
+    {
+      "id": "br_atletico_piauiense",
+      "name": "Atlético Piauiense",
+      "shortName": "ATL",
+      "city": "Teresina",
+      "state": "PI",
+      "colors": [
+        "#0B8A3E",
+        "#F2C200"
+      ],
+      "venue": {
+        "name": "Lindolfo Monteiro",
+        "capacity": 5000
+      }
+    },
+    {
+      "id": "br_oeirense",
+      "name": "Oeirense",
+      "shortName": "OEI",
+      "city": "Oeiras",
+      "state": "PI",
+      "colors": [
+        "#1A3D8F",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Municipal Gerson Campos",
+        "capacity": 3000
+      }
+    },
+    {
+      "id": "br_teresina",
+      "name": "Teresina",
+      "shortName": "TER",
+      "city": "Teresina",
+      "state": "PI",
+      "colors": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Albertão",
+        "capacity": 40000
+      }
+    },
+    {
+      "id": "br_corisabba",
+      "name": "Corisabbá",
+      "shortName": "COR",
+      "city": "Floriano",
+      "state": "PI",
+      "colors": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Tiberão",
+        "capacity": 4500
+      }
+    },
+    {
+      "id": "br_luminense",
+      "name": "Luminense",
+      "shortName": "LUM",
+      "city": "Paço do Lumiar",
+      "state": "MA",
+      "colors": [
+        "#0B8A3E",
+        "#F2C200"
+      ],
+      "venue": {
+        "name": "Arena Charlles Muller",
+        "capacity": 500
+      }
+    },
+    {
+      "id": "br_tuntum",
+      "name": "Tuntum",
+      "shortName": "TUN",
+      "city": "Tuntum",
+      "state": "MA",
+      "colors": [
+        "#1A4FA0",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Rafael Seabra",
+        "capacity": 7000
+      }
+    },
+    {
+      "id": "br_itz_sport",
+      "name": "ITZ Sport",
+      "shortName": "ITZ",
+      "city": "Imperatriz",
+      "state": "MA",
+      "colors": [
+        "#0B8A3E",
+        "#000000"
+      ],
+      "venue": {
+        "name": "Frei Epifânio D'Abadia",
+        "capacity": 10000
+      }
+    },
+    {
+      "id": "br_cameta",
+      "name": "Cametá",
+      "shortName": "CAM",
+      "city": "Cametá",
+      "state": "PA",
+      "colors": [
+        "#C8102E",
+        "#0B8A3E"
+      ],
+      "venue": {
+        "name": "Parque do Bacurau",
+        "capacity": 8000
+      }
+    },
+    {
+      "id": "br_castanhal",
+      "name": "Castanhal",
+      "shortName": "CAS",
+      "city": "Castanhal",
+      "state": "PA",
+      "colors": [
+        "#F2C200",
+        "#000000"
+      ],
+      "venue": {
+        "name": "Modelão",
+        "capacity": 5000
+      }
+    },
+    {
+      "id": "br_capitao_poco",
+      "name": "Capitão Poço",
+      "shortName": "CAP",
+      "city": "Capitão Poço",
+      "state": "PA",
+      "colors": [
+        "#F47B20",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Rufinão",
+        "capacity": 5000
+      }
+    },
+    {
+      "id": "br_santa_rosa",
+      "name": "Santa Rosa",
+      "shortName": "SAN",
+      "city": "Belém",
+      "state": "PA",
+      "colors": [
+        "#1A3D8F",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Abelardo Conduru",
+        "capacity": 3500
+      }
+    },
+    {
+      "id": "br_sao_raimundo_pa",
+      "name": "São Raimundo-PA",
+      "shortName": "SAO",
+      "city": "Santarém",
+      "state": "PA",
+      "colors": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Panterão",
+        "capacity": 8500
+      }
+    },
+    {
+      "id": "br_amazonia",
+      "name": "Amazônia",
+      "shortName": "AMA",
+      "city": "Belterra",
+      "state": "PA",
+      "colors": [
+        "#000000",
+        "#0B8A3E"
+      ],
+      "venue": {
+        "name": "Dedecão",
+        "capacity": 5000
+      }
+    },
+    {
+      "id": "br_bragantino_pa",
+      "name": "Bragantino-PA",
+      "shortName": "BRA",
+      "city": "Bragança",
+      "state": "PA",
+      "colors": [
+        "#C8102E",
+        "#1A3D8F"
+      ],
+      "venue": {
+        "name": "Diogão",
+        "capacity": 5000
+      }
+    },
+    {
+      "id": "br_sao_francisco_pa",
+      "name": "São Francisco-PA",
+      "shortName": "SAO",
+      "city": "Santarém",
+      "state": "PA",
+      "colors": [
+        "#1A4FA0",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Colosso do Tapajós",
+        "capacity": 8500
+      }
+    },
+    {
+      "id": "br_princesa_do_solimoes",
+      "name": "Princesa do Solimões",
+      "shortName": "PRI",
+      "city": "Manacapuru",
+      "state": "AM",
+      "colors": [
+        "#C8102E",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Gilbertão",
+        "capacity": 8000
+      }
+    },
+    {
+      "id": "br_itacoatiara",
+      "name": "Itacoatiara",
+      "shortName": "ITA",
+      "city": "Itacoatiara",
+      "state": "AM",
+      "colors": [
+        "#000000",
+        "#D4A017"
+      ],
+      "venue": {
+        "name": "Floro de Mendonça",
+        "capacity": 5000
+      }
+    },
+    {
+      "id": "br_parintins",
+      "name": "Parintins",
+      "shortName": "PAR",
+      "city": "Parintins",
+      "state": "AM",
+      "colors": [
+        "#1A3D8F",
+        "#C8102E"
+      ],
+      "venue": {
+        "name": "Chicão",
+        "capacity": 4000
+      }
+    },
+    {
+      "id": "br_sao_raimundo_am",
+      "name": "São Raimundo-AM",
+      "shortName": "SAO",
+      "city": "Manaus",
+      "state": "AM",
+      "colors": [
+        "#0033A0",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Ismael Benigno",
+        "capacity": 10000
+      }
+    },
+    {
+      "id": "br_santos_ap",
+      "name": "Santos-AP",
+      "shortName": "SAN",
+      "city": "Macapá",
+      "state": "AP",
+      "colors": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Zerão",
+        "capacity": 13680
+      }
+    },
+    {
+      "id": "br_sao_jose_ap",
+      "name": "São José-AP",
+      "shortName": "SAO",
+      "city": "Macapá",
+      "state": "AP",
+      "colors": [
+        "#1A3D8F",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Zerão",
+        "capacity": 13680
+      }
+    },
+    {
+      "id": "br_independente_ap",
+      "name": "Independente-AP",
+      "shortName": "IND",
+      "city": "Santana",
+      "state": "AP",
+      "colors": [
+        "#C8102E",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Zerão",
+        "capacity": 13680
+      }
+    },
+    {
+      "id": "br_ypiranga_ap",
+      "name": "Ypiranga-AP",
+      "shortName": "YPI",
+      "city": "Macapá",
+      "state": "AP",
+      "colors": [
+        "#1A3D8F",
+        "#000000"
+      ],
+      "venue": {
+        "name": "Zerão",
+        "capacity": 13680
+      }
+    },
+    {
+      "id": "br_macapa",
+      "name": "Macapá",
+      "shortName": "MAC",
+      "city": "Macapá",
+      "state": "AP",
+      "colors": [
+        "#1A4FA0",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Zerão",
+        "capacity": 13680
+      }
+    },
+    {
+      "id": "br_cristal",
+      "name": "Cristal",
+      "shortName": "CRI",
+      "city": "Macapá",
+      "state": "AP",
+      "colors": [
+        "#C8102E",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Zerão",
+        "capacity": 13680
+      }
+    },
+    {
+      "id": "br_bare",
+      "name": "Baré",
+      "shortName": "BAR",
+      "city": "Boa Vista",
+      "state": "RR",
+      "colors": [
+        "#C8102E",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Canarinho",
+        "capacity": 4556
+      }
+    },
+    {
+      "id": "br_river_rr",
+      "name": "River-RR",
+      "shortName": "RIV",
+      "city": "Boa Vista",
+      "state": "RR",
+      "colors": [
+        "#0B8A3E",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Canarinho",
+        "capacity": 4556
+      }
+    },
+    {
+      "id": "br_progresso",
+      "name": "Progresso",
+      "shortName": "PRO",
+      "city": "Mucajaí",
+      "state": "RR",
+      "colors": [
+        "#0B8A3E",
+        "#F2C200"
+      ],
+      "venue": {
+        "name": "Canarinho",
+        "capacity": 4556
+      }
+    },
+    {
+      "id": "br_rio_negro_rr",
+      "name": "Rio Negro-RR",
+      "shortName": "RIO",
+      "city": "Boa Vista",
+      "state": "RR",
+      "colors": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Canarinho",
+        "capacity": 4556
+      }
+    },
+    {
+      "id": "br_nautico_rr",
+      "name": "Náutico-RR",
+      "shortName": "NAU",
+      "city": "Boa Vista",
+      "state": "RR",
+      "colors": [
+        "#FFFFFF",
+        "#C8102E"
+      ],
+      "venue": {
+        "name": "Canarinho",
+        "capacity": 4556
+      }
+    },
+    {
+      "id": "br_atletico_roraima",
+      "name": "Atlético Roraima",
+      "shortName": "ATL",
+      "city": "Boa Vista",
+      "state": "RR",
+      "colors": [
+        "#0B8A3E",
+        "#7A1F2B"
+      ],
+      "venue": {
+        "name": "Canarinho",
+        "capacity": 4556
+      }
+    },
+    {
+      "id": "br_santa_cruz_ac",
+      "name": "Santa Cruz-AC",
+      "shortName": "SAN",
+      "city": "Rio Branco",
+      "state": "AC",
+      "colors": [
+        "#C8102E",
+        "#000000"
+      ],
+      "venue": {
+        "name": "Arena da Floresta",
+        "capacity": 13784
+      }
+    },
+    {
+      "id": "br_rio_branco_ac",
+      "name": "Rio Branco-AC",
+      "shortName": "RIO",
+      "city": "Rio Branco",
+      "state": "AC",
+      "colors": [
+        "#C8102E",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Arena da Floresta",
+        "capacity": 13784
+      }
+    },
+    {
+      "id": "br_vasco_ac",
+      "name": "Vasco-AC",
+      "shortName": "VAS",
+      "city": "Rio Branco",
+      "state": "AC",
+      "colors": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Arena da Floresta",
+        "capacity": 13784
+      }
+    },
+    {
+      "id": "br_adesg",
+      "name": "Adesg",
+      "shortName": "ADE",
+      "city": "Senador Guiomard",
+      "state": "AC",
+      "colors": [
+        "#0B8A3E",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Naborzão",
+        "capacity": 2000
+      }
+    },
+    {
+      "id": "br_sao_francisco_ac",
+      "name": "São Francisco-AC",
+      "shortName": "SAO",
+      "city": "Rio Branco",
+      "state": "AC",
+      "colors": [
+        "#1A3D8F",
+        "#C8102E"
+      ],
+      "venue": {
+        "name": "Arena da Floresta",
+        "capacity": 13784
+      }
+    },
+    {
+      "id": "br_anapolina",
+      "name": "Anapolina",
+      "shortName": "ANA",
+      "city": "Anápolis",
+      "state": "GO",
+      "colors": [
+        "#CC0000",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Jonas Duarte",
+        "capacity": 21170
+      }
+    },
+    {
+      "id": "br_jataiense",
+      "name": "Jataiense",
+      "shortName": "JAT",
+      "city": "Jataí",
+      "state": "GO",
+      "colors": [
+        "#008000",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Jerônimo Ferreira Fraga",
+        "capacity": 17000
+      }
+    },
+    {
+      "id": "br_centro_oeste",
+      "name": "Centro Oeste",
+      "shortName": "CEN",
+      "city": "Senador Canedo",
+      "state": "GO",
+      "colors": [
+        "#0000CC",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Jaime Guerra",
+        "capacity": 4000
+      }
+    },
+    {
+      "id": "br_sobradinho",
+      "name": "Sobradinho",
+      "shortName": "SOB",
+      "city": "Sobradinho",
+      "state": "DF",
+      "colors": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Augustinho Lima",
+        "capacity": 10000
+      }
+    },
+    {
+      "id": "br_samambaia",
+      "name": "Samambaia",
+      "shortName": "SAM",
+      "city": "Samambaia",
+      "state": "DF",
+      "colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "venue": {
+        "name": "Estádio Joaquim Domingos Roriz",
+        "capacity": 6000
+      }
+    },
+    {
+      "id": "br_real_brasilia",
+      "name": "Real Brasília",
+      "shortName": "REA",
+      "city": "Brasília",
+      "state": "DF",
+      "colors": [
+        "#1784FF",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Ciro Machado do Espírito Santo",
+        "capacity": 6875
+      }
+    },
+    {
+      "id": "br_paranoa",
+      "name": "Paranoá",
+      "shortName": "PAR",
+      "city": "Paranoá",
+      "state": "DF",
+      "colors": [
+        "#061666",
+        "#DBC04F"
+      ],
+      "venue": {
+        "name": "Estádio JK Paranoá",
+        "capacity": 4000
+      }
+    },
+    {
+      "id": "br_brasilia_df",
+      "name": "Brasília-DF",
+      "shortName": "BRA",
+      "city": "Brasília",
+      "state": "DF",
+      "colors": [
+        "#CC0000",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "br_aruc",
+      "name": "ARUC",
+      "shortName": "ARU",
+      "city": "Cruzeiro",
+      "state": "DF",
+      "colors": [
+        "#0000CC",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Ciro Machado do Espírito Santo",
+        "capacity": 6875
+      }
+    },
+    {
+      "id": "br_sport_sinop",
+      "name": "Sport Sinop",
+      "shortName": "SPO",
+      "city": "Sinop",
+      "state": "MT",
+      "colors": [
+        "#FFC000",
+        "#000000"
+      ],
+      "venue": {
+        "name": "Estádio Municipal Massami Uriu",
+        "capacity": 13000
+      }
+    },
+    {
+      "id": "br_nova_mutum",
+      "name": "Nova Mutum",
+      "shortName": "NOV",
+      "city": "Nova Mutum",
+      "state": "MT",
+      "colors": [
+        "#0000FF",
+        "#FFEE00"
+      ],
+      "venue": {
+        "name": "Estádio Valdir Doilho Wons",
+        "capacity": 1200
+      }
+    },
+    {
+      "id": "br_chapada",
+      "name": "Chapada",
+      "shortName": "CHA",
+      "city": "Chapada dos Guimarães",
+      "state": "MT",
+      "colors": [
+        "#FF0000",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Apolônio Bouret de Melo",
+        "capacity": 3000
+      }
+    },
+    {
+      "id": "br_varzea_grande",
+      "name": "Várzea Grande",
+      "shortName": "VAR",
+      "city": "Várzea Grande",
+      "state": "MT",
+      "colors": [
+        "#CC0000",
+        "#000000"
+      ],
+      "venue": {
+        "name": "Estádio Dito Souza",
+        "capacity": 2600
+      }
+    },
+    {
+      "id": "br_bataguassu",
+      "name": "Bataguassu",
+      "shortName": "BAT",
+      "city": "Bataguassu",
+      "state": "MS",
+      "colors": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Municipal Pereira de Queiroz",
+        "capacity": 2000
+      }
+    },
+    {
+      "id": "br_naviraiense",
+      "name": "Naviraiense",
+      "shortName": "NAV",
+      "city": "Naviraí",
+      "state": "MS",
+      "colors": [
+        "#F86401",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Virotão",
+        "capacity": 6000
+      }
+    },
+    {
+      "id": "br_corumbaense",
+      "name": "Corumbaense",
+      "shortName": "COR",
+      "city": "Corumbá",
+      "state": "MS",
+      "colors": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "venue": {
+        "name": "Estádio Arthur Marinho",
+        "capacity": 2400
+      }
+    },
+    {
+      "id": "br_dourados",
+      "name": "Dourados",
+      "shortName": "DOU",
+      "city": "Dourados",
+      "state": "MS",
+      "colors": [
+        "#FFFF00",
+        "#0000FF"
+      ],
+      "venue": {
+        "name": "Estádio Douradão",
+        "capacity": 5000
+      }
+    },
+    {
+      "id": "br_aquidauanense",
+      "name": "Aquidauanense",
+      "shortName": "AQU",
+      "city": "Aquidauana",
+      "state": "MS",
+      "colors": [
+        "#0000EE",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Mário Pinto de Souza",
+        "capacity": 3000
+      }
+    },
+    {
+      "id": "br_pantanal",
+      "name": "Pantanal",
+      "shortName": "PAN",
+      "city": "Ladário",
+      "state": "MS",
+      "colors": [
+        "#FF0000",
+        "#008000"
+      ],
+      "venue": {
+        "name": "Estádio Vicentão",
+        "capacity": 3500
+      }
+    },
+    {
+      "id": "br_aguia_negra",
+      "name": "Águia Negra",
+      "shortName": "AGU",
+      "city": "Rio Brilhante",
+      "state": "MS",
+      "colors": [
+        "#FF0000",
+        "#000000"
+      ],
+      "venue": {
+        "name": "Estádio Iliê Vidal",
+        "capacity": 3000
+      }
+    },
+    {
+      "id": "br_costa_rica_ms",
+      "name": "Costa Rica-MS",
+      "shortName": "COS",
+      "city": "Costa Rica",
+      "state": "MS",
+      "colors": [
+        "#FFFFFF",
+        "#000080"
+      ]
+    },
+    {
+      "id": "br_rondoniense",
+      "name": "Rondoniense",
+      "shortName": "RON",
+      "city": "Porto Velho",
+      "state": "RO",
+      "colors": [
+        "#0000DD",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Aluízio Ferreira",
+        "capacity": 7000
+      }
+    },
+    {
+      "id": "br_ji_parana",
+      "name": "Ji-Paraná",
+      "shortName": "JIP",
+      "city": "Ji-Paraná",
+      "state": "RO",
+      "colors": [
+        "#FFFFFF",
+        "#37A4F2"
+      ],
+      "venue": {
+        "name": "Estádio Biancão",
+        "capacity": 5000
+      }
+    },
+    {
+      "id": "br_barcelona_ro",
+      "name": "Barcelona-RO",
+      "shortName": "BAR",
+      "city": "Vilhena",
+      "state": "RO",
+      "colors": [
+        "#1E3F9A",
+        "#C8102E"
+      ],
+      "venue": {
+        "name": "Estádio Portal da Amazônia",
+        "capacity": 2500
+      }
+    },
+    {
+      "id": "br_genus",
+      "name": "Genus",
+      "shortName": "GEN",
+      "city": "Porto Velho",
+      "state": "RO",
+      "colors": [
+        "#990000",
+        "#FFEE00"
+      ],
+      "venue": {
+        "name": "Estádio Aluízio Ferreira",
+        "capacity": 7000
+      }
+    },
+    {
+      "id": "br_uniao_cacoalense",
+      "name": "União Cacoalense",
+      "shortName": "UNI",
+      "city": "Cacoal",
+      "state": "RO",
+      "colors": [
+        "#007000",
+        "#0000FF"
+      ],
+      "venue": {
+        "name": "Estádio Aglair Tonelli Nogueira",
+        "capacity": 4000
+      }
+    },
+    {
+      "id": "br_uniao_atletico",
+      "name": "União Atlético",
+      "shortName": "UNI",
+      "city": "Araguaína",
+      "state": "TO",
+      "colors": [
+        "#1E3F9A",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Leôncio de Souza Miranda",
+        "capacity": 3000
+      }
+    },
+    {
+      "id": "br_gurupi",
+      "name": "Gurupi",
+      "shortName": "GUR",
+      "city": "Gurupi",
+      "state": "TO",
+      "colors": [
+        "#0B7727",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Gilberto Resende Rocha",
+        "capacity": 4000
+      }
+    },
+    {
+      "id": "br_capital_to",
+      "name": "Capital-TO",
+      "shortName": "CAP",
+      "city": "Palmas",
+      "state": "TO",
+      "colors": [
+        "#FFC926",
+        "#D8B351"
+      ],
+      "venue": {
+        "name": "Estádio Nilton Santos",
+        "capacity": 12000
+      }
+    },
+    {
+      "id": "br_palmas",
+      "name": "Palmas",
+      "shortName": "PAL",
+      "city": "Palmas",
+      "state": "TO",
+      "colors": [
+        "#0000DD",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Nilton Santos",
+        "capacity": 12000
+      }
+    },
+    {
+      "id": "br_guarai",
+      "name": "Guaraí",
+      "shortName": "GUA",
+      "city": "Guaraí",
+      "state": "TO",
+      "colors": [
+        "#118C3C",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Delfino Pereira Lopes",
+        "capacity": 3500
+      }
+    },
+    {
+      "id": "br_porto_vitoria",
+      "name": "Porto Vitória",
+      "shortName": "POR",
+      "city": "Cariacica",
+      "state": "ES",
+      "colors": [
+        "#006633",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Kleber Andrade",
+        "capacity": 22000
+      }
+    },
+    {
+      "id": "br_serra",
+      "name": "Serra",
+      "shortName": "SER",
+      "city": "Serra",
+      "state": "ES",
+      "colors": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Municipal Roberto Siqueira Costa",
+        "capacity": 2000
+      }
+    },
+    {
+      "id": "br_vilavelhense",
+      "name": "Vilavelhense",
+      "shortName": "VIL",
+      "city": "Vila Velha",
+      "state": "ES",
+      "colors": [
+        "#FF0000",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Manoel Araújo de Oliveira",
+        "capacity": 1000
+      }
+    },
+    {
+      "id": "br_desportiva_ferroviaria",
+      "name": "Desportiva Ferroviária",
+      "shortName": "DES",
+      "city": "Cariacica",
+      "state": "ES",
+      "colors": [
+        "#880000",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Engenheiro Alencar Araripe",
+        "capacity": 7700
+      }
+    },
+    {
+      "id": "br_forte",
+      "name": "Forte",
+      "shortName": "FOR",
+      "city": "Castelo",
+      "state": "ES",
+      "colors": [
+        "#FFF000",
+        "#0000DD"
+      ],
+      "venue": {
+        "name": "Estádio Emílio Nemer",
+        "capacity": 2000
+      }
+    },
+    {
+      "id": "br_rio_branco_vn",
+      "name": "Rio Branco-VN",
+      "shortName": "RIO",
+      "city": "Venda Nova do Imigrante",
+      "state": "ES",
+      "colors": [
+        "#C8102E",
+        "#FFFFFF"
+      ],
+      "venue": {
+        "name": "Estádio Olímpio Perim",
+        "capacity": 2100
+      }
+    }
+  ]
+}

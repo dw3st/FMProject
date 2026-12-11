@@ -98,6 +98,16 @@
           {
             "leagueSlug": "brazil_serie_d",
             "promote": 4,
+            "relegate": 32
+          }
+        ]
+      },
+      {
+        "tier": 5,
+        "groups": [
+          {
+            "leagueSlug": "brazil_estaduais",
+            "promote": 32,
             "relegate": 0
           }
         ]

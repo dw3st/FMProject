@@ -1,0 +1,971 @@
+{
+  "id": "br_palmas",
+  "slug": "br_palmas",
+  "name": "Palmas",
+  "shortName": "PAL",
+  "colors": [
+    "#0000DD",
+    "#FFFFFF"
+  ],
+  "code": "PAL",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Nilton Santos",
+    "city": "Palmas",
+    "capacity": 12000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_palmas_coach",
+    "name": "F. Elias",
+    "age": 55,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_palmas_p1",
+      "name": "I. Bohn",
+      "fullName": "I. Bohn",
+      "age": 30,
+      "squadId": "br_palmas",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.2,
+        "jump": 0.1,
+        "decisions": 0.8,
+        "composure": 1.5,
+        "flair": 0,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p2",
+      "name": "K. Sam",
+      "fullName": "K. Sam",
+      "age": 18,
+      "squadId": "br_palmas",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p3",
+      "name": "G. Teresa",
+      "fullName": "G. Teresa",
+      "age": 22,
+      "squadId": "br_palmas",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0.5,
+        "decisions": 0.1,
+        "composure": 0.9,
+        "flair": 0.4,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p4",
+      "name": "Z. Eurico",
+      "fullName": "Z. Eurico",
+      "age": 26,
+      "squadId": "br_palmas",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0,
+        "finishing": 0.2,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.7,
+        "tackling": 1.5,
+        "pressing": 0.3,
+        "stamina": 1.5,
+        "heading": 0.9,
+        "strength": 2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.6,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p5",
+      "name": "I. Vitor",
+      "fullName": "I. Vitor",
+      "age": 31,
+      "squadId": "br_palmas",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.8,
+        "tackling": 1.1,
+        "pressing": 2.3,
+        "stamina": 0.6,
+        "heading": 1.6,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 2.1,
+        "flair": 0,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p6",
+      "name": "M. Pulga",
+      "fullName": "M. Pulga",
+      "age": 32,
+      "squadId": "br_palmas",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 0,
+        "acceleration": 0.5,
+        "tackling": 1.1,
+        "pressing": 0.7,
+        "stamina": 1.2,
+        "heading": 1.2,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.9,
+        "flair": 0,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p7",
+      "name": "F. Moreira",
+      "fullName": "F. Moreira",
+      "age": 23,
+      "squadId": "br_palmas",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.5,
+        "tackling": 0.1,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 1.1,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p8",
+      "name": "D. Stênio",
+      "fullName": "D. Stênio",
+      "age": 33,
+      "squadId": "br_palmas",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 1.1,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0.9,
+        "heading": 0.6,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 2.2,
+        "flair": 0.5,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p9",
+      "name": "H. Ronier",
+      "fullName": "H. Ronier",
+      "age": 22,
+      "squadId": "br_palmas",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1,
+        "finishing": 0.4,
+        "dribbling": 0.5,
+        "speed": 0.9,
+        "acceleration": 1.2,
+        "tackling": 1.5,
+        "pressing": 0.6,
+        "stamina": 1.6,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 0.9,
+        "flair": 1,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p10",
+      "name": "R. Geovane",
+      "fullName": "R. Geovane",
+      "age": 22,
+      "squadId": "br_palmas",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 2.2,
+        "finishing": 0.3,
+        "dribbling": 0.6,
+        "speed": 2.3,
+        "acceleration": 1.1,
+        "tackling": 1.3,
+        "pressing": 0.9,
+        "stamina": 1.8,
+        "heading": 1,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0.3,
+        "decisions": 1.5,
+        "composure": 0,
+        "flair": 1.8,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p11",
+      "name": "N. Beltrame",
+      "fullName": "N. Beltrame",
+      "age": 31,
+      "squadId": "br_palmas",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.1,
+        "tackling": 0.8,
+        "pressing": 0.5,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 0.6,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p12",
+      "name": "S. Gegê",
+      "fullName": "S. Gegê",
+      "age": 26,
+      "squadId": "br_palmas",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 1.2,
+        "finishing": 0,
+        "dribbling": 1.1,
+        "speed": 0,
+        "acceleration": 0.2,
+        "tackling": 1.4,
+        "pressing": 0.7,
+        "stamina": 1.6,
+        "heading": 0.8,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 1.3,
+        "flair": 1.5,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p13",
+      "name": "R. Jefinho",
+      "fullName": "R. Jefinho",
+      "age": 34,
+      "squadId": "br_palmas",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 0.2,
+        "acceleration": 0,
+        "tackling": 1.2,
+        "pressing": 1.7,
+        "stamina": 0.6,
+        "heading": 0.7,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 2.4,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p14",
+      "name": "F. Andre",
+      "fullName": "F. Andre",
+      "age": 28,
+      "squadId": "br_palmas",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.4,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p15",
+      "name": "H. Foguinho",
+      "fullName": "H. Foguinho",
+      "age": 34,
+      "squadId": "br_palmas",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 0,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.4,
+        "flair": 0.3,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p16",
+      "name": "J. Maringá",
+      "fullName": "J. Maringá",
+      "age": 18,
+      "squadId": "br_palmas",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 1.4,
+        "finishing": 1.1,
+        "dribbling": 0.5,
+        "speed": 1.1,
+        "acceleration": 1,
+        "tackling": 0.7,
+        "pressing": 1,
+        "stamina": 1.4,
+        "heading": 0.3,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.1,
+        "composure": 0.6,
+        "flair": 1.6,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p17",
+      "name": "R. Thalisson",
+      "fullName": "R. Thalisson",
+      "age": 33,
+      "squadId": "br_palmas",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.1,
+        "finishing": 0.8,
+        "dribbling": 0.8,
+        "speed": 0.7,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 2,
+        "flair": 1.4,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p18",
+      "name": "N. Baptistão",
+      "fullName": "N. Baptistão",
+      "age": 31,
+      "squadId": "br_palmas",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.2,
+        "finishing": 0.5,
+        "dribbling": 0.8,
+        "speed": 0.8,
+        "acceleration": 0.8,
+        "tackling": 0.7,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0.7,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.6,
+        "flair": 1.1,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p19",
+      "name": "D. Lulinha",
+      "fullName": "D. Lulinha",
+      "age": 18,
+      "squadId": "br_palmas",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.6,
+        "finishing": 0.1,
+        "dribbling": 0.4,
+        "speed": 0.8,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p20",
+      "name": "R. Keiller",
+      "fullName": "R. Keiller",
+      "age": 27,
+      "squadId": "br_palmas",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 1.4,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 1,
+        "stamina": 1.2,
+        "heading": 0.9,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 0.9,
+        "flair": 0.7,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p21",
+      "name": "E. Juninho",
+      "fullName": "E. Juninho",
+      "age": 27,
+      "squadId": "br_palmas",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.9,
+        "dribbling": 0.4,
+        "speed": 0,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 0.2,
+        "heading": 0.5,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.1,
+        "flair": 0,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p22",
+      "name": "R. Manga",
+      "fullName": "R. Manga",
+      "age": 33,
+      "squadId": "br_palmas",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 1.3,
+        "dribbling": 0,
+        "speed": 1.9,
+        "acceleration": 1.3,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 1,
+        "heading": 0.8,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 2.3,
+        "flair": 0.1,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p23",
+      "name": "K. Ivo",
+      "fullName": "K. Ivo",
+      "age": 18,
+      "squadId": "br_palmas",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.8,
+        "finishing": 1.6,
+        "dribbling": 0.3,
+        "speed": 1.9,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0.3,
+        "stamina": 0.9,
+        "heading": 0.5,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.5,
+        "flair": 0.8,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p24",
+      "name": "M. Vladimir",
+      "fullName": "M. Vladimir",
+      "age": 25,
+      "squadId": "br_palmas",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.4,
+        "finishing": 1.6,
+        "dribbling": 2,
+        "speed": 1.2,
+        "acceleration": 1.7,
+        "tackling": 1,
+        "pressing": 1.1,
+        "stamina": 1.5,
+        "heading": 0,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 1.9,
+        "flair": 2.3,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p25",
+      "name": "V. Mata",
+      "fullName": "V. Mata",
+      "age": 34,
+      "squadId": "br_palmas",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.8,
+        "finishing": 1.3,
+        "dribbling": 0.9,
+        "speed": 1.6,
+        "acceleration": 1.8,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0.2,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2.4,
+        "flair": 1.9,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_palmas_p26",
+      "name": "V. Gazão",
+      "fullName": "V. Gazão",
+      "age": 29,
+      "squadId": "br_palmas",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.3,
+        "finishing": 0.3,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0.3,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 2.2,
+        "flair": 0,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

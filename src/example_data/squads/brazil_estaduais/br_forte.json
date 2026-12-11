@@ -1,0 +1,971 @@
+{
+  "id": "br_forte",
+  "slug": "br_forte",
+  "name": "Forte",
+  "shortName": "FOR",
+  "colors": [
+    "#FFF000",
+    "#0000DD"
+  ],
+  "code": "FOR",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Emílio Nemer",
+    "city": "Castelo",
+    "capacity": 2000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_forte_coach",
+    "name": "P. Mota",
+    "age": 50,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_forte_p1",
+      "name": "I. Furlan",
+      "fullName": "I. Furlan",
+      "age": 18,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 0.1,
+        "decisions": 0,
+        "composure": 0.2,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p2",
+      "name": "A. Fabiano",
+      "fullName": "A. Fabiano",
+      "age": 31,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.8,
+        "jump": 0.5,
+        "decisions": 1.1,
+        "composure": 1.2,
+        "flair": 0.4,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p3",
+      "name": "Â. Furtado",
+      "fullName": "Â. Furtado",
+      "age": 24,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.4,
+        "jump": 0.2,
+        "decisions": 0.2,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p4",
+      "name": "A. Phellype",
+      "fullName": "A. Phellype",
+      "age": 21,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.2,
+        "speed": 0,
+        "acceleration": 0.1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.3,
+        "heading": 0.8,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.8,
+        "flair": 1,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p5",
+      "name": "S. Aranha",
+      "fullName": "S. Aranha",
+      "age": 19,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 1.3,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 0.2,
+        "acceleration": 0.7,
+        "tackling": 1.6,
+        "pressing": 1.2,
+        "stamina": 1,
+        "heading": 0.6,
+        "strength": 1.5,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0.7,
+        "flair": 1.1,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p6",
+      "name": "X. Chermont",
+      "fullName": "X. Chermont",
+      "age": 29,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.6,
+        "finishing": 0.2,
+        "dribbling": 0.6,
+        "speed": 0.8,
+        "acceleration": 0.9,
+        "tackling": 1.4,
+        "pressing": 1.4,
+        "stamina": 0.3,
+        "heading": 1.9,
+        "strength": 1.6,
+        "reflex": 0,
+        "jump": 0.6,
+        "decisions": 2.7,
+        "composure": 1,
+        "flair": 0.3,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p7",
+      "name": "N. William",
+      "fullName": "N. William",
+      "age": 32,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.6,
+        "acceleration": 0.1,
+        "tackling": 0.8,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0.6,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 1,
+        "flair": 0.1,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p8",
+      "name": "C. José",
+      "fullName": "C. José",
+      "age": 19,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 1.3,
+        "tackling": 0.8,
+        "pressing": 1.1,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.5,
+        "flair": 0.1,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p9",
+      "name": "W. Caju",
+      "fullName": "W. Caju",
+      "age": 20,
+      "squadId": "br_forte",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 1.5,
+        "finishing": 0.7,
+        "dribbling": 1.7,
+        "speed": 1.3,
+        "acceleration": 2.6,
+        "tackling": 1.3,
+        "pressing": 1.5,
+        "stamina": 1,
+        "heading": 0.6,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.3,
+        "flair": 1.8,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p10",
+      "name": "A. Pablo",
+      "fullName": "A. Pablo",
+      "age": 30,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.9,
+        "pressing": 0,
+        "stamina": 0.2,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.4,
+        "flair": 0.1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p11",
+      "name": "V. André",
+      "fullName": "V. André",
+      "age": 22,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.6,
+        "finishing": 0.2,
+        "dribbling": 1.2,
+        "speed": 1.3,
+        "acceleration": 1.7,
+        "tackling": 1.8,
+        "pressing": 1.4,
+        "stamina": 2.1,
+        "heading": 0.9,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 0.8,
+        "flair": 0.7,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p12",
+      "name": "L. Baralhas",
+      "fullName": "L. Baralhas",
+      "age": 22,
+      "squadId": "br_forte",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.5,
+        "pressing": 0.1,
+        "stamina": 0.2,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.9,
+        "flair": 0.1,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p13",
+      "name": "C. Ramon",
+      "fullName": "C. Ramon",
+      "age": 27,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 1.4,
+        "finishing": 0.3,
+        "dribbling": 0.5,
+        "speed": 0.3,
+        "acceleration": 0.7,
+        "tackling": 1.5,
+        "pressing": 1.5,
+        "stamina": 1.5,
+        "heading": 1.1,
+        "strength": 1.5,
+        "reflex": 0.5,
+        "jump": 0.2,
+        "decisions": 2.4,
+        "composure": 1.4,
+        "flair": 1.2,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p14",
+      "name": "A. Bauermann",
+      "fullName": "A. Bauermann",
+      "age": 27,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.4,
+        "finishing": 0.5,
+        "dribbling": 0.4,
+        "speed": 0.5,
+        "acceleration": 1.1,
+        "tackling": 0.9,
+        "pressing": 1.1,
+        "stamina": 1.9,
+        "heading": 0,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1,
+        "flair": 0.3,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p15",
+      "name": "W. Renilson",
+      "fullName": "W. Renilson",
+      "age": 27,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 0,
+        "acceleration": 0.3,
+        "tackling": 1.3,
+        "pressing": 1.4,
+        "stamina": 1,
+        "heading": 0.3,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.2,
+        "composure": 1.6,
+        "flair": 0.1,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p16",
+      "name": "J. Alba",
+      "fullName": "J. Alba",
+      "age": 24,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.4,
+        "tackling": 0.2,
+        "pressing": 0.9,
+        "stamina": 1.3,
+        "heading": 0.2,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.7,
+        "flair": 0,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p17",
+      "name": "M. Espíndola",
+      "fullName": "M. Espíndola",
+      "age": 29,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.8,
+        "finishing": 1.3,
+        "dribbling": 1.6,
+        "speed": 1.1,
+        "acceleration": 1.1,
+        "tackling": 1.4,
+        "pressing": 0.6,
+        "stamina": 0.6,
+        "heading": 0.9,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2.5,
+        "flair": 1.9,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p18",
+      "name": "M. Azzi",
+      "fullName": "M. Azzi",
+      "age": 33,
+      "squadId": "br_forte",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 1.2,
+        "finishing": 0.6,
+        "dribbling": 0.5,
+        "speed": 0.9,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0.7,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.9,
+        "flair": 0,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p19",
+      "name": "F. Bala",
+      "fullName": "F. Bala",
+      "age": 34,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.1,
+        "finishing": 0.7,
+        "dribbling": 2,
+        "speed": 1.8,
+        "acceleration": 1.9,
+        "tackling": 0.2,
+        "pressing": 0.4,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.9,
+        "flair": 1.8,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p20",
+      "name": "K. Sá",
+      "fullName": "K. Sá",
+      "age": 32,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.4,
+        "finishing": 1.1,
+        "dribbling": 0.6,
+        "speed": 1,
+        "acceleration": 0.8,
+        "tackling": 0.5,
+        "pressing": 1.4,
+        "stamina": 1.1,
+        "heading": 0.9,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.5,
+        "flair": 0.3,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p21",
+      "name": "W. Chrystian",
+      "fullName": "W. Chrystian",
+      "age": 28,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.4,
+        "finishing": 1.3,
+        "dribbling": 0.7,
+        "speed": 0.8,
+        "acceleration": 0.3,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 1.2,
+        "heading": 0.8,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 2,
+        "flair": 0.2,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p22",
+      "name": "C. Penha",
+      "fullName": "C. Penha",
+      "age": 27,
+      "squadId": "br_forte",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 1.9,
+        "dribbling": 1,
+        "speed": 0.5,
+        "acceleration": 1.8,
+        "tackling": 0,
+        "pressing": 1.1,
+        "stamina": 0.8,
+        "heading": 1.8,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 2.5,
+        "flair": 1.1,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p23",
+      "name": "J. Wendell",
+      "fullName": "J. Wendell",
+      "age": 33,
+      "squadId": "br_forte",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.1,
+        "finishing": 0.7,
+        "dribbling": 0.3,
+        "speed": 2.2,
+        "acceleration": 1.2,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.7,
+        "flair": 1,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p24",
+      "name": "M. Marcão",
+      "fullName": "M. Marcão",
+      "age": 29,
+      "squadId": "br_forte",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 0.3,
+        "acceleration": 0.1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.1,
+        "flair": 0.5,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p25",
+      "name": "R. Kauã",
+      "fullName": "R. Kauã",
+      "age": 20,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.2,
+        "speed": 0.8,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.1,
+        "composure": 0,
+        "flair": 0.2,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_forte_p26",
+      "name": "W. Júnior",
+      "fullName": "W. Júnior",
+      "age": 23,
+      "squadId": "br_forte",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.3,
+        "finishing": 0.9,
+        "dribbling": 1.2,
+        "speed": 0.9,
+        "acceleration": 0.5,
+        "tackling": 0.3,
+        "pressing": 0.4,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.9,
+        "flair": 0.7,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}
