@@ -2,7 +2,7 @@
 
 /** How far the club went in a knockout competition that season. */
 export type SeasonRunStage =
-  | "champion" | "runner_up" | "final" | "sf" | "qf" | "r16" | "r32" | "r64" | "r128" | "preliminary" | "group";
+  | "champion" | "runner_up" | "final" | "sf" | "qf" | "r16" | "r32" | "r64" | "r128" | "phase4" | "phase3" | "phase2" | "phase1" | "preliminary" | "group";
 
 export interface SeasonRun {
   /** Competition slug (`cup_<country>`, `ucl`…). */

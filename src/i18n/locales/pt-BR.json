@@ -3166,6 +3166,10 @@
     "knockoutNote": "Mata-mata: prorrogação e pênaltis se empatar",
     "stage": {
       "preliminary": "Fase preliminar",
+      "phase1": "1ª fase",
+      "phase2": "2ª fase",
+      "phase3": "3ª fase",
+      "phase4": "4ª fase",
       "r128": "64 avos de final",
       "r64": "32 avos de final",
       "r32": "16 avos de final",
@@ -4419,6 +4423,10 @@
       "r64": "32 avos de final",
       "r128": "64 avos de final",
       "preliminary": "Fase preliminar",
+      "phase1": "1ª fase",
+      "phase2": "2ª fase",
+      "phase3": "3ª fase",
+      "phase4": "4ª fase",
       "group": "Fase de grupos"
     },
     "income": "Receitas",

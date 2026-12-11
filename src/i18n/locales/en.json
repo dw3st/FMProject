@@ -3169,6 +3169,10 @@
     "knockoutNote": "Knockout: extra time and penalties if level",
     "stage": {
       "preliminary": "Preliminary round",
+      "phase1": "First round",
+      "phase2": "Second round",
+      "phase3": "Third round",
+      "phase4": "Fourth round",
       "r128": "Round of 128",
       "r64": "Round of 64",
       "r32": "Round of 32",
@@ -4425,6 +4429,10 @@
       "r64": "Round of 64",
       "r128": "Round of 128",
       "preliminary": "Preliminary round",
+      "phase1": "First round",
+      "phase2": "Second round",
+      "phase3": "Third round",
+      "phase4": "Fourth round",
       "group": "Group stage"
     },
     "income": "Income",

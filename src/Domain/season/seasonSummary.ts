@@ -20,7 +20,7 @@ export const SEASON_SUMMARY = {
 } as const;
 
 /** Cup stages in playing order: winning one means the club reached the next. */
-const CUP_ORDER: SeasonRunStage[] = ["preliminary", "r128", "r64", "r32", "r16", "qf", "sf", "final"];
+const CUP_ORDER: SeasonRunStage[] = ["preliminary", "phase1", "phase2", "phase3", "phase4", "r128", "r64", "r32", "r16", "qf", "sf", "final"];
 /** Continental stages reached, lowest first. */
 const CONTINENTAL_ORDER: SeasonRunStage[] = ["group", "r16", "qf", "sf", "final"];
 

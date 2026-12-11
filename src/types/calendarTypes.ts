@@ -94,8 +94,10 @@ export interface SeasonArchive {
 
 // --- NEW MULTI-LEAGUE TYPES ---
 
-/** Stage keys, by number of entrants: preliminary, r128 … r16, qf, sf, final. */
-export type CupStageName = "preliminary" | "r128" | "r64" | "r32" | "r16" | "qf" | "sf" | "final";
+/** Stage keys, by number of entrants: preliminary, r128 … r16, qf, sf, final. `phase1`…`phase4`: the first rounds of
+ * the Copa do Brasil (`format: "brazil"`). */
+export type CupStageName =
+  | "preliminary" | "phase1" | "phase2" | "phase3" | "phase4" | "r128" | "r64" | "r32" | "r16" | "qf" | "sf" | "final";
 
 /** One knockout stage of a national cup. `round` is the RoundFixtures file number. */
 export interface CupStage {
@@ -105,6 +107,9 @@ export interface CupStage {
   /** Clubs in this stage once drawn (empty before the draw). */
   entrants: string[];
   drawn:    boolean;
+  /** Two-leg stage: both round files and dates (leg 1, leg 2). Absent = one round. */
+  rounds?:  number[];
+  dates?:   string[];
 }
 
 export interface CupMetaData {
@@ -116,6 +121,10 @@ export interface CupMetaData {
   /** Club tier (1 = top) at generation time — decides who hosts. */
   tiers:      Record<string, number>;
   championId: string | null;
+  /** "brazil" = the CBF format (`.claude/rules/game/cups.md` → "Copa do Brasil"). Absent = today's cup. */
+  format?:    "brazil";
+  /** Brazil: clubs that join at a stage (first round of the stage → ids), merged in when it is drawn. */
+  entries?:   Record<number, string[]>;
 }
 
 /** UCL/UEL (Europe) or Lib/Sud (South America). */

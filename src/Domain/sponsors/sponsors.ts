@@ -20,7 +20,7 @@ export const SPONSOR_PROFILES: readonly SponsorProfile[] = ["safe", "standard", 
 
 const TIER_RANK: Record<FinancialTier, number> = { LOW: 0, MEDIUM: 1, HIGH: 2, ELITE: 3 };
 /** Cup stages in order (`CupStageName`). */
-const CUP_STAGES = ["preliminary", "r128", "r64", "r32", "r16", "qf", "sf", "final"];
+const CUP_STAGES = ["preliminary", "phase1", "phase2", "phase3", "phase4", "r128", "r64", "r32", "r16", "qf", "sf", "final"];
 
 const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v));
 
