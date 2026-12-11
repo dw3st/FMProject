@@ -26,6 +26,11 @@ export function supercupPoints(weight: number): number {
   return Math.round(MANAGERS.POINTS.SUPERCUP * weight);
 }
 
+/** Points of a Brazilian state title (× country weight). */
+export function statePoints(weight: number): number {
+  return Math.round(MANAGERS.POINTS.STATE * weight);
+}
+
 export function continentalPoints(slug: string): number {
   if (!isContinentalSlug(slug)) return 0;
   return CONTINENTAL[slug].primary ? MANAGERS.POINTS.CONTINENTAL_PRIMARY : MANAGERS.POINTS.CONTINENTAL_SECONDARY;

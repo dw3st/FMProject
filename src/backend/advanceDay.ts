@@ -198,7 +198,10 @@ import { impliedStars, staffEffectsOf, staffPayOf } from "@/Domain/staff/staff";
 import { isContinentalSlug, competitionsOf, continentalClubIds } from "@/Domain/continental/competitions";
 import { withAggregate } from "@/Domain/continental/knockout";
 import { addPendingTitle, closeSeasonForPlayers, seasonLabel } from "@/Domain/history/history";
-import { continentalPoints, cupPoints, leaguePoints, promotionPoints, supercupPoints } from "@/Domain/managers/managers";
+import { continentalPoints, cupPoints, leaguePoints, promotionPoints, statePoints, supercupPoints } from "@/Domain/managers/managers";
+import { advanceEstaduaisStages, createEstaduais, estadualPrize } from "@/backend/estaduaisWorld";
+import { estadualSlugOf, isEstadualSlug } from "@/Domain/estaduais/ids";
+import { ESTADUAIS } from "@/Domain/estaduais/config";
 import { createAiManagerDesk, createManagerTracker } from "@/backend/managerWorld";
 import { recordLeagueAwards, recordSeasonGoals, runWorldCeremony } from "@/backend/awardsWorld";
 import { tierFactor } from "@/Domain/awards/awardsConfig";
@@ -246,7 +249,7 @@ const DATA_DIR = fileURLToPath(new URL("../Data", import.meta.url));
 
 /** A national cup or a continental competition: no table, sim mode gated on the player's league. */
 function isKnockoutComp(slug: string): boolean {
-  return isCupSlug(slug) || isContinentalSlug(slug) || slug === ICC_SLUG;
+  return isCupSlug(slug) || isContinentalSlug(slug) || slug === ICC_SLUG || isEstadualSlug(slug);
 }
 
 /** "1st", "2nd", "3rd", "4th"… for the league prize ledger label (design spec §3 "Liga"). */
@@ -1376,6 +1379,12 @@ export async function advanceOneDay(
     // `league:<slug>`, the manager's title points and the champion news like any league winner.
     if (leaguePlayed.size > 0) await advanceGroupsKnockoutStages(saveService, saveId, leaguePlayed);
 
+    // ── Estaduais (`.claude/rules/game/estaduais.md`): first phase → semifinals, leg 1 → aggregate, leg 2 → final /
+    // champion. The champion's rewards come with the cup prizes below. ──
+    const estadualPlayed = new Map<string, number[]>();
+    for (const [slug, rounds] of roundUpdates) if (isEstadualSlug(slug)) estadualPlayed.set(slug, [...rounds.keys()]);
+    const estadualChanges = estadualPlayed.size > 0 ? await advanceEstaduaisStages(saveService, saveId, estadualPlayed) : [];
+
     // ── Intercontinental Cup (`.claude/rules/game/intercontinental.md`): today's results move the bracket on; the
     // first day of December generates the year's edition (never in the start-kit pre-simulation). ──
     const iccAdvance = await advanceIntercontinental(
@@ -1575,6 +1584,34 @@ export async function advanceOneDay(
           const paidToLoser = await awardClubPrize(loserId, loserPrize, `${label} · runner-up`, { competition: cSlug, stage: "runner_up" });
           if (paidToLoser > 0) cupPrizeAwardedTo.set(loserId, (cupPrizeAwardedTo.get(loserId) ?? 0) + paidToLoser);
         }
+      }
+    }
+
+    // ── Estadual champions: title (pending, like a cup), manager points, board/fans, prize, inbox ──
+    for (const change of estadualChanges) {
+      const winnerId = change.championId;
+      if (!winnerId) continue;
+      const m = change.meta;
+      const season = seasonLabel(m.year, m.start, m.end);
+      const title = `cup:${change.slug}`;
+      recordTitle(winnerId, title);
+      await managerTracker.credit({
+        season, kind: "cup", competition: change.slug, squadId: winnerId,
+        points: statePoints(await managerTracker.weightOf(ESTADUAIS.COUNTRY, season)),
+      });
+      const label = competitionName(change.slug, (await getLeagueData()) as unknown as LeagueData[], "en");
+      const paid = await awardClubPrize(
+        winnerId, await estadualPrize(saveService, saveId, index), `${label} · champion`,
+        { competition: change.slug, stage: "final" },
+      );
+      const ds = seatOf.get(winnerId);
+      if (ds) {
+        ds.press.titles.push(title);
+        if (ds.board) ds.board = applyPressEffect(ds.board, ESTADUAIS.BOARD_TITLE, ESTADUAIS.FANS_TITLE);
+        ds.deferred.cup.push({
+          date: currentDate, kind: "champion", cupSlug: change.slug, cupName: label, stage: "final",
+          ...(paid > 0 ? { prize: paid } : {}),
+        });
       }
     }
 
@@ -3396,6 +3433,26 @@ export async function advanceOneDay(
             service: saveService, saveId, year: c.year, index, catalog, pyramids,
             cupChampion: old.cup?.championId ?? null, minDate: currentDate,
           });
+        }
+      }
+    }
+
+    // ── Estaduais of the next Brazil season: once every Brazil league rolled (new Série A–D composition) and the new
+    // Copa do Brasil exists (created on its final, a few days after the rollover), whose dates they avoid. From
+    // 1 January on they are created even without the new cup. Before their first date only. ──
+    {
+      const countryOfEst = countryByLeague(await getLeagueData());
+      const brazilEst = updatedActiveLeagues.filter((l) => countryOfEst.get(l.leagueSlug) === ESTADUAIS.COUNTRY);
+      if (brazilEst.length > 0) {
+        const estYear = Math.min(...brazilEst.map((l) => l.year));
+        const estOld = await saveService.getLeagueMeta(saveId, estadualSlugOf("SP"));
+        if ((!estOld || estOld.year < estYear) && currentDate < `${estYear}-${ESTADUAIS.START_MMDD}`) {
+          const cupNow = await saveService.getLeagueMeta(saveId, cupSlugOf(ESTADUAIS.COUNTRY));
+          if ((cupNow?.year ?? 0) >= estYear || currentDate >= `${estYear}-01-01`) {
+            await createEstaduais({
+              service: saveService, saveId, year: estYear, index, catalog: await getLeagueData(), pyramids: await getPyramids(),
+            });
+          }
         }
       }
     }

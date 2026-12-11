@@ -1340,6 +1340,28 @@ export class SaveService {
       logError("continental", `save ${id}: failed to generate continental competitions`, e);
     }
 
+    // Brazilian state championships (`.claude/rules/game/estaduais.md`): after the Copa do Brasil and the
+    // continentals, whose dates they avoid. Only before their first date (a career starting later waits a year).
+    try {
+      const { getLeagueData, getPyramids } = await import("@/backend/advanceDay");
+      const { countryByLeague } = await import("@/backend/cupWorld");
+      const { createEstaduais } = await import("@/backend/estaduaisWorld");
+      const { ESTADUAIS } = await import("@/Domain/estaduais/config");
+      const catalog = await getLeagueData();
+      const countryOf = countryByLeague(catalog);
+      const brazil = activeLeagues.filter((l) => countryOf.get(l.leagueSlug) === ESTADUAIS.COUNTRY);
+      if (brazil.length > 0) {
+        const year = Math.min(...brazil.map((l) => l.year));
+        if (!meta.currentDate || meta.currentDate <= `${year}-${ESTADUAIS.START_MMDD}`) {
+          await createEstaduais({
+            service: this, saveId: id, year, index: await this.getSquadIndex(id), catalog, pyramids: await getPyramids(),
+          });
+        }
+      }
+    } catch (e) {
+      logError("estaduais", `save ${id}: failed to generate the estaduais`, e);
+    }
+
     // League games that clash with a club's cup / continental game (same day or the day before/after) move to
     // a free midweek day (`.claude/rules/game/rescheduling.md`). Before the youth competitions, which read the
     // league dates. A start kit applied later is fixed again by the presimulate route.
