@@ -181,7 +181,7 @@ Report de tester. `LineupPreset.name` (até `PRESET_NAME_MAX` 20 letras; `cleanP
 
 ## Jogadas ensaiadas e escalações de teste (11.2)
 
-`setPieceTakers.routines` guarda até 3 jogadas ensaiadas por escanteio e por falta cruzada (alvo e quantos sobem); ver `.claude/rules/game-engine/set-pieces-play.md` → "Jogadas ensaiadas". As escalações salvas passaram a seis (`LINEUP_PRESET_KEYS` A–F): A, B e C aparecem na partida (`MATCH_PRESET_KEYS`), D, E e F são só para testar. Cada uma pode ser duplicada para a primeira vaga livre (`copyPreset`) e exportada ou importada por um código de texto (`exportPreset` / `importPreset`, prefixo `FMT1:`, sem os jogadores: só formação, instruções, estilo e eixos).
+`setPieceTakers.routines` guarda até 3 jogadas ensaiadas por escanteio e por falta cruzada (alvo e quantos sobem); ver `.claude/rules/game-engine/set-pieces-play.md` → "Jogadas ensaiadas". As escalações salvas passaram a seis (`LINEUP_PRESET_KEYS` A–F): A, B e C aparecem na partida (`MATCH_PRESET_KEYS`), D, E e F são só para testar (até a 12.60; ver "Vagas D, E e F (12.61)"). Cada uma pode ser duplicada para a primeira vaga livre (`copyPreset`) e exportada ou importada por um código de texto (`exportPreset` / `importPreset`, prefixo `FMT1:`, sem os jogadores: só formação, instruções, estilo e eixos).
 
 ## Tática da seleção (12.2)
 
@@ -220,3 +220,7 @@ same scales. The live Tactics tab shows the same panel for the match only. Engin
 ## Dupla central da formação livre (12.60.1)
 
 Report do usuário (buraco entre os zagueiros). Na formação livre, uma linha com jogadores nas faixas 2 e 4 e a faixa do meio vazia (a dupla de zagueiros de uma linha de quatro, a dupla de volantes) jogava em y 22 e 52, a 30 jardas um do outro, e a coesão da linha nunca agia (o lateral fica a 14). `customToFormation` fecha essa dupla para y 28 e 46 (`CENTRAL_PAIR_Y`, as formações prontas), no ataque e na defesa; as vagas salvas continuam no centro da zona (a validação não muda), e o quadro da Formação mostra a posição fechada. Medido (formação livre 4-2-3-1 contra o 4-2-3-1 pronto, Premier, 36 jogos semeados por lado): sem a correção 22 gols feitos, 31 sofridos, 318 chutes contra; com ela 26, 40, 321. Dentro do ruído do motor de 90 minutos.
+
+## Vagas D, E e F e a tela compacta (12.61)
+
+Reports de tester. A escalação D também aparece nos atalhos da partida; E (300) e F (600) entram nos atalhos quando o técnico as libera com pontos de conquista (`PRESET_UNLOCK_PRICE`, `isMatchPreset(key, unlocked)`, `isUnlockablePreset`, `src/Domain/tactics/lineupPresets.ts`). Rota `GET/POST /api/saves/:saveId/preset-slots` (`{ unlocked, matchKeys, points, prices }`; POST `{ key }`, 400 `invalidSlot`, 409 `alreadyUnlocked` / `notEnoughPoints`), gasto contado na loja das conquistas; `match-setup` devolve `presetSlots`. Tela de Formação: estilos de jogo numa tabela (estilo, pontos fortes, fracos), cada jogada ensaiada numa linha, cada escalação salva numa linha (vaga trancada com "Liberar · N pts"), táticas da conta recolhidas, e o painel ao lado do campo com as abas Jogadores e Instruções (as instruções do jogador clicado; o bloco abaixo do campo saiu).

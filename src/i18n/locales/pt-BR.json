@@ -1022,6 +1022,9 @@
       }
     },
     "tacticalStyle": "Estilo Tático",
+    "styleColumn": "Estilo",
+    "strengthsColumn": "Pontos fortes",
+    "weaknessesColumn": "Pontos fracos",
     "styles": {
       "counter_attack": {
         "label": "Contra-ataque",
@@ -1484,10 +1487,12 @@
   "formations": {
     "foreignLimit_one": "Limite de {{max}} estrangeiros no jogo, entre titulares e banco: com {{inXI}} no time, {{count}} estrangeiro do banco fica de fora.",
     "foreignLimit_other": "Limite de {{max}} estrangeiros no jogo, entre titulares e banco: com {{inXI}} no time, {{count}} estrangeiros do banco ficam de fora.",
+    "sidePanel": "Painel lateral",
+    "sidePlayers": "Jogadores",
     "presets": {
       "unknownPlayer": "Um jogador",
       "title": "Escalações salvas",
-      "hint": "Guarde até seis escalações (formação, estilo, titulares e instruções) e troque entre elas com um clique. A, B e C aparecem na partida; D, E e F são para testar. Elas vão com você quando trocar de clube, sem os titulares.",
+      "hint": "Guarde até seis escalações (formação, estilo, titulares e instruções) e troque entre elas com um clique. A, B, C e D aparecem na partida; E e F são liberadas com pontos de conquista. Elas vão com você quando trocar de clube, sem os titulares.",
       "empty": "Vazio",
       "starters_one": "{{count}} titular",
       "starters_other": "{{count}} titulares",
@@ -1521,6 +1526,8 @@
       },
       "inMatch": "Aparece na partida",
       "testOnly": "Só para testar",
+      "unlock": "Liberar · {{points}} pts",
+      "unlockHint": "Gasta {{points}} pontos de conquista (você tem {{have}}) para esta vaga aparecer na partida",
       "duplicate": "Duplicar a escalação {{key}}",
       "duplicateTo": "Duplicar a escalação {{key}} para o espaço {{to}}",
       "noFreeSlot": "Sem espaço vazio: apague uma escalação antes",
@@ -4028,6 +4035,7 @@
       "transferIn": "Taxa de transferência recebida de {{club}}",
       "transferOut": "Taxa de transferência paga a {{club}}",
       "boardBonus": "Bônus da diretoria",
+      "nationalRelease": "Compensação por convocados (seleções)",
       "presidentDeposit": "Aporte do presidente",
       "clubLeave": "Saldo deixado no {{club}}",
       "clubArrive": "Chegada ao {{club}}",

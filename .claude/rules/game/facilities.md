@@ -527,3 +527,7 @@ Pedido do usuário ("se vou aumentar 2k cadeiras, então tenho que comprar ou fa
 ## Sócios (12.55)
 
 O público de um jogo em casa do clube humano é no mínimo o número de sócios (até a lotação), e a linha de público guarda `members`. Painel Sócios na aba Estádio. Ver `.claude/rules/game/members.md`.
+
+## Teto do crescimento da demanda (12.61)
+
+Report de tester (Maringá, promovido da Série C, com demanda de 118 mil para 41.600 lugares). A demanda multiplicava o crescimento dos seguidores pela razão das divisões, e uma promoção sobe as duas coisas. Agora o fator de crescimento sobre a âncora é no máximo `DEMAND_CAP` (1,3) × √(razão das divisões): `min((seguidores / âncora)^0,7 × razão, 1,3 × √razão)`. Com a âncora igual nada muda (1 fica abaixo do teto); um rebaixado nunca sobe pelo teto. Promovido duas vezes desde a âncora, um clube passa no máximo de 1,3 × √(1/0,4) ≈ 2,06 × a demanda da âncora (antes 2,5 × o crescimento dos seguidores).

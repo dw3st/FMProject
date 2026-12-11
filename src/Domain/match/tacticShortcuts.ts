@@ -4,7 +4,7 @@
  * stay. One change every `COOLDOWN_MIN` game minutes, so the team is not reshuffled every attack; a new period (the
  * team talk at the break) frees it.
  */
-import { MATCH_PRESET_KEYS } from "@/Domain/tactics/lineupPresets";
+import { matchPresetKeys } from "@/Domain/tactics/lineupPresets";
 import type { LineupPreset, LineupPresetKey, LineupPresets } from "@/types/tacticsTypes";
 
 export const TACTIC_SHORTCUTS = {
@@ -17,10 +17,10 @@ export const TACTIC_SHORTCUTS = {
  * The saved line-up the match starts with (report 40ba129f): the first of A, B, C whose formation and eleven are the
  * ones of the day (order of the ids does not matter), or null.
  */
-export function presetInUse(presets: LineupPresets | undefined, formation: string, lineup: readonly string[]): LineupPresetKey | null {
+export function presetInUse(presets: LineupPresets | undefined, formation: string, lineup: readonly string[], unlocked?: readonly LineupPresetKey[]): LineupPresetKey | null {
   const today = [...lineup].filter(Boolean).sort().join(",");
   if (!today) return null;
-  for (const { key, preset } of tacticShortcutSlots(presets)) {
+  for (const { key, preset } of tacticShortcutSlots(presets, unlocked)) {
     if (preset && preset.formation === formation && [...preset.lineup].filter(Boolean).sort().join(",") === today) return key;
   }
   return null;
@@ -42,9 +42,9 @@ export function shortcutLocked(last: ShortcutUse | null, minute: number, phase: 
   return shortcutReadyMinute(last, minute, phase) !== null;
 }
 
-/** The three slots in order, each with its saved line-up or null (empty slot). */
-export function tacticShortcutSlots(presets: LineupPresets | undefined): { key: LineupPresetKey; preset: LineupPreset | null }[] {
-  return MATCH_PRESET_KEYS.map((key) => ({ key, preset: presets?.[key] ?? null }));
+/** The match slots in order (A to D and the unlocked ones), each with its saved line-up or null (empty slot). */
+export function tacticShortcutSlots(presets: LineupPresets | undefined, unlocked?: readonly LineupPresetKey[]): { key: LineupPresetKey; preset: LineupPreset | null }[] {
+  return matchPresetKeys(unlocked).map((key) => ({ key, preset: presets?.[key] ?? null }));
 }
 
 /** The 11 slot instructions a shortcut sets: the saved ones, every other slot cleared. */

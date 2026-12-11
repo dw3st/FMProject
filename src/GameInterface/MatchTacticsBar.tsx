@@ -5,12 +5,14 @@ import { TACTIC_SHORTCUTS, shortcutReadyMinute, tacticShortcutSlots, type Shortc
 import type { LineupPresetKey, LineupPresets } from "@/types/tacticsTypes";
 
 /**
- * The band under the pitch of the live match (tester reports, 11.0): the manager's three saved line-ups as one-click
+ * The band under the pitch of the live match (tester reports, 11.0): the manager's saved line-ups (A to D and the unlocked ones) as one-click
  * tactic changes, with the wait between two changes, and a shortcut to the heat map. Same height as the player band it
  * replaced, so the pitch does not move.
  */
-export function MatchTacticsBar({ presets, active, lastUse, minute, phase, blocked, onUse }: {
+export function MatchTacticsBar({ presets, unlocked, active, lastUse, minute, phase, blocked, onUse }: {
   presets: LineupPresets | undefined;
+  /** Slots E and F unlocked with achievement points. */
+  unlocked?: readonly LineupPresetKey[];
   /** The shortcut in use (the last one applied and not changed by hand since). */
   active: LineupPresetKey | null;
   lastUse: ShortcutUse | null;
@@ -21,7 +23,7 @@ export function MatchTacticsBar({ presets, active, lastUse, minute, phase, block
   onUse: (key: LineupPresetKey) => void;
 }) {
   const { t } = useTranslation();
-  const slots = tacticShortcutSlots(presets);
+  const slots = tacticShortcutSlots(presets, unlocked);
   const ready = shortcutReadyMinute(lastUse, minute, phase);
   const none = slots.every((s) => !s.preset);
   const status = blocked

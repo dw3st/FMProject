@@ -1022,6 +1022,9 @@
       }
     },
     "tacticalStyle": "Tactical Style",
+    "styleColumn": "Style",
+    "strengthsColumn": "Strengths",
+    "weaknessesColumn": "Weaknesses",
     "styles": {
       "counter_attack": {
         "label": "Counter Attack",
@@ -1484,10 +1487,12 @@
   "formations": {
     "foreignLimit_one": "Limit of {{max}} foreigners in the match, starters and bench: with {{inXI}} in the team, {{count}} foreigner on the bench stays out.",
     "foreignLimit_other": "Limit of {{max}} foreigners in the match, starters and bench: with {{inXI}} in the team, {{count}} foreigners on the bench stay out.",
+    "sidePanel": "Side panel",
+    "sidePlayers": "Players",
     "presets": {
       "unknownPlayer": "A player",
       "title": "Saved lineups",
-      "hint": "Keep up to six line-ups (formation, style, starters and instructions) and switch between them with one click. A, B and C show during a match; D, E and F are for trying things out. They go with you to a new club, without the starters.",
+      "hint": "Keep up to six line-ups (formation, style, starters and instructions) and switch between them with one click. A, B, C and D show during a match; E and F are unlocked with achievement points. They go with you to a new club, without the starters.",
       "empty": "Empty",
       "starters_one": "{{count}} starter",
       "starters_other": "{{count}} starters",
@@ -1521,6 +1526,8 @@
       },
       "inMatch": "Shows during a match",
       "testOnly": "For testing only",
+      "unlock": "Unlock · {{points}} pts",
+      "unlockHint": "Uses {{points}} achievement points (you have {{have}}) to show this slot in the match",
       "duplicate": "Duplicate line-up {{key}}",
       "duplicateTo": "Duplicate line-up {{key}} into slot {{to}}",
       "noFreeSlot": "No empty slot: delete a line-up first",
@@ -4031,6 +4038,7 @@
       "transferIn": "Transfer fee from {{club}}",
       "transferOut": "Transfer fee paid to {{club}}",
       "boardBonus": "Board bonus",
+      "nationalRelease": "National-team release compensation",
       "presidentDeposit": "President's deposit",
       "clubLeave": "Balance left at {{club}}",
       "clubArrive": "Arrival at {{club}}",

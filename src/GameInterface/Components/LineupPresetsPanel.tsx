@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import type { LineupPresetKey, LineupPresets } from "@/types/tacticsTypes";
-import { LINEUP_PRESET_KEYS, PRESET_CODE_MAX, PRESET_NAME_MAX, exportPreset, firstFreeSlot, isMatchPreset, presetDisplayName } from "@/Domain/tactics/lineupPresets";
+import { LINEUP_PRESET_KEYS, PRESET_CODE_MAX, PRESET_NAME_MAX, exportPreset, firstFreeSlot, isMatchPreset, isUnlockablePreset, PRESET_UNLOCK_PRICE, presetDisplayName } from "@/Domain/tactics/lineupPresets";
 import { CUSTOM_FORMATION_ID, customShape } from "@/Domain/formation/zones";
 import { Button } from "@/GameInterface/ui/Button";
 import { TextField } from "@/GameInterface/ui/TextField";
@@ -43,6 +43,9 @@ export function LineupPresetsPanel({
   onRename,
   onCopy,
   onImport,
+  unlocked,
+  points,
+  onUnlock,
 }: {
   presets: LineupPresets;
   busy: boolean;
@@ -62,6 +65,11 @@ export function LineupPresetsPanel({
   onCopy: (from: LineupPresetKey, to: LineupPresetKey) => void;
   /** Saves a pasted code into a slot; false when the code is not valid. */
   onImport: (key: LineupPresetKey, code: string) => boolean;
+  /** E and F slots unlocked for the match with achievement points. */
+  unlocked: readonly LineupPresetKey[];
+  /** Achievement points to spend; null = unknown (no unlock offered). */
+  points: number | null;
+  onUnlock: (key: LineupPresetKey) => void;
 }) {
   const { t, i18n } = useTranslation();
   const [pending, setPending] = useState<Pending>(null);
@@ -71,6 +79,7 @@ export function LineupPresetsPanel({
   const free = firstFreeSlot(presets);
   const library = useAccountTactics();
   const [kept, setKept] = useState<{ key: LineupPresetKey; error: string | null } | null>(null);
+  const [libraryOpen, setLibraryOpen] = useState(false);
 
   async function keepInAccount(key: LineupPresetKey) {
     const preset = presets[key];
@@ -110,14 +119,29 @@ export function LineupPresetsPanel({
     <div className="card-arcade rounded-md p-5">
       <h3 className="font-display font-black uppercase text-xl leading-none m-0">{t("formations.presets.title")}</h3>
       <p className="text-sm text-muted-foreground mt-2 mb-4">{t("formations.presets.hint")}</p>
-      <AccountTacticsLibrary
-        tactics={library.tactics}
-        max={library.max}
-        busy={busy}
-        freeSlot={free}
-        onUse={(x) => { if (free) onImport(free, x.code); }}
-        onRemove={(x) => void library.remove(x.id)}
-      />
+      {/* The account library stays closed until asked for (report cb533464, mock 3). */}
+      <button
+        type="button"
+        aria-expanded={libraryOpen}
+        onClick={() => setLibraryOpen((v) => !v)}
+        className="mb-3 flex w-full items-center gap-2 rounded-md border border-border px-3 py-2 text-left cursor-pointer hover:bg-secondary/30"
+      >
+        <Icon name="cloud" size={16} className="text-primary shrink-0" />
+        <span className="font-display font-bold uppercase tracking-[0.08em] text-[13px] text-muted-foreground flex-1">{t("formations.presets.account.title")}</span>
+        <span className="text-sm text-muted-foreground tabular-nums">{t("formations.presets.account.count", { count: library.tactics?.length ?? 0, max: library.max })}</span>
+        <Icon name={libraryOpen ? "chevron-up" : "chevron-down"} size={16} className="text-muted-foreground" />
+      </button>
+      {libraryOpen && (
+        <AccountTacticsLibrary
+          tactics={library.tactics}
+          max={library.max}
+          busy={busy}
+          freeSlot={free}
+          onUse={(x) => { if (free) onImport(free, x.code); }}
+          onRemove={(x) => void library.remove(x.id)}
+          bare
+        />
+      )}
       {kept && (
         <p role="status" className={`m-0 mb-3 text-sm ${kept.error ? "text-destructive" : "text-foreground"}`}>
           {kept.error ? t(kept.error === "full" ? "formations.presets.account.full" : "formations.presets.account.failed") : t("formations.presets.account.kept")}
@@ -156,7 +180,8 @@ export function LineupPresetsPanel({
           </Button>
         )}
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+      {/* One row per slot (report cb533464, mock 3). */}
+      <div className="flex flex-col divide-y divide-border/50 rounded-md border border-border">
         {LINEUP_PRESET_KEYS.map((key) => {
           const preset = presets[key];
           const starters = preset?.lineup.filter(Boolean).length ?? 0;
@@ -168,36 +193,50 @@ export function LineupPresetsPanel({
           const asking = pending?.key === key;
           const naming = renaming?.key === key ? renaming : null;
           const shown = presetDisplayName(key, preset);
+          const inMatch = isMatchPreset(key, unlocked);
+          const locked = isUnlockablePreset(key) && !inMatch;
+          const price = isUnlockablePreset(key) ? PRESET_UNLOCK_PRICE[key] ?? 0 : 0;
           return (
-            <div key={key} className="rounded-md border border-border p-4 flex flex-col gap-3">
-              <div className="flex items-baseline gap-3">
-                <span className={`font-display font-bold text-2xl leading-none ${isMatchPreset(key) ? "text-primary" : "text-muted-foreground"}`}>{key}</span>
+            <div key={key} className="flex flex-wrap items-center gap-x-3 gap-y-2 px-3 py-2">
+              <span className={`w-6 shrink-0 font-display font-bold text-2xl leading-none ${inMatch ? "text-primary" : "text-muted-foreground"}`}>{key}</span>
+              <div className="min-w-0 flex-1">
                 {preset ? (
-                  <div className="min-w-0">
+                  <div className="flex min-w-0 items-baseline gap-2">
                     {preset.name && (
-                      <div className="font-display font-bold uppercase tracking-[0.08em] text-sm text-foreground truncate" title={preset.name}>
-                        {preset.name}
-                      </div>
+                      <span className="font-display font-bold uppercase tracking-[0.08em] text-sm text-foreground truncate" title={preset.name}>{preset.name}</span>
                     )}
-                    <div className="text-sm font-semibold tabular-nums truncate">
+                    <span className="text-sm font-semibold tabular-nums whitespace-nowrap">
                       {preset.fromClub && starters === 0 ? shape : <>{shape} · {t("formations.presets.starters", { count: starters })}</>}
-                    </div>
-                    <div className="text-sm text-muted-foreground tabular-nums truncate" title={preset.fromClub}>
+                    </span>
+                    <span className="text-sm text-muted-foreground tabular-nums truncate" title={preset.fromClub}>
                       {preset.fromClub && starters === 0
                         ? t("formations.presets.fromClub", { club: preset.fromClub })
                         : t("formations.presets.savedOn", { date: fmtDate(preset.savedOn) })}
-                    </div>
+                    </span>
                   </div>
                 ) : (
                   <span className="text-sm text-muted-foreground">{t("formations.presets.empty")}</span>
                 )}
               </div>
-              <span className="text-sm text-muted-foreground">
-                {t(isMatchPreset(key) ? "formations.presets.inMatch" : "formations.presets.testOnly")}
-              </span>
+              {locked ? (
+                <Button
+                  variant="secondary"
+                  className="border border-border"
+                  disabled={busy || points === null || points < price}
+                  title={t("formations.presets.unlockHint", { points: price, have: points ?? 0 })}
+                  onClick={() => onUnlock(key)}
+                >
+                  <Icon name="lock" size={16} />
+                  {t("formations.presets.unlock", { points: price })}
+                </Button>
+              ) : (
+                <span className="text-sm text-muted-foreground whitespace-nowrap">
+                  {t(inMatch ? "formations.presets.inMatch" : "formations.presets.testOnly")}
+                </span>
+              )}
               {naming ? (
                 <form
-                  className="flex flex-col gap-2"
+                  className="basis-full flex flex-col gap-2"
                   onSubmit={(e) => {
                     e.preventDefault();
                     onRename(key, naming.value);
@@ -221,7 +260,7 @@ export function LineupPresetsPanel({
                   </div>
                 </form>
               ) : asking ? (
-                <div className="flex flex-wrap items-center gap-2">
+                <div className="basis-full flex flex-wrap items-center gap-2">
                   <span className="text-sm text-muted-foreground">
                     {t(CONFIRM_TEXT[pending!.action], { key: shown })}
                   </span>
@@ -233,7 +272,7 @@ export function LineupPresetsPanel({
                   </Button>
                 </div>
               ) : (
-                <div className="flex flex-wrap items-center gap-2">
+                <div className="flex flex-wrap items-center gap-1">
                   {preset && (
                     <Button onClick={() => (confirmUse ? setPending({ key, action: "use" }) : onUse(key))} disabled={busy || disabled}>
                       <Icon name="check" size={16} />
@@ -255,7 +294,7 @@ export function LineupPresetsPanel({
                       disabled={busy}
                       aria-label={t("formations.presets.rename", { key: shown })}
                       title={t("formations.presets.rename", { key: shown })}
-                      className="ml-auto !px-2"
+                      className="!px-2"
                     >
                       <Icon name="pencil" size={16} />
                     </Button>

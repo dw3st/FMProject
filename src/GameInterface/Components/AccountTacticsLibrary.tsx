@@ -41,7 +41,7 @@ export function useAccountTactics() {
   return { tactics, max, keep, remove };
 }
 
-export function AccountTacticsLibrary({ tactics, max, busy, freeSlot, onUse, onRemove }: {
+export function AccountTacticsLibrary({ tactics, max, busy, freeSlot, onUse, onRemove, bare }: {
   tactics: AccountTactic[] | null;
   max: number;
   busy: boolean;
@@ -49,6 +49,8 @@ export function AccountTacticsLibrary({ tactics, max, busy, freeSlot, onUse, onR
   freeSlot: string | null;
   onUse: (tactic: AccountTactic) => void;
   onRemove: (tactic: AccountTactic) => void;
+  /** Hides the title line (the caller already shows it). */
+  bare?: boolean;
 }) {
   const { t, i18n } = useTranslation();
   const [confirm, setConfirm] = useState<string | null>(null);
@@ -56,14 +58,14 @@ export function AccountTacticsLibrary({ tactics, max, busy, freeSlot, onUse, onR
     new Date(`${iso}T12:00:00`).toLocaleDateString(i18n.language, { day: "2-digit", month: "2-digit", year: "numeric" });
   return (
     <div className="mb-4 flex flex-col gap-2">
-      <div className="flex flex-wrap items-baseline justify-between gap-2">
+      {!bare && <div className="flex flex-wrap items-baseline justify-between gap-2">
         <span className="font-display font-bold uppercase tracking-[0.08em] text-[13px] text-muted-foreground">
           {t("formations.presets.account.title")}
         </span>
         <span className="text-sm text-muted-foreground tabular-nums">
           {t("formations.presets.account.count", { count: tactics?.length ?? 0, max })}
         </span>
-      </div>
+      </div>}
       {tactics && tactics.length === 0 && <p className="m-0 text-sm text-muted-foreground">{t("formations.presets.account.empty")}</p>}
       {tactics && tactics.length > 0 && (
         <ul className="m-0 p-0 list-none flex flex-col divide-y divide-border/50 rounded-md border border-border">

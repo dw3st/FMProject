@@ -16,6 +16,7 @@ import { quickSimMatch, xiLevel } from "@/Domain/advanceDay/quickSim";
 import { slotRoles } from "@/Domain/advanceDay/matchSimulationLineups";
 import { formationForSimId } from "@/Domain/matchFormations";
 import { afterNationalCallUp } from "@/Domain/morale/morale";
+import { releaseCompensation } from "@/Domain/national/releaseCompensation";
 import {
   COPA_GUEST_CONFED, EURO_SLOTS, TOURNAMENTS, WC_SLOTS, fifaWindows, friendliesSlug, hasQualifiers,
   qualifierDates, qualifierDrawDate, qualifierSlug, tournamentDates, tournamentDrawDate, tournamentSlug,
@@ -303,6 +304,8 @@ export interface NationalDayResult {
   played: number;
   /** Tournament headlines of the day for the news page (`press.md`): a champion, a top-8 (Elo) side knocked out. */
   headlines: { kind: "champion" | "favourite_out"; competition: string; team: string; teamId: string }[];
+  /** Tournament release compensation due today, per club (`releaseCompensation`; paid by the day advance). */
+  releases: { squadId: string; amount: number; competition: string; players: number }[];
 }
 
 /** Anything national can happen today (else the day is skipped without reading the competitions). */
@@ -350,7 +353,7 @@ export async function playNationalDay(args: {
   const { service, saveId, date, index, humanClubs } = args;
   const rng = args.rng ?? Math.random;
   const out: NationalDayResult = {
-    squads: new Map(), bySeat: {}, participants: new Set(), injuries: [], played: 0, headlines: [],
+    squads: new Map(), bySeat: {}, participants: new Set(), injuries: [], played: 0, headlines: [], releases: [],
   };
   const seatOut = (sid: string): NationalSeatDay =>
     (out.bySeat[sid] ??= { news: [], coachNews: [], earned: 0, offers: 0, consumedRecording: false });
@@ -388,8 +391,14 @@ export async function playNationalDay(args: {
   for (const [teamId, cu] of Object.entries(state.callUps)) {
     if (cu.until >= date) continue;
     const team = state.teams[teamId]!;
+    const perPlayer = releaseCompensation(cu.competition, cu.from, cu.until);
     for (const pl of cu.players) {
       if (pl.generated) continue;
+      if (perPlayer > 0 && cu.competition) {
+        const r = out.releases.find((x) => x.squadId === pl.squadId && x.competition === cu.competition);
+        if (r) { r.amount += perPlayer; r.players += 1; }
+        else out.releases.push({ squadId: pl.squadId, amount: perPlayer, competition: cu.competition, players: 1 });
+      }
       let injured = false;
       const release = (p: RosterPlayer): RosterPlayer => {
         injured = !!p.injury && p.injury.returnDate > date;

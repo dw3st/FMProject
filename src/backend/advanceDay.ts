@@ -1452,6 +1452,11 @@ export async function advanceOneDay(
       return amount;
     };
 
+    // Tournament release compensation (12.61): clubs of the players back from a World Cup / Euro / Copa América.
+    for (const r of nationalDay.releases) {
+      await awardClubPrize(r.squadId, r.amount, `National-team release (${r.players})`, { competition: r.competition, stage: "national_release" });
+    }
+
     // Cup/continental titles won today wait in meta.pendingTitles until the club's next country
     // rollover writes its history row (`.claude/rules/game/history.md`).
     let pendingTitles: Record<string, string[]> = world.pendingTitles ?? {};

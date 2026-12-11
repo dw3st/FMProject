@@ -363,6 +363,8 @@ export async function matchSetupFor(
     oppFormation: oppFormation ?? defaultFormation,
     myLineup:     myTactics.lineup,
     myTactics,
+    // Saved-lineup slots E and F unlocked for the match with achievement points (12.61).
+    presetSlots: (await saveService.getAchievements(save.id, save.seatId)).presetSlots ?? [],
     injuredReplaced: resolved.injuredReplaced,
     rotationSuggestion: resolved.rotationSuggestion,
     rotationApplied: resolved.rotationApplied,

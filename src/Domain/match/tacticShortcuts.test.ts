@@ -26,10 +26,11 @@ describe("shortcut cooldown", () => {
 });
 
 describe("tacticShortcutSlots", () => {
-  test("always three slots, empty ones as null", () => {
+  test("A to D always, empty ones as null; E and F only unlocked", () => {
     const slots = tacticShortcutSlots({ B: { ...base, name: "Posse" } });
-    expect(slots.map((s) => s.key)).toEqual(["A", "B", "C"]);
-    expect(slots.map((s) => s.preset?.name ?? null)).toEqual([null, "Posse", null]);
+    expect(slots.map((s) => s.key)).toEqual(["A", "B", "C", "D"]);
+    expect(tacticShortcutSlots(undefined, ["F"]).map((s) => s.key)).toEqual(["A", "B", "C", "D", "F"]);
+    expect(slots.map((s) => s.preset?.name ?? null)).toEqual([null, "Posse", null, null]);
     expect(tacticShortcutSlots(undefined).every((s) => s.preset === null)).toBe(true);
   });
 });

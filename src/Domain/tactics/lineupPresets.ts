@@ -18,11 +18,23 @@ import { isRealIsoDate } from "@/Domain/dates";
 
 /** The saved-lineup slots of the formation screen (#84). */
 export const LINEUP_PRESET_KEYS: readonly LineupPresetKey[] = ["A", "B", "C", "D", "E", "F"];
-/** The slots offered during a match (the shortcuts under the pitch, "Minhas formações"). */
-export const MATCH_PRESET_KEYS: readonly LineupPresetKey[] = ["A", "B", "C"];
+/** The slots always offered during a match (the shortcuts under the pitch, "Minhas formações"). */
+export const MATCH_PRESET_KEYS: readonly LineupPresetKey[] = ["A", "B", "C", "D"];
+/** Slots the manager unlocks for the match with achievement points (tester report, 12.61), once per career. */
+export const PRESET_UNLOCK_PRICE: Readonly<Partial<Record<LineupPresetKey, number>>> = { E: 300, F: 600 };
 
-export function isMatchPreset(key: LineupPresetKey): boolean {
-  return MATCH_PRESET_KEYS.includes(key);
+/** True for a slot that can be unlocked with points (E, F). */
+export function isUnlockablePreset(key: unknown): key is LineupPresetKey {
+  return typeof key === "string" && Object.prototype.hasOwnProperty.call(PRESET_UNLOCK_PRICE, key);
+}
+
+/** The slots offered in the match: A to D, then the unlocked ones, in slot order. */
+export function matchPresetKeys(unlocked?: readonly LineupPresetKey[]): LineupPresetKey[] {
+  return LINEUP_PRESET_KEYS.filter((k) => MATCH_PRESET_KEYS.includes(k) || (isUnlockablePreset(k) && (unlocked ?? []).includes(k)));
+}
+
+export function isMatchPreset(key: LineupPresetKey, unlocked?: readonly LineupPresetKey[]): boolean {
+  return matchPresetKeys(unlocked).includes(key);
 }
 
 /** The first empty slot, or null with all six taken. */
