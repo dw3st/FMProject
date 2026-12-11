@@ -2,7 +2,8 @@ import type { SeatMeta, SaveMeta } from "@/backend/SaveService";
 import type { SquadIndex } from "@/backend/squadIndex";
 import { getLeagueData, getPyramids, type LeagueDataEntry } from "@/backend/advanceDay";
 import { topLeagueOf } from "@/backend/continentalWorld";
-import { humanWindowStatus, isDeadlineRush, windowStatus, type SeasonDates, type WindowStatus } from "@/Domain/market/windows";
+import { fixedWindowStatus, humanWindowStatus, isDeadlineRush, windowStatus, type SeasonDates, type WindowStatus } from "@/Domain/market/windows";
+import { WINDOWS } from "@/Domain/market/windowConfig";
 import type { LeagueSeasonState } from "@/types/calendarTypes";
 import type { Pyramids } from "@/types/pyramidTypes";
 
@@ -53,7 +54,7 @@ export function seatWindowRef(meta: SeatMeta): SeatWindowRef {
   };
 }
 
-function buildWindowContext(args: {
+export function buildWindowContext(args: {
   date: string;
   activeLeagues: LeagueSeasonState[];
   catalog: LeagueDataEntry[];
@@ -83,8 +84,9 @@ function buildWindowContext(args: {
     const key = country || `league:${leagueSlug}`;
     const hit = statusCache.get(key);
     if (hit) return hit;
-    const season = seasonOfCountry(country, leagueSlug);
-    const st: WindowStatus = season ? windowStatus(season, date) : { open: true };
+    const fixed = country ? WINDOWS.FIXED[country] : undefined;
+    const season = fixed ? null : seasonOfCountry(country, leagueSlug);
+    const st: WindowStatus = fixed ? fixedWindowStatus(fixed, date) : season ? windowStatus(season, date) : { open: true };
     statusCache.set(key, st);
     return st;
   };
@@ -100,7 +102,9 @@ function buildWindowContext(args: {
     const league = ref?.clubId ? args.index?.byId(ref.clubId)?.leagueSlug : undefined;
     if (!league) return { today: { open: true }, on: () => ({ open: true }), country: "" };
     const country = countryOf.get(league) ?? "";
-    const on = (day: string): WindowStatus => humanWindowStatus(seasonOfCountry(country, league), day, ref?.careerStart);
+    const fixed = country ? WINDOWS.FIXED[country] : undefined;
+    const on = (day: string): WindowStatus =>
+      humanWindowStatus(fixed ? null : seasonOfCountry(country, league), day, ref?.careerStart, fixed);
     return { today: on(date), on, country };
   };
 

@@ -20,4 +20,19 @@ export const WINDOWS = {
   /** ...× this in the last DEADLINE_DAYS of a window (deadline day rush). */
   DEADLINE_MULT: 1.5,
   DEADLINE_DAYS: 5,
+
+  /** Countries with fixed windows (MM-DD, same every year) instead of the tier-1 league's dates. */
+  FIXED: {
+    Brazil: [
+      { kind: "pre", open: "01-04", close: "03-02" },
+      { kind: "mid", open: "07-19", close: "09-10" },
+    ],
+  } as Record<string, FixedWindow[]>,
 } as const;
+
+/** A fixed window of a country (`WINDOWS.FIXED`): first and last open day, MM-DD. */
+export interface FixedWindow {
+  kind: "pre" | "mid";
+  open: string;
+  close: string;
+}
