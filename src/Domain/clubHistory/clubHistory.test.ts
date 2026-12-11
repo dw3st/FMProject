@@ -2,7 +2,7 @@ import { describe, expect, test } from "bun:test";
 import type { Fixture } from "@/types/calendarTypes";
 import type { StandingRow } from "@/types/playerTypes";
 import {
-  CLUB_LEGENDS, applySeason, applyTransfer, clubFacts, clubLegends, clubMatchesOf, emptyClubHistory, legendTier, longestUnbeaten,
+  CLUB_LEGENDS, addClubSeasonTitle, applySeason, applyTransfer, clubFacts, clubLegends, clubMatchesOf, emptyClubHistory, legendTier, longestUnbeaten,
   nextIdol, titleGallery, topPlayers, trophyShelf,
   type ClubMatch, type ClubSeasonInput,
 } from "@/Domain/clubHistory/clubHistory";
@@ -218,5 +218,21 @@ describe("trophyShelf", () => {
       { title: "league:serie_a", count: 0 },
     ]);
     expect(trophyShelf([], [])).toEqual([]);
+  });
+});
+
+describe("addClubSeasonTitle (a cup won after the rollover)", () => {
+  test("adds the title to the season row and counts it for the players who got it", () => {
+    const h = {
+      ...emptyClubHistory("c1"),
+      seasons: [{ season: "2027", league: "brazil_serie_a", tier: 1, position: 3, played: 38, won: 20, drawn: 9, lost: 9, gf: 50, ga: 30, points: 69, titles: [] }],
+      scorers: { p1: { name: "A", goals: 3, apps: 30, assists: 1, titles: 1 }, p2: { name: "B", goals: 0, apps: 2, assists: 0 } },
+    };
+    const out = addClubSeasonTitle(h, "2027", "cup:cup_brazil", ["p1", "p2"])!;
+    expect(out.seasons[0]!.titles).toEqual(["cup:cup_brazil"]);
+    expect(out.scorers.p1!.titles).toBe(2);
+    expect(out.scorers.p2!.titles).toBe(1);
+    expect(addClubSeasonTitle(out, "2027", "cup:cup_brazil", ["p1"])).toBe(out);
+    expect(addClubSeasonTitle(h, "2028", "cup:cup_brazil", [])).toBeNull();
   });
 });

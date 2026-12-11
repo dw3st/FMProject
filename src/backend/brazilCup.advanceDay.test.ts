@@ -2,6 +2,8 @@ import { afterAll, beforeAll, describe, expect, test } from "bun:test";
 import { saveService } from "@/backend/SaveService";
 import { runBufferedDay } from "@/backend/advanceDay";
 import { advanceCupStages } from "@/backend/cupWorld";
+import { applyLateCupTitle } from "@/backend/clubHistoryWorld";
+import { emptyClubHistory } from "@/Domain/clubHistory/clubHistory";
 import { cupSlugOf } from "@/Domain/cups/cupIds";
 import type { LeagueSeasonMeta } from "@/types/calendarTypes";
 
@@ -74,5 +76,29 @@ describe("Copa do Brasil on disk", () => {
     await advanceCupStages(saveService, saveId, new Map([[slug, [r1!]]]));
     const leg2 = (await saveService.getRound(saveId, slug, r2!))!.fixtures[0]!;
     expect(leg2.aggregate).toEqual({ home: 1, away: 2 });
+  });
+
+  test("a Copa won after the rollover goes into the season just closed (club row and players' rows)", async () => {
+    const squad = (await saveService.getSquadById(saveId, "127"))!;
+    const p = squad.players[0]!;
+    const row = {
+      season: "2030", squadId: "127", clubName: "Club", league: "brazil_serie_a", apps: 30, goals: 1, assists: 0,
+      avgRating: 6.8, cupApps: 5, cupGoals: 0, contApps: 0, contGoals: 0, yellowCards: 0, redCards: 0, injuries: 0,
+      daysInjured: 0, titles: [] as string[],
+    };
+    await saveService.saveSquadById(saveId, { ...squad, players: [{ ...p, history: [row] }, ...squad.players.slice(1)] });
+    await saveService.writeClubHistory(saveId, {
+      ...emptyClubHistory("127"),
+      seasons: [{ season: "2030", league: "brazil_serie_a", tier: 1, position: 4, played: 38, won: 18, drawn: 10, lost: 10, gf: 50, ga: 40, points: 64, titles: [] }],
+      scorers: { [p.id]: { name: p.name, goals: 1, apps: 30, assists: 0 } },
+    });
+    const ok = await applyLateCupTitle({ service: saveService, saveId, squadId: "127", season: "2030", title: `cup:${slug}` });
+    expect(ok).toBe(true);
+    const hist = (await saveService.getClubHistory(saveId, "127"))!;
+    expect(hist.seasons[0]!.titles).toEqual([`cup:${slug}`]);
+    expect(hist.scorers[p.id]!.titles).toBe(1);
+    const after = (await saveService.getSquadById(saveId, "127"))!.players.find((x) => x.id === p.id)!;
+    expect(after.history![0]!.titles).toEqual([`cup:${slug}`]);
+    expect(await applyLateCupTitle({ service: saveService, saveId, squadId: "127", season: "2031", title: `cup:${slug}` })).toBe(false);
   });
 });

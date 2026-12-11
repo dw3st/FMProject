@@ -26,6 +26,7 @@ import type { NewsItem } from "@/types/newsTypes";
 import { teamDisplayNameFromLeagues } from "@/GameInterface/teamDisplayName";
 import { competitionName } from "@/Domain/world/labels";
 import { isCupSlug } from "@/Domain/cups/cupIds";
+import { cupStageOfRound } from "@/Domain/cups/cupProgress";
 import { isContinentalSlug } from "@/Domain/continental/competitions";
 import { useLeagueCatalog } from "@/GameInterface/World/useLeagueCatalog";
 import { InboxCategoryTile, InboxMessageBody, inboxIllustration, inboxPreview, inboxSubject } from "@/GameInterface/InboxScreen";
@@ -287,8 +288,9 @@ export function DashboardScreen() {
     const name = competitionName(next.competition, leagues, i18n.language);
     let stage: string | undefined;
     if (isCupSlug(next.competition)) {
-      const s = stageMeta?.cup?.stages.find((st) => st.round === next.round)?.name;
-      stage = s ? t(`cups.stage.${s}`) : undefined;
+      const s = cupStageOfRound(stageMeta?.cup, next.round)?.name;
+      const leg = next.leg === 1 ? t("continental.leg1") : next.leg === 2 ? t("continental.leg2") : undefined;
+      stage = s ? [t(`cups.stage.${s}`), leg].filter(Boolean).join(" · ") : undefined;
     } else if (isContinentalSlug(next.competition)) {
       const s = stageMeta?.continental?.stages.find((st) => st.rounds.includes(next.round))?.name;
       const group = stageMeta?.continental?.groups.find((g) => g.clubs.includes(mySquadId))?.name;

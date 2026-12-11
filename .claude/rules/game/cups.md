@@ -330,3 +330,10 @@ leituras de "jogos de hoje" (`getFixturesForDate`).
 
 A geração das datas da copa também evita os dias bloqueados do país (`countryBlockedDays`: datas FIFA e o torneio de
 seleções da confederação). Ver `.claude/rules/game/national-teams.md`.
+
+## Copa do Brasil: remarcação, título e caixa de entrada
+
+- **Janelas de remarcação por perna** (`cupTieWindows`): numa fase de ida e volta, a ida vai do início da copa até 2 dias antes da volta; a volta, de 3 dias depois da ida até 2 dias antes da fase seguinte. `resolveFixtureConflicts` também mantém as duas pernas de um confronto na ordem (pelo `tieId`).
+- **Copa nova no dia da final:** criada depois da virada do Brasil, ela passa pela remarcação das ligas do Brasil no mesmo dia. Os torneios de base contam as duas datas de cada fase; uma base gerada antes da copa nova é coberta pelo adiamento do dia.
+- **Título depois da virada:** quando a liga do campeão já virou para um ano depois do da copa, o título entra direto na temporada que acabou de fechar (linha do histórico do clube e linha de cada jogador do elenco com temporada lá, `applyLateCupTitle`); senão, `pendingTitles` como sempre. Os pontos do técnico não mudam.
+- **Caixa de entrada:** sorteio, eliminação e título de copa ficam em `DaySeat.deferred.cup` e saem depois do `clearInbox` do assento.

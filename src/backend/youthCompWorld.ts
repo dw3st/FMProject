@@ -78,7 +78,10 @@ async function busyByClubOf(
     busy.get(f.away)?.add(f.date);
   }
   const cup = await service.getLeagueMeta(saveId, cupSlugOf(country));
-  for (const st of cup?.cup?.stages ?? []) for (const s of busy.values()) s.add(st.date);
+  // Every cup date, both legs of a two-leg stage included. A youth comp generated before a new Copa do Brasil was
+  // created (it is created on its final day, after the Brazil rollover) does not know its dates: the day's
+  // postponement covers that.
+  for (const st of cup?.cup?.stages ?? []) for (const d of st.dates ?? [st.date]) for (const s of busy.values()) s.add(d);
   for (const slug of CONTINENTAL_SLUGS) {
     const cm = (await service.getLeagueMeta(saveId, slug))?.continental;
     if (!cm) continue;
@@ -380,7 +383,7 @@ export async function playYouthDay(args: {
     let s = cupDates.get(country);
     if (!s) {
       const cup = await service.getLeagueMeta(saveId, cupSlugOf(country));
-      s = new Set((cup?.cup?.stages ?? []).map((st) => st.date));
+      s = new Set((cup?.cup?.stages ?? []).flatMap((st) => st.dates ?? [st.date]));
       cupDates.set(country, s);
     }
     return s;

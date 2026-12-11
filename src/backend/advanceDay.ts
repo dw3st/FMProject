@@ -221,7 +221,7 @@ import { liveRivals } from "@/Domain/negotiation/rivals";
 import { contractDay, managerWeeklyWage, reanchorContract, renewalPending, renewedContract, severancePay } from "@/Domain/managers/managerContract";
 import { managerReputation } from "@/Domain/jobs/jobs";
 import type { DayTransfer } from "@/types/dayLogTypes";
-import { cupAndContinentalFixtures, recordLeagueSeasonHistory, recordTransferHistory } from "@/backend/clubHistoryWorld";
+import { applyLateCupTitle, cupAndContinentalFixtures, recordLeagueSeasonHistory, recordTransferHistory } from "@/backend/clubHistoryWorld";
 import { buildClubRecordMessage } from "@/Domain/clubHistory/recordMessage";
 import type { ClubRecordBroken } from "@/types/clubHistoryTypes";
 import { continentsToRegenerate as continentsToRegenerateContinental, buildContinentalArchive } from "@/Domain/continental/continentalProgress";
@@ -1554,7 +1554,16 @@ export async function advanceOneDay(
         if (paidToWinner > 0) cupPrizeAwardedTo.set(winnerId, (cupPrizeAwardedTo.get(winnerId) ?? 0) + paidToWinner);
 
         if (stage === "final") {
-          recordTitle(winnerId, `cup:${cSlug}`);
+          // The Copa do Brasil final comes after the Brazil rollover: when the champion's league has already rolled
+          // past the cup's year, the title goes straight into the season just closed (not a year later).
+          const cupTitle = `cup:${cSlug}`;
+          const winnerLeague = activeLeagues.find((l) => l.leagueSlug === index.byId(winnerId)?.leagueSlug);
+          const late = !!winnerLeague && winnerLeague.year > cupMeta.year && await applyLateCupTitle({
+            service: saveService, saveId, squadId: winnerId, title: cupTitle,
+            season: seasonLabel(cupMeta.year, cupMeta.start, cupMeta.end),
+          });
+          if (late) newsCollector?.champions.push({ competition: cSlug, squadId: winnerId });
+          else recordTitle(winnerId, cupTitle);
           await managerTracker.credit({
             season: seasonLabel(cupMeta.year, cupMeta.start, cupMeta.end), kind: "cup", competition: cSlug,
             squadId: winnerId,
@@ -1712,12 +1721,8 @@ export async function advanceOneDay(
     }
 
     // ── National cup inbox news for each seat's club ───────────────────────────
-    // These messages are emitted on the same day the tie/draw happens, before the "Transfers +
-    // inbox are cleared" block further down (only runs when `seasonEnded`). They never collide
-    // with that clear because no cup tie can fall on the rollover day itself: every cup stage's
-    // date window ends at least FINAL_BEFORE_END_DAYS (7) days before the league window end
-    // (src/Domain/cups/cupDates.ts), so the final is always played and read well before the
-    // season rolls.
+    // Queued into `DaySeat.deferred.cup` and emitted after the "Transfers + inbox are cleared" block further down: a
+    // Copa do Brasil tie (two-leg stages, a final after the Brazil league ends) can fall on the seat's rollover day.
     for (const ds of daySeats) {
       if (!ds.clubId) continue;
       const myClub = ds.clubId;
@@ -1746,28 +1751,18 @@ export async function advanceOneDay(
 
           if (winner === myClub) {
             if (stage === "final") {
-              await emitInboxMessage(
-                saveId,
-                buildCupMessage({
+              ds.deferred.cup.push({
                   date: currentDate, kind: "champion", cupSlug: myCup, cupName: cupDisplayName, stage,
                   prize: cupPrizeAwardedTo.get(myClub),
-                }),
-                saveService,
-                ds.seatId,
-              );
+                });
             }
           } else {
             const opponentId = event.home === myClub ? event.away : event.home;
             const opponentName = index.byId(opponentId)?.name ?? opponentId;
-            await emitInboxMessage(
-              saveId,
-              buildCupMessage({
+            ds.deferred.cup.push({
                 date: currentDate, kind: "eliminated", cupSlug: myCup, cupName: cupDisplayName, stage, opponentName,
                 prize: cupPrizeAwardedTo.get(myClub),
-              }),
-              saveService,
-              ds.seatId,
-            );
+              });
           }
         }
 
@@ -1782,15 +1777,10 @@ export async function advanceOneDay(
           const opponentId = fixture.home === myClub ? fixture.away : fixture.home;
           const opponentName = index.byId(opponentId)?.name ?? opponentId;
           const venue = fixture.neutral ? "neutral" : fixture.home === myClub ? "home" : "away";
-          await emitInboxMessage(
-            saveId,
-            buildCupMessage({
+          ds.deferred.cup.push({
               date: currentDate, kind: "draw", cupSlug: myCup, cupName: cupDisplayName,
               stage: drawnStage, opponentName, tieDate: fixture.date, venue,
-            }),
-            saveService,
-            ds.seatId,
-          );
+            });
         }
       }
     }
@@ -3488,6 +3478,20 @@ export async function advanceOneDay(
         service: saveService, saveId, minDate: addOneDay(currentDate), catalog: await getLeagueData(),
       });
       rescheduleMoves.push(...r.moves);
+    } else if (brazilCupDue) {
+      // The next Copa do Brasil is created on the final day, after the Brazil rollover (no world pass today): the
+      // new year's Brazil league games next to its dates give way. Scope = Brazil's leagues (and so cup_brazil).
+      const catalog = await getLeagueData();
+      const countryOfLeague = countryByLeague(catalog);
+      const scope = new Set(
+        updatedActiveLeagues.map((l) => l.leagueSlug).filter((s) => countryOfLeague.get(s) === BRAZIL_CUP.COUNTRY),
+      );
+      if (scope.size > 0) {
+        const r = await rescheduleFixtureConflicts({
+          service: saveService, saveId, minDate: addOneDay(currentDate), catalog, scope,
+        });
+        rescheduleMoves.push(...r.moves);
+      }
     }
 
     // Each seat club's seeded rest days (day before / after each match) follow its rescheduled games.
@@ -3952,6 +3956,9 @@ export async function advanceOneDay(
     // any `clearInbox` this same day, whether or not it was the player's own country that rolled.
     for (const ds of daySeats) {
       for (const msg of ds.deferred.continental) await emitInboxMessage(saveId, buildContinentalMessage(msg), saveService, ds.seatId);
+    }
+    for (const ds of daySeats) {
+      for (const msg of ds.deferred.cup) await emitInboxMessage(saveId, buildCupMessage(msg), saveService, ds.seatId);
     }
     // Each seat club's league games moved today (draws / rollover): one message, after any `clearInbox`.
     for (const ds of rescheduleMoves.length > 0 ? daySeats : []) {

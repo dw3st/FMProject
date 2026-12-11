@@ -2,7 +2,7 @@ import type { PlayerHistoryRow } from "@/types/playerTypes";
 import { careerTotals } from "@/Domain/history/history";
 import { describe, expect, test } from "bun:test";
 import {
-  addPendingTitle, closePartialSeason, closeSeasonForPlayers, historyRowFromLog, seasonLabel,
+  addPendingTitle, addTitleToClosedSeason, closePartialSeason, closeSeasonForPlayers, historyRowFromLog, seasonLabel,
 } from "@/Domain/history/history";
 import { emptySeasonLog } from "@/types/playerTypes";
 import type { RosterPlayer } from "@/types/playerTypes";
@@ -127,5 +127,24 @@ describe("careerTotals", () => {
   });
   test("no history is zero", () => {
     expect(careerTotals(undefined)).toEqual({ apps: 0, goals: 0 });
+  });
+});
+
+describe("addTitleToClosedSeason (a cup won after the rollover)", () => {
+  const row = (squadId: string, season: string, extra: Partial<PlayerHistoryRow> = {}): PlayerHistoryRow => ({
+    season, squadId, clubName: "X", league: "brazil_serie_a", apps: 30, goals: 0, assists: 0, avgRating: 6.5,
+    cupApps: 0, cupGoals: 0, contApps: 0, contGoals: 0, yellowCards: 0, redCards: 0, injuries: 0, daysInjured: 0,
+    titles: [], ...extra,
+  });
+  test("adds the title to his last row at the club that season, once", () => {
+    const p = { id: "p1", history: [row("c1", "2026"), row("c1", "2027"), row("c2", "2027", { partial: true })] } as unknown as RosterPlayer;
+    const out = addTitleToClosedSeason(p, "c1", "2027", "cup:cup_brazil");
+    expect(out.history![1]!.titles).toEqual(["cup:cup_brazil"]);
+    expect(out.history![0]!.titles).toEqual([]);
+    expect(addTitleToClosedSeason(out, "c1", "2027", "cup:cup_brazil")).toBe(out);
+  });
+  test("no row for that season at the club: unchanged", () => {
+    const p = { id: "p1", history: [row("c1", "2026")] } as unknown as RosterPlayer;
+    expect(addTitleToClosedSeason(p, "c1", "2027", "cup:cup_brazil")).toBe(p);
   });
 });

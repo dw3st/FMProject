@@ -373,3 +373,25 @@ export function clubFacts(history: ClubHistory): ClubFacts {
   if (apps) facts.mostApps = { playerId: apps.playerId, name: apps.name, apps: apps.apps };
   return facts;
 }
+
+/**
+ * A title decided after the club's rollover (the Copa do Brasil final, after the Brazil league ends): added to the
+ * closed season row (and to the club titles of `playerIds`, the players whose row got it). Null when the club has no
+ * row for that season; the same history when the row already has the title.
+ */
+export function addClubSeasonTitle(
+  history: ClubHistory, season: string, title: string, playerIds: readonly string[],
+): ClubHistory | null {
+  const i = history.seasons.map((s) => s.season).lastIndexOf(season);
+  if (i < 0) return null;
+  const row = history.seasons[i]!;
+  if (row.titles.includes(title)) return history;
+  const seasons = history.seasons.slice();
+  seasons[i] = { ...row, titles: [...row.titles, title] };
+  const scorers = { ...history.scorers };
+  for (const id of playerIds) {
+    const s = scorers[id];
+    if (s) scorers[id] = { ...s, titles: (s.titles ?? 0) + 1 };
+  }
+  return { ...history, seasons, scorers };
+}

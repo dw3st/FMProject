@@ -153,6 +153,19 @@ describe("resolveFixtureConflicts", () => {
     expect(r.moves.map((m) => m.competition)).toEqual(["lg"]);
   });
 
+  test("a cup leg never moves past the other leg of its tie (Copa do Brasil)", () => {
+    const leg1 = fx("cup_br", "2031-04-14", "A", "B", 5, { tieId: "t1", leg: 1 });
+    const leg2 = fx("cup_br", "2031-04-17", "B", "A", 6, { tieId: "t1", leg: 2 });
+    const r = resolveFixtureConflicts({
+      entries: [cup(leg1), cup(leg2), cont(fx("lib", "2031-04-18", "A", "C", 3)), cont(fx("lib", "2031-04-16", "B", "D", 3))],
+      windows: {}, minDate: "2031-04-01",
+      cupWindows: { cup_br: { 5: { start: "2031-04-01", end: "2031-04-15" }, 6: { start: "2031-04-01", end: "2031-04-19" } } },
+    });
+    const dates = new Map(r.entries.map((e) => [e.fixture.id, e.fixture.date]));
+    expect(dates.get(leg2.id)! > dates.get(leg1.id)!).toBe(true);
+    expect(r.unresolved.map((u) => u.reason)).toContain("noFreeDate");
+  });
+
   test("two league games of a club on consecutive days: the later one moves", () => {
     const a = fx("lg", "2027-10-02", "A", "B");
     const b = fx("lg2", "2027-10-03", "A", "C");

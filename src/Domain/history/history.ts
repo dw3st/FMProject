@@ -170,3 +170,18 @@ export function closeSeasonForPlayers(
     return appendHistoryRow(settled, row);
   });
 }
+
+/**
+ * A title decided after the club's rollover (the Copa do Brasil final, after the Brazil league ends): added to his
+ * last closed row at that club for that season (not an open partial). The same player when he has no such row or
+ * already has the title.
+ */
+export function addTitleToClosedSeason(p: RosterPlayer, squadId: string, season: string, title: string): RosterPlayer {
+  const rows = p.history ?? [];
+  let i = rows.length - 1;
+  while (i >= 0 && !(rows[i]!.squadId === squadId && rows[i]!.season === season && !rows[i]!.open)) i--;
+  if (i < 0 || rows[i]!.titles.includes(title)) return p;
+  const history = rows.slice();
+  history[i] = { ...rows[i]!, titles: [...rows[i]!.titles, title] };
+  return { ...p, history };
+}
