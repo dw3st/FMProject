@@ -3186,6 +3186,18 @@
     }
   },
   "estaduais": {
+    "tab": "State league",
+    "state": "State",
+    "champion": "Champion",
+    "firstPhase": "First phase",
+    "group": "Group {{name}}",
+    "qualifyLeague": "The top {{count}} go to the semifinals",
+    "qualifyGroups": "The top {{count}} of each group go to the semifinals",
+    "notDrawn": "Not drawn yet",
+    "none": "This state has no state league this season",
+    "noneAtAll": "No state leagues this season",
+    "loading": "Loading…",
+    "rescheduled": "Rescheduled games",
     "round": "Estadual · round {{round}}",
     "leg1": "1st leg",
     "leg2": "2nd leg",

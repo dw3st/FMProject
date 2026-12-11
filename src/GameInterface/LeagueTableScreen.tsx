@@ -31,6 +31,8 @@ import type { ClubFinanceRow } from "@/Domain/aiFinance/financeRows";
 import { CupBracket, type CupBracketData } from "@/GameInterface/Components/CupBracket";
 import { ContinentalView, type ContinentalData } from "@/GameInterface/Components/ContinentalView";
 import { GroupsKnockoutView, type GroupsKnockoutData } from "@/GameInterface/Components/GroupsKnockoutView";
+import { EstadualTab } from "@/GameInterface/Components/EstadualView";
+import { ESTADUAIS } from "@/Domain/estaduais/config";
 import { YouthCompTab, type YouthSlugs } from "@/GameInterface/Components/YouthCompTab";
 import { cupSlugOf } from "@/Domain/cups/cupIds";
 import { SUPERCUP_SLUG } from "@/Domain/cups/supercup";
@@ -544,7 +546,7 @@ export function LeagueTableScreen({ leagueSlug }: { leagueSlug?: string }) {
     leagueSlug ?? session?.leagueSlug ?? "premier_league",
   );
   const [loading, setLoading] = useState(true);
-  const [tab, setTab] = useState<"table" | "fixtures" | "finances" | "cup" | "continental" | "icc" | "youth" | "national">(() =>
+  const [tab, setTab] = useState<"table" | "fixtures" | "finances" | "cup" | "estadual" | "continental" | "icc" | "youth" | "national">(() =>
     typeof window !== "undefined" && new URLSearchParams(window.location.search).get("tab") === "national" ? "national" : "table");
   // Youth competitions of the selected league's country (`GET /youth-comps?country=`).
   const [youthSlugs, setYouthSlugs] = useState<YouthSlugs | null>(null);
@@ -706,6 +708,11 @@ export function LeagueTableScreen({ leagueSlug }: { leagueSlug?: string }) {
 
   // The Supercopa do Brasil, fetched with the Cup tab of a Brazilian league; a 404 hides the option.
   const isBrazilCup = active?.country === BRAZIL_CUP.COUNTRY;
+  // The Estadual tab only exists for a Brazilian league; another country drops back to the table.
+  const isBrazil = active?.country === ESTADUAIS.COUNTRY;
+  useEffect(() => {
+    if (tab === "estadual" && active && !isBrazil) setTab("table");
+  }, [tab, active, isBrazil]);
   useEffect(() => {
     setSuperData(null);
     setCupPick("cup");
@@ -945,6 +952,7 @@ export function LeagueTableScreen({ leagueSlug }: { leagueSlug?: string }) {
                 ...(cupSlug
                   ? [{ key: "cup" as const, label: competitionName(cupSlug, leagues, i18n.language), disabled: !session }]
                   : []),
+                ...(isBrazil ? [{ key: "estadual" as const, label: t("estaduais.tab"), disabled: !session }] : []),
                 { key: "continental" as const, label: t("continental.tab"), disabled: !session },
                 { key: "icc" as const, label: t("intercontinental.tab"), disabled: !session },
                 ...(hasYouth ? [{ key: "youth" as const, label: t("youthComps.tab"), disabled: !session }] : []),
@@ -1044,6 +1052,10 @@ export function LeagueTableScreen({ leagueSlug }: { leagueSlug?: string }) {
                   <p className="text-muted-foreground text-sm p-6">{t("cups.loading")}</p>
                 )}
               </div>
+            ) : tab === "estadual" ? (
+              session?.saveId ? (
+                <EstadualTab saveId={session.saveId} myClubId={session.clubId ?? ""} onClickSquad={(squadId) => handleClickSquad({ squadId })} />
+              ) : null
             ) : tab === "icc" ? (
               session?.saveId ? <IntercontinentalView saveId={session.saveId} myClubId={session.clubId ?? ""} /> : null
             ) : tab === "national" ? (
