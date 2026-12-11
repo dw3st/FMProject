@@ -12,6 +12,8 @@ import { estadualParticipants, type EstadualClub } from "@/Domain/estaduais/part
 import { estadualDates } from "@/Domain/estaduais/dates";
 import { generateEstadual } from "@/Domain/estaduais/generate";
 import { advanceEstadual } from "@/Domain/estaduais/progress";
+import { estadualFinalOrder } from "@/Domain/estaduais/finalOrder";
+import { poolFinalOrder } from "@/Domain/estaduais/poolOrder";
 import { estadualSlugOf, isEstadualSlug } from "@/Domain/estaduais/ids";
 import { cupSlugOf } from "@/Domain/cups/cupIds";
 import { buildKnockoutSeasonArchive } from "@/Domain/cups/cupRollover";
@@ -166,4 +168,29 @@ export async function estadualPrize(service: SaveService, saveId: string, index:
   const mid = Math.floor(tv.length / 2);
   const median = tv.length % 2 ? tv[mid]! : (tv[mid - 1]! + tv[mid]!) / 2;
   return Math.round(median * ESTADUAIS.PRIZE_SHARE);
+}
+
+/**
+ * Final order of the estaduais pool league at the Brazil rollover (`poolFinalOrder`): the 32 promoted to the Série D
+ * first. Each state's rank comes from its estadual of `year` (`estadualFinalOrder`); a state without one (a save made
+ * before 12.63, a state below the minimum) ranks its pool clubs by level.
+ */
+export async function poolRolloverOrder(
+  service: SaveService,
+  saveId: string,
+  year: number,
+  poolIds: readonly string[],
+  levelOf: (id: string) => number,
+): Promise<string[]> {
+  const pool = poolIds.map((id) => ({ id, state: clubStateOf(id), level: levelOf(id) }));
+  const finalOrders = new Map<string, string[]>();
+  for (const state of new Set(pool.map((c) => c.state).filter(Boolean))) {
+    const slug = estadualSlugOf(state);
+    const meta = await service.getLeagueMeta(saveId, slug);
+    if (!meta?.state || meta.year !== year) continue;
+    const fixtures: Fixture[] = [];
+    for (let r = 1; r <= meta.totalRounds; r++) fixtures.push(...((await service.getRound(saveId, slug, r))?.fixtures ?? []));
+    finalOrders.set(state, estadualFinalOrder(meta.state, fixtures));
+  }
+  return poolFinalOrder(pool, finalOrders);
 }

@@ -199,7 +199,7 @@ import { isContinentalSlug, competitionsOf, continentalClubIds } from "@/Domain/
 import { withAggregate } from "@/Domain/continental/knockout";
 import { addPendingTitle, closeSeasonForPlayers, seasonLabel } from "@/Domain/history/history";
 import { continentalPoints, cupPoints, leaguePoints, promotionPoints, statePoints, supercupPoints } from "@/Domain/managers/managers";
-import { advanceEstaduaisStages, createEstaduais, estadualPrize } from "@/backend/estaduaisWorld";
+import { advanceEstaduaisStages, createEstaduais, estadualPrize, poolRolloverOrder } from "@/backend/estaduaisWorld";
 import { estadualSlugOf, isEstadualSlug } from "@/Domain/estaduais/ids";
 import { ESTADUAIS } from "@/Domain/estaduais/config";
 import { createAiManagerDesk, createManagerTracker } from "@/backend/managerWorld";
@@ -2660,6 +2660,18 @@ export async function advanceOneDay(
           const order = lmeta?.groupsKnockout
             ? groupsKnockoutFinalOrder(lmeta.groupsKnockout, fixtures, levelOf)
             : teams.map((t) => t.squadId).sort((a, b) => levelOf(b) - levelOf(a) || a.localeCompare(b));
+          standings[slug] = reorderRows(standings[slug]!, order);
+        } else if (slug === ESTADUAIS.POOL_SLUG) {
+          // The estaduais pool: its 32 promoted clubs first (best of each state's estadual, extras by state size),
+          // then the rest by level. No estaduais this year (a save made before 12.63): ranks by level.
+          const levelById = new Map<string, number>();
+          for (const sq of await saveService.getSquadsInLeague(saveId, slug)) {
+            try { levelById.set(sq.id, clubLevel(sq)); } catch { /* no full XI: bottom */ }
+          }
+          const poolYear = updatedActiveLeagues[stateIdx(slug)]?.year ?? 0;
+          const order = await poolRolloverOrder(
+            saveService, saveId, poolYear, teams.map((t) => t.squadId), (id) => levelById.get(id) ?? 0,
+          );
           standings[slug] = reorderRows(standings[slug]!, order);
         }
       }
