@@ -202,6 +202,7 @@ import { continentalPoints, cupPoints, leaguePoints, promotionPoints, statePoint
 import { advanceEstaduaisStages, createEstaduais, estadualPrize, poolRolloverOrder } from "@/backend/estaduaisWorld";
 import { estadualSlugOf, isEstadualSlug } from "@/Domain/estaduais/ids";
 import { ESTADUAIS } from "@/Domain/estaduais/config";
+import { estaduaisCreationWindow, estaduaisCreationYear } from "@/Domain/estaduais/creation";
 import { createAiManagerDesk, createManagerTracker } from "@/backend/managerWorld";
 import { recordLeagueAwards, recordSeasonGoals, runWorldCeremony } from "@/backend/awardsWorld";
 import { tierFactor } from "@/Domain/awards/awardsConfig";
@@ -3451,20 +3452,22 @@ export async function advanceOneDay(
 
     // ── Estaduais of the next Brazil season: once every Brazil league rolled (new Série A–D composition) and the new
     // Copa do Brasil exists (created on its final, a few days after the rollover), whose dates they avoid. From
-    // 1 January on they are created even without the new cup. Before their first date only. ──
-    {
+    // 1 January on they are created even without the new cup. Before their first date only. Checked every day of
+    // December and January (not only on a rollover day), fail-fast like the cups. ──
+    if (estaduaisCreationWindow(currentDate)) {
       const countryOfEst = countryByLeague(await getLeagueData());
-      const brazilEst = updatedActiveLeagues.filter((l) => countryOfEst.get(l.leagueSlug) === ESTADUAIS.COUNTRY);
-      if (brazilEst.length > 0) {
-        const estYear = Math.min(...brazilEst.map((l) => l.year));
+      const brazilYears = updatedActiveLeagues
+        .filter((l) => countryOfEst.get(l.leagueSlug) === ESTADUAIS.COUNTRY).map((l) => l.year);
+      if (brazilYears.length > 0) {
         const estOld = await saveService.getLeagueMeta(saveId, estadualSlugOf("SP"));
-        if ((!estOld || estOld.year < estYear) && currentDate < `${estYear}-${ESTADUAIS.START_MMDD}`) {
-          const cupNow = await saveService.getLeagueMeta(saveId, cupSlugOf(ESTADUAIS.COUNTRY));
-          if ((cupNow?.year ?? 0) >= estYear || currentDate >= `${estYear}-01-01`) {
-            await createEstaduais({
-              service: saveService, saveId, year: estYear, index, catalog: await getLeagueData(), pyramids: await getPyramids(),
-            });
-          }
+        const cupNow = await saveService.getLeagueMeta(saveId, cupSlugOf(ESTADUAIS.COUNTRY));
+        const estYear = estaduaisCreationYear({
+          currentDate, brazilYears, existingYear: estOld?.year ?? null, cupYear: cupNow?.year ?? null,
+        });
+        if (estYear !== null) {
+          await createEstaduais({
+            service: saveService, saveId, year: estYear, index, catalog: await getLeagueData(), pyramids: await getPyramids(),
+          });
         }
       }
     }
