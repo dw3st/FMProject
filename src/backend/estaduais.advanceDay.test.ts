@@ -2,12 +2,15 @@ import { afterAll, beforeAll, describe, expect, test } from "bun:test";
 import { saveService } from "@/backend/SaveService";
 import { runBufferedDay } from "@/backend/advanceDay";
 import { estadualSlugOf } from "@/Domain/estaduais/ids";
+import { playerEstadualSlug } from "@/backend/estaduaisWorld";
+import type { CupInboxMessage } from "@/types/inboxTypes";
 import type { LeagueSeasonMeta } from "@/types/calendarTypes";
 
 // A Brazilian career created on 06/01 has the estaduais (01-10..03-07); advancing to 03-08 plays every game and
 // crowns a champion in each, credited as a pending cup title (`.claude/rules/game/estaduais.md`).
 describe("estaduais in a Brazilian career", () => {
   let saveId = "";
+  let seatId = "";
   let year = 0;
   const sp = estadualSlugOf("SP");
   const rj = estadualSlugOf("RJ");
@@ -18,6 +21,7 @@ describe("estaduais in a Brazilian career", () => {
       clubId: "127", clubName: "Club", clubColors: ["#c8102e", "#000000"],
     });
     saveId = meta.id;
+    seatId = meta.seatId;
   }, 300_000);
 
   afterAll(async () => {
@@ -81,5 +85,21 @@ describe("estaduais in a Brazilian career", () => {
       }
     }
     expect(clashes).toEqual([]);
+
+    // Inbox of the seat: a draw message for each knockout stage its club reached, the title when it won.
+    const own = await playerEstadualSlug(saveService, saveId, "127");
+    if (own) {
+      const st = ((await saveService.getLeagueMeta(saveId, own)) as LeagueSeasonMeta).state!;
+      const cupMsgs = (await saveService.getInbox(saveId, seatId))
+        .filter((m): m is CupInboxMessage => m.category === "cup" && (m as CupInboxMessage).cupSlug === own);
+      const draws = cupMsgs.filter((m) => m.kind === "draw").map((m) => m.stage);
+      expect(draws.includes("sf")).toBe(st.semifinalists.includes("127"));
+      expect(draws.includes("final")).toBe(st.finalists.includes("127"));
+      for (const m of cupMsgs.filter((x) => x.kind === "draw")) {
+        expect(m.opponentName).toBeTruthy();
+        expect(m.tieDate).toBeTruthy();
+      }
+      expect(cupMsgs.some((m) => m.kind === "champion")).toBe(st.championId === "127");
+    }
   }, 3_600_000);
 });

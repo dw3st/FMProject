@@ -108,6 +108,26 @@ export async function createEstaduais(a: {
   return out;
 }
 
+/** What an estadual did today: the new meta, the champion crowned and the knockout stages drawn. */
+export interface EstadualChange {
+  slug: string;
+  meta: LeagueSeasonMeta;
+  championId?: string;
+  runnerUp?: string;
+  drawn: ("sf" | "final")[];
+}
+
+/** Draw news of an estadual stage for one club: the leg-1 fixture's opponent, date and venue; null when not in it. */
+export function estadualDrawFor(
+  meta: LeagueSeasonMeta, stage: "sf" | "final", legFixtures: readonly Fixture[], clubId: string,
+): { opponentId: string; tieDate: string; venue: "home" | "away" } | null {
+  const st = meta.state?.stages.find((s) => s.name === stage);
+  if (!st) return null;
+  const f = legFixtures.find((x) => x.round === st.rounds[0] && (x.home === clubId || x.away === clubId));
+  if (!f) return null;
+  return { opponentId: f.home === clubId ? f.away : f.home, tieDate: f.date, venue: f.home === clubId ? "home" : "away" };
+}
+
 /**
  * After the day's rounds: advance every estadual that played a round today (semifinals when the first phase ends,
  * aggregate on leg 2, final, champion). Returns the metas that changed, with the champion crowned today.
@@ -116,8 +136,8 @@ export async function advanceEstaduaisStages(
   service: SaveService,
   saveId: string,
   playedRounds: ReadonlyMap<string, number[]>,
-): Promise<{ slug: string; meta: LeagueSeasonMeta; championId?: string; runnerUp?: string }[]> {
-  const out: { slug: string; meta: LeagueSeasonMeta; championId?: string; runnerUp?: string }[] = [];
+): Promise<EstadualChange[]> {
+  const out: EstadualChange[] = [];
   for (const [slug, rounds] of playedRounds) {
     if (!isEstadualSlug(slug)) continue;
     let meta = await service.getLeagueMeta(saveId, slug);
@@ -127,6 +147,7 @@ export async function advanceEstaduaisStages(
     let championId: string | undefined;
     let runnerUp: string | undefined;
     let changed = false;
+    const drawn: ("sf" | "final")[] = [];
     const indexAdds: Record<string, number[]> = {};
     for (const played of [...rounds].sort((x, y) => x - y)) {
       const res = advanceEstadual(meta, byRound, played);
@@ -141,6 +162,7 @@ export async function advanceEstaduaisStages(
       for (const e of res.events) {
         if (e.kind === "undecidedTie") logError("estaduais", `save ${saveId}: ${slug} ${e.stage} tie ${e.tieId} undecided`);
         if (e.kind === "champion") { championId = e.squadId; runnerUp = e.runnerUp; }
+        if (e.kind === "drawn") drawn.push(e.stage);
       }
     }
     if (!changed) continue;
@@ -152,7 +174,7 @@ export async function advanceEstaduaisStages(
       await service.writeDateIndex(saveId, slug, idx);
     }
     await service.writeLeagueMeta(saveId, meta);
-    out.push({ slug, meta, championId, runnerUp });
+    out.push({ slug, meta, championId, runnerUp, drawn });
   }
   return out;
 }

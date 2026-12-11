@@ -199,7 +199,7 @@ import { isContinentalSlug, competitionsOf, continentalClubIds } from "@/Domain/
 import { withAggregate } from "@/Domain/continental/knockout";
 import { addPendingTitle, closeSeasonForPlayers, seasonLabel } from "@/Domain/history/history";
 import { continentalPoints, cupPoints, leaguePoints, promotionPoints, statePoints, supercupPoints } from "@/Domain/managers/managers";
-import { advanceEstaduaisStages, createEstaduais, estadualPrize, playerEstadualSlug, poolRolloverOrder } from "@/backend/estaduaisWorld";
+import { advanceEstaduaisStages, createEstaduais, estadualDrawFor, estadualPrize, playerEstadualSlug, poolRolloverOrder } from "@/backend/estaduaisWorld";
 import { estadualSlugOf, isEstadualSlug } from "@/Domain/estaduais/ids";
 import { ESTADUAIS } from "@/Domain/estaduais/config";
 import { estaduaisCreationWindow, estaduaisCreationYear } from "@/Domain/estaduais/creation";
@@ -1613,6 +1613,25 @@ export async function advanceOneDay(
           date: currentDate, kind: "champion", cupSlug: change.slug, cupName: label, stage: "final",
           ...(paid > 0 ? { prize: paid } : {}),
         });
+      }
+    }
+    // Semifinal / final drawn today with a seat's club in it: the cup draw news (deferred like the Copa do Brasil's).
+    for (const change of estadualChanges) {
+      if (change.drawn.length === 0) continue;
+      const label = competitionName(change.slug, (await getLeagueData()) as unknown as LeagueData[], "en");
+      for (const stage of change.drawn) {
+        const leg1 = change.meta.state?.stages.find((s) => s.name === stage)?.rounds[0];
+        if (leg1 === undefined) continue;
+        const fixtures = (await saveService.getRound(saveId, change.slug, leg1))?.fixtures ?? [];
+        for (const ds of daySeats) {
+          if (!ds.clubId) continue;
+          const draw = estadualDrawFor(change.meta, stage, fixtures, ds.clubId);
+          if (!draw) continue;
+          ds.deferred.cup.push({
+            date: currentDate, kind: "draw", cupSlug: change.slug, cupName: label, stage,
+            opponentName: index.byId(draw.opponentId)?.name ?? draw.opponentId, tieDate: draw.tieDate, venue: draw.venue,
+          });
+        }
       }
     }
 
