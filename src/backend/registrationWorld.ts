@@ -8,6 +8,7 @@ import { loadWindowContext, seatWindowRef, type SeatWindowRef, type WindowContex
 import { seasonLabel } from "@/Domain/history/history";
 import { cupSlugOf, isCupSlug } from "@/Domain/cups/cupIds";
 import { CONTINENTAL_SLUGS, inContinental, isContinentalSlug } from "@/Domain/continental/competitions";
+import { isEstadualSlug } from "@/Domain/estaduais/ids";
 import { isYouthCompSlug } from "@/Domain/youthComps/youthCompIds";
 import { registrationStatus, type ContinentalGate } from "@/Domain/registration/deadlines";
 import { registeredSet, ruleFor } from "@/Domain/registration/rules";
@@ -33,7 +34,8 @@ export interface RegistrationDayCtx {
 }
 
 export function kindOf(slug: string): RegistrationCompKind {
-  return isContinentalSlug(slug) ? "continental" : isCupSlug(slug) ? "cup" : "league";
+  // An estadual is a cup for registration: the rule of the club's league country, the club's own window.
+  return isContinentalSlug(slug) ? "continental" : isCupSlug(slug) || isEstadualSlug(slug) ? "cup" : "league";
 }
 
 function gateOf(meta: LeagueSeasonMeta | null): ContinentalGate | undefined {

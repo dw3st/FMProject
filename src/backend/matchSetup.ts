@@ -33,6 +33,7 @@ import { sanitizeSlotInstructions } from "@/Domain/tactics/slotInstructions";
 import { formationForSimId, formationForTactics } from "@/Domain/matchFormations";
 import { CUSTOM_FORMATION_ID } from "@/Domain/formation/zones";
 import { playerCupSlug, playerSupercupSlug } from "@/backend/cupWorld";
+import { playerEstadualSlug } from "@/backend/estaduaisWorld";
 import { playerContinentalSlug } from "@/backend/continentalWorld";
 import { playerIntercontinentalSlug } from "@/backend/intercontinentalWorld";
 import { matchPitch, type MatchPitch } from "@/Domain/facilities/pitch";
@@ -82,10 +83,11 @@ export async function matchSetupFor(
     const continentalSlug = await playerContinentalSlug(saveService, save.id, myInternalId);
     const iccSlug = await playerIntercontinentalSlug(saveService, save.id, myInternalId);
     const supercupSlug = await playerSupercupSlug(saveService, save.id, myInternalId);
+    const estadualSlug = await playerEstadualSlug(saveService, save.id, myInternalId);
     const todayFixtures = await saveService.getFixturesForDate(save.id, currentDate);
     const todayFixture = todayFixtures.find(
       (f) =>
-        (f.competition === save.leagueSlug || f.competition === cupSlug || f.competition === supercupSlug || f.competition === continentalSlug || f.competition === iccSlug) &&
+        (f.competition === save.leagueSlug || f.competition === cupSlug || f.competition === supercupSlug || f.competition === estadualSlug || f.competition === continentalSlug || f.competition === iccSlug) &&
         (f.home === myInternalId || f.away === myInternalId) &&
         !f.played,
     );

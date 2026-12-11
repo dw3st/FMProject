@@ -199,7 +199,7 @@ import { isContinentalSlug, competitionsOf, continentalClubIds } from "@/Domain/
 import { withAggregate } from "@/Domain/continental/knockout";
 import { addPendingTitle, closeSeasonForPlayers, seasonLabel } from "@/Domain/history/history";
 import { continentalPoints, cupPoints, leaguePoints, promotionPoints, statePoints, supercupPoints } from "@/Domain/managers/managers";
-import { advanceEstaduaisStages, createEstaduais, estadualPrize, poolRolloverOrder } from "@/backend/estaduaisWorld";
+import { advanceEstaduaisStages, createEstaduais, estadualPrize, playerEstadualSlug, poolRolloverOrder } from "@/backend/estaduaisWorld";
 import { estadualSlugOf, isEstadualSlug } from "@/Domain/estaduais/ids";
 import { ESTADUAIS } from "@/Domain/estaduais/config";
 import { estaduaisCreationWindow, estaduaisCreationYear } from "@/Domain/estaduais/creation";
@@ -4630,7 +4630,7 @@ export const advanceDayRoutes = {
     if (!meta) return Response.json({ error: "save not found" }, { status: 404 });
     if (!meta.clubId || meta.unemployed) return Response.json({ error: "noClub" }, { status: 409 });
     const club = meta.clubId;
-    const slugs = [meta.leagueSlug, await playerCupSlug(meta.leagueSlug), await playerSupercupSlug(saveService, saveId, club), await playerContinentalSlug(saveService, saveId, club), await playerIntercontinentalSlug(saveService, saveId, club)]
+    const slugs = [meta.leagueSlug, await playerCupSlug(meta.leagueSlug), await playerSupercupSlug(saveService, saveId, club), await playerEstadualSlug(saveService, saveId, club), await playerContinentalSlug(saveService, saveId, club), await playerIntercontinentalSlug(saveService, saveId, club)]
       .filter((x): x is string => !!x);
     const dates: string[] = [];
     for (const slug of slugs) {

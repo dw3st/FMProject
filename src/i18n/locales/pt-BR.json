@@ -3182,6 +3182,16 @@
       "final": "Final"
     }
   },
+  "estaduais": {
+    "round": "Estadual · rodada {{round}}",
+    "leg1": "Ida",
+    "leg2": "Volta",
+    "stage": {
+      "first": "Estadual",
+      "sf": "Semifinal",
+      "final": "Final"
+    }
+  },
   "continental": {
     "tab": "Continental",
     "groupRound": "Grupo {{group}} · rodada {{round}}",

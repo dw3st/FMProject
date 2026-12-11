@@ -1,3 +1,4 @@
+import { estadualName } from "@/Domain/estaduais/names";
 import type { LeagueData } from "@/types/playerTypes";
 import type { Continent, CountryEntry } from "@/types/worldTypes";
 import { cupSlugOf, isCupSlug } from "@/Domain/cups/cupIds";
@@ -134,6 +135,8 @@ export function competitionName(slug: string, leagues: LeagueData[], lang = "en"
   const cont = CONTINENTAL_NAMES[slug];
   if (cont) return lang.toLowerCase().startsWith("pt") ? cont.pt : cont.en;
   if (isCupSlug(slug)) return cupName(slug, leagues, lang) ?? titleCase(slug.replace(/^of_/, ""));
+  const est = estadualName(slug);
+  if (est) return est;
   const nat = nationalCompetitionName(slug, lang);
   if (nat) return nat;
   return titleCase(slug.replace(/^of_/, ""));

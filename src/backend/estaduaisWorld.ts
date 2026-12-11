@@ -15,6 +15,7 @@ import { advanceEstadual } from "@/Domain/estaduais/progress";
 import { estadualFinalOrder } from "@/Domain/estaduais/finalOrder";
 import { poolFinalOrder } from "@/Domain/estaduais/poolOrder";
 import { estadualSlugOf, isEstadualSlug } from "@/Domain/estaduais/ids";
+import { STATE_NAMES } from "@/Domain/estaduais/names";
 import { cupSlugOf } from "@/Domain/cups/cupIds";
 import { buildKnockoutSeasonArchive } from "@/Domain/cups/cupRollover";
 import { pyramidByLeague, tierOfLeague } from "@/Domain/season/countryRollover";
@@ -193,4 +194,32 @@ export async function poolRolloverOrder(
     finalOrders.set(state, estadualFinalOrder(meta.state, fixtures));
   }
   return poolFinalOrder(pool, finalOrders);
+}
+
+/**
+ * The estadual the club plays: the `est_<uf>` of its state whose meta lists it in a first-phase group; null for a
+ * club outside Brazil's states, a state without an estadual or a club that is not in it.
+ */
+export async function playerEstadualSlug(
+  service: SaveService, saveId: string, clubId: string | null | undefined,
+): Promise<string | null> {
+  if (!clubId) return null;
+  const state = clubStateOf(clubId);
+  if (!state) return null;
+  const slug = estadualSlugOf(state);
+  const meta = await service.getLeagueMeta(saveId, slug).catch(() => null);
+  return meta?.state?.groups.some((g) => g.clubs.includes(clubId)) ? slug : null;
+}
+
+/** The estaduais in the save: each one's clubs and every date of its stages (busy days for the youth competitions). */
+export async function estaduaisBusy(
+  service: SaveService, saveId: string,
+): Promise<{ clubs: Set<string>; dates: Set<string> }[]> {
+  const out: { clubs: Set<string>; dates: Set<string> }[] = [];
+  for (const uf of Object.keys(STATE_NAMES)) {
+    const st = (await service.getLeagueMeta(saveId, estadualSlugOf(uf)).catch(() => null))?.state;
+    if (!st) continue;
+    out.push({ clubs: new Set(st.groups.flatMap((g) => g.clubs)), dates: new Set(st.stages.flatMap((s) => s.dates)) });
+  }
+  return out;
 }

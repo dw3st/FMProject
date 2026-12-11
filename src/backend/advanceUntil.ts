@@ -5,6 +5,7 @@ import { requireSeat } from "@/backend/auth/middleware";
 import { getPyramids, payloadForSeat, runBufferedDay, type SeatDayOutcome } from "@/backend/advanceDay";
 import { pyramidByLeague, pyramidLeagueSlugs } from "@/Domain/season/countryRollover";
 import { playerCupSlug, playerSupercupSlug } from "@/backend/cupWorld";
+import { playerEstadualSlug } from "@/backend/estaduaisWorld";
 import { playerContinentalSlug } from "@/backend/continentalWorld";
 import { playerIntercontinentalSlug } from "@/backend/intercontinentalWorld";
 import type { ClubMove } from "@/types/pyramidTypes";
@@ -201,7 +202,8 @@ async function seatCompetitions(service: SaveService, saveId: string, leagueSlug
   const continental = await playerContinentalSlug(service, saveId, clubId);
   const icc = await playerIntercontinentalSlug(service, saveId, clubId);
   const supercup = await playerSupercupSlug(service, saveId, clubId);
-  return [leagueSlug, cup, supercup, continental, icc].filter((s): s is string => s !== null);
+  const estadual = await playerEstadualSlug(service, saveId, clubId);
+  return [leagueSlug, cup, supercup, estadual, continental, icc].filter((s): s is string => s !== null);
 }
 
 /** Every unplayed game date of the club in `competitions` on or after `from` (and on or before `until`), ascending, repeats kept. */

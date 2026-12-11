@@ -3185,6 +3185,16 @@
       "final": "Final"
     }
   },
+  "estaduais": {
+    "round": "Estadual · round {{round}}",
+    "leg1": "1st leg",
+    "leg2": "2nd leg",
+    "stage": {
+      "first": "Estadual",
+      "sf": "Semifinal",
+      "final": "Final"
+    }
+  },
   "continental": {
     "tab": "Continental",
     "groupRound": "Group {{group}} · matchday {{round}}",
