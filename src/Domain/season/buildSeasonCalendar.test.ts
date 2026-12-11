@@ -15,4 +15,13 @@ describe("buildSeasonCalendar", () => {
     expect(r.meta.format).toBe("groups_knockout");
     expect(r.meta.groupsKnockout!.groups).toHaveLength(2);
   });
+  test("a pool league has no rounds", () => {
+    const r = buildSeasonCalendar({ ...base, format: "pool" }, ids, 2027, { shuffleKey: "k" });
+    expect(r.meta.format).toBe("pool");
+    expect(r.meta.totalRounds).toBe(0);
+    expect(r.meta.start).toBe("2027-02-05");
+    expect(r.meta.end).toBe("2027-11-23");
+    expect(r.rounds).toEqual([]);
+    expect(r.dateIndex).toEqual({});
+  });
 });

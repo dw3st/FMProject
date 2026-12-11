@@ -10,3 +10,10 @@ test("knockout fixtures (tieId) never count in the table", () => {
   const rows = computeStandings(teams, fx, "x");
   expect(rows.find((r) => r.squadId === "a")!.gf).toBe(1);
 });
+
+test("a pool league with no fixtures gives every club a row with no games", () => {
+  const teams = [{ squadId: "a", name: "A" }, { squadId: "b", name: "B" }] as never;
+  const rows = computeStandings(teams, [], "x");
+  expect(rows).toHaveLength(2);
+  for (const r of rows) expect([r.mp, r.pts, r.gf, r.ga]).toEqual([0, 0, 0, 0]);
+});

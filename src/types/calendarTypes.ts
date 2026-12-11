@@ -203,8 +203,35 @@ export interface IntercontinentalMetaData {
   pastYears:  number[];
 }
 
-/** A league that is not a plain double round robin. */
-export type LeagueFormat = "groups_knockout";
+/**
+ * A league that is not a plain double round robin. `pool` = a bank of clubs with no games of its own (the clubs of
+ * the Brazilian state championships below the Série D): no rounds, only a table of members.
+ */
+export type LeagueFormat = "groups_knockout" | "pool";
+
+/** Stages of a state championship (estadual), first to last. */
+export type EstadualStageName = "first" | "sf" | "final";
+
+export interface EstadualStage {
+  name:   EstadualStageName;
+  rounds: number[];
+  dates:  string[];
+  drawn:  boolean;
+}
+
+/** A Brazilian state championship (`leagues/est_<uf>`, `kind: "state"`). */
+export interface StateCupMeta {
+  /** UF, "SP". */
+  state:         string;
+  format:        "league" | "groups";
+  /** One group when `format` = "league". */
+  groups:        { name: string; clubs: string[] }[];
+  /** first, sf, final. */
+  stages:        EstadualStage[];
+  semifinalists: string[];
+  finalists:     string[];
+  championId:    string | null;
+}
 
 /** Knockout stages of a groups-knockout league, first to last. */
 export type GkStageName = "r64" | "r32" | "r16" | "qf" | "sf" | "final";
@@ -235,13 +262,18 @@ export interface LeagueSeasonMeta {
   totalRounds:  number;
   /** Rest days for the player's league (shown in training calendar UI) */
   restDays?:    string[];
-  /** "cup" for a national cup, "continental" for UCL/UEL/Lib/Sud, "youth" for an under-21/under-19; absent for a league. */
-  kind?:        "cup" | "continental" | "youth" | "intercontinental";
+  /**
+   * "cup" for a national cup, "continental" for UCL/UEL/Lib/Sud, "youth" for an under-21/under-19, "state" for a
+   * Brazilian state championship; absent for a league.
+   */
+  kind?:        "cup" | "continental" | "youth" | "intercontinental" | "state";
   cup?:         CupMetaData;
   continental?: ContinentalMetaData;
   /** Intercontinental Cup (`leagues/icc`, one edition a year in December). */
   intercontinental?: IntercontinentalMetaData;
   youth?:       YouthCompMetaData;
+  /** Brazilian state championship (`kind: "state"`). */
+  state?:       StateCupMeta;
   /** Absent = double round robin. */
   format?:        LeagueFormat;
   groupsKnockout?: GroupsKnockoutMeta;
