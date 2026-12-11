@@ -13,6 +13,7 @@ import type { ISaveDAL, SquadFile } from "@/backend/dal/ISaveDAL";
 import { buildSeasonCalendar } from "@/Domain/season/buildSeasonCalendar";
 import { countryBlockedDays } from "@/Domain/national/fifaCalendar";
 import { LEAGUE_SCHEDULE_CONFIGS } from "@/Domain/season/leagueScheduleConfig";
+import { careerStartFor } from "@/Domain/season/careerStart";
 import { DEFAULT_TACTICAL_STYLE } from "@/types/tacticsTypes";
 import type { TacticalStyle, TacticsSave } from "@/types/tacticsTypes";
 import type { SeasonArchive, LeagueDateIndex, LeagueSeasonMeta, RoundFixtures, LeagueSeasonState, Fixture } from "@/types/calendarTypes";
@@ -1013,6 +1014,9 @@ export class SaveService {
     // Generate calendars for ALL configured leagues
     const activeLeagues: LeagueSeasonState[] = [];
     let playerLeagueStart: string | undefined;
+    // The career's first day: the league start for a cross-year league, 06/01 for a calendar-year one
+    // (`careerStartFor`). Rest days and season windows keep the league's own start.
+    let playerCareerStart: string | undefined;
     // The seat's seeded rest days (day before / after each of its league's matches).
     let playerLeagueRestDays: string[] = [];
 
@@ -1071,6 +1075,7 @@ export class SaveService {
 
         if (config.slug === body.leagueSlug) {
           playerLeagueStart = meta.start;
+          playerCareerStart = careerStartFor(meta.start, config.crossYear);
           playerLeagueRestDays = meta.restDays ?? [];
         }
       }
@@ -1088,7 +1093,7 @@ export class SaveService {
       database:    human?.database,
       mode:        "solo",
       seats:       human ? [seatId] : [],
-      currentDate: playerLeagueStart,
+      currentDate: playerCareerStart,
       activeLeagues,
     };
     const seat: SeatState = human ? {
@@ -1100,7 +1105,7 @@ export class SaveService {
       manager:    human.manager,
       formation:      human.formation      ?? "4-3-3",
       tactical_style: human.tactical_style ?? DEFAULT_TACTICAL_STYLE,
-      ...(playerLeagueStart ? { careerStart: playerLeagueStart } : {}),
+      ...(playerCareerStart ? { careerStart: playerCareerStart } : {}),
       min_energy_to_train: DEFAULT_MIN_ENERGY_TO_TRAIN,
       training_intensity: DEFAULT_TRAINING_INTENSITY,
       sackingEnabled: human.sackingEnabled !== false,
@@ -1192,7 +1197,7 @@ export class SaveService {
           zones: catalog.find((l) => l.slug === body.leagueSlug)?.zones ?? [],
           season: state ? seasonLabel(state.year, state.start, state.end) : "",
         });
-        seat.board = initialBoardState(playerLeagueStart ?? now.slice(0, 10), objective);
+        seat.board = initialBoardState(playerCareerStart ?? now.slice(0, 10), objective);
         meta.board = seat.board;
         await this.dal.writeSeat(id, seatId, seat);
       } catch (e) {
@@ -1204,7 +1209,7 @@ export class SaveService {
     // year (the human country's rollover refreshes it).
     {
       const homeYear = activeLeagues.find((l) => l.leagueSlug === body.leagueSlug)?.year;
-      const startDate = meta.currentDate ?? playerLeagueStart ?? "";
+      const startDate = meta.currentDate ?? playerCareerStart ?? "";
       const { getStaffNameBook } = await import("@/backend/staffNameBook");
       await this.dal.writeStaffPool(id, generatePool(id, String(homeYear ?? startDate.slice(0, 4)), startDate, await getStaffNameBook()));
     }
@@ -1213,7 +1218,7 @@ export class SaveService {
     // (matches as before), never without a save.
     try {
       const { createRefereePool } = await import("@/backend/refereeWorld");
-      await createRefereePool(this, id, meta.currentDate ?? playerLeagueStart ?? now.slice(0, 10));
+      await createRefereePool(this, id, meta.currentDate ?? playerCareerStart ?? now.slice(0, 10));
     } catch (e) {
       logError("referees", `save ${id}: failed to build the referee pool`, e);
     }
@@ -1221,8 +1226,8 @@ export class SaveService {
     // Manager ranking (`.claude/rules/game/managers.md`): one manager per club, the player's own
     // replacing the imported coach of his club. Start kits never touch this file.
     await this.dal.writeManagers(id, buildInitialManagers([...squadCache.values()], playerSquadId
-      ? { squadId: playerSquadId, name: human?.manager?.name?.trim() || human?.clubName || "", seatId, ...(playerLeagueStart ? { from: playerLeagueStart } : {}) }
-      : null, playerLeagueStart));
+      ? { squadId: playerSquadId, name: human?.manager?.name?.trim() || human?.clubName || "", seatId, ...(playerCareerStart ? { from: playerCareerStart } : {}) }
+      : null, playerCareerStart));
 
     // National teams (`.claude/rules/game/national-teams.md`): every nation of the world, its Elo and AI coach,
     // and the draws already due. A failure leaves the career without national teams, never without a save.
@@ -1244,7 +1249,7 @@ export class SaveService {
         const { managerReputation } = await import("@/Domain/jobs/jobs");
         const squad = squadCache.get(playerSquadId);
         const managers = await this.dal.readManagers(id);
-        const start = playerLeagueStart ?? now.slice(0, 10);
+        const start = playerCareerStart ?? now.slice(0, 10);
         const rep = managerReputation(managers, 60, parseInt(start.slice(0, 4), 10), seatId);
         const seasonEnd = activeLeagues.find((l) => l.leagueSlug === body.leagueSlug)?.end ?? defaultSeasonEnd(start);
         seat.managerContract = {
@@ -1357,7 +1362,7 @@ export class SaveService {
         const { createClubSponsors } = await import("@/backend/sponsorWorld");
         const { worldTopIds } = await import("@/Domain/squad/starLimit");
         await createClubSponsors(this, id, seatId, playerSquadId, {
-          date: meta.currentDate ?? playerLeagueStart ?? now.slice(0, 10),
+          date: meta.currentDate ?? playerCareerStart ?? now.slice(0, 10),
           target: seat.board?.objective?.target ?? null, campaign: 0, heat: null,
           top: worldTopIds([...squadCache.values()]), meta: null,
         });
