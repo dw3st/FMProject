@@ -51,7 +51,7 @@ import type { Pyramids } from "@/types/pyramidTypes";
 import type { MatchEvent, StoredDayLog, TrainingEvent, RestEvent } from "@/types/dayLogTypes";
 import type { StoredTransferRecord } from "@/types/transferTypes";
 import { pruneTransferLog } from "@/Domain/transfer/transferView";
-import type { ContinentalSlug, Fixture, LeagueSeasonMeta, LeagueSeasonState } from "@/types/calendarTypes";
+import type { ContinentalSlug, CupStage, Fixture, LeagueSeasonMeta, LeagueSeasonState } from "@/types/calendarTypes";
 import {
   emitInboxMessage,
   buildContinentalMessage,
@@ -169,8 +169,9 @@ import { requireSeat } from "@/backend/auth/middleware";
 import { computeStandings } from "@/Domain/season/computeStandings";
 import { LEAGUE_SCHEDULE_CONFIGS } from "@/Domain/season/leagueScheduleConfig";
 import { logDebug, logError, logSeason, LOG_NS_SEASON } from "@/Logger";
-import { isCupSlug } from "@/Domain/cups/cupIds";
-import { fixtureWinner } from "@/Domain/cups/cupProgress";
+import { cupSlugOf, isCupSlug } from "@/Domain/cups/cupIds";
+import { BRAZIL_CUP, cupReadyToRoll, cupTieOutcome, isBrazilFormat } from "@/Domain/cups/brazilCup";
+import { cupStageOfRound } from "@/Domain/cups/cupProgress";
 import { countriesToRegenerate, buildCupArchive } from "@/Domain/cups/cupRollover";
 import { playFriendlyDay, playSeatFriendlies } from "@/backend/friendlyWorld";
 import { pruneFriendlies, type SeatFriendly } from "@/Domain/friendlies/seatFriendly";
@@ -773,13 +774,13 @@ export async function advanceOneDay(
             return n;
           };
 
-          // Second leg (continental or groups-knockout league) with no aggregate yet: the first-leg round's advance
+          // Second leg (continental, national cup or groups-knockout league) with no aggregate yet: the first-leg round's advance
           // step normally writes it the day the first leg completes, but a failure there (or a
           // stale round file) would leave the engine to decide extra time/penalties off the wrong
           // total. Compute it from the played first leg before kicking this leg off.
           let fixture = rawFixture;
           if (fixture.tieId && fixture.leg === 2 && fixture.aggregate === undefined) {
-            const legScope = isContinentalSlug(leagueSlug) ? "continental" : "groupsKnockout";
+            const legScope = isContinentalSlug(leagueSlug) ? "continental" : isCupSlug(leagueSlug) ? "cups" : "groupsKnockout";
             const leg1Round = await saveService.getRound(saveId, leagueSlug, fixture.round - 1);
             const leg1Fixture = leg1Round?.fixtures.find((f) => f.tieId === fixture.tieId && f.played);
             if (leg1Fixture) {
@@ -1350,6 +1351,13 @@ export async function advanceOneDay(
     const cupPlayed = new Map<string, number[]>();
     for (const [slug, rounds] of roundUpdates) if (isCupSlug(slug)) cupPlayed.set(slug, [...rounds.keys()]);
     const cupChanges = await advanceCupStages(saveService, saveId, cupPlayed);
+    /** First leg of the tie of a cup second leg (two-leg stages of the Copa do Brasil); undefined otherwise. */
+    const cupFirstLeg = async (slug: string, stage: CupStage, fixture: Fixture): Promise<Fixture | undefined> => {
+      if (!stage.rounds || stage.rounds.length < 2 || fixture.round !== stage.rounds[1]) return undefined;
+      const leg1Round = stage.rounds[0]!;
+      const fixtures = roundUpdates.get(slug)?.get(leg1Round) ?? (await saveService.getRound(saveId, slug, leg1Round))?.fixtures;
+      return fixtures?.find((f) => f.tieId === fixture.tieId);
+    };
 
     // ── Continental competitions: group table completion → r16 draw, leg1 → aggregate, leg2 →
     // next stage draw / champion (see `advanceContinental`) ───────────────────
@@ -1512,11 +1520,14 @@ export async function advanceOneDay(
         if (!cupMeta?.cup) continue;
         const fixture = roundUpdates.get(cSlug)?.get(event.round)?.find((f) => f.id === event.fixtureId);
         if (!fixture) continue;
-        const winnerId = fixtureWinner(fixture);
-        if (winnerId === null) continue;
-        const loserId = winnerId === fixture.home ? fixture.away : fixture.home;
-        const stage = cupMeta.cup.stages.find((s) => s.round === event.round)?.name;
-        if (!stage) continue;
+        const cupStage = cupStageOfRound(cupMeta.cup, event.round);
+        if (!cupStage) continue;
+        // A two-leg tie (Copa do Brasil) is decided only on its second leg, on aggregate.
+        const outcome = cupTieOutcome(cupStage, fixture, await cupFirstLeg(cSlug, cupStage, fixture));
+        if (!outcome) continue;
+        const winnerId = outcome.winner;
+        const loserId = outcome.loser;
+        const stage = cupStage.name;
         const label = competitionName(cSlug, catalogForCupPrizes as unknown as LeagueData[], "en");
         const base = await cupBaseFor(cupMeta.cup.country);
 
@@ -1718,7 +1729,7 @@ export async function advanceOneDay(
         // Returns null when the round isn't in this cup's stage list (should not happen, but a
         // silent "final" fallback here would risk a false champion/eliminated message for the
         // wrong stage) — callers skip the event rather than guess.
-        const stageNameOf = (round: number): string | null => cupMeta.cup!.stages.find((s) => s.round === round)?.name ?? null;
+        const stageNameOf = (round: number): string | null => cupStageOfRound(cupMeta.cup, round)?.name ?? null;
 
         // Elimination / champion: from today's played fixtures in the player's cup.
         for (const event of dayEvents) {
@@ -1727,10 +1738,11 @@ export async function advanceOneDay(
           const roundFixtures = roundUpdates.get(myCup)?.get(event.round) ?? [];
           const fixture = roundFixtures.find((f) => f.id === event.fixtureId);
           if (!fixture) continue;
-          const winner = fixtureWinner(fixture);
+          const cupStage = cupStageOfRound(cupMeta.cup, event.round);
+          if (!cupStage) continue;
+          const winner = cupTieOutcome(cupStage, fixture, await cupFirstLeg(myCup, cupStage, fixture))?.winner ?? null;
           if (winner === null) continue;
-          const stage = stageNameOf(event.round);
-          if (stage === null) continue;
+          const stage = cupStage.name;
 
           if (winner === myClub) {
             if (stage === "final") {
@@ -3349,15 +3361,27 @@ export async function advanceOneDay(
     // ── National cups: a country's cup is archived and regenerated once all its leagues rolled ──
     // Also runs on a resync-only day (a rollover already applied on disk, only activeLeagues was
     // stale) — the cup must still regenerate then, not just on a day that itself ran the rollover.
-    if (due.units.length > 0 || due.resync.length > 0) {
+    // The Copa do Brasil ends after the Brazil rollover (`brazilCup.ts`): it waits for its champion or its last date,
+    // so a day that crowns it (or the day after its last date) also runs this block.
+    const brazilCupMeta = await saveService.getLeagueMeta(saveId, cupSlugOf(BRAZIL_CUP.COUNTRY));
+    let brazilCupDue = false;
+    if (isBrazilFormat(brazilCupMeta) && cupReadyToRoll(brazilCupMeta!, currentDate)) {
+      const countryOfLeague = countryByLeague(await getLeagueData());
+      const brazilLeagues = updatedActiveLeagues.filter((l) => countryOfLeague.get(l.leagueSlug) === BRAZIL_CUP.COUNTRY);
+      brazilCupDue = brazilLeagues.length > 0 && brazilLeagues.every((l) => l.year > brazilCupMeta!.year);
+    }
+    if (due.units.length > 0 || due.resync.length > 0 || brazilCupDue) {
       const catalog = await getLeagueData();
       const countryOf = countryByLeague(catalog);
       const cupYear: Record<string, number> = {};
       const oldCups = new Map<string, LeagueSeasonMeta>();
       for (const slug of await saveService.listCompetitionSlugs(saveId)) {
+        // Only the country's own cup (`cup_<country>`), never another cup folder of the same country.
         if (!isCupSlug(slug)) continue;
         const cm = await saveService.getLeagueMeta(saveId, slug);
-        if (cm?.cup) { cupYear[cm.cup.country] = cm.year; oldCups.set(cm.cup.country, cm); }
+        if (!cm?.cup || slug !== cupSlugOf(cm.cup.country)) continue;
+        if (!cupReadyToRoll(cm, currentDate)) continue;
+        cupYear[cm.cup.country] = cm.year; oldCups.set(cm.cup.country, cm);
       }
       const states = updatedActiveLeagues
         .filter((l) => countryOf.has(l.leagueSlug))

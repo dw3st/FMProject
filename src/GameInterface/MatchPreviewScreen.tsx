@@ -1,3 +1,4 @@
+import { cupStageOfRound } from "@/Domain/cups/cupProgress";
 import { weatherEffectKey } from "@/Domain/matchday/matchWeatherEffect";
 import { TesterReportButton } from "@/GameInterface/Components/ReportButton";
 import { FACILITIES } from "@/Domain/facilities/facilityConfig";
@@ -1050,7 +1051,7 @@ export function MatchPreviewScreen() {
     : "Premier Division";
   const isCupTie = fixture ? isCupSlug(fixture.competition) : false;
   const cupStageName = isCupTie
-    ? cupMeta?.cup?.stages.find((s) => s.round === fixture!.round)?.name
+    ? cupStageOfRound(cupMeta?.cup, fixture!.round)?.name
     : undefined;
 
   const isContinentalTie = fixture ? isContinentalSlug(fixture.competition) : false;

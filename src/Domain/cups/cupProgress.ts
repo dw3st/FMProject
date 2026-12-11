@@ -1,4 +1,4 @@
-import type { Fixture, LeagueSeasonMeta, RoundFixtures } from "@/types/calendarTypes";
+import type { CupMetaData, CupStage, Fixture, LeagueSeasonMeta, RoundFixtures } from "@/types/calendarTypes";
 import { drawTies } from "@/Domain/cups/cupDraw";
 import { stageFixtures } from "@/Domain/cups/generateCup";
 import { mulberry32, seedFrom } from "@/Domain/rng";
@@ -56,3 +56,9 @@ export function cupChampion(meta: LeagueSeasonMeta, finalFixtures: Fixture[]): s
   if (!last || finalFixtures.length !== 1 || finalFixtures[0]!.round !== last.round) return null;
   return fixtureWinner(finalFixtures[0]!);
 }
+
+/** The cup stage a round belongs to (a two-leg stage holds two rounds). */
+export function cupStageOfRound(cup: CupMetaData | undefined, round: number): CupStage | undefined {
+  return cup?.stages.find((s) => s.round === round || s.rounds?.includes(round));
+}
+

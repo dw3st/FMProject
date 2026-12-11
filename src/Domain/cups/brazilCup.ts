@@ -258,3 +258,36 @@ export function brazilCupChampion(meta: LeagueSeasonMeta, finalFixtures: Fixture
   if (!last || finalFixtures.length !== 1 || finalFixtures[0]!.round !== last.round) return null;
   return fixtureWinner(finalFixtures[0]!);
 }
+
+/**
+ * Who went through a cup tie with this fixture, or null while undecided: a single-leg stage by the
+ * fixture itself; a two-leg stage only on its second leg, by aggregate (`leg1` = the first leg of
+ * the same tie). A first leg is never a decision.
+ */
+export function cupTieOutcome(
+  stage: CupStage,
+  fixture: Fixture,
+  leg1?: Fixture,
+): { winner: string; loser: string } | null {
+  let winner: string | null;
+  if (stage.rounds && stage.rounds.length > 1) {
+    if (fixture.round !== stage.rounds[stage.rounds.length - 1] || !leg1) return null;
+    winner = tieWinner(leg1, fixture);
+  } else {
+    winner = fixtureWinner(fixture);
+  }
+  if (winner === null) return null;
+  return { winner, loser: winner === fixture.home ? fixture.away : fixture.home };
+}
+
+/** A cup in the Copa do Brasil format. */
+export const isBrazilFormat = (meta: LeagueSeasonMeta | null | undefined): boolean => meta?.cup?.format === "brazil";
+
+/**
+ * Whether a cup may be archived and regenerated today. The Copa do Brasil ends on 12-05, after the
+ * Brazil rollover: it waits for its champion (or for its last date to pass). Other cups: always.
+ */
+export function cupReadyToRoll(meta: LeagueSeasonMeta, today: string): boolean {
+  if (!isBrazilFormat(meta)) return true;
+  return meta.cup!.championId !== null || today > meta.end;
+}

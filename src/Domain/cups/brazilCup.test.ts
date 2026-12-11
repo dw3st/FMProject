@@ -1,7 +1,7 @@
 import { describe, expect, test } from "bun:test";
-import type { Fixture, LeagueSeasonMeta, RoundFixtures } from "@/types/calendarTypes";
+import type { CupStage, Fixture, LeagueSeasonMeta, RoundFixtures } from "@/types/calendarTypes";
 import {
-  brazilCupChampion, brazilCupDates, brazilCupEntrants, drawNextBrazilStage, generateBrazilCup,
+  brazilCupChampion, brazilCupDates, brazilCupEntrants, cupReadyToRoll, cupTieOutcome, drawNextBrazilStage, generateBrazilCup,
   type BrazilCupClubs,
 } from "@/Domain/cups/brazilCup";
 import { addDays, daysBetween } from "@/Domain/dates";
@@ -176,5 +176,34 @@ describe("drawNextBrazilStage", () => {
 
   test("unplayed final → no champion", () => {
     expect(brazilCupChampion(generate().meta, [])).toBeNull();
+  });
+});
+
+describe("Copa do Brasil: tie outcome and rollover", () => {
+  const leg = (round: number, home: string, away: string, h: number, a: number, extra: Partial<Fixture> = {}): Fixture => ({
+    id: `f${round}`, date: "2027-03-01", competition: "cup_brazil", round, home, away, played: true,
+    result: { home: h, away: a }, tieId: "t1", leg: round % 2 === 1 ? 1 : 2, ...extra,
+  } as Fixture);
+  const twoLeg = { round: 5, rounds: [5, 6], name: "r32", date: "2027-03-01", entrants: [], drawn: true } as unknown as CupStage;
+  const single = { round: 2, name: "phase2", date: "2027-02-01", entrants: [], drawn: true } as CupStage;
+
+  test("a first leg never decides; the second leg decides on aggregate", () => {
+    const l1 = leg(5, "a", "b", 2, 0);
+    const l2 = leg(6, "b", "a", 1, 0);
+    expect(cupTieOutcome(twoLeg, l1)).toBeNull();
+    expect(cupTieOutcome(twoLeg, l2, l1)).toEqual({ winner: "a", loser: "b" });
+    expect(cupTieOutcome(twoLeg, l2)).toBeNull();
+  });
+
+  test("a single-leg stage decides by the fixture", () => {
+    expect(cupTieOutcome(single, leg(2, "a", "b", 0, 1))).toEqual({ winner: "b", loser: "a" });
+  });
+
+  test("the Copa do Brasil waits for its champion or its last date", () => {
+    const meta = { end: "2027-12-05", cup: { format: "brazil", championId: null } } as unknown as LeagueSeasonMeta;
+    expect(cupReadyToRoll(meta, "2027-12-02")).toBe(false);
+    expect(cupReadyToRoll(meta, "2027-12-06")).toBe(true);
+    expect(cupReadyToRoll({ ...meta, cup: { ...meta.cup!, championId: "x" } }, "2027-12-02")).toBe(true);
+    expect(cupReadyToRoll({ end: "2027-05-01", cup: { championId: null } } as unknown as LeagueSeasonMeta, "2027-01-01")).toBe(true);
   });
 });

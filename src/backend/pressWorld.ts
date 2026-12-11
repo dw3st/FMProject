@@ -1,3 +1,4 @@
+import { cupStageOfRound } from "@/Domain/cups/cupProgress";
 import type { SaveService, SeatMeta } from "@/backend/SaveService";
 import type { SquadIndex } from "@/backend/squadIndex";
 import { playerCupSlug } from "@/backend/cupWorld";
@@ -247,7 +248,7 @@ export async function pressDay(input: PressDayInput): Promise<PressDayResult> {
 async function stageOf(service: SaveService, saveId: string, competition: string, round: number): Promise<string | undefined> {
   if (isCupSlug(competition)) {
     const meta = await service.getLeagueMeta(saveId, competition);
-    return meta?.cup?.stages.find((s) => s.round === round)?.name;
+    return cupStageOfRound(meta?.cup, round)?.name;
   }
   if (isContinentalSlug(competition)) {
     const meta = await service.getLeagueMeta(saveId, competition);

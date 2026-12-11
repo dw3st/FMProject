@@ -1,3 +1,4 @@
+import { cupStageOfRound } from "@/Domain/cups/cupProgress";
 import type { SaveService } from "@/backend/SaveService";
 import { isDerby } from "@/Domain/boardFans/boardFans";
 import { isContinentalSlug } from "@/Domain/continental/competitions";
@@ -64,7 +65,7 @@ export async function matchIsBig(service: SaveService, saveId: string, fixture: 
   let cupStage: string | null = null;
   if (isCupSlug(fixture.competition)) {
     const meta = await service.getLeagueMeta(saveId, fixture.competition);
-    cupStage = meta?.cup?.stages.find((s) => s.round === fixture.round)?.name ?? null;
+    cupStage = cupStageOfRound(meta?.cup, fixture.round)?.name ?? null;
   }
   const derby = isDerby({ myCity: a.venue?.city ?? "", opponentCity: b.venue?.city ?? "", opponentIsLeader: false });
   return isBigMatch({ continental: isContinentalSlug(fixture.competition), cupStage, derby });

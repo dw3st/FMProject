@@ -14,6 +14,10 @@ import { pyramidByLeague, tierOfLeague } from "@/Domain/season/countryRollover";
 import { cupSlugOf, isCupSlug } from "@/Domain/cups/cupIds";
 import { generateCup } from "@/Domain/cups/generateCup";
 import { cupChampion, drawNextStage, stageComplete } from "@/Domain/cups/cupProgress";
+import {
+  BRAZIL_CUP, brazilCupChampion, drawNextBrazilStage, generateBrazilCup, isBrazilFormat, type BrazilCupClubs,
+} from "@/Domain/cups/brazilCup";
+import { withAggregate } from "@/Domain/continental/knockout";
 import type { CupEntrant } from "@/Domain/cups/cupDraw";
 import { CONTINENTAL_SLUGS } from "@/Domain/continental/competitions";
 import { logError } from "@/Logger";
@@ -114,6 +118,11 @@ export async function createCountryCup(args: {
   const clubs = countryClubs(args.country, args.index, args.countryOf, args.pyramids);
   const leagues = [...args.countryOf].filter(([, c]) => c === args.country).map(([s]) => s);
   const continentalSlugs = await continentalSlugsOf(args.service, args.saveId, args.country);
+  if (args.country === BRAZIL_CUP.COUNTRY) {
+    const brazil = await createBrazilCup(args, clubs, [...leagues, ...continentalSlugs]);
+    if (brazil) return brazil;
+    // A save without Série D (or another shape the format doesn't fit) keeps the generic cup.
+  }
   const blocked = countryBlockedDays(args.country, args.window.start, args.window.end);
   const cup = generateCup({
     country: args.country,
@@ -127,6 +136,45 @@ export async function createCountryCup(args: {
     ]),
     blockedDates: blocked,
     seedKey: `${args.saveId}:${args.year}:${args.country}`,
+  });
+  if (!cup) return null;
+  await writeCup(args.service, args.saveId, cup);
+  return cup.meta;
+}
+
+/**
+ * The Copa do Brasil (`brazilCup.ts`): Séries A, B and C by pyramid tier, everyone else in Brazil (Série D and
+ * below) ranked by squad strength (`clubLevel`, best first). Its dates are the CBF's (06/01–05/12), not the leagues'
+ * window. Null when the clubs don't fit the format.
+ */
+async function createBrazilCup(
+  args: { service: SaveService; saveId: string; year: number },
+  clubs: CupEntrant[],
+  busySlugs: string[],
+): Promise<LeagueSeasonMeta | null> {
+  const byTier = (t: number) => clubs.filter((c) => c.tier === t).map((c) => c.id);
+  const rest = clubs.filter((c) => c.tier > 3);
+  // Dynamic import: continentalWorld imports this module.
+  const { clubLevel } = await import("@/backend/continentalWorld");
+  const levels = new Map<string, number>();
+  for (const c of rest) {
+    const squad = await args.service.getSquadById(args.saveId, c.id);
+    let level = 0;
+    try { level = squad ? clubLevel(squad) : 0; } catch { level = 0; }
+    levels.set(c.id, level);
+  }
+  const others = [...rest]
+    .sort((a, b) => (levels.get(b.id)! - levels.get(a.id)!) || a.id.localeCompare(b.id))
+    .map((c) => c.id);
+  const brazilClubs: BrazilCupClubs = { serieA: byTier(1), serieB: byTier(2), serieC: byTier(3), others };
+  const blocked = countryBlockedDays(BRAZIL_CUP.COUNTRY, `${args.year}-01-01`, `${args.year}-12-31`);
+  const cup = generateBrazilCup({
+    year: args.year,
+    clubs: brazilClubs,
+    tiers: Object.fromEntries(clubs.map((c) => [c.id, c.tier])),
+    busyDates: await leagueBusyDates(args.service, args.saveId, busySlugs),
+    blockedDates: blocked,
+    seedKey: `${args.saveId}:${args.year}:${BRAZIL_CUP.COUNTRY}`,
   });
   if (!cup) return null;
   await writeCup(args.service, args.saveId, cup);
@@ -148,6 +196,10 @@ export async function advanceCupStages(
     let meta = await service.getLeagueMeta(saveId, slug);
     if (!meta?.cup) continue;
     const rounds = [...roundsUnsorted].sort((a, b) => a - b);
+    if (isBrazilFormat(meta)) {
+      changes.push(...(await advanceBrazilCup(service, saveId, meta, rounds)));
+      continue;
+    }
     for (const round of rounds) {
       const fixtures = (await service.getRound(saveId, slug, round))?.fixtures ?? [];
       if (fixtures.length > 0 && fixtures.every((f) => f.played) && !stageComplete(fixtures)) {
@@ -169,6 +221,68 @@ export async function advanceCupStages(
         await service.writeLeagueMeta(saveId, meta);
         changes.push({ slug, championId: champ });
       }
+    }
+  }
+  return changes;
+}
+
+/**
+ * Copa do Brasil after a day's games: a complete first leg writes the aggregate on its second leg; a decided stage
+ * (single leg, or a second leg on aggregate) draws the next one (both legs of a two-leg stage); the final crowns the
+ * champion. The date index already lists all 13 rounds, so only the round files and the meta are written.
+ */
+async function advanceBrazilCup(
+  service: SaveService,
+  saveId: string,
+  start: LeagueSeasonMeta,
+  rounds: number[],
+): Promise<Array<{ slug: string; drawnRound?: number; championId?: string }>> {
+  const changes: Array<{ slug: string; drawnRound?: number; championId?: string }> = [];
+  const slug = start.leagueSlug;
+  let meta = start;
+  for (const round of rounds) {
+    const fixtures = (await service.getRound(saveId, slug, round))?.fixtures ?? [];
+    const stage = meta.cup!.stages.find((s) => s.round === round || s.rounds?.includes(round));
+    if (!stage) continue;
+    const twoLeg = !!stage.rounds && stage.rounds.length > 1;
+    const isLeg1 = twoLeg && stage.rounds![0] === round;
+
+    if (isLeg1) {
+      if (fixtures.length > 0 && fixtures.every((f) => f.played && f.result)) {
+        const leg2Round = stage.rounds![1]!;
+        const leg2 = await service.getRound(saveId, slug, leg2Round);
+        if (leg2) {
+          const updated = leg2.fixtures.map((f) => {
+            if (f.played || f.aggregate !== undefined) return f;
+            const l1 = fixtures.find((x) => x.tieId === f.tieId);
+            return l1 ? withAggregate(f, l1) : f;
+          });
+          await service.writeRound(saveId, slug, leg2Round, { ...leg2, fixtures: updated });
+        }
+      }
+      continue;
+    }
+
+    if (!twoLeg && fixtures.length > 0 && fixtures.every((f) => f.played) && !stageComplete(fixtures)) {
+      logError("cups", `save ${saveId}: ${slug} round ${round} finished with a level, undecided tie`, {
+        fixtureIds: fixtures.filter((f) => f.result && f.result.home === f.result.away).map((f) => f.id),
+      });
+    }
+    const previous = twoLeg ? (await service.getRound(saveId, slug, stage.rounds![0]!))?.fixtures : undefined;
+    const next = drawNextBrazilStage(meta, round, fixtures, `${saveId}:${meta.year}:${meta.cup!.country}`, previous);
+    if (next) {
+      meta = next.meta;
+      for (const r of next.rounds) await service.writeRound(saveId, slug, r.round, r);
+      await service.writeLeagueMeta(saveId, meta);
+      // The draw news names the first (or only) round of the new stage.
+      changes.push({ slug, drawnRound: next.rounds[0]!.round });
+      continue;
+    }
+    const champ = brazilCupChampion(meta, fixtures);
+    if (champ && meta.cup!.championId !== champ) {
+      meta = { ...meta, cup: { ...meta.cup!, championId: champ } };
+      await service.writeLeagueMeta(saveId, meta);
+      changes.push({ slug, championId: champ });
     }
   }
   return changes;
