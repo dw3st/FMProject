@@ -377,3 +377,9 @@ Spec `docs/superpowers/specs/2026-12-11-brazil-calendar-estaduais-design.md` (en
 - **Prêmio:** só o campeão, `SUPERCUP_PRIZE_SHARE` (0,02) × a TV média da Série A (`supercupPrize`); o vice não recebe. Título `cup:cup_super_brazil` (títulos pendentes), 20 pontos de técnico × o peso do país (`MANAGERS.POINTS.SUPERCUP`, `supercupPoints`).
 - Nome: "Supercopa do Brasil" (`competitionName`).
 - Teste: `bun test src/Domain/cups/supercup.test.ts src/backend/supercup.advanceDay.test.ts`.
+
+## Estaduais (12.63)
+
+Os 27 estaduais (`est_<uf>`, `kind: "state"`) moram em `leagues/` como uma copa (fora de `activeLeagues`, sem
+`standings.json`), com primeira fase em tabela ou grupos e semifinal e final em ida e volta; o título entra como
+`cup:est_<uf>`. Ver `.claude/rules/game/estaduais.md`.
