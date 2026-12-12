@@ -235,6 +235,12 @@ dia). Cada fase VENCIDA paga uma fração da base:
 |---|---|---|---|---|---|---|---|
 | Fração | 0,3% | 0,5% | 0,8% | 1,1% | 1,5% | 2,0% | 4,0% |
 
+Valores reais (12.62.3, `CUP_COUNTRY_MULT`): Inglaterra × 0,37, Espanha × 0,15, Alemanha × 1,2 sobre
+todas as fases e o vice; os demais países sem multiplicador. **Copa do Brasil** (`BRAZIL_CUP_PRIZE`, valores
+fixos da CBF 2025 a R$ 6,2 por euro, sem olhar a TV): vencer a 1ª fase €0,17M, 2ª €0,25M, 3ª €0,37M,
+4ª €0,45M, 5ª (`r32`) €0,59M, oitavas €0,76M, quartas €1,6M, semifinal nada (a final paga), campeão
+€12,4M, vice €5,3M. A Supercopa segue 2% da TV média.
+
 O campeão recebe só o valor de campeão pela final, não vice + campeão. Aplicado no mesmo dia em que
 `advanceCupStages` decide a fase, via `awardClubPrize` (jogador → extrato `prize`; IA →
 `aiBudgetWithPrize`).
@@ -243,13 +249,15 @@ O campeão recebe só o valor de campeão pela final, não vice + campeão. Apli
 
 | | Champions | Europa League | Libertadores | Sul-Americana |
 |---|---|---|---|---|
-| Participação (grupos) | €15M | €4M | €3M | €1M |
-| Vitória / empate nos grupos | €2,8M / €0,9M | €0,6M / €0,2M | €0,3M / €0,1M | €0,1M / €0,05M |
-| Classificação às oitavas | €9M | €1,2M | €1,2M | €0,5M |
-| Quartas | €10M | €1,8M | €1,7M | €0,6M |
-| Semifinal | €12M | €2,8M | €2,3M | €0,8M |
-| Final | €15M | €4,5M | €5M | €1,5M |
-| Título | +€4M | +€4M | +€17M | +€5M |
+| Participação (grupos) | €18,6M | €4,3M | €3M | €0,9M |
+| Vitória / empate nos grupos | €2,1M / €0,7M | €0,45M / €0,15M | €0,3M / €0,1M | €0,25M / €0,1M |
+| Classificação às oitavas | €11M | €1,75M | €1,2M | €0,55M |
+| Quartas | €12,5M | €2,5M | €1,7M | €0,65M |
+| Semifinal | €15M | €4,5M | €2,3M | €0,75M |
+| Final | €18,5M | €7M | €6,3M | €1,8M |
+| Título | +€6,5M | +€6M | +€15,3M | +€4,1M |
+
+Valores reais (12.62.3): UEFA 2025/26 e Conmebol 2025 (US$ a ~0,9 por euro).
 
 - **Participação:** paga na primeira rodada de grupos JOGADA (não na geração — senão pagaria antes
   do start kit substituir a competição).

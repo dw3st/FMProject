@@ -1551,7 +1551,7 @@ export async function advanceOneDay(
         }
 
         const supercup = isSupercupSlug(cSlug);
-        const winnerPrize = supercup ? supercupPrize(base) : cupStagePrize(base, stage);
+        const winnerPrize = supercup ? supercupPrize(base) : cupStagePrize(base, stage, cupMeta.cup.country);
         const paidToWinner = await awardClubPrize(winnerId, winnerPrize, `${label} · ${stage}`, { competition: cSlug, stage });
         if (paidToWinner > 0) cupPrizeAwardedTo.set(winnerId, (cupPrizeAwardedTo.get(winnerId) ?? 0) + paidToWinner);
 
@@ -1571,7 +1571,7 @@ export async function advanceOneDay(
             squadId: winnerId,
             points: (supercup ? supercupPoints : cupPoints)(await managerTracker.weightOf(cupMeta.cup.country, seasonLabel(cupMeta.year, cupMeta.start, cupMeta.end))),
           });
-          const loserPrize = supercup ? 0 : cupRunnerUpPrize(base);
+          const loserPrize = supercup ? 0 : cupRunnerUpPrize(base, cupMeta.cup.country);
           const paidToLoser = await awardClubPrize(loserId, loserPrize, `${label} · runner-up`, { competition: cSlug, stage: "runner_up" });
           if (paidToLoser > 0) cupPrizeAwardedTo.set(loserId, (cupPrizeAwardedTo.get(loserId) ?? 0) + paidToLoser);
         }

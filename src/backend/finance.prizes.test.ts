@@ -251,7 +251,7 @@ describe("finance prizes — national cup (FA Cup stage 1)", () => {
     const countryOf = countryByLeague(catalog);
     const pyramids = await getPyramids();
     const base = await cupPrizeBase(saveService, saveId, "England", index, countryOf, pyramids);
-    const expectedPrize = cupStagePrize(base, stage0.name);
+    const expectedPrize = cupStagePrize(base, stage0.name, "England");
     expect(expectedPrize).toBeGreaterThan(0);
 
     const leagueMeta = await saveService.getLeagueMeta(saveId, meta.leagueSlug);
@@ -340,8 +340,8 @@ describe("finance prizes — national cup runner-up (FA Cup final)", () => {
     const countryOf = countryByLeague(catalog);
     const pyramids = await getPyramids();
     const base = await cupPrizeBase(saveService, saveId, "England", index, countryOf, pyramids);
-    const championPrize = cupStagePrize(base, "final");
-    const runnerUpPrize = cupRunnerUpPrize(base);
+    const championPrize = cupStagePrize(base, "final", "England");
+    const runnerUpPrize = cupRunnerUpPrize(base, "England");
     expect(runnerUpPrize).toBeGreaterThan(0);
     expect(championPrize).toBeGreaterThan(runnerUpPrize);
 

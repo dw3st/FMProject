@@ -31,6 +31,14 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.62.3",
+    date: "2026-12-12",
+    items: [],
+    fixes: [
+      { tab: "finances", pt: "Prêmios das competições com valores reais: a Copa do Brasil paga o que a CBF paga (R$ 77 milhões ao campeão), Champions e Liga Europa seguem a tabela atual da UEFA, a Sul-Americana a da Conmebol, e as copas da Inglaterra, Espanha e Alemanha ficaram mais perto do que pagam de verdade.", en: "Competition prize money now follows real figures: the Copa do Brasil pays what the CBF pays, the Champions League and Europa League follow UEFA's current table, the Sudamericana CONMEBOL's, and the English, Spanish and German cups are closer to what they really pay." },
+    ],
+  },
+  {
     version: "12.62.2",
     date: "2026-12-12",
     items: [],
