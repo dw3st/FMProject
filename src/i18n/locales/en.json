@@ -3894,7 +3894,9 @@
     "secondHalfStarting": "Second half starting soon…",
     "extraTimeStarting": "Extra time starting soon…",
     "matchOver": "Match over",
-    "penaltiesScore": "Penalties {{a}}–{{b}}"
+    "penaltiesScore": "Penalties {{a}}–{{b}}",
+    "penaltiesLabel": "Penalties",
+    "afterPenalties": "Decided on penalties"
   },
   "goalOverlay": {
     "goal": "GOAL!",

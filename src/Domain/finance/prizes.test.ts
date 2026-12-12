@@ -52,29 +52,43 @@ describe("cupStagePrize / cupRunnerUpPrize", () => {
   test("runner-up gets the runner-up value", () => {
     expect(cupRunnerUpPrize(base)).toBe(1_000_000); // 50M * 0.02
   });
+
+  test("England, Spain and Germany scale the generic share; other countries do not", () => {
+    expect(cupStagePrize(base, "final", "England")).toBe(740_000); // 2M * 0.37
+    expect(cupStagePrize(base, "final", "Spain")).toBe(300_000);
+    expect(cupRunnerUpPrize(base, "Germany")).toBe(1_200_000);
+    expect(cupStagePrize(base, "final", "Italy")).toBe(2_000_000);
+  });
+
+  test("Copa do Brasil pays the real CBF values, whatever the TV base", () => {
+    expect(cupStagePrize(1, "final", "Brazil")).toBe(12.4e6);
+    expect(cupRunnerUpPrize(1, "Brazil")).toBe(5.3e6);
+    expect(cupStagePrize(1, "qf", "Brazil")).toBe(1.6e6);
+    expect(cupStagePrize(1, "sf", "Brazil")).toBe(0);
+  });
 });
 
 describe("continentalPrize", () => {
   test("ucl values per event kind", () => {
-    expect(continentalPrize("ucl", "participation")).toBe(15e6);
-    expect(continentalPrize("ucl", "groupWin")).toBe(2.8e6);
-    expect(continentalPrize("ucl", "groupDraw")).toBe(0.9e6);
-    expect(continentalPrize("ucl", "r16")).toBe(9e6);
-    expect(continentalPrize("ucl", "qf")).toBe(10e6);
-    expect(continentalPrize("ucl", "sf")).toBe(12e6);
-    expect(continentalPrize("ucl", "final")).toBe(15e6);
-    expect(continentalPrize("ucl", "title")).toBe(4e6);
+    expect(continentalPrize("ucl", "participation")).toBe(18.6e6);
+    expect(continentalPrize("ucl", "groupWin")).toBe(2.1e6);
+    expect(continentalPrize("ucl", "groupDraw")).toBe(0.7e6);
+    expect(continentalPrize("ucl", "r16")).toBe(11e6);
+    expect(continentalPrize("ucl", "qf")).toBe(12.5e6);
+    expect(continentalPrize("ucl", "sf")).toBe(15e6);
+    expect(continentalPrize("ucl", "final")).toBe(18.5e6);
+    expect(continentalPrize("ucl", "title")).toBe(6.5e6);
   });
 
   test("uel values per event kind", () => {
-    expect(continentalPrize("uel", "participation")).toBe(4e6);
-    expect(continentalPrize("uel", "groupWin")).toBe(0.6e6);
-    expect(continentalPrize("uel", "groupDraw")).toBe(0.2e6);
-    expect(continentalPrize("uel", "r16")).toBe(1.2e6);
-    expect(continentalPrize("uel", "qf")).toBe(1.8e6);
-    expect(continentalPrize("uel", "sf")).toBe(2.8e6);
-    expect(continentalPrize("uel", "final")).toBe(4.5e6);
-    expect(continentalPrize("uel", "title")).toBe(4e6);
+    expect(continentalPrize("uel", "participation")).toBe(4.3e6);
+    expect(continentalPrize("uel", "groupWin")).toBe(0.45e6);
+    expect(continentalPrize("uel", "groupDraw")).toBe(0.15e6);
+    expect(continentalPrize("uel", "r16")).toBe(1.75e6);
+    expect(continentalPrize("uel", "qf")).toBe(2.5e6);
+    expect(continentalPrize("uel", "sf")).toBe(4.5e6);
+    expect(continentalPrize("uel", "final")).toBe(7e6);
+    expect(continentalPrize("uel", "title")).toBe(6e6);
   });
 
   test("lib values per event kind", () => {
@@ -84,19 +98,19 @@ describe("continentalPrize", () => {
     expect(continentalPrize("lib", "r16")).toBe(1.2e6);
     expect(continentalPrize("lib", "qf")).toBe(1.7e6);
     expect(continentalPrize("lib", "sf")).toBe(2.3e6);
-    expect(continentalPrize("lib", "final")).toBe(5e6);
-    expect(continentalPrize("lib", "title")).toBe(17e6);
+    expect(continentalPrize("lib", "final")).toBe(6.3e6);
+    expect(continentalPrize("lib", "title")).toBe(15.3e6);
   });
 
   test("sud values per event kind", () => {
-    expect(continentalPrize("sud", "participation")).toBe(1e6);
-    expect(continentalPrize("sud", "groupWin")).toBe(0.1e6);
-    expect(continentalPrize("sud", "groupDraw")).toBe(0.05e6);
-    expect(continentalPrize("sud", "r16")).toBe(0.5e6);
-    expect(continentalPrize("sud", "qf")).toBe(0.6e6);
-    expect(continentalPrize("sud", "sf")).toBe(0.8e6);
-    expect(continentalPrize("sud", "final")).toBe(1.5e6);
-    expect(continentalPrize("sud", "title")).toBe(5e6);
+    expect(continentalPrize("sud", "participation")).toBe(0.9e6);
+    expect(continentalPrize("sud", "groupWin")).toBe(0.25e6);
+    expect(continentalPrize("sud", "groupDraw")).toBe(0.1e6);
+    expect(continentalPrize("sud", "r16")).toBe(0.55e6);
+    expect(continentalPrize("sud", "qf")).toBe(0.65e6);
+    expect(continentalPrize("sud", "sf")).toBe(0.75e6);
+    expect(continentalPrize("sud", "final")).toBe(1.8e6);
+    expect(continentalPrize("sud", "title")).toBe(4.1e6);
   });
 });
 

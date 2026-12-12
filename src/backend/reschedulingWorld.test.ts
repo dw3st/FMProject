@@ -94,6 +94,35 @@ describe("rescheduleFixtureConflicts", () => {
   });
 });
 
+describe("rescheduleFixtureConflicts with the Intercontinental Cup", () => {
+  test("a league game next to an Intercontinental game whose sides are not known yet moves", async () => {
+    const icc = {
+      ...leagueMeta("icc"), kind: "intercontinental",
+      intercontinental: {
+        year: 2027, countryOf: {}, championId: null, pastYears: [],
+        entrants: { UEFA: { clubId: "E", source: "ucl" }, CONMEBOL: { clubId: "A", source: "lib" }, AFC: { clubId: null, source: null }, CAF: { clubId: null, source: null }, CONCACAF: { clubId: "N", source: null }, OFC: { clubId: null, source: null } },
+        matches: [
+          { n: 3, name: "americas", round: 3, date: "2027-10-02", home: "N", away: "A", done: false, winner: null },
+          { n: 4, name: "challenger", round: 4, date: "2027-10-06", done: false, winner: null },
+          { n: 5, name: "final", round: 5, date: "2027-10-09", done: false, winner: null },
+        ],
+      },
+    } as unknown as LeagueSeasonMeta;
+    const mem = memoryService({
+      metas: { lg: leagueMeta("lg"), icc },
+      rounds: {
+        lg: [{ leagueSlug: "lg", round: 1, fixtures: [fx("l1", "lg", 1, "2027-10-05", "A", "B")] }],
+        icc: [{ leagueSlug: "icc", round: 3, fixtures: [fx("i3", "icc", 3, "2027-10-02", "N", "A")] }],
+      },
+    });
+    const r = await rescheduleFixtureConflicts({ service: mem.service, saveId: "s", minDate: "2027-09-01", catalog });
+    expect(r.moves.map((m) => m.fixtureId)).toEqual(["l1"]);
+    const moved = mem.rounds.get("lg:1")!.fixtures[0]!;
+    for (const d of ["2027-10-01", "2027-10-02", "2027-10-03", "2027-10-05", "2027-10-06", "2027-10-07", "2027-10-08", "2027-10-09", "2027-10-10"]) expect(moved.date).not.toBe(d);
+    expect(mem.writes.some((w) => w.startsWith("icc"))).toBe(false);
+  });
+});
+
 describe("drawnLeaguesOf", () => {
   test("leagues of the clubs of a drawn cup round and of drawn continental ties", async () => {
     const mem = memoryService({

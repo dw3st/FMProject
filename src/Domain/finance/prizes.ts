@@ -1,6 +1,6 @@
 import type { CupStageName, ContinentalSlug, ContinentalStageName } from "@/types/calendarTypes";
 import type { ContinentalEvent } from "@/Domain/continental/continentalProgress";
-import { AI_PRIZE_SHARE, CONTINENTAL_PRIZE, CUP_RUNNER_UP_SHARE, CUP_STAGE_SHARE, LEAGUE_PRIZE, SUPERCUP_PRIZE_SHARE } from "@/Domain/finance/prizeConfig";
+import { AI_PRIZE_SHARE, BRAZIL_CUP_PRIZE, CONTINENTAL_PRIZE, CUP_COUNTRY_MULT, CUP_RUNNER_UP_SHARE, CUP_STAGE_SHARE, LEAGUE_PRIZE, SUPERCUP_PRIZE_SHARE } from "@/Domain/finance/prizeConfig";
 import { AI_FINANCE_CONFIG } from "@/Domain/aiFinance/aiFinanceConfig";
 
 /**
@@ -18,13 +18,19 @@ export function leaguePrize(broadcasting: number, position: number, n: number): 
 }
 
 /** Cup: prize for winning `stage` (final = champion — the champion is paid this, not runner-up + champion). */
-export function cupStagePrize(tier1MeanBroadcasting: number, stage: CupStageName): number {
-  return Math.round(tier1MeanBroadcasting * CUP_STAGE_SHARE[stage]);
+export function cupStagePrize(tier1MeanBroadcasting: number, stage: CupStageName, country?: string): number {
+  if (country === "Brazil") return BRAZIL_CUP_PRIZE.stages[stage] ?? 0;
+  return Math.round(tier1MeanBroadcasting * CUP_STAGE_SHARE[stage] * cupMult(country));
+}
+
+function cupMult(country: string | undefined): number {
+  return country ? CUP_COUNTRY_MULT[country] ?? 1 : 1;
 }
 
 /** Cup: prize for losing the final (runner-up). */
-export function cupRunnerUpPrize(tier1MeanBroadcasting: number): number {
-  return Math.round(tier1MeanBroadcasting * CUP_RUNNER_UP_SHARE);
+export function cupRunnerUpPrize(tier1MeanBroadcasting: number, country?: string): number {
+  if (country === "Brazil") return BRAZIL_CUP_PRIZE.runnerUp;
+  return Math.round(tier1MeanBroadcasting * CUP_RUNNER_UP_SHARE * cupMult(country));
 }
 
 /** Supercopa do Brasil: the winner's prize (the loser gets nothing). */

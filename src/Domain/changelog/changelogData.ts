@@ -32,13 +32,30 @@ export interface ChangelogEntry {
 export const changelog: ChangelogEntry[] = [
   {
     version: "12.63",
-    date: "2026-12-11",
+    date: "2026-12-12",
     time: "20:13",
     items: [
       { tab: "leagues", pt: "Campeonatos estaduais: 27 estaduais de janeiro a março, nos fins de semana, com os clubes das quatro séries e os clubes menores de cada estado. Primeira fase em tabela ou em dois grupos, depois semifinal e final em ida e volta.", en: "State championships: 27 of them from January to March, on weekends, with the clubs of the four séries and the smaller clubs of each state. A first phase in one table or two groups, then two-legged semi-finals and final." },
       { tab: "leagues", pt: "Nova aba Estadual em Ligas, nas ligas do Brasil: escolha o estado e veja a tabela, os grupos, as semifinais e a final.", en: "New Estadual tab in Leagues, for the Brazilian leagues: pick a state and see the table, the groups, the semi-finals and the final." },
       { tab: "leagues", pt: "Abaixo da Série D, 120 clubes dos estaduais: todo ano 32 caem da Série D e 32 sobem, os melhores de cada estadual.", en: "Below Série D, 120 clubs from the state championships: every year 32 go down from Série D and 32 come up, the best of each state championship." },
       { tab: "club", pt: "Ganhar o estadual vale título, prêmio em dinheiro e agrada a diretoria e a torcida.", en: "Winning the state championship counts as a title, pays prize money and pleases the board and the fans." },
+    ],
+  },
+  {
+    version: "12.62.3",
+    date: "2026-12-12",
+    items: [],
+    fixes: [
+      { tab: "finances", pt: "Prêmios das competições com valores reais: a Copa do Brasil paga o que a CBF paga (R$ 77 milhões ao campeão), Champions e Liga Europa seguem a tabela atual da UEFA, a Sul-Americana a da Conmebol, e as copas da Inglaterra, Espanha e Alemanha ficaram mais perto do que pagam de verdade.", en: "Competition prize money now follows real figures: the Copa do Brasil pays what the CBF pays, the Champions League and Europa League follow UEFA's current table, the Sudamericana CONMEBOL's, and the English, Spanish and German cups are closer to what they really pay." },
+    ],
+  },
+  {
+    version: "12.62.2",
+    date: "2026-12-12",
+    items: [],
+    fixes: [
+      { tab: "leagues", pt: "Um jogo de liga remarcado não cai mais na véspera de um jogo do Intercontinental que o clube ainda vai disputar.", en: "A rescheduled league game no longer lands the day before an Intercontinental Cup game the club still has to play." },
+      { tab: "match", pt: "Disputa de pênaltis mais calma: mais tempo entre as cobranças, e o placar final (com o resultado dos pênaltis em destaque) fica mais tempo na tela, em qualquer velocidade.", en: "Calmer penalty shootouts: more time between kicks, and the final score (with the shootout result shown large) stays longer on screen, at any speed." },
     ],
   },
   {
