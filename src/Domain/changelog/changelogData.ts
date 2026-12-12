@@ -31,6 +31,14 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.62.2",
+    date: "2026-12-11",
+    items: [],
+    fixes: [
+      { tab: "match", pt: "Disputa de pênaltis mais calma: mais tempo entre as cobranças, e o placar final (com o resultado dos pênaltis em destaque) fica mais tempo na tela, em qualquer velocidade.", en: "Calmer penalty shootouts: more time between kicks, and the final score (with the shootout result shown large) stays longer on screen, at any speed." },
+    ],
+  },
+  {
     version: "12.62.1",
     date: "2026-12-11",
     items: [],

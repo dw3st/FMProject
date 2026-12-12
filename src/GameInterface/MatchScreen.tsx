@@ -18,7 +18,7 @@ import { otherSide } from "@/GameInterface/H2H/h2hState";
 import type { H2HCommand, H2HSpeed } from "@/types/h2hTypes";
 import { H2H } from "@/Domain/h2h/h2hConfig";
 import { applyLiveSideConfigs, buildLiveMatchState, eligibleLivePlayers } from "@/Domain/match/liveMatchSetup";
-import { overlayDismissDelayMs } from "@/GameInterface/matchOverlayTiming";
+import { fullTimeDelayMs } from "@/GameInterface/matchOverlayTiming";
 import { gameBus, type GameEvents } from "@/GameEngine/Infrastructure/EventBus";
 import { WATCH, WATCH_EVENTS } from "@/Domain/watch/watchConfig";
 import { wireState } from "@/Domain/match/wireState";
@@ -62,19 +62,6 @@ import type { PitchLighting, PitchOfficials, PitchPerf, PitchStadium } from "@/G
 import type { MatchWeather } from "@/Domain/matchday/matchConditions";
 import type { StadiumSun } from "@/Domain/matchday/stadiumSun";
 
-/**
- * Base (1x) real-time delay before navigating to the result screen after full time. Scaled down
- * by the live match speed via `overlayDismissDelayMs` at the point it's used — see that module for
- * why: at 2x/4x this must run faster, or the overlay/navigation lags behind the (speed-scaled)
- * match ending underneath it.
- *
- * Half-time and extra-time-break do NOT use a real-time delay at all — see the `halfTime` /
- * `extraTimeStart` gameBus handlers and the `matchPhase`-driven dismissal effect below: those
- * overlays are dismissed the moment the engine itself leaves the corresponding phase
- * (`halfTime` → `secondHalf`, `extraTimeBreak` → `extraTimeFirst`), so they always resume exactly
- * when play actually resumes, however the match is paused or its speed is changed while showing.
- */
-const MATCH_END_TO_RESULT_MS = 3500;
 /** 1x / 2x / 4x — live match speed group (spec §4). */
 const GAME_SPEEDS = MATCH_SPEEDS;
 import { aiFamiliarity, squadFamiliarityLevels } from "@/Domain/familiarity/familiarity";
@@ -947,7 +934,7 @@ export function MatchScreen() {
     const date = h2h.room?.date ?? matchFixture?.date;
     const id = setTimeout(() => {
       navigate(date ? `/match-result?date=${encodeURIComponent(date)}&pending=1` : "/match-result?pending=1");
-    }, MATCH_END_TO_RESULT_MS);
+    }, fullTimeDelayMs(!!gameStateRef.current?.shootout));
     return () => clearTimeout(id);
   }, [h2h.done]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -1529,10 +1516,10 @@ export function MatchScreen() {
 
       // matchEnd freezes the engine (tickState no-ops forever in this phase — see
       // gameState.ts), so there's no engine countdown left to read for the progress bar.
-      // Drive it from a rAF loop timed against the same speed-scaled delay used below to
+      // Drive it from a rAF loop timed against the same real-time delay used below to
       // schedule the navigation, so the bar reaches 100% exactly when the overlay/navigation
       // fires, at every speed.
-      const delayMs = overlayDismissDelayMs(MATCH_END_TO_RESULT_MS, gameSpeedRef.current);
+      const delayMs = fullTimeDelayMs(!!gameStateRef.current?.shootout);
       if (matchEndAnimRef.current != null) cancelAnimationFrame(matchEndAnimRef.current);
       const startedAt = performance.now();
       const tickProgress = () => {
