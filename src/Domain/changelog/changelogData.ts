@@ -32,9 +32,10 @@ export interface ChangelogEntry {
 export const changelog: ChangelogEntry[] = [
   {
     version: "12.62.2",
-    date: "2026-12-11",
+    date: "2026-12-12",
     items: [],
     fixes: [
+      { tab: "leagues", pt: "Um jogo de liga remarcado não cai mais na véspera de um jogo do Intercontinental que o clube ainda vai disputar.", en: "A rescheduled league game no longer lands the day before an Intercontinental Cup game the club still has to play." },
       { tab: "match", pt: "Disputa de pênaltis mais calma: mais tempo entre as cobranças, e o placar final (com o resultado dos pênaltis em destaque) fica mais tempo na tela, em qualquer velocidade.", en: "Calmer penalty shootouts: more time between kicks, and the final score (with the shootout result shown large) stays longer on screen, at any speed." },
     ],
   },
