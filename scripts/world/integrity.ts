@@ -24,7 +24,8 @@ function assertNoHtmlEntity(where: string, value: string | null | undefined): vo
 
 export interface IntegrityInput {
   leagueData: IntegrityLeague[];
-  schedules: Array<{ slug: string }>;
+  /** `format: "pool"` = a bank of clubs with no games: it has no zones (no table). */
+  schedules: Array<{ slug: string; format?: string }>;
   countries: Record<string, Record<string, unknown>>;
   pyramids: Pyramids;
   squadsDir: string;
@@ -81,7 +82,9 @@ export function checkWorldIntegrity(w: IntegrityInput): { squads: number; player
     if (lastTop >= firstBottom)
       throw new Error(`integrity: ${l.slug} top zones reach ${lastTop} but bottom zones start at ${firstBottom} (${clubs} clubs)`);
 
-    const g = pyramidGroupOf(w.pyramids, l.slug);
+    const isPool = w.schedules.some((s) => s.slug === l.slug && s.format === "pool");
+    if (isPool && zones.length > 0) throw new Error(`integrity: pool league ${l.slug} has zones`);
+    const g = isPool ? undefined : pyramidGroupOf(w.pyramids, l.slug);
     const prom = zones.filter((z) => z.id === "prom");
     const rel = zones.filter((z) => z.id === "rel");
     if (g) {

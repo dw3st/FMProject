@@ -1,0 +1,971 @@
+{
+  "id": "br_centro_oeste",
+  "slug": "br_centro_oeste",
+  "name": "Centro Oeste",
+  "shortName": "CEN",
+  "colors": [
+    "#0000CC",
+    "#FFFFFF"
+  ],
+  "code": "CEN",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Jaime Guerra",
+    "city": "Senador Canedo",
+    "capacity": 4000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_centro_oeste_coach",
+    "name": "R. Lucio",
+    "age": 45,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_centro_oeste_p1",
+      "name": "K. Ricardo",
+      "fullName": "K. Ricardo",
+      "age": 31,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.8,
+        "flair": 0.1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p2",
+      "name": "D. Medeiros",
+      "fullName": "D. Medeiros",
+      "age": 18,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.4,
+        "jump": 0.9,
+        "decisions": 0,
+        "composure": 0,
+        "flair": 0.4,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p3",
+      "name": "K. Papagaio",
+      "fullName": "K. Papagaio",
+      "age": 29,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.4,
+        "jump": 0.9,
+        "decisions": 0.5,
+        "composure": 1.2,
+        "flair": 0,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p4",
+      "name": "D. Nunes",
+      "fullName": "D. Nunes",
+      "age": 29,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.3,
+        "acceleration": 0.4,
+        "tackling": 1,
+        "pressing": 1.1,
+        "stamina": 0,
+        "heading": 1.1,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p5",
+      "name": "N. Alexsander",
+      "fullName": "N. Alexsander",
+      "age": 24,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.9,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.2,
+        "acceleration": 1.1,
+        "tackling": 1.5,
+        "pressing": 2.2,
+        "stamina": 0.2,
+        "heading": 0.4,
+        "strength": 2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 0.8,
+        "flair": 0.2,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p6",
+      "name": "R. Vieira",
+      "fullName": "R. Vieira",
+      "age": 26,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.2,
+        "acceleration": 0.2,
+        "tackling": 0.5,
+        "pressing": 0.1,
+        "stamina": 0.6,
+        "heading": 0.3,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.3,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p7",
+      "name": "R. Ferrari",
+      "fullName": "R. Ferrari",
+      "age": 21,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.6,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.6,
+        "acceleration": 0.8,
+        "tackling": 0.8,
+        "pressing": 0.8,
+        "stamina": 0,
+        "heading": 1.1,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.9,
+        "flair": 0.7,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p8",
+      "name": "W. Arcanjo",
+      "fullName": "W. Arcanjo",
+      "age": 26,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.1,
+        "finishing": 0.9,
+        "dribbling": 0.9,
+        "speed": 1.3,
+        "acceleration": 1.3,
+        "tackling": 0.8,
+        "pressing": 1.2,
+        "stamina": 0.9,
+        "heading": 0.6,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.4,
+        "flair": 0.8,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p9",
+      "name": "G. Nestor",
+      "fullName": "G. Nestor",
+      "age": 23,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 0.9,
+        "acceleration": 1.1,
+        "tackling": 0.8,
+        "pressing": 0.8,
+        "stamina": 1.4,
+        "heading": 0.3,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.2,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p10",
+      "name": "E. Matos",
+      "fullName": "E. Matos",
+      "age": 18,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 1.2,
+        "tackling": 0.9,
+        "pressing": 0.4,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.3,
+        "flair": 0.2,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p11",
+      "name": "M. Mendonça",
+      "fullName": "M. Mendonça",
+      "age": 33,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.3,
+        "acceleration": 0,
+        "tackling": 0.9,
+        "pressing": 0.5,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p12",
+      "name": "G. Meirelles",
+      "fullName": "G. Meirelles",
+      "age": 30,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 1.1,
+        "finishing": 0.5,
+        "dribbling": 0.2,
+        "speed": 1,
+        "acceleration": 0.6,
+        "tackling": 1.4,
+        "pressing": 2,
+        "stamina": 1.4,
+        "heading": 0.1,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.7,
+        "flair": 0.6,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p13",
+      "name": "P. Alysson",
+      "fullName": "P. Alysson",
+      "age": 29,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1.4,
+        "finishing": 0,
+        "dribbling": 1.2,
+        "speed": 0.7,
+        "acceleration": 1.8,
+        "tackling": 0.5,
+        "pressing": 1.1,
+        "stamina": 0.4,
+        "heading": 1.5,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 2.3,
+        "flair": 1.9,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p14",
+      "name": "P. Adson",
+      "fullName": "P. Adson",
+      "age": 27,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 1.1,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 0.9,
+        "acceleration": 1.4,
+        "tackling": 1,
+        "pressing": 1.1,
+        "stamina": 1.5,
+        "heading": 0.2,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.4,
+        "flair": 0.7,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p15",
+      "name": "D. Coronado",
+      "fullName": "D. Coronado",
+      "age": 31,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.6,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 1.4,
+        "acceleration": 1.4,
+        "tackling": 0.8,
+        "pressing": 0.4,
+        "stamina": 0.9,
+        "heading": 0.5,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 1.9,
+        "flair": 0,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p16",
+      "name": "J. José",
+      "fullName": "J. José",
+      "age": 28,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.2,
+        "acceleration": 1.6,
+        "tackling": 0.4,
+        "pressing": 1.4,
+        "stamina": 0.9,
+        "heading": 1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.9,
+        "flair": 0.5,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p17",
+      "name": "A. Silva",
+      "fullName": "A. Silva",
+      "age": 33,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 1.3,
+        "finishing": 1.5,
+        "dribbling": 0.9,
+        "speed": 0.5,
+        "acceleration": 0.2,
+        "tackling": 0.1,
+        "pressing": 0,
+        "stamina": 0.2,
+        "heading": 0.7,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.3,
+        "composure": 1.8,
+        "flair": 1,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p18",
+      "name": "W. Hayner",
+      "fullName": "W. Hayner",
+      "age": 31,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.3,
+        "finishing": 0.7,
+        "dribbling": 1,
+        "speed": 1.4,
+        "acceleration": 1.8,
+        "tackling": 0.1,
+        "pressing": 0,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.2,
+        "composure": 1.6,
+        "flair": 0.7,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p19",
+      "name": "G. Andre",
+      "fullName": "G. Andre",
+      "age": 25,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0.2,
+        "dribbling": 1.3,
+        "speed": 0.9,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.6,
+        "heading": 0.1,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 0.5,
+        "flair": 0.8,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p20",
+      "name": "V. Sabino",
+      "fullName": "V. Sabino",
+      "age": 25,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.1,
+        "dribbling": 0,
+        "speed": 0.5,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 0,
+        "heading": 1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 1.2,
+        "flair": 1.1,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p21",
+      "name": "B. Gianezini",
+      "fullName": "B. Gianezini",
+      "age": 25,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.2,
+        "dribbling": 0,
+        "speed": 0.2,
+        "acceleration": 0.2,
+        "tackling": 0,
+        "pressing": 0.9,
+        "stamina": 0,
+        "heading": 0.2,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p22",
+      "name": "H. Souto",
+      "fullName": "H. Souto",
+      "age": 25,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1,
+        "finishing": 1.8,
+        "dribbling": 0.9,
+        "speed": 1.7,
+        "acceleration": 0.7,
+        "tackling": 0.4,
+        "pressing": 1.1,
+        "stamina": 1.5,
+        "heading": 1.1,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 1,
+        "flair": 0.5,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p23",
+      "name": "G. Jonny",
+      "fullName": "G. Jonny",
+      "age": 30,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0,
+        "finishing": 0.3,
+        "dribbling": 0.8,
+        "speed": 1,
+        "acceleration": 1.5,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.2,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.9,
+        "flair": 1.1,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p24",
+      "name": "L. Caju",
+      "fullName": "L. Caju",
+      "age": 29,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1,
+        "acceleration": 1.2,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 1.6,
+        "flair": 0,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p25",
+      "name": "B. Railan",
+      "fullName": "B. Railan",
+      "age": 26,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.3,
+        "dribbling": 0.1,
+        "speed": 0.4,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.4,
+        "flair": 0.3,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_centro_oeste_p26",
+      "name": "K. Lucas",
+      "fullName": "K. Lucas",
+      "age": 34,
+      "squadId": "br_centro_oeste",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.7,
+        "flair": 0.4,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

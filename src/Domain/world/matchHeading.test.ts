@@ -32,3 +32,14 @@ describe("matchHeading (league phase, 12.13)", () => {
       .toBe("continental.stage.playoff · continental.leg2 • UCL");
   });
 });
+
+describe("matchHeading (estaduais)", () => {
+  test("first phase shows the round, knockouts the stage and leg from the tie id", () => {
+    expect(matchHeading({ fixture: { competition: "est_sp", round: 3 }, competition: "Campeonato Paulista" }, t))
+      .toBe('estaduais.round:{"round":3} • Campeonato Paulista');
+    expect(matchHeading({ fixture: { competition: "est_sp", round: 8, leg: 1, tieId: "est_sp_2027_sf_2" }, competition: "Campeonato Paulista" }, t))
+      .toBe("estaduais.stage.sf · estaduais.leg1 • Campeonato Paulista");
+    expect(matchHeading({ fixture: { competition: "est_sp", round: 11, leg: 2, tieId: "est_sp_2027_final_1" }, competition: "Campeonato Paulista" }, t))
+      .toBe("estaduais.stage.final · estaduais.leg2 • Campeonato Paulista");
+  });
+});

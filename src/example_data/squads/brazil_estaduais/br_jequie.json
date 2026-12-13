@@ -1,0 +1,971 @@
+{
+  "id": "br_jequie",
+  "slug": "br_jequie",
+  "name": "Jequié",
+  "shortName": "JEQ",
+  "colors": [
+    "#1E4FA8",
+    "#F2C500"
+  ],
+  "code": "JEQ",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Waldomiro Borges",
+    "city": "Jequié",
+    "capacity": 5000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_jequie_coach",
+    "name": "K. Dodô",
+    "age": 58,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_jequie_p1",
+      "name": "O. Loiola",
+      "fullName": "O. Loiola",
+      "age": 21,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 0.1,
+        "decisions": 0,
+        "composure": 0.5,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p2",
+      "name": "R. Rayan",
+      "fullName": "R. Rayan",
+      "age": 31,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.7,
+        "jump": 0.1,
+        "decisions": 1.2,
+        "composure": 0.9,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p3",
+      "name": "R. Gabriel",
+      "fullName": "R. Gabriel",
+      "age": 34,
+      "squadId": "br_jequie",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.2,
+        "jump": 1.5,
+        "decisions": 0.7,
+        "composure": 1.4,
+        "flair": 0.8,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p4",
+      "name": "O. Mancini",
+      "fullName": "O. Mancini",
+      "age": 26,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.4,
+        "finishing": 0.1,
+        "dribbling": 0,
+        "speed": 0.3,
+        "acceleration": 1.1,
+        "tackling": 0.6,
+        "pressing": 0.8,
+        "stamina": 1.7,
+        "heading": 1.7,
+        "strength": 1.3,
+        "reflex": 0.1,
+        "jump": 0.1,
+        "decisions": 1.3,
+        "composure": 2.5,
+        "flair": 0.3,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p5",
+      "name": "T. Teresa",
+      "fullName": "T. Teresa",
+      "age": 30,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.6,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0.2,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p6",
+      "name": "S. Richarlyson",
+      "fullName": "S. Richarlyson",
+      "age": 34,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 0.6,
+        "tackling": 1.2,
+        "pressing": 1.6,
+        "stamina": 0.4,
+        "heading": 1.8,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.8,
+        "flair": 0.1,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p7",
+      "name": "R. Éder",
+      "fullName": "R. Éder",
+      "age": 24,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.3,
+        "pressing": 0.8,
+        "stamina": 0.6,
+        "heading": 0.5,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.7,
+        "flair": 0.4,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p8",
+      "name": "H. Macula",
+      "fullName": "H. Macula",
+      "age": 34,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.1,
+        "finishing": 0,
+        "dribbling": 1.5,
+        "speed": 0.5,
+        "acceleration": 0.3,
+        "tackling": 0.7,
+        "pressing": 0.3,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.2,
+        "composure": 2.2,
+        "flair": 0.1,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p9",
+      "name": "A. Walef",
+      "fullName": "A. Walef",
+      "age": 22,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 1,
+        "speed": 1.2,
+        "acceleration": 1,
+        "tackling": 1.3,
+        "pressing": 1.1,
+        "stamina": 2.1,
+        "heading": 0.7,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.6,
+        "flair": 0.7,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p10",
+      "name": "B. Anthoni",
+      "fullName": "B. Anthoni",
+      "age": 24,
+      "squadId": "br_jequie",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 0.4,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.3,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.3,
+        "flair": 0,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p11",
+      "name": "N. Rômulo",
+      "fullName": "N. Rômulo",
+      "age": 31,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.2,
+        "finishing": 0.4,
+        "dribbling": 0,
+        "speed": 1.2,
+        "acceleration": 0.5,
+        "tackling": 0.3,
+        "pressing": 0.4,
+        "stamina": 0.7,
+        "heading": 0.1,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.4,
+        "flair": 0,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p12",
+      "name": "E. Pereira",
+      "fullName": "E. Pereira",
+      "age": 22,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 0.2,
+        "acceleration": 0.6,
+        "tackling": 0.7,
+        "pressing": 1.4,
+        "stamina": 1.4,
+        "heading": 0,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.4,
+        "flair": 1.1,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p13",
+      "name": "B. Leonardo",
+      "fullName": "B. Leonardo",
+      "age": 30,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.7,
+        "pressing": 0,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.2,
+        "flair": 0,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p14",
+      "name": "T. Brazão",
+      "fullName": "T. Brazão",
+      "age": 22,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 1.1,
+        "acceleration": 0.9,
+        "tackling": 0.6,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0.3,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0.6,
+        "flair": 0.1,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p15",
+      "name": "C. Soares",
+      "fullName": "C. Soares",
+      "age": 32,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1.4,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.3,
+        "acceleration": 0,
+        "tackling": 0.2,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0.6,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 0.7,
+        "flair": 0.7,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p16",
+      "name": "N. Sabino",
+      "fullName": "N. Sabino",
+      "age": 30,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 0.9,
+        "flair": 0.1,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p17",
+      "name": "N. Tiago",
+      "fullName": "N. Tiago",
+      "age": 19,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 1.2,
+        "finishing": 0.4,
+        "dribbling": 0,
+        "speed": 1.2,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 1.2,
+        "heading": 0.4,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 0.2,
+        "flair": 0.8,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p18",
+      "name": "L. Neneca",
+      "fullName": "L. Neneca",
+      "age": 34,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0.5,
+        "dribbling": 0,
+        "speed": 1,
+        "acceleration": 1.4,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1,
+        "flair": 1.2,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p19",
+      "name": "F. Jonathan",
+      "fullName": "F. Jonathan",
+      "age": 24,
+      "squadId": "br_jequie",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 1,
+        "finishing": 0.6,
+        "dribbling": 1.3,
+        "speed": 1.5,
+        "acceleration": 1.8,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0.3,
+        "heading": 0.5,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.4,
+        "flair": 1.5,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p20",
+      "name": "H. Bismark",
+      "fullName": "H. Bismark",
+      "age": 22,
+      "squadId": "br_jequie",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.6,
+        "finishing": 2,
+        "dribbling": 1.3,
+        "speed": 1.8,
+        "acceleration": 1.3,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 0.9,
+        "heading": 0.6,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.3,
+        "flair": 1.4,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p21",
+      "name": "C. Martinelli",
+      "fullName": "C. Martinelli",
+      "age": 18,
+      "squadId": "br_jequie",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.4,
+        "dribbling": 0.1,
+        "speed": 0.8,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.1,
+        "composure": 0.6,
+        "flair": 0.3,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p22",
+      "name": "A. Maçola",
+      "fullName": "A. Maçola",
+      "age": 27,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.7,
+        "finishing": 1.1,
+        "dribbling": 0,
+        "speed": 1.2,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 1,
+        "stamina": 0.7,
+        "heading": 1.1,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.5,
+        "flair": 0.7,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p23",
+      "name": "J. Kaick",
+      "fullName": "J. Kaick",
+      "age": 23,
+      "squadId": "br_jequie",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 0.9,
+        "finishing": 0.9,
+        "dribbling": 1.2,
+        "speed": 1,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.6,
+        "flair": 1.1,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p24",
+      "name": "M. Ferrari",
+      "fullName": "M. Ferrari",
+      "age": 26,
+      "squadId": "br_jequie",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.8,
+        "finishing": 0.3,
+        "dribbling": 1.2,
+        "speed": 1.5,
+        "acceleration": 1.7,
+        "tackling": 0.7,
+        "pressing": 0.4,
+        "stamina": 2.1,
+        "heading": 0.1,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.7,
+        "flair": 0.7,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p25",
+      "name": "R. Karl",
+      "fullName": "R. Karl",
+      "age": 23,
+      "squadId": "br_jequie",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 0.7,
+        "finishing": 1.4,
+        "dribbling": 1.7,
+        "speed": 1.9,
+        "acceleration": 1.3,
+        "tackling": 0.8,
+        "pressing": 0.4,
+        "stamina": 0.8,
+        "heading": 0.1,
+        "strength": 0.2,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 1.4,
+        "flair": 2.2,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jequie_p26",
+      "name": "J. Porfirio",
+      "fullName": "J. Porfirio",
+      "age": 31,
+      "squadId": "br_jequie",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.6,
+        "finishing": 0.7,
+        "dribbling": 0.5,
+        "speed": 0.5,
+        "acceleration": 0.1,
+        "tackling": 0.1,
+        "pressing": 0.1,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 1.4,
+        "flair": 0.3,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "id": "br_novo_hamburgo",
+  "slug": "br_novo_hamburgo",
+  "name": "Novo Hamburgo",
+  "shortName": "NOV",
+  "colors": [
+    "#1E3A8A",
+    "#FFFFFF"
+  ],
+  "code": "NOV",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio do Vale",
+    "city": "Novo Hamburgo",
+    "capacity": 5196,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_novo_hamburgo_coach",
+    "name": "D. Kadu",
+    "age": 43,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_novo_hamburgo_p1",
+      "name": "A. Telles",
+      "fullName": "A. Telles",
+      "age": 24,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 1.1,
+        "decisions": 1.1,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p2",
+      "name": "D. Vanderson",
+      "fullName": "D. Vanderson",
+      "age": 18,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1,
+        "jump": 0.4,
+        "decisions": 0.5,
+        "composure": 0.2,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p3",
+      "name": "A. Estevão",
+      "fullName": "A. Estevão",
+      "age": 26,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 0.5,
+        "flair": 0.4,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p4",
+      "name": "U. Girotto",
+      "fullName": "U. Girotto",
+      "age": 20,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.7,
+        "acceleration": 0.9,
+        "tackling": 0.8,
+        "pressing": 0.6,
+        "stamina": 0.4,
+        "heading": 1.2,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0.8,
+        "flair": 0.7,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p5",
+      "name": "F. Romulo",
+      "fullName": "F. Romulo",
+      "age": 25,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.4,
+        "tackling": 1.1,
+        "pressing": 1.5,
+        "stamina": 0.7,
+        "heading": 0.7,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1,
+        "flair": 0.9,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p6",
+      "name": "K. Jefté",
+      "fullName": "K. Jefté",
+      "age": 25,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 1,
+        "finishing": 0.5,
+        "dribbling": 0,
+        "speed": 0.2,
+        "acceleration": 0.9,
+        "tackling": 1.5,
+        "pressing": 1.6,
+        "stamina": 0.5,
+        "heading": 0.5,
+        "strength": 2.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.6,
+        "flair": 0,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p7",
+      "name": "G. Kewen",
+      "fullName": "G. Kewen",
+      "age": 27,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 0.8,
+        "tackling": 0.8,
+        "pressing": 0.8,
+        "stamina": 0.3,
+        "heading": 1.7,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 2,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p8",
+      "name": "M. Klayver",
+      "fullName": "M. Klayver",
+      "age": 24,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 1.3,
+        "speed": 1.1,
+        "acceleration": 0.4,
+        "tackling": 0.6,
+        "pressing": 0.1,
+        "stamina": 0,
+        "heading": 0.2,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.2,
+        "flair": 0.7,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p9",
+      "name": "D. Diego",
+      "fullName": "D. Diego",
+      "age": 22,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 0.9,
+        "acceleration": 1.1,
+        "tackling": 0.5,
+        "pressing": 0.4,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 1.1,
+        "flair": 0,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p10",
+      "name": "J. Wellington",
+      "fullName": "J. Wellington",
+      "age": 26,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0.4,
+        "dribbling": 0.9,
+        "speed": 1.5,
+        "acceleration": 1.4,
+        "tackling": 1.1,
+        "pressing": 1.3,
+        "stamina": 0.4,
+        "heading": 0.3,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.9,
+        "flair": 0.1,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p11",
+      "name": "M. Morato",
+      "fullName": "M. Morato",
+      "age": 32,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.8,
+        "vision": 1.1,
+        "finishing": 0.4,
+        "dribbling": 0.4,
+        "speed": 1.2,
+        "acceleration": 1,
+        "tackling": 0.9,
+        "pressing": 1.3,
+        "stamina": 2.1,
+        "heading": 0.6,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.5,
+        "flair": 1.1,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p12",
+      "name": "N. Jefinho",
+      "fullName": "N. Jefinho",
+      "age": 18,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.1,
+        "pressing": 0.8,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.2,
+        "flair": 1.2,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p13",
+      "name": "A. Thayllon",
+      "fullName": "A. Thayllon",
+      "age": 32,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.4,
+        "finishing": 0.5,
+        "dribbling": 0.7,
+        "speed": 1.2,
+        "acceleration": 0.9,
+        "tackling": 1.1,
+        "pressing": 1.4,
+        "stamina": 1.5,
+        "heading": 0.9,
+        "strength": 1.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 2,
+        "flair": 1.2,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p14",
+      "name": "D. Vini",
+      "fullName": "D. Vini",
+      "age": 22,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.9,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.2,
+        "acceleration": 0.2,
+        "tackling": 1,
+        "pressing": 0,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1,
+        "flair": 0.5,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p15",
+      "name": "S. Diógenes",
+      "fullName": "S. Diógenes",
+      "age": 28,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 1,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.9,
+        "flair": 0,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p16",
+      "name": "E. Arão",
+      "fullName": "E. Arão",
+      "age": 32,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.8,
+        "vision": 1.2,
+        "finishing": 0.7,
+        "dribbling": 0.3,
+        "speed": 1.9,
+        "acceleration": 1.1,
+        "tackling": 0.3,
+        "pressing": 1.7,
+        "stamina": 1.3,
+        "heading": 0.3,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.6,
+        "composure": 1.3,
+        "flair": 0.8,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p17",
+      "name": "R. Lui",
+      "fullName": "R. Lui",
+      "age": 20,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.9,
+        "finishing": 0.5,
+        "dribbling": 1.5,
+        "speed": 0.7,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.2,
+        "flair": 0.4,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p18",
+      "name": "R. Richard",
+      "fullName": "R. Richard",
+      "age": 32,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.2,
+        "finishing": 1.1,
+        "dribbling": 0.2,
+        "speed": 1,
+        "acceleration": 1,
+        "tackling": 0.3,
+        "pressing": 0.3,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.3,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p19",
+      "name": "R. Giancarlo",
+      "fullName": "R. Giancarlo",
+      "age": 19,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.8,
+        "finishing": 0.1,
+        "dribbling": 0.3,
+        "speed": 0.3,
+        "acceleration": 1.2,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0,
+        "flair": 0.5,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p20",
+      "name": "W. Lodi",
+      "fullName": "W. Lodi",
+      "age": 32,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.5,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 0.1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0.2,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 1.3,
+        "flair": 0,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p21",
+      "name": "V. Coutinho",
+      "fullName": "V. Coutinho",
+      "age": 33,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.2,
+        "finishing": 0.6,
+        "dribbling": 0.8,
+        "speed": 0.5,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 1,
+        "stamina": 0.6,
+        "heading": 0.1,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.8,
+        "flair": 0.6,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p22",
+      "name": "J. Denilson",
+      "fullName": "J. Denilson",
+      "age": 33,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.5,
+        "finishing": 2,
+        "dribbling": 1.6,
+        "speed": 1.1,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 1,
+        "stamina": 1.5,
+        "heading": 1.5,
+        "strength": 1.6,
+        "reflex": 0.4,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 2.5,
+        "flair": 0.5,
+        "anticipation": 2.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p23",
+      "name": "R. Vagner",
+      "fullName": "R. Vagner",
+      "age": 20,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.1,
+        "dribbling": 1,
+        "speed": 0.9,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.1,
+        "flair": 0.5,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p24",
+      "name": "K. Kewin",
+      "fullName": "K. Kewin",
+      "age": 18,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 1,
+        "finishing": 1.8,
+        "dribbling": 1.3,
+        "speed": 1.3,
+        "acceleration": 1.6,
+        "tackling": 0.8,
+        "pressing": 1.3,
+        "stamina": 1.8,
+        "heading": 0.4,
+        "strength": 0,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.2,
+        "flair": 1.6,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p25",
+      "name": "D. Ricardo",
+      "fullName": "D. Ricardo",
+      "age": 34,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 0.1,
+        "finishing": 0.5,
+        "dribbling": 0.7,
+        "speed": 1.2,
+        "acceleration": 0.6,
+        "tackling": 0.3,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0.3,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2,
+        "flair": 0.7,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_novo_hamburgo_p26",
+      "name": "F. Carné",
+      "fullName": "F. Carné",
+      "age": 24,
+      "squadId": "br_novo_hamburgo",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.9,
+        "finishing": 1,
+        "dribbling": 1.2,
+        "speed": 1.8,
+        "acceleration": 1.3,
+        "tackling": 0.3,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.2,
+        "flair": 1.1,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

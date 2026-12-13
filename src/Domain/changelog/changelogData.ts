@@ -31,6 +31,17 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.63",
+    date: "2026-12-12",
+    time: "20:13",
+    items: [
+      { tab: "leagues", pt: "Campeonatos estaduais: 27 estaduais de janeiro a março, nos fins de semana, com os clubes das quatro séries e os clubes menores de cada estado. Primeira fase em tabela ou em dois grupos, depois semifinal e final em ida e volta.", en: "State championships: 27 of them from January to March, on weekends, with the clubs of the four séries and the smaller clubs of each state. A first phase in one table or two groups, then two-legged semi-finals and final." },
+      { tab: "leagues", pt: "Nova aba Estadual em Ligas, nas ligas do Brasil: escolha o estado e veja a tabela, os grupos, as semifinais e a final.", en: "New Estadual tab in Leagues, for the Brazilian leagues: pick a state and see the table, the groups, the semi-finals and the final." },
+      { tab: "leagues", pt: "Abaixo da Série D, 120 clubes dos estaduais: todo ano 32 caem da Série D e 32 sobem, os melhores de cada estadual.", en: "Below Série D, 120 clubs from the state championships: every year 32 go down from Série D and 32 come up, the best of each state championship." },
+      { tab: "club", pt: "Ganhar o estadual vale título, prêmio em dinheiro e agrada a diretoria e a torcida.", en: "Winning the state championship counts as a title, pays prize money and pleases the board and the fans." },
+    ],
+  },
+  {
     version: "12.62.3",
     date: "2026-12-12",
     items: [],
@@ -7425,6 +7436,7 @@ export const CURRENT_VERSION = latest.version;
  */
 export const upcoming: ChangelogText[] = [
   { pt: "Estilo de jogo próprio para os clubes de cada país (a Bundesliga mais pressão e jogo direto)", en: "A playing style of their own for each country's clubs (the Bundesliga pressing more and playing more direct)" },
-  { pt: "Campeonatos estaduais", en: "State championships" },
+  { pt: "Mais movimentos dos jogadores na partida", en: "More player moves in the match" },
+  { pt: "Mais jogos no salão de jogos do técnico", en: "More games in the manager's games hall" },
   { pt: "Correções e ajustes pedidos pelos testers", en: "Fixes and tweaks asked for by testers" },
 ];

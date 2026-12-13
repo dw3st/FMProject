@@ -20,6 +20,7 @@ import { moraleRoutes } from "@/backend/moraleRoutes";
 import { youthRoutes } from "@/backend/youthRoutes";
 import { youthTrialRoutes } from "@/backend/youthTrialRoutes";
 import { youthCompRoutes } from "@/backend/youthCompRoutes";
+import { estaduaisRoutes } from "@/backend/estaduaisRoutes";
 import { nationalRoutes } from "@/backend/nationalRoutes";
 import { refereeRoutes } from "@/backend/refereeRoutes";
 import { registrationRoutes } from "@/backend/registrationRoutes";
@@ -132,6 +133,7 @@ export const apiRoutes = withJsonErrors(withLobbyGuard({
   ...youthRoutes,
   ...youthTrialRoutes,
   ...youthCompRoutes,
+  ...estaduaisRoutes,
   ...nationalRoutes,
   ...refereeRoutes,
   ...registrationRoutes,

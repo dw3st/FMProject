@@ -53,7 +53,9 @@ describe("continentalClubStatus", () => {
       const ucl = await saveService.getLeagueMeta(meta.id, "ucl");
       const uel = await saveService.getLeagueMeta(meta.id, "uel");
       const league = ucl!.continental!.format === "league";
-      expect(ucl!.continental!.stages.find((s) => s.name === (league ? "playoff" : "r16"))!.drawn).toBe(true);
+      // Since 12.62 the kits stop on 2027-01-06, before the league phase ends (31/01): the play-off is not drawn yet.
+      // Older kits (group format, or a later cutoff) carry the next stage drawn.
+      const nextDrawn = ucl!.continental!.stages.find((s) => s.name === (league ? "playoff" : "r16"))!.drawn;
 
       const continentalClubs = plClubs.filter(
         (id) => inContinental(ucl!.continental!, id) || inContinental(uel!.continental!, id),
@@ -64,6 +66,12 @@ describe("continentalClubStatus", () => {
       for (const clubId of continentalClubs) {
         const status = await continentalClubStatus(saveService, meta.id, clubId);
         expect(status).not.toBeNull();
+        if (!nextDrawn) {
+          // League phase still running: the club is in it, with its 8 opponents.
+          expect(status!.status.kind).toBe("league");
+          kinds.add(status!.status.kind);
+          continue;
+        }
         // Never a stale "group" / "league" once the next stage is drawn.
         expect(status!.status.kind).not.toBe("group");
         expect(status!.status.kind).not.toBe("league");

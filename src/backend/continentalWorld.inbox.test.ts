@@ -75,7 +75,7 @@ describe("emitContinentalSeasonStartNews", () => {
     }
   }, 120_000);
 
-  test("a start kit whose r16 is already drawn sends qualified + draw/eliminated, never a stale group", async () => {
+  test("a start kit sends the news of where the club stands, never a stale group or draw", async () => {
     // A Brazilian career always needs a start kit — its season starts after the European leagues'
     // genesis date (.claude/rules/data/openfootball-import.md "Regra de calendário"). By the kit's
     // cutoff date the EUROPEAN continental group stage has always finished with r16 already drawn
@@ -109,7 +109,8 @@ describe("emitContinentalSeasonStartNews", () => {
       expect(contSlug).not.toBeNull();
       const contMeta = await saveService.getLeagueMeta(saveId, contSlug!);
       const league = contMeta!.continental!.format === "league";
-      expect(contMeta!.continental!.stages.find((s) => s.name === (league ? "playoff" : "r16"))!.drawn).toBe(true);
+      // Since 12.62 the kits stop on 2027-01-06, before the league phase ends: the play-off is not drawn yet.
+      const nextDrawn = contMeta!.continental!.stages.find((s) => s.name === (league ? "playoff" : "r16"))!.drawn;
 
       await emitContinentalSeasonStartNews(saveId, meta.seatId, qualifiedClub, meta.currentDate!);
 
@@ -121,7 +122,16 @@ describe("emitContinentalSeasonStartNews", () => {
       const qualified = continentalMsgs.find((m) => m.kind === "qualified");
       expect(qualified).toBeTruthy();
 
-      // Never a stale "group" message once the kit's r16 is already drawn.
+      if (!nextDrawn) {
+        // League phase still running: the league-phase news, no draw or elimination yet.
+        const group = continentalMsgs.find((m) => m.kind === "group");
+        expect(group).toBeTruthy();
+        expect(group!.stage).toBe("league");
+        expect(continentalMsgs.find((m) => m.kind === "draw" || m.kind === "eliminated")).toBeUndefined();
+        return;
+      }
+
+      // Never a stale "group" message once the kit's next stage is already drawn.
       expect(continentalMsgs.find((m) => m.kind === "group")).toBeUndefined();
 
       const drawOrEliminated = continentalMsgs.find((m) => m.kind === "draw" || m.kind === "eliminated" || m.kind === "top8");

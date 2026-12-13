@@ -1,0 +1,971 @@
+{
+  "id": "br_naviraiense",
+  "slug": "br_naviraiense",
+  "name": "Naviraiense",
+  "shortName": "NAV",
+  "colors": [
+    "#F86401",
+    "#FFFFFF"
+  ],
+  "code": "NAV",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Virotão",
+    "city": "Naviraí",
+    "capacity": 6000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_naviraiense_coach",
+    "name": "B. Darlan",
+    "age": 43,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_naviraiense_p1",
+      "name": "G. Robert",
+      "fullName": "G. Robert",
+      "age": 22,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.4,
+        "jump": 0.3,
+        "decisions": 0.4,
+        "composure": 0.8,
+        "flair": 0.4,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p2",
+      "name": "R. Adryelson",
+      "fullName": "R. Adryelson",
+      "age": 19,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.8,
+        "jump": 1.6,
+        "decisions": 0.3,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p3",
+      "name": "K. Júnio",
+      "fullName": "K. Júnio",
+      "age": 30,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.2,
+        "jump": 1.5,
+        "decisions": 1.3,
+        "composure": 2,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p4",
+      "name": "V. Kruger",
+      "fullName": "V. Kruger",
+      "age": 19,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 0.1,
+        "tackling": 1.3,
+        "pressing": 0.5,
+        "stamina": 0.8,
+        "heading": 1.3,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0.2,
+        "flair": 0,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p5",
+      "name": "S. Chiqueti",
+      "fullName": "S. Chiqueti",
+      "age": 26,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 2.1,
+        "pressing": 1.3,
+        "stamina": 0.4,
+        "heading": 0.9,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p6",
+      "name": "K. Lucão",
+      "fullName": "K. Lucão",
+      "age": 32,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.8,
+        "vision": 0.6,
+        "finishing": 0.4,
+        "dribbling": 0.5,
+        "speed": 0.8,
+        "acceleration": 0.8,
+        "tackling": 2.4,
+        "pressing": 2.2,
+        "stamina": 1.3,
+        "heading": 0.7,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.3,
+        "composure": 2.6,
+        "flair": 1.3,
+        "anticipation": 2.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p7",
+      "name": "R. Bohn",
+      "fullName": "R. Bohn",
+      "age": 21,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 0,
+        "tackling": 1.2,
+        "pressing": 0.7,
+        "stamina": 0.3,
+        "heading": 1.1,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p8",
+      "name": "V. Pikachu",
+      "fullName": "V. Pikachu",
+      "age": 25,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 1.2,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 1.2,
+        "acceleration": 1.2,
+        "tackling": 1,
+        "pressing": 1.2,
+        "stamina": 1.2,
+        "heading": 1.3,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 2.2,
+        "composure": 0.5,
+        "flair": 0.7,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p9",
+      "name": "H. Tocantins",
+      "fullName": "H. Tocantins",
+      "age": 21,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.4,
+        "finishing": 0.1,
+        "dribbling": 0.5,
+        "speed": 1.5,
+        "acceleration": 1.7,
+        "tackling": 1.3,
+        "pressing": 1.7,
+        "stamina": 1.5,
+        "heading": 0.7,
+        "strength": 1.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 1.2,
+        "flair": 0.9,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p10",
+      "name": "T. Rodrigues",
+      "fullName": "T. Rodrigues",
+      "age": 22,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.1,
+        "acceleration": 0,
+        "tackling": 1,
+        "pressing": 0.2,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.2,
+        "flair": 0,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p11",
+      "name": "D. Leo",
+      "fullName": "D. Leo",
+      "age": 20,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 0.6,
+        "acceleration": 0.7,
+        "tackling": 0.9,
+        "pressing": 1,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.6,
+        "flair": 0.3,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p12",
+      "name": "J. Veneno",
+      "fullName": "J. Veneno",
+      "age": 22,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.5,
+        "tackling": 0.3,
+        "pressing": 1,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p13",
+      "name": "B. Henri",
+      "fullName": "B. Henri",
+      "age": 18,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.9,
+        "finishing": 0.7,
+        "dribbling": 0.6,
+        "speed": 0.5,
+        "acceleration": 0.9,
+        "tackling": 1.7,
+        "pressing": 1.3,
+        "stamina": 1.9,
+        "heading": 1,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0.3,
+        "decisions": 1.3,
+        "composure": 1,
+        "flair": 0.2,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p14",
+      "name": "A. Sena",
+      "fullName": "A. Sena",
+      "age": 29,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.1,
+        "finishing": 0.5,
+        "dribbling": 0.9,
+        "speed": 0.4,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2.7,
+        "flair": 0,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p15",
+      "name": "L. Mayk",
+      "fullName": "L. Mayk",
+      "age": 19,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.8,
+        "finishing": 0.4,
+        "dribbling": 0.6,
+        "speed": 0.3,
+        "acceleration": 0.6,
+        "tackling": 1,
+        "pressing": 0.9,
+        "stamina": 1.6,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.5,
+        "flair": 0.6,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p16",
+      "name": "C. Bontempo",
+      "fullName": "C. Bontempo",
+      "age": 32,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 1.5,
+        "finishing": 1.1,
+        "dribbling": 1.7,
+        "speed": 1,
+        "acceleration": 0.9,
+        "tackling": 0.6,
+        "pressing": 1.7,
+        "stamina": 2,
+        "heading": 0.1,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.6,
+        "composure": 2.4,
+        "flair": 1.2,
+        "anticipation": 2.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p17",
+      "name": "J. Ferraz",
+      "fullName": "J. Ferraz",
+      "age": 24,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.3,
+        "finishing": 0.6,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 0.6,
+        "composure": 0.3,
+        "flair": 1,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p18",
+      "name": "J. Alano",
+      "fullName": "J. Alano",
+      "age": 34,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 1,
+        "speed": 0.9,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.7,
+        "flair": 0,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p19",
+      "name": "L. Leilson",
+      "fullName": "L. Leilson",
+      "age": 31,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.4,
+        "finishing": 0.5,
+        "dribbling": 0.6,
+        "speed": 0.9,
+        "acceleration": 1.2,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.4,
+        "flair": 0.1,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p20",
+      "name": "A. Roger",
+      "fullName": "A. Roger",
+      "age": 18,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 1.1,
+        "finishing": 0.8,
+        "dribbling": 0.1,
+        "speed": 0.6,
+        "acceleration": 1.3,
+        "tackling": 0.5,
+        "pressing": 0.8,
+        "stamina": 0.6,
+        "heading": 1,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.5,
+        "flair": 0.4,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p21",
+      "name": "K. Warleson",
+      "fullName": "K. Warleson",
+      "age": 22,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.2,
+        "finishing": 0.5,
+        "dribbling": 0.1,
+        "speed": 0.4,
+        "acceleration": 0.3,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0.9,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p22",
+      "name": "M. Matheuzinho",
+      "fullName": "M. Matheuzinho",
+      "age": 24,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.7,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.2,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p23",
+      "name": "G. Mana",
+      "fullName": "G. Mana",
+      "age": 34,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.8,
+        "finishing": 0.4,
+        "dribbling": 0.2,
+        "speed": 0.2,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.9,
+        "flair": 1.5,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p24",
+      "name": "N. Valente",
+      "fullName": "N. Valente",
+      "age": 27,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.1,
+        "finishing": 0.4,
+        "dribbling": 0.8,
+        "speed": 0.9,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.9,
+        "flair": 0.2,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p25",
+      "name": "M. Vinicinho",
+      "fullName": "M. Vinicinho",
+      "age": 18,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 1,
+        "speed": 0.9,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.7,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_naviraiense_p26",
+      "name": "J. Bidu",
+      "fullName": "J. Bidu",
+      "age": 33,
+      "squadId": "br_naviraiense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0.5,
+        "dribbling": 1.6,
+        "speed": 0.8,
+        "acceleration": 0.7,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2.8,
+        "flair": 1.1,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

@@ -9,6 +9,8 @@ export const MANAGERS = {
     CUP: 50,
     /** Supercopa do Brasil (× country weight). */
     SUPERCUP: 20,
+    /** Brazilian state championship (× country weight). */
+    STATE: 20,
     /** Champions League / Libertadores. */
     CONTINENTAL_PRIMARY: 150,
     /** Europa League / Sul-Americana. */

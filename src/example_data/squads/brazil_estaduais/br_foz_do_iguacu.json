@@ -1,0 +1,971 @@
+{
+  "id": "br_foz_do_iguacu",
+  "slug": "br_foz_do_iguacu",
+  "name": "Foz do Iguaçu",
+  "shortName": "FOZ",
+  "colors": [
+    "#1F4E9C",
+    "#FFFFFF"
+  ],
+  "code": "FOZ",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio do ABC",
+    "city": "Foz do Iguaçu",
+    "capacity": 12000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_foz_do_iguacu_coach",
+    "name": "P. Aranha",
+    "age": 40,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_foz_do_iguacu_p1",
+      "name": "W. Guimarães",
+      "fullName": "W. Guimarães",
+      "age": 22,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p2",
+      "name": "J. Teodora",
+      "fullName": "J. Teodora",
+      "age": 27,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0.2,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.7,
+        "jump": 0.8,
+        "decisions": 0.9,
+        "composure": 1.1,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p3",
+      "name": "F. Wescley",
+      "fullName": "F. Wescley",
+      "age": 29,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.8,
+        "jump": 0.5,
+        "decisions": 0.8,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p4",
+      "name": "M. Kauê",
+      "fullName": "M. Kauê",
+      "age": 25,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 0,
+        "tackling": 0.7,
+        "pressing": 0.6,
+        "stamina": 0.4,
+        "heading": 0.9,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.1,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p5",
+      "name": "C. Yano",
+      "fullName": "C. Yano",
+      "age": 26,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.9,
+        "acceleration": 0.4,
+        "tackling": 1.3,
+        "pressing": 0.1,
+        "stamina": 0,
+        "heading": 1,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 1.6,
+        "flair": 0.4,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p6",
+      "name": "S. Cardoso",
+      "fullName": "S. Cardoso",
+      "age": 33,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.6,
+        "acceleration": 0,
+        "tackling": 1.4,
+        "pressing": 1.2,
+        "stamina": 0.4,
+        "heading": 1,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.7,
+        "flair": 0,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p7",
+      "name": "A. Jesus",
+      "fullName": "A. Jesus",
+      "age": 32,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 1.2,
+        "tackling": 0.7,
+        "pressing": 1,
+        "stamina": 0.4,
+        "heading": 1.5,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.9,
+        "flair": 0,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p8",
+      "name": "A. Cunha",
+      "fullName": "A. Cunha",
+      "age": 19,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 1.8,
+        "finishing": 0.9,
+        "dribbling": 1.1,
+        "speed": 1.9,
+        "acceleration": 1.5,
+        "tackling": 1.6,
+        "pressing": 1.7,
+        "stamina": 1.9,
+        "heading": 0.8,
+        "strength": 1.2,
+        "reflex": 0.3,
+        "jump": 0,
+        "decisions": 1.9,
+        "composure": 1.1,
+        "flair": 1.6,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p9",
+      "name": "J. Adryelson",
+      "fullName": "J. Adryelson",
+      "age": 23,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.5,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.3,
+        "flair": 0,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p10",
+      "name": "J. Marcao",
+      "fullName": "J. Marcao",
+      "age": 21,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.2,
+        "speed": 0.9,
+        "acceleration": 0.7,
+        "tackling": 0,
+        "pressing": 0.9,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.6,
+        "flair": 0.2,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p11",
+      "name": "H. Álvaro",
+      "fullName": "H. Álvaro",
+      "age": 28,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 1.2,
+        "acceleration": 0.7,
+        "tackling": 0.9,
+        "pressing": 0.5,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.2,
+        "flair": 0,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p12",
+      "name": "H. Alano",
+      "fullName": "H. Alano",
+      "age": 26,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 2.2,
+        "vision": 1.1,
+        "finishing": 0.2,
+        "dribbling": 1.3,
+        "speed": 0.6,
+        "acceleration": 1.4,
+        "tackling": 1.1,
+        "pressing": 0.9,
+        "stamina": 1.9,
+        "heading": 0.8,
+        "strength": 1.8,
+        "reflex": 0,
+        "jump": 0.5,
+        "decisions": 2.1,
+        "composure": 3,
+        "flair": 0.7,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p13",
+      "name": "K. Fernandes",
+      "fullName": "K. Fernandes",
+      "age": 29,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.2,
+        "finishing": 0.4,
+        "dribbling": 0.3,
+        "speed": 0.1,
+        "acceleration": 0.7,
+        "tackling": 1.6,
+        "pressing": 0.9,
+        "stamina": 1.4,
+        "heading": 0.8,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0.3,
+        "decisions": 1.3,
+        "composure": 1.6,
+        "flair": 0.1,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p14",
+      "name": "K. Jota",
+      "fullName": "K. Jota",
+      "age": 30,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.7,
+        "finishing": 0.3,
+        "dribbling": 1,
+        "speed": 0.5,
+        "acceleration": 1.6,
+        "tackling": 0.5,
+        "pressing": 0.9,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2.1,
+        "flair": 0.8,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p15",
+      "name": "I. Weverson",
+      "fullName": "I. Weverson",
+      "age": 18,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.8,
+        "vision": 1.2,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 0.8,
+        "acceleration": 0.3,
+        "tackling": 0.8,
+        "pressing": 1.9,
+        "stamina": 1.3,
+        "heading": 1,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.6,
+        "flair": 0.8,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p16",
+      "name": "J. César",
+      "fullName": "J. César",
+      "age": 31,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 1.2,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 1.1,
+        "acceleration": 1,
+        "tackling": 0.5,
+        "pressing": 0.7,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.6,
+        "flair": 0.2,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p17",
+      "name": "K. Christian",
+      "fullName": "K. Christian",
+      "age": 26,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 2.2,
+        "finishing": 0.7,
+        "dribbling": 1.3,
+        "speed": 0,
+        "acceleration": 1.6,
+        "tackling": 0,
+        "pressing": 1.2,
+        "stamina": 0.5,
+        "heading": 0.5,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.7,
+        "flair": 1.1,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p18",
+      "name": "G. Sena",
+      "fullName": "G. Sena",
+      "age": 30,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 0.3,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 1.4,
+        "flair": 0.7,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p19",
+      "name": "C. Kanu",
+      "fullName": "C. Kanu",
+      "age": 18,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.3,
+        "finishing": 0.1,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 1.3,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.3,
+        "flair": 0.5,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p20",
+      "name": "M. Rafael",
+      "fullName": "M. Rafael",
+      "age": 31,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.6,
+        "finishing": 1.4,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 0.4,
+        "heading": 1,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 2.5,
+        "flair": 1.3,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p21",
+      "name": "T. Ygor",
+      "fullName": "T. Ygor",
+      "age": 22,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0.7,
+        "dribbling": 0.6,
+        "speed": 0.6,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.9,
+        "heading": 1.2,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.4,
+        "flair": 0.1,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p22",
+      "name": "S. Khellven",
+      "fullName": "S. Khellven",
+      "age": 18,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.1,
+        "dribbling": 0.3,
+        "speed": 0.9,
+        "acceleration": 0.1,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 0.6,
+        "heading": 0.2,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.1,
+        "composure": 1.1,
+        "flair": 0.3,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p23",
+      "name": "Í. Lodi",
+      "fullName": "Í. Lodi",
+      "age": 27,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.9,
+        "finishing": 0.7,
+        "dribbling": 0.7,
+        "speed": 1.2,
+        "acceleration": 1.5,
+        "tackling": 0,
+        "pressing": 1,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 1.9,
+        "flair": 0.6,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p24",
+      "name": "C. Meirelles",
+      "fullName": "C. Meirelles",
+      "age": 30,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.1,
+        "dribbling": 0.8,
+        "speed": 0.3,
+        "acceleration": 0.1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.2,
+        "flair": 1.6,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p25",
+      "name": "B. Negão",
+      "fullName": "B. Negão",
+      "age": 18,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0.3,
+        "dribbling": 1.6,
+        "speed": 2.2,
+        "acceleration": 1.3,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 1.1,
+        "flair": 0.8,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_foz_do_iguacu_p26",
+      "name": "R. Talles",
+      "fullName": "R. Talles",
+      "age": 21,
+      "squadId": "br_foz_do_iguacu",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0.1,
+        "dribbling": 0.7,
+        "speed": 0.7,
+        "acceleration": 0.2,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.6,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

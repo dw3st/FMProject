@@ -26,7 +26,7 @@ de partida: nada em `/test` nem `/lab`.
   ordem do mata-mata (`groupsKnockoutFinalOrder`): campeão, vice, semifinalistas, os eliminados de cada fase (a mais
   tardia primeiro, pela semeadura) e os demais pela posição no grupo. O campeão é creditado por essa tabela (título,
   técnico, histórico, prêmios).
-- **Acesso:** sobem os 4 semifinalistas; a Série C rebaixa 4 (`pyramids.json`). Ninguém cai da Série D nesta etapa.
+- **Acesso:** sobem os 4 semifinalistas; a Série C rebaixa 4 (`pyramids.json`). Desde a 12.63 caem 32 (ver "Estaduais (12.63)").
 - **Prêmios e imprensa:** a coletiva de reta final não vale (não há reta final numa chave); um jogo do mata-mata da
   Série D conta como mata-mata para a coletiva. Os prêmios de fim de temporada leem os jogos de liga como sempre.
 
@@ -86,7 +86,7 @@ bun test src/Domain/groupsKnockout scripts/brazil src/backend/groupsKnockout.adv
 ## Limitações
 
 - Diretoria, torcida e demissão leem a tabela corrida de 96 clubes.
-- Ninguém cai da Série D até os estaduais (etapa 3).
+- Até a 12.62 ninguém caía da Série D; desde a 12.63 caem 32 para a liga de apoio.
 - Os clubes novos da Série D não têm escudo (brasão de cores).
 - Os dias de folga dos jogos do mata-mata não são semeados na criação da temporada (as datas existem, os confrontos não).
 
@@ -100,3 +100,9 @@ da CBF em `src/example_data/leagueSchedules.json`: Série A 01-27 a 12-01, com r
 `.claude/rules/game/transfer-windows.md`. `bun scripts/serie-d-season.ts` confere tudo numa temporada (janelas de cada
 competição, a Série A sem fim de semana até 03-07, nenhum clube com dois jogos no dia, a copa com 128 clubes e campeão,
 a Supercopa jogada).
+
+## Estaduais (12.63)
+
+Abaixo da Série D fica a liga de apoio `brazil_estaduais` (nível 5, 120 clubes, sem jogos): na virada caem 32 da
+Série D (5º e 6º de cada grupo) e sobem 32 da liga de apoio, pelo resultado de cada um no estadual. Os 27 estaduais
+(`est_<uf>`) jogam de 01-10 a 03-07. Ver `.claude/rules/game/estaduais.md`.

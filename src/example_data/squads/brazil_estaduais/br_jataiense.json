@@ -1,0 +1,971 @@
+{
+  "id": "br_jataiense",
+  "slug": "br_jataiense",
+  "name": "Jataiense",
+  "shortName": "JAT",
+  "colors": [
+    "#008000",
+    "#FFFFFF"
+  ],
+  "code": "JAT",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Jerônimo Ferreira Fraga",
+    "city": "Jataí",
+    "capacity": 17000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_jataiense_coach",
+    "name": "T. Jobson",
+    "age": 45,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_jataiense_p1",
+      "name": "S. Cleiton",
+      "fullName": "S. Cleiton",
+      "age": 31,
+      "squadId": "br_jataiense",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.7,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.8,
+        "flair": 0,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p2",
+      "name": "A. Assunção",
+      "fullName": "A. Assunção",
+      "age": 28,
+      "squadId": "br_jataiense",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 0.3,
+        "decisions": 1.4,
+        "composure": 1.1,
+        "flair": 0.4,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p3",
+      "name": "M. Marrony",
+      "fullName": "M. Marrony",
+      "age": 34,
+      "squadId": "br_jataiense",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.9,
+        "jump": 0.9,
+        "decisions": 1.8,
+        "composure": 1.7,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p4",
+      "name": "V. Rômulo",
+      "fullName": "V. Rômulo",
+      "age": 21,
+      "squadId": "br_jataiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.9,
+        "acceleration": 0,
+        "tackling": 1,
+        "pressing": 0.5,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.5,
+        "flair": 1.1,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p5",
+      "name": "S. Tanque",
+      "fullName": "S. Tanque",
+      "age": 21,
+      "squadId": "br_jataiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.5,
+        "tackling": 0.6,
+        "pressing": 0.3,
+        "stamina": 0.3,
+        "heading": 1.2,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.3,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p6",
+      "name": "D. Diniz",
+      "fullName": "D. Diniz",
+      "age": 20,
+      "squadId": "br_jataiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 0.5,
+        "acceleration": 0.5,
+        "tackling": 0.4,
+        "pressing": 0.7,
+        "stamina": 0.5,
+        "heading": 1.2,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.3,
+        "flair": 0.5,
+        "anticipation": 0.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p7",
+      "name": "R. Vilar",
+      "fullName": "R. Vilar",
+      "age": 22,
+      "squadId": "br_jataiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 1,
+        "tackling": 1.5,
+        "pressing": 2,
+        "stamina": 0.8,
+        "heading": 1.3,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 0.6,
+        "flair": 0,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p8",
+      "name": "D. Bonaldo",
+      "fullName": "D. Bonaldo",
+      "age": 25,
+      "squadId": "br_jataiense",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 1.2,
+        "finishing": 0.7,
+        "dribbling": 0.9,
+        "speed": 1.2,
+        "acceleration": 1.5,
+        "tackling": 2.2,
+        "pressing": 1.9,
+        "stamina": 1.5,
+        "heading": 0.9,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 1.7,
+        "flair": 1.8,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p9",
+      "name": "H. Elber",
+      "fullName": "H. Elber",
+      "age": 25,
+      "squadId": "br_jataiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.6,
+        "acceleration": 1.4,
+        "tackling": 0.3,
+        "pressing": 1.4,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.3,
+        "flair": 0.3,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p10",
+      "name": "E. Torrão",
+      "fullName": "E. Torrão",
+      "age": 24,
+      "squadId": "br_jataiense",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.3,
+        "acceleration": 0.6,
+        "tackling": 0.7,
+        "pressing": 0.2,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 0.1,
+        "flair": 0.4,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p11",
+      "name": "A. Bauermann",
+      "fullName": "A. Bauermann",
+      "age": 23,
+      "squadId": "br_jataiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1.3,
+        "finishing": 0.6,
+        "dribbling": 1.1,
+        "speed": 0.9,
+        "acceleration": 1.8,
+        "tackling": 1.4,
+        "pressing": 1.7,
+        "stamina": 1.2,
+        "heading": 0.3,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 1.6,
+        "composure": 0.9,
+        "flair": 2.1,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p12",
+      "name": "D. Ortiz",
+      "fullName": "D. Ortiz",
+      "age": 29,
+      "squadId": "br_jataiense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.2,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.3,
+        "pressing": 0.9,
+        "stamina": 0.2,
+        "heading": 0.7,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.2,
+        "flair": 0,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p13",
+      "name": "M. Mantuan",
+      "fullName": "M. Mantuan",
+      "age": 30,
+      "squadId": "br_jataiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.4,
+        "flair": 0,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p14",
+      "name": "K. Rai",
+      "fullName": "K. Rai",
+      "age": 34,
+      "squadId": "br_jataiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.3,
+        "finishing": 0.2,
+        "dribbling": 0.1,
+        "speed": 0.2,
+        "acceleration": 0.2,
+        "tackling": 0.9,
+        "pressing": 0.3,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p15",
+      "name": "J. Marlon",
+      "fullName": "J. Marlon",
+      "age": 26,
+      "squadId": "br_jataiense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.1,
+        "finishing": 0.4,
+        "dribbling": 0,
+        "speed": 0.6,
+        "acceleration": 0.1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1.7,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 0.4,
+        "flair": 0.2,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p16",
+      "name": "S. Patryck",
+      "fullName": "S. Patryck",
+      "age": 25,
+      "squadId": "br_jataiense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.6,
+        "finishing": 0.5,
+        "dribbling": 0.1,
+        "speed": 0.7,
+        "acceleration": 0.6,
+        "tackling": 0.2,
+        "pressing": 0.6,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0.2,
+        "jump": 0.4,
+        "decisions": 1.7,
+        "composure": 0.9,
+        "flair": 0.4,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p17",
+      "name": "T. Ivan",
+      "fullName": "T. Ivan",
+      "age": 30,
+      "squadId": "br_jataiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 1.1,
+        "finishing": 0.6,
+        "dribbling": 1,
+        "speed": 0.6,
+        "acceleration": 0.4,
+        "tackling": 0.1,
+        "pressing": 0.8,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.5,
+        "flair": 1,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p18",
+      "name": "M. Beltrame",
+      "fullName": "M. Beltrame",
+      "age": 28,
+      "squadId": "br_jataiense",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.4,
+        "finishing": 0.9,
+        "dribbling": 1.3,
+        "speed": 2,
+        "acceleration": 2.5,
+        "tackling": 0.3,
+        "pressing": 0.3,
+        "stamina": 2.1,
+        "heading": 0.4,
+        "strength": 0,
+        "reflex": 0.7,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.5,
+        "flair": 1.9,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p19",
+      "name": "K. Veríssimo",
+      "fullName": "K. Veríssimo",
+      "age": 32,
+      "squadId": "br_jataiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 0.6,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.2,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.4,
+        "flair": 0.2,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p20",
+      "name": "L. Khauan",
+      "fullName": "L. Khauan",
+      "age": 27,
+      "squadId": "br_jataiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.2,
+        "speed": 0.4,
+        "acceleration": 0.1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1.1,
+        "heading": 0.1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.4,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p21",
+      "name": "K. Gebson",
+      "fullName": "K. Gebson",
+      "age": 33,
+      "squadId": "br_jataiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.5,
+        "finishing": 1.2,
+        "dribbling": 0.3,
+        "speed": 0.8,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0.5,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2.2,
+        "flair": 1.2,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p22",
+      "name": "R. Rocha",
+      "fullName": "R. Rocha",
+      "age": 30,
+      "squadId": "br_jataiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.6,
+        "finishing": 1.3,
+        "dribbling": 0,
+        "speed": 1.3,
+        "acceleration": 0.7,
+        "tackling": 0,
+        "pressing": 1,
+        "stamina": 1,
+        "heading": 1.6,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 2,
+        "flair": 0,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p23",
+      "name": "R. Rabello",
+      "fullName": "R. Rabello",
+      "age": 23,
+      "squadId": "br_jataiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 1,
+        "finishing": 0.3,
+        "dribbling": 0.3,
+        "speed": 0.8,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0.3,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p24",
+      "name": "F. Aquino",
+      "fullName": "F. Aquino",
+      "age": 21,
+      "squadId": "br_jataiense",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 1.3,
+        "finishing": 0.6,
+        "dribbling": 2.2,
+        "speed": 1,
+        "acceleration": 0.8,
+        "tackling": 0.1,
+        "pressing": 0.8,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 1.2,
+        "flair": 2,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p25",
+      "name": "B. Fuchs",
+      "fullName": "B. Fuchs",
+      "age": 23,
+      "squadId": "br_jataiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 0.7,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0.6,
+        "flair": 0,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_jataiense_p26",
+      "name": "R. Caldas",
+      "fullName": "R. Caldas",
+      "age": 22,
+      "squadId": "br_jataiense",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0.2,
+        "dribbling": 1.3,
+        "speed": 0.5,
+        "acceleration": 0.8,
+        "tackling": 0.6,
+        "pressing": 0.5,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.5,
+        "flair": 0,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

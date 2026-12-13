@@ -1,0 +1,971 @@
+{
+  "id": "br_qfc",
+  "slug": "br_qfc",
+  "name": "QFC",
+  "shortName": "QFC",
+  "colors": [
+    "#1E3F9A",
+    "#FFFFFF"
+  ],
+  "code": "QFC",
+  "country": "Brazil",
+  "venue": {
+    "name": "Complexo Esportivo Francisco Ribeiro",
+    "city": "Parnamirim",
+    "capacity": 3000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_qfc_coach",
+    "name": "W. Cadu",
+    "age": 47,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_qfc_p1",
+      "name": "M. Vitão",
+      "fullName": "M. Vitão",
+      "age": 19,
+      "squadId": "br_qfc",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 0.5,
+        "decisions": 0,
+        "composure": 0.8,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p2",
+      "name": "K. Hélder",
+      "fullName": "K. Hélder",
+      "age": 22,
+      "squadId": "br_qfc",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1,
+        "jump": 0.6,
+        "decisions": 0.8,
+        "composure": 0.1,
+        "flair": 0,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p3",
+      "name": "W. Bull",
+      "fullName": "W. Bull",
+      "age": 32,
+      "squadId": "br_qfc",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.8,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.1,
+        "flair": 0.4,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p4",
+      "name": "A. Kennedy",
+      "fullName": "A. Kennedy",
+      "age": 28,
+      "squadId": "br_qfc",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 0.8,
+        "acceleration": 1,
+        "tackling": 1.2,
+        "pressing": 1,
+        "stamina": 1.1,
+        "heading": 0.7,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.2,
+        "composure": 0.9,
+        "flair": 0,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p5",
+      "name": "V. Rafael",
+      "fullName": "V. Rafael",
+      "age": 27,
+      "squadId": "br_qfc",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.9,
+        "acceleration": 0.8,
+        "tackling": 1.2,
+        "pressing": 0,
+        "stamina": 1.5,
+        "heading": 1.1,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 0.6,
+        "flair": 1.3,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p6",
+      "name": "V. Henrico",
+      "fullName": "V. Henrico",
+      "age": 24,
+      "squadId": "br_qfc",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.3,
+        "finishing": 0.2,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 1.1,
+        "tackling": 2.4,
+        "pressing": 1.3,
+        "stamina": 0.5,
+        "heading": 1.9,
+        "strength": 1.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.4,
+        "flair": 0.8,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p7",
+      "name": "I. Alexandrino",
+      "fullName": "I. Alexandrino",
+      "age": 27,
+      "squadId": "br_qfc",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.5,
+        "acceleration": 0,
+        "tackling": 1.3,
+        "pressing": 1.1,
+        "stamina": 1.1,
+        "heading": 1.2,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.5,
+        "flair": 0.2,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p8",
+      "name": "L. Leonai",
+      "fullName": "L. Leonai",
+      "age": 28,
+      "squadId": "br_qfc",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.6,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.6,
+        "flair": 0,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p9",
+      "name": "W. Defendi",
+      "fullName": "W. Defendi",
+      "age": 30,
+      "squadId": "br_qfc",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 1.5,
+        "acceleration": 0.9,
+        "tackling": 0.3,
+        "pressing": 1.1,
+        "stamina": 1.6,
+        "heading": 0.3,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.2,
+        "composure": 1.4,
+        "flair": 0.7,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p10",
+      "name": "P. Eduardo",
+      "fullName": "P. Eduardo",
+      "age": 22,
+      "squadId": "br_qfc",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 0,
+        "acceleration": 1.3,
+        "tackling": 0.1,
+        "pressing": 0.7,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.9,
+        "flair": 0.3,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p11",
+      "name": "K. Antônio",
+      "fullName": "K. Antônio",
+      "age": 19,
+      "squadId": "br_qfc",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 0.8,
+        "tackling": 0.6,
+        "pressing": 0.4,
+        "stamina": 0.2,
+        "heading": 0.3,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p12",
+      "name": "E. França",
+      "fullName": "E. França",
+      "age": 26,
+      "squadId": "br_qfc",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.8,
+        "stamina": 0,
+        "heading": 0.1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.1,
+        "flair": 0.5,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p13",
+      "name": "J. Éder",
+      "fullName": "J. Éder",
+      "age": 28,
+      "squadId": "br_qfc",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.3,
+        "tackling": 1.2,
+        "pressing": 0.4,
+        "stamina": 1,
+        "heading": 0.2,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1,
+        "flair": 0.1,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p14",
+      "name": "W. Murilo",
+      "fullName": "W. Murilo",
+      "age": 26,
+      "squadId": "br_qfc",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0.2,
+        "speed": 1.2,
+        "acceleration": 1.1,
+        "tackling": 0.3,
+        "pressing": 0,
+        "stamina": 0.8,
+        "heading": 0.4,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.3,
+        "flair": 0.7,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p15",
+      "name": "G. Pedro",
+      "fullName": "G. Pedro",
+      "age": 33,
+      "squadId": "br_qfc",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.5,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.7,
+        "flair": 0.3,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p16",
+      "name": "M. Choco",
+      "fullName": "M. Choco",
+      "age": 21,
+      "squadId": "br_qfc",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.9,
+        "vision": 1.5,
+        "finishing": 0.7,
+        "dribbling": 0.9,
+        "speed": 1.2,
+        "acceleration": 0.8,
+        "tackling": 1,
+        "pressing": 2.1,
+        "stamina": 1.2,
+        "heading": 0.8,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.4,
+        "flair": 1.3,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p17",
+      "name": "K. Turatto",
+      "fullName": "K. Turatto",
+      "age": 26,
+      "squadId": "br_qfc",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 1.7,
+        "finishing": 1.5,
+        "dribbling": 1.4,
+        "speed": 0.7,
+        "acceleration": 1.8,
+        "tackling": 0.1,
+        "pressing": 0.5,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.2,
+        "flair": 1.4,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p18",
+      "name": "B. Arana",
+      "fullName": "B. Arana",
+      "age": 23,
+      "squadId": "br_qfc",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.6,
+        "finishing": 0.1,
+        "dribbling": 1.6,
+        "speed": 1.3,
+        "acceleration": 1.5,
+        "tackling": 0,
+        "pressing": 0.9,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.4,
+        "flair": 1.7,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p19",
+      "name": "C. Souza",
+      "fullName": "C. Souza",
+      "age": 19,
+      "squadId": "br_qfc",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.9,
+        "speed": 0,
+        "acceleration": 0.4,
+        "tackling": 0.1,
+        "pressing": 0.8,
+        "stamina": 0.5,
+        "heading": 0.3,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.6,
+        "flair": 0.6,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p20",
+      "name": "C. Beltrame",
+      "fullName": "C. Beltrame",
+      "age": 33,
+      "squadId": "br_qfc",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.2,
+        "dribbling": 0,
+        "speed": 0.1,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 1,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 2.2,
+        "flair": 0.8,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p21",
+      "name": "C. Noguiera",
+      "fullName": "C. Noguiera",
+      "age": 34,
+      "squadId": "br_qfc",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.3,
+        "finishing": 1,
+        "dribbling": 0.5,
+        "speed": 1,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0.7,
+        "stamina": 0.4,
+        "heading": 1.3,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2.1,
+        "flair": 0.3,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p22",
+      "name": "C. Alemão",
+      "fullName": "C. Alemão",
+      "age": 30,
+      "squadId": "br_qfc",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.2,
+        "finishing": 1.4,
+        "dribbling": 0,
+        "speed": 1.8,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0.9,
+        "stamina": 0.5,
+        "heading": 1,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.2,
+        "composure": 1.4,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p23",
+      "name": "K. Marcus",
+      "fullName": "K. Marcus",
+      "age": 20,
+      "squadId": "br_qfc",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 1,
+        "finishing": 0.9,
+        "dribbling": 1.3,
+        "speed": 1.6,
+        "acceleration": 1.5,
+        "tackling": 0.3,
+        "pressing": 0.6,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.2,
+        "flair": 1.2,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p24",
+      "name": "N. Monteiro",
+      "fullName": "N. Monteiro",
+      "age": 25,
+      "squadId": "br_qfc",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.9,
+        "speed": 1.1,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.1,
+        "flair": 1.2,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p25",
+      "name": "B. Toledo",
+      "fullName": "B. Toledo",
+      "age": 21,
+      "squadId": "br_qfc",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.9,
+        "finishing": 0.6,
+        "dribbling": 1.2,
+        "speed": 1.5,
+        "acceleration": 2.2,
+        "tackling": 0.2,
+        "pressing": 0.4,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.8,
+        "flair": 1.1,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_qfc_p26",
+      "name": "M. Saimon",
+      "fullName": "M. Saimon",
+      "age": 25,
+      "squadId": "br_qfc",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.2,
+        "dribbling": 1.1,
+        "speed": 0.5,
+        "acceleration": 0.6,
+        "tackling": 0.1,
+        "pressing": 0,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1,
+        "flair": 0.5,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

@@ -16,8 +16,12 @@ describe("tierIncomeRatio", () => {
     expect(tierIncomeRatio(2, 2)).toBe(1);
   });
   test("tiers below the table reuse the deepest multiplier", () => {
-    expect(tierIncomeRatio(4, 5)).toBe(1);
-    expect(tierIncomeRatio(5, 3)).toBeCloseTo(0.12 / 0.05);
+    expect(tierIncomeRatio(5, 6)).toBe(1);
+    expect(tierIncomeRatio(6, 3)).toBeCloseTo(0.12 / 0.02);
+  });
+  test("tier 5 income is 40% of tier 4", () => {
+    expect(tierIncomeRatio(4, 5)).toBeCloseTo(0.4, 5);
+    expect(tierIncomeRatio(5, 4)).toBeCloseTo(2.5, 5);
   });
 });
 

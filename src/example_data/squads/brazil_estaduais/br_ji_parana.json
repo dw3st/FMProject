@@ -1,0 +1,971 @@
+{
+  "id": "br_ji_parana",
+  "slug": "br_ji_parana",
+  "name": "Ji-Paraná",
+  "shortName": "JIP",
+  "colors": [
+    "#FFFFFF",
+    "#37A4F2"
+  ],
+  "code": "JIP",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Biancão",
+    "city": "Ji-Paraná",
+    "capacity": 5000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_ji_parana_coach",
+    "name": "T. Cunha",
+    "age": 54,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_ji_parana_p1",
+      "name": "S. Valim",
+      "fullName": "S. Valim",
+      "age": 34,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.2,
+        "jump": 1,
+        "decisions": 0.2,
+        "composure": 1.2,
+        "flair": 0.5,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p2",
+      "name": "M. Marcondes",
+      "fullName": "M. Marcondes",
+      "age": 18,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.9,
+        "jump": 1.2,
+        "decisions": 0,
+        "composure": 0.3,
+        "flair": 0,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p3",
+      "name": "R. Castilho",
+      "fullName": "R. Castilho",
+      "age": 34,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.1,
+        "jump": 1.1,
+        "decisions": 1.8,
+        "composure": 0.7,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p4",
+      "name": "J. Jhonatan",
+      "fullName": "J. Jhonatan",
+      "age": 30,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.3,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 2.2,
+        "flair": 0,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p5",
+      "name": "P. Kenedy",
+      "fullName": "P. Kenedy",
+      "age": 20,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.8,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.7,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p6",
+      "name": "A. Flamarion",
+      "fullName": "A. Flamarion",
+      "age": 29,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1.3,
+        "finishing": 0.4,
+        "dribbling": 1.5,
+        "speed": 1,
+        "acceleration": 1.7,
+        "tackling": 1.8,
+        "pressing": 2,
+        "stamina": 1.2,
+        "heading": 1.7,
+        "strength": 1.3,
+        "reflex": 0.4,
+        "jump": 0.6,
+        "decisions": 1.5,
+        "composure": 2.1,
+        "flair": 1.1,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p7",
+      "name": "W. Tobias",
+      "fullName": "W. Tobias",
+      "age": 21,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.2,
+        "speed": 1.2,
+        "acceleration": 0,
+        "tackling": 1.7,
+        "pressing": 1.6,
+        "stamina": 0.7,
+        "heading": 1.3,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p8",
+      "name": "M. Gabriel",
+      "fullName": "M. Gabriel",
+      "age": 33,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1.1,
+        "finishing": 0,
+        "dribbling": 1.1,
+        "speed": 1.2,
+        "acceleration": 0.4,
+        "tackling": 0.8,
+        "pressing": 1.3,
+        "stamina": 1.6,
+        "heading": 0.9,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.9,
+        "flair": 0.3,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p9",
+      "name": "R. Claus",
+      "fullName": "R. Claus",
+      "age": 26,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 1.3,
+        "speed": 1.8,
+        "acceleration": 1.3,
+        "tackling": 1.3,
+        "pressing": 0.6,
+        "stamina": 1,
+        "heading": 0.7,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.7,
+        "flair": 1.9,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p10",
+      "name": "J. Juan",
+      "fullName": "J. Juan",
+      "age": 28,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.8,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 1.1,
+        "speed": 0.5,
+        "acceleration": 0.2,
+        "tackling": 0.8,
+        "pressing": 0.4,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2.5,
+        "flair": 0.4,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p11",
+      "name": "C. Gean",
+      "fullName": "C. Gean",
+      "age": 21,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.7,
+        "finishing": 0.2,
+        "dribbling": 1.3,
+        "speed": 0.7,
+        "acceleration": 1.2,
+        "tackling": 1.4,
+        "pressing": 1.3,
+        "stamina": 2.2,
+        "heading": 0.9,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1,
+        "flair": 0.4,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p12",
+      "name": "W. Aiás",
+      "fullName": "W. Aiás",
+      "age": 23,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 0.7,
+        "acceleration": 0,
+        "tackling": 1.3,
+        "pressing": 1,
+        "stamina": 0.8,
+        "heading": 1.8,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.5,
+        "flair": 0.1,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p13",
+      "name": "J. Feliciano",
+      "fullName": "J. Feliciano",
+      "age": 29,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 0.3,
+        "acceleration": 0.4,
+        "tackling": 1.8,
+        "pressing": 1,
+        "stamina": 0.4,
+        "heading": 0.5,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1,
+        "flair": 0.9,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p14",
+      "name": "I. Vialle",
+      "fullName": "I. Vialle",
+      "age": 26,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1.4,
+        "finishing": 0.7,
+        "dribbling": 0.8,
+        "speed": 0.8,
+        "acceleration": 1.1,
+        "tackling": 0.7,
+        "pressing": 0.7,
+        "stamina": 1.3,
+        "heading": 0.5,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0.4,
+        "decisions": 2.4,
+        "composure": 1.6,
+        "flair": 1.1,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p15",
+      "name": "H. Ramos",
+      "fullName": "H. Ramos",
+      "age": 21,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.3,
+        "finishing": 0.4,
+        "dribbling": 1.5,
+        "speed": 0.8,
+        "acceleration": 0.9,
+        "tackling": 0.9,
+        "pressing": 0.9,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.9,
+        "flair": 0.6,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p16",
+      "name": "I. Veiga",
+      "fullName": "I. Veiga",
+      "age": 31,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.1,
+        "pressing": 0.7,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.3,
+        "flair": 0.3,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p17",
+      "name": "R. Esteves",
+      "fullName": "R. Esteves",
+      "age": 33,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1.6,
+        "finishing": 0.3,
+        "dribbling": 0.3,
+        "speed": 0.5,
+        "acceleration": 0.2,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.4,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.4,
+        "flair": 1.7,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p18",
+      "name": "R. Lourenço",
+      "fullName": "R. Lourenço",
+      "age": 24,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.5,
+        "finishing": 0.1,
+        "dribbling": 1.3,
+        "speed": 1,
+        "acceleration": 1.5,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1,
+        "flair": 0.8,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p19",
+      "name": "J. Hyoran",
+      "fullName": "J. Hyoran",
+      "age": 33,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.9,
+        "dribbling": 0,
+        "speed": 0.8,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 2.6,
+        "flair": 1.3,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p20",
+      "name": "C. Kleiton",
+      "fullName": "C. Kleiton",
+      "age": 33,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.1,
+        "finishing": 0.7,
+        "dribbling": 0,
+        "speed": 1,
+        "acceleration": 0.2,
+        "tackling": 0,
+        "pressing": 0.7,
+        "stamina": 1.4,
+        "heading": 1.4,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 2.3,
+        "flair": 0.6,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p21",
+      "name": "B. Iran",
+      "fullName": "B. Iran",
+      "age": 27,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.1,
+        "dribbling": 0.4,
+        "speed": 1.2,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 1.1,
+        "heading": 1.6,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.9,
+        "flair": 1.2,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p22",
+      "name": "B. Vieira",
+      "fullName": "B. Vieira",
+      "age": 27,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.4,
+        "dribbling": 0.4,
+        "speed": 0.9,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0.6,
+        "heading": 0.9,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 1.2,
+        "flair": 1.3,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p23",
+      "name": "E. Álvaro",
+      "fullName": "E. Álvaro",
+      "age": 21,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.8,
+        "dribbling": 0.5,
+        "speed": 0.8,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0,
+        "flair": 0.1,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p24",
+      "name": "B. Danilo",
+      "fullName": "B. Danilo",
+      "age": 27,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.1,
+        "finishing": 1.2,
+        "dribbling": 1.4,
+        "speed": 1.4,
+        "acceleration": 1.5,
+        "tackling": 0,
+        "pressing": 0.8,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.9,
+        "flair": 1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p25",
+      "name": "F. Jardim",
+      "fullName": "F. Jardim",
+      "age": 21,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.5,
+        "finishing": 0.4,
+        "dribbling": 1.2,
+        "speed": 1.1,
+        "acceleration": 1.4,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 1.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.7,
+        "flair": 0.3,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_ji_parana_p26",
+      "name": "A. Jesus",
+      "fullName": "A. Jesus",
+      "age": 29,
+      "squadId": "br_ji_parana",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1,
+        "finishing": 1.3,
+        "dribbling": 0.9,
+        "speed": 0.4,
+        "acceleration": 1.9,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 2.2,
+        "flair": 1.1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

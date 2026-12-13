@@ -1,0 +1,971 @@
+{
+  "id": "br_capital_to",
+  "slug": "br_capital_to",
+  "name": "Capital-TO",
+  "shortName": "CAP",
+  "colors": [
+    "#FFC926",
+    "#D8B351"
+  ],
+  "code": "CAP",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Nilton Santos",
+    "city": "Palmas",
+    "capacity": 12000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_capital_to_coach",
+    "name": "H. Evanilson",
+    "age": 47,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_capital_to_p1",
+      "name": "Y. Perotti",
+      "fullName": "Y. Perotti",
+      "age": 21,
+      "squadId": "br_capital_to",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.4,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.2,
+        "flair": 0.2,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p2",
+      "name": "L. Trevisol",
+      "fullName": "L. Trevisol",
+      "age": 34,
+      "squadId": "br_capital_to",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.1,
+        "jump": 0.9,
+        "decisions": 1.3,
+        "composure": 2.1,
+        "flair": 0,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p3",
+      "name": "V. Lobato",
+      "fullName": "V. Lobato",
+      "age": 29,
+      "squadId": "br_capital_to",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.2,
+        "flair": 0.2,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p4",
+      "name": "T. Paquetá",
+      "fullName": "T. Paquetá",
+      "age": 28,
+      "squadId": "br_capital_to",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.3,
+        "acceleration": 0.7,
+        "tackling": 0.9,
+        "pressing": 0.4,
+        "stamina": 0.2,
+        "heading": 1.3,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.2,
+        "flair": 0.7,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p5",
+      "name": "G. Maykon",
+      "fullName": "G. Maykon",
+      "age": 30,
+      "squadId": "br_capital_to",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 1.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.2,
+        "acceleration": 0.7,
+        "tackling": 2.3,
+        "pressing": 0.7,
+        "stamina": 1.4,
+        "heading": 1.6,
+        "strength": 1.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 2,
+        "flair": 0.5,
+        "anticipation": 2.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p6",
+      "name": "R. Mariano",
+      "fullName": "R. Mariano",
+      "age": 21,
+      "squadId": "br_capital_to",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.7,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 1.4,
+        "acceleration": 0.8,
+        "tackling": 2,
+        "pressing": 2.4,
+        "stamina": 1,
+        "heading": 1.4,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.4,
+        "flair": 0,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p7",
+      "name": "H. Carlinhos",
+      "fullName": "H. Carlinhos",
+      "age": 33,
+      "squadId": "br_capital_to",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.3,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 0.3,
+        "tackling": 0.4,
+        "pressing": 0.7,
+        "stamina": 0.5,
+        "heading": 0.9,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.4,
+        "flair": 0.3,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p8",
+      "name": "A. Guedes",
+      "fullName": "A. Guedes",
+      "age": 19,
+      "squadId": "br_capital_to",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 1.3,
+        "finishing": 0.5,
+        "dribbling": 0.5,
+        "speed": 1.6,
+        "acceleration": 1.6,
+        "tackling": 1.3,
+        "pressing": 1.2,
+        "stamina": 1.5,
+        "heading": 0.1,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0.4,
+        "flair": 1.3,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p9",
+      "name": "F. Luiz",
+      "fullName": "F. Luiz",
+      "age": 19,
+      "squadId": "br_capital_to",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 1.3,
+        "acceleration": 1.7,
+        "tackling": 1.1,
+        "pressing": 0.3,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0.3,
+        "flair": 0.8,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p10",
+      "name": "D. Nicolas",
+      "fullName": "D. Nicolas",
+      "age": 23,
+      "squadId": "br_capital_to",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 1.6,
+        "tackling": 0.7,
+        "pressing": 0,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.9,
+        "flair": 0.2,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p11",
+      "name": "T. Furlan",
+      "fullName": "T. Furlan",
+      "age": 33,
+      "squadId": "br_capital_to",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.8,
+        "vision": 1.3,
+        "finishing": 0.6,
+        "dribbling": 1,
+        "speed": 2.2,
+        "acceleration": 1.9,
+        "tackling": 1.9,
+        "pressing": 1.8,
+        "stamina": 1.9,
+        "heading": 0.5,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.3,
+        "composure": 0.6,
+        "flair": 2,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p12",
+      "name": "S. Lovat",
+      "fullName": "S. Lovat",
+      "age": 30,
+      "squadId": "br_capital_to",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 1.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.5,
+        "acceleration": 1.4,
+        "tackling": 1.4,
+        "pressing": 1.3,
+        "stamina": 1.2,
+        "heading": 0.7,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 1.4,
+        "flair": 0.4,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p13",
+      "name": "S. Redaelli",
+      "fullName": "S. Redaelli",
+      "age": 30,
+      "squadId": "br_capital_to",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.6,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.4,
+        "acceleration": 0.4,
+        "tackling": 0.5,
+        "pressing": 1.2,
+        "stamina": 1.8,
+        "heading": 0.6,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.6,
+        "flair": 0,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p14",
+      "name": "T. Welinton",
+      "fullName": "T. Welinton",
+      "age": 33,
+      "squadId": "br_capital_to",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1.4,
+        "finishing": 1.4,
+        "dribbling": 1,
+        "speed": 1.3,
+        "acceleration": 0.8,
+        "tackling": 0.9,
+        "pressing": 1.7,
+        "stamina": 1.2,
+        "heading": 0.6,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 2.6,
+        "flair": 1.2,
+        "anticipation": 2.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p15",
+      "name": "H. Mancha",
+      "fullName": "H. Mancha",
+      "age": 32,
+      "squadId": "br_capital_to",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 0.9,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.3,
+        "acceleration": 0.5,
+        "tackling": 0.1,
+        "pressing": 0.8,
+        "stamina": 0.9,
+        "heading": 0.5,
+        "strength": 0.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.4,
+        "flair": 0.2,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p16",
+      "name": "J. Leopoldino",
+      "fullName": "J. Leopoldino",
+      "age": 20,
+      "squadId": "br_capital_to",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0.2,
+        "dribbling": 0,
+        "speed": 0.2,
+        "acceleration": 0,
+        "tackling": 0.9,
+        "pressing": 0.9,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 0.9,
+        "flair": 0.1,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p17",
+      "name": "T. Britto",
+      "fullName": "T. Britto",
+      "age": 21,
+      "squadId": "br_capital_to",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.6,
+        "vision": 1,
+        "finishing": 0.6,
+        "dribbling": 1,
+        "speed": 1.3,
+        "acceleration": 1,
+        "tackling": 0.1,
+        "pressing": 1.1,
+        "stamina": 1,
+        "heading": 0.3,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 0.4,
+        "flair": 0.9,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p18",
+      "name": "K. Gledson",
+      "fullName": "K. Gledson",
+      "age": 18,
+      "squadId": "br_capital_to",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 0.6,
+        "acceleration": 1.6,
+        "tackling": 0,
+        "pressing": 0.9,
+        "stamina": 1,
+        "heading": 0.3,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.8,
+        "flair": 1,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p19",
+      "name": "M. Peres",
+      "fullName": "M. Peres",
+      "age": 34,
+      "squadId": "br_capital_to",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 1.2,
+        "finishing": 1.1,
+        "dribbling": 1.5,
+        "speed": 1.8,
+        "acceleration": 2.4,
+        "tackling": 0.7,
+        "pressing": 2.2,
+        "stamina": 1.8,
+        "heading": 0.6,
+        "strength": 1.5,
+        "reflex": 0,
+        "jump": 0.4,
+        "decisions": 2.2,
+        "composure": 1.8,
+        "flair": 1.3,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p20",
+      "name": "R. Nem",
+      "fullName": "R. Nem",
+      "age": 26,
+      "squadId": "br_capital_to",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.5,
+        "finishing": 1.6,
+        "dribbling": 0.3,
+        "speed": 1.4,
+        "acceleration": 1.3,
+        "tackling": 0.1,
+        "pressing": 0.5,
+        "stamina": 0.9,
+        "heading": 1.6,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 2.7,
+        "flair": 0.8,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p21",
+      "name": "W. Edu",
+      "fullName": "W. Edu",
+      "age": 24,
+      "squadId": "br_capital_to",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.6,
+        "dribbling": 0.4,
+        "speed": 0.7,
+        "acceleration": 1.3,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 0,
+        "heading": 1.1,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.5,
+        "flair": 0.7,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p22",
+      "name": "M. Kayon",
+      "fullName": "M. Kayon",
+      "age": 27,
+      "squadId": "br_capital_to",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 1.1,
+        "dribbling": 1,
+        "speed": 0.6,
+        "acceleration": 0.7,
+        "tackling": 0,
+        "pressing": 0.7,
+        "stamina": 0.2,
+        "heading": 0.3,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 1.5,
+        "flair": 0.6,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p23",
+      "name": "S. Noguiera",
+      "fullName": "S. Noguiera",
+      "age": 18,
+      "squadId": "br_capital_to",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 0.8,
+        "finishing": 0.8,
+        "dribbling": 0.9,
+        "speed": 1.5,
+        "acceleration": 1.2,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.1,
+        "flair": 0.5,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p24",
+      "name": "C. Doma",
+      "fullName": "C. Doma",
+      "age": 28,
+      "squadId": "br_capital_to",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.5,
+        "finishing": 0.7,
+        "dribbling": 0.9,
+        "speed": 1.3,
+        "acceleration": 1.1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.2,
+        "flair": 0.8,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p25",
+      "name": "K. Stefanello",
+      "fullName": "K. Stefanello",
+      "age": 22,
+      "squadId": "br_capital_to",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 0.2,
+        "finishing": 1.2,
+        "dribbling": 1.3,
+        "speed": 1.1,
+        "acceleration": 1.5,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 1.1,
+        "heading": 0.6,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 1.5,
+        "flair": 1.3,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_capital_to_p26",
+      "name": "E. Ewerton",
+      "fullName": "E. Ewerton",
+      "age": 33,
+      "squadId": "br_capital_to",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.9,
+        "speed": 0.3,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 2,
+        "flair": 0.5,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

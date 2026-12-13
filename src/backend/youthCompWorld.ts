@@ -13,6 +13,7 @@ import { countryBlockedDays } from "@/Domain/national/fifaCalendar";
 import { CONTINENTAL_SLUGS, continentalClubIds } from "@/Domain/continental/competitions";
 import { cupSlugOf } from "@/Domain/cups/cupIds";
 import { SUPERCUP_SLUG } from "@/Domain/cups/supercup";
+import { estaduaisBusy } from "@/backend/estaduaisWorld";
 import { computeStandings } from "@/Domain/season/computeStandings";
 import { YOUTH_COMP } from "@/Domain/youthComps/youthCompConfig";
 import { youthCompAgeOf, youthCompSlugOf } from "@/Domain/youthComps/youthCompIds";
@@ -92,6 +93,8 @@ async function busyByClubOf(
   // The Supercopa do Brasil: its date is busy for its two clubs.
   const supercup = (await service.getLeagueMeta(saveId, SUPERCUP_SLUG))?.cup;
   for (const st of supercup?.stages ?? []) for (const club of st.entrants) busy.get(club)?.add(st.date);
+  // The estaduais (January to March): every stage date is busy for the clubs of each one.
+  for (const e of await estaduaisBusy(service, saveId)) for (const club of e.clubs) for (const d of e.dates) busy.get(club)?.add(d);
   return busy;
 }
 
@@ -402,6 +405,7 @@ export async function playYouthDay(args: {
       }
       const supercup = (await service.getLeagueMeta(saveId, SUPERCUP_SLUG))?.cup;
       for (const st of supercup?.stages ?? []) list.push({ clubs: new Set(st.entrants), dates: new Set([st.date]) });
+      list.push(...(await estaduaisBusy(service, saveId)));
       continental = list;
     }
     return continental;

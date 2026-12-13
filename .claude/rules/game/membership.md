@@ -126,7 +126,8 @@ dela). Ver `.claude/rules/game/rescheduling.md`.
 
 ## Pastas que não são ligas
 
-`leagues/` também guarda copas (`cup_*`), continentais (`ucl`/`uel`/`lib`/`sud`) e torneios de base (`u21_*`/`u19_*`):
+`leagues/` também guarda copas (`cup_*`), continentais (`ucl`/`uel`/`lib`/`sud`), torneios de base (`u21_*`/`u19_*`) e
+estaduais (`est_*`, `.claude/rules/game/estaduais.md`):
 nenhuma entra em `activeLeagues` nem muda o pertencimento; a tabela da base usa `meta.youth.clubs`, não o índice.
 
 ## Assentos (Etapa 43)

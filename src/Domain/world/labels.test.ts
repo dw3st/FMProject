@@ -4,6 +4,7 @@ import {
   leaguesOfCountry, matchesCountryQuery,
 } from "@/Domain/world/labels";
 import type { CountryEntry } from "@/types/worldTypes";
+import { STATE_NAMES } from "@/Domain/estaduais/names";
 import type { LeagueData } from "@/types/playerTypes";
 
 const C = (name: string, iso2: string, continent: CountryEntry["continent"], slug = name.toLowerCase()): CountryEntry =>
@@ -138,5 +139,20 @@ describe("nationalityDisplayName", () => {
     expect(nationalityDisplayName("Germany", "pt-BR", t)).toBe("Alemanha");
     expect(nationalityDisplayName("Germany", "en", t)).toBe("Germany");
     expect(nationalityDisplayName("Atlantis", "pt-BR", t)).toBe("Atlantis");
+  });
+});
+
+describe("competitionName — estaduais", () => {
+  test("gives the traditional name of a state championship", () => {
+    expect(competitionName("est_sp", [], "pt-BR")).toBe("Campeonato Paulista");
+    expect(competitionName("est_rj", [], "en")).toBe("Campeonato Carioca");
+    expect(competitionName("est_df", [], "en")).toBe("Campeonato Brasiliense");
+    expect(competitionName("est_rs", [], "pt-BR")).toBe("Campeonato Gaúcho");
+  });
+  test("falls back to Estadual (UF) for an unknown state", () => {
+    expect(competitionName("est_xx", [], "en")).toBe("Estadual (XX)");
+  });
+  test("every one of the 27 states has a name", () => {
+    expect(Object.keys(STATE_NAMES)).toHaveLength(27);
   });
 });

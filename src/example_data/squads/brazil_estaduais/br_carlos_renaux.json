@@ -1,0 +1,971 @@
+{
+  "id": "br_carlos_renaux",
+  "slug": "br_carlos_renaux",
+  "name": "Carlos Renaux",
+  "shortName": "CAR",
+  "colors": [
+    "#1F4E9C",
+    "#C8102E"
+  ],
+  "code": "CAR",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio Augusto Bauer",
+    "city": "Brusque",
+    "capacity": 6000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_carlos_renaux_coach",
+    "name": "T. Augusto",
+    "age": 58,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_carlos_renaux_p1",
+      "name": "V. Sidnney",
+      "fullName": "V. Sidnney",
+      "age": 28,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0.7,
+        "decisions": 0.5,
+        "composure": 0.8,
+        "flair": 0.4,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p2",
+      "name": "L. Rabello",
+      "fullName": "L. Rabello",
+      "age": 34,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.8,
+        "jump": 0.8,
+        "decisions": 1.5,
+        "composure": 1.2,
+        "flair": 1,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p3",
+      "name": "R. Portugal",
+      "fullName": "R. Portugal",
+      "age": 32,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.6,
+        "jump": 0.8,
+        "decisions": 1.2,
+        "composure": 1.6,
+        "flair": 0,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p4",
+      "name": "B. William",
+      "fullName": "B. William",
+      "age": 30,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 1.4,
+        "finishing": 0,
+        "dribbling": 1.1,
+        "speed": 1.1,
+        "acceleration": 0.7,
+        "tackling": 2,
+        "pressing": 0.5,
+        "stamina": 0.8,
+        "heading": 1.9,
+        "strength": 2.9,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 2.4,
+        "composure": 2.5,
+        "flair": 0.6,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p5",
+      "name": "J. Maringá",
+      "fullName": "J. Maringá",
+      "age": 25,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.6,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 1,
+        "acceleration": 0.2,
+        "tackling": 2.3,
+        "pressing": 0.9,
+        "stamina": 0.6,
+        "heading": 1.9,
+        "strength": 0.8,
+        "reflex": 0.3,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.3,
+        "flair": 0.7,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p6",
+      "name": "E. John",
+      "fullName": "E. John",
+      "age": 29,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0.6,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.3,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p7",
+      "name": "J. Bryan",
+      "fullName": "J. Bryan",
+      "age": 18,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 1.3,
+        "finishing": 0.7,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 0.3,
+        "tackling": 1,
+        "pressing": 0.5,
+        "stamina": 0.3,
+        "heading": 1.9,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p8",
+      "name": "C. Matos",
+      "fullName": "C. Matos",
+      "age": 23,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 0.3,
+        "tackling": 0.5,
+        "pressing": 0.2,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.4,
+        "flair": 0,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p9",
+      "name": "G. José",
+      "fullName": "G. José",
+      "age": 25,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 0.6,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0.7,
+        "acceleration": 1.2,
+        "tackling": 1,
+        "pressing": 1.3,
+        "stamina": 1,
+        "heading": 0.3,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.1,
+        "composure": 1.6,
+        "flair": 0,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p10",
+      "name": "I. Vico",
+      "fullName": "I. Vico",
+      "age": 33,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1.1,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 2.4,
+        "acceleration": 2.1,
+        "tackling": 1.7,
+        "pressing": 0.9,
+        "stamina": 1.1,
+        "heading": 1,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2,
+        "composure": 1.9,
+        "flair": 0.7,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p11",
+      "name": "W. Liziero",
+      "fullName": "W. Liziero",
+      "age": 31,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.8,
+        "speed": 1.3,
+        "acceleration": 1,
+        "tackling": 0.9,
+        "pressing": 1.1,
+        "stamina": 1.3,
+        "heading": 0.7,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 1.4,
+        "flair": 0.9,
+        "anticipation": 2.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p12",
+      "name": "C. Gharib",
+      "fullName": "C. Gharib",
+      "age": 25,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.3,
+        "finishing": 0.1,
+        "dribbling": 1.5,
+        "speed": 1,
+        "acceleration": 1.2,
+        "tackling": 1.4,
+        "pressing": 2,
+        "stamina": 0.6,
+        "heading": 0.6,
+        "strength": 0.7,
+        "reflex": 0.1,
+        "jump": 0.6,
+        "decisions": 1.2,
+        "composure": 1.6,
+        "flair": 1.3,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p13",
+      "name": "T. Denilson",
+      "fullName": "T. Denilson",
+      "age": 18,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 1.3,
+        "pressing": 0.8,
+        "stamina": 1.4,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0,
+        "flair": 0,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p14",
+      "name": "P. Matias",
+      "fullName": "P. Matias",
+      "age": 33,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 1.6,
+        "finishing": 1.9,
+        "dribbling": 1.1,
+        "speed": 1.8,
+        "acceleration": 0.5,
+        "tackling": 0.9,
+        "pressing": 1.7,
+        "stamina": 1.9,
+        "heading": 0.5,
+        "strength": 1.2,
+        "reflex": 0,
+        "jump": 0.6,
+        "decisions": 1.9,
+        "composure": 2.2,
+        "flair": 1,
+        "anticipation": 2.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p15",
+      "name": "J. Patrick",
+      "fullName": "J. Patrick",
+      "age": 22,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 0.2,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 0.9,
+        "heading": 0.4,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.3,
+        "composure": 0.9,
+        "flair": 0.5,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p16",
+      "name": "W. Cássio",
+      "fullName": "W. Cássio",
+      "age": 18,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.8,
+        "finishing": 0.6,
+        "dribbling": 1.2,
+        "speed": 0.5,
+        "acceleration": 0.5,
+        "tackling": 0.3,
+        "pressing": 1.4,
+        "stamina": 0.8,
+        "heading": 0.3,
+        "strength": 0.6,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.3,
+        "flair": 1.4,
+        "anticipation": 0.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p17",
+      "name": "D. Thalis",
+      "fullName": "D. Thalis",
+      "age": 19,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.5,
+        "finishing": 0,
+        "dribbling": 0.7,
+        "speed": 0.6,
+        "acceleration": 0.3,
+        "tackling": 0.1,
+        "pressing": 0,
+        "stamina": 1.6,
+        "heading": 0,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.2,
+        "composure": 0.8,
+        "flair": 0.2,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p18",
+      "name": "J. Guilherme",
+      "fullName": "J. Guilherme",
+      "age": 18,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 1.1,
+        "acceleration": 0.9,
+        "tackling": 0.6,
+        "pressing": 0.5,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.4,
+        "flair": 0.1,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p19",
+      "name": "F. Girotto",
+      "fullName": "F. Girotto",
+      "age": 29,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.7,
+        "finishing": 0.7,
+        "dribbling": 1.5,
+        "speed": 0.7,
+        "acceleration": 1.4,
+        "tackling": 0.2,
+        "pressing": 0.1,
+        "stamina": 1.8,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 2.1,
+        "flair": 0.7,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p20",
+      "name": "R. Cleylton",
+      "fullName": "R. Cleylton",
+      "age": 27,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.4,
+        "finishing": 1.8,
+        "dribbling": 0.7,
+        "speed": 1.2,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 0.9,
+        "heading": 0.7,
+        "strength": 0.3,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.8,
+        "flair": 1.1,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p21",
+      "name": "A. Ricardinho",
+      "fullName": "A. Ricardinho",
+      "age": 23,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.8,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.5,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0.3,
+        "strength": 1.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.2,
+        "flair": 0,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p22",
+      "name": "A. Tarcísio",
+      "fullName": "A. Tarcísio",
+      "age": 19,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.3,
+        "dribbling": 0.2,
+        "speed": 0,
+        "acceleration": 0.1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.7,
+        "heading": 0.1,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.7,
+        "flair": 0.3,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p23",
+      "name": "K. Veríssimo",
+      "fullName": "K. Veríssimo",
+      "age": 18,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.8,
+        "finishing": 1.3,
+        "dribbling": 0.6,
+        "speed": 0.3,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 1.8,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1,
+        "flair": 1.3,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p24",
+      "name": "K. Liberato",
+      "fullName": "K. Liberato",
+      "age": 21,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.6,
+        "vision": 1.1,
+        "finishing": 1.4,
+        "dribbling": 1.4,
+        "speed": 2.2,
+        "acceleration": 1.5,
+        "tackling": 1.1,
+        "pressing": 0.8,
+        "stamina": 1.6,
+        "heading": 0.7,
+        "strength": 0.6,
+        "reflex": 0.6,
+        "jump": 0.7,
+        "decisions": 1.3,
+        "composure": 2.1,
+        "flair": 1,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p25",
+      "name": "C. Pepê",
+      "fullName": "C. Pepê",
+      "age": 24,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.2,
+        "finishing": 0.3,
+        "dribbling": 0.8,
+        "speed": 0.8,
+        "acceleration": 1.8,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.6,
+        "flair": 0.3,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_carlos_renaux_p26",
+      "name": "A. Antônio",
+      "fullName": "A. Antônio",
+      "age": 27,
+      "squadId": "br_carlos_renaux",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.6,
+        "finishing": 1,
+        "dribbling": 1.6,
+        "speed": 1.4,
+        "acceleration": 1.4,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 0.9,
+        "heading": 0.9,
+        "strength": 0,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 2,
+        "flair": 1.3,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

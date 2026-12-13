@@ -1,0 +1,971 @@
+{
+  "id": "br_potiguar_de_mossoro",
+  "slug": "br_potiguar_de_mossoro",
+  "name": "Potiguar de Mossoró",
+  "shortName": "POT",
+  "colors": [
+    "#C8102E",
+    "#FFFFFF"
+  ],
+  "code": "POT",
+  "country": "Brazil",
+  "venue": {
+    "name": "Estádio O Fião",
+    "city": "Mossoró",
+    "capacity": 1550,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_potiguar_de_mossoro_coach",
+    "name": "É. Gebson",
+    "age": 56,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_potiguar_de_mossoro_p1",
+      "name": "A. Ruan",
+      "fullName": "A. Ruan",
+      "age": 23,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.1,
+        "jump": 1.4,
+        "decisions": 0.2,
+        "composure": 1.3,
+        "flair": 0,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p2",
+      "name": "L. Thallyson",
+      "fullName": "L. Thallyson",
+      "age": 32,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0.5,
+        "decisions": 1.6,
+        "composure": 1.8,
+        "flair": 0.5,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p3",
+      "name": "E. Góes",
+      "fullName": "E. Góes",
+      "age": 26,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "left",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 1.3,
+        "jump": 0.7,
+        "decisions": 1.3,
+        "composure": 0.7,
+        "flair": 0.1,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p4",
+      "name": "C. Victor",
+      "fullName": "C. Victor",
+      "age": 27,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0.2,
+        "finishing": 0.1,
+        "dribbling": 0,
+        "speed": 0.2,
+        "acceleration": 1.3,
+        "tackling": 0.6,
+        "pressing": 0.9,
+        "stamina": 0.1,
+        "heading": 1,
+        "strength": 1.9,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.6,
+        "composure": 0.8,
+        "flair": 0.3,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p5",
+      "name": "S. Naressi",
+      "fullName": "S. Naressi",
+      "age": 30,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.5,
+        "acceleration": 0.1,
+        "tackling": 1.3,
+        "pressing": 1.4,
+        "stamina": 0,
+        "heading": 0.9,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 2.1,
+        "flair": 0,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p6",
+      "name": "K. Gaúcho",
+      "fullName": "K. Gaúcho",
+      "age": 20,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 1.1,
+        "finishing": 0.1,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.6,
+        "tackling": 1.8,
+        "pressing": 1.5,
+        "stamina": 0.6,
+        "heading": 2,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.1,
+        "flair": 0,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p7",
+      "name": "K. Robozão",
+      "fullName": "K. Robozão",
+      "age": 26,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0.6,
+        "speed": 0.6,
+        "acceleration": 0.7,
+        "tackling": 1.2,
+        "pressing": 0.9,
+        "stamina": 0.9,
+        "heading": 0.4,
+        "strength": 1.4,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.2,
+        "flair": 0.7,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p8",
+      "name": "M. Arão",
+      "fullName": "M. Arão",
+      "age": 32,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.2,
+        "speed": 1.3,
+        "acceleration": 0,
+        "tackling": 1.1,
+        "pressing": 0,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.3,
+        "flair": 0.1,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p9",
+      "name": "P. Riccieli",
+      "fullName": "P. Riccieli",
+      "age": 22,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.9,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.1,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.6,
+        "composure": 1.3,
+        "flair": 0,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p10",
+      "name": "V. Iverton",
+      "fullName": "V. Iverton",
+      "age": 30,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.9,
+        "finishing": 0.6,
+        "dribbling": 0.8,
+        "speed": 1.4,
+        "acceleration": 1.9,
+        "tackling": 1.8,
+        "pressing": 1.1,
+        "stamina": 2.1,
+        "heading": 1.1,
+        "strength": 2.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 2.1,
+        "flair": 0.3,
+        "anticipation": 1.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p11",
+      "name": "M. Girotto",
+      "fullName": "M. Girotto",
+      "age": 30,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 2.3,
+        "finishing": 0.7,
+        "dribbling": 1.4,
+        "speed": 2.7,
+        "acceleration": 1.3,
+        "tackling": 1.4,
+        "pressing": 1.4,
+        "stamina": 1.6,
+        "heading": 0.9,
+        "strength": 1.4,
+        "reflex": 0.4,
+        "jump": 0.1,
+        "decisions": 1.9,
+        "composure": 2.4,
+        "flair": 1.6,
+        "anticipation": 2.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p12",
+      "name": "E. Pinheiro",
+      "fullName": "E. Pinheiro",
+      "age": 32,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.4,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0.3,
+        "tackling": 1.3,
+        "pressing": 1.2,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 2.3,
+        "flair": 0.6,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p13",
+      "name": "F. Prado",
+      "fullName": "F. Prado",
+      "age": 29,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.3,
+        "acceleration": 0,
+        "tackling": 0.5,
+        "pressing": 0.8,
+        "stamina": 0.5,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1,
+        "flair": 0.4,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p14",
+      "name": "L. Alerrando",
+      "fullName": "L. Alerrando",
+      "age": 32,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.3,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.6,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 0.3,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 1.2,
+        "flair": 0.1,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p15",
+      "name": "O. Formiga",
+      "fullName": "O. Formiga",
+      "age": 27,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0.1,
+        "speed": 0.3,
+        "acceleration": 0.4,
+        "tackling": 0.7,
+        "pressing": 1.3,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.6,
+        "flair": 0.8,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p16",
+      "name": "P. Villela",
+      "fullName": "P. Villela",
+      "age": 20,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.4,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0,
+        "acceleration": 0.7,
+        "tackling": 0.2,
+        "pressing": 0.9,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.5,
+        "flair": 0.8,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p17",
+      "name": "R. Jonathan",
+      "fullName": "R. Jonathan",
+      "age": 26,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.2,
+        "vision": 1.9,
+        "finishing": 1.2,
+        "dribbling": 0.8,
+        "speed": 1.7,
+        "acceleration": 1,
+        "tackling": 0.1,
+        "pressing": 1.4,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 0.7,
+        "flair": 1.2,
+        "anticipation": 1.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p18",
+      "name": "M. Kayzer",
+      "fullName": "M. Kayzer",
+      "age": 33,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.5,
+        "vision": 1,
+        "finishing": 1.4,
+        "dribbling": 1.1,
+        "speed": 1.8,
+        "acceleration": 1.7,
+        "tackling": 0.3,
+        "pressing": 0.4,
+        "stamina": 1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.3,
+        "composure": 1.7,
+        "flair": 0.8,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p19",
+      "name": "A. Bontempo",
+      "fullName": "A. Bontempo",
+      "age": 27,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0.5,
+        "dribbling": 0.1,
+        "speed": 1.2,
+        "acceleration": 1.2,
+        "tackling": 0.1,
+        "pressing": 0.1,
+        "stamina": 0.6,
+        "heading": 0.5,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.3,
+        "composure": 1.5,
+        "flair": 0,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p20",
+      "name": "K. Derek",
+      "fullName": "K. Derek",
+      "age": 25,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.7,
+        "finishing": 0.6,
+        "dribbling": 0.1,
+        "speed": 0.5,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0.6,
+        "stamina": 1.2,
+        "heading": 0.8,
+        "strength": 1.1,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.7,
+        "flair": 0.5,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p21",
+      "name": "E. MT",
+      "fullName": "E. MT",
+      "age": 31,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0,
+        "finishing": 0.7,
+        "dribbling": 0.7,
+        "speed": 0,
+        "acceleration": 0.9,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 0.2,
+        "heading": 0.5,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 2.3,
+        "flair": 0.9,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p22",
+      "name": "W. Lindes",
+      "fullName": "W. Lindes",
+      "age": 23,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1.3,
+        "vision": 0.2,
+        "finishing": 1.4,
+        "dribbling": 0.5,
+        "speed": 1.3,
+        "acceleration": 0.4,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.4,
+        "heading": 0.7,
+        "strength": 1.3,
+        "reflex": 0,
+        "jump": 0.2,
+        "decisions": 0.4,
+        "composure": 0.9,
+        "flair": 0.3,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p23",
+      "name": "G. Leilson",
+      "fullName": "G. Leilson",
+      "age": 22,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0.4,
+        "dribbling": 0.7,
+        "speed": 0.5,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 0.5,
+        "flair": 0.2,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p24",
+      "name": "K. Derik",
+      "fullName": "K. Derik",
+      "age": 21,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 0.7,
+        "finishing": 0.8,
+        "dribbling": 0,
+        "speed": 1.9,
+        "acceleration": 0.8,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.9,
+        "heading": 0.1,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 1.6,
+        "flair": 0,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p25",
+      "name": "N. Aloisio",
+      "fullName": "N. Aloisio",
+      "age": 25,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.9,
+        "vision": 1,
+        "finishing": 1.8,
+        "dribbling": 0.7,
+        "speed": 0.9,
+        "acceleration": 1.8,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 2,
+        "flair": 1.1,
+        "anticipation": 0.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_potiguar_de_mossoro_p26",
+      "name": "G. Safira",
+      "fullName": "G. Safira",
+      "age": 23,
+      "squadId": "br_potiguar_de_mossoro",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 1.1,
+        "finishing": 1.7,
+        "dribbling": 1.4,
+        "speed": 1.6,
+        "acceleration": 2.6,
+        "tackling": 0.2,
+        "pressing": 0.7,
+        "stamina": 1.6,
+        "heading": 0.1,
+        "strength": 0.7,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.5,
+        "composure": 2.1,
+        "flair": 1.5,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

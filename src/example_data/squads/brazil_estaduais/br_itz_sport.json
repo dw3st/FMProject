@@ -1,0 +1,971 @@
+{
+  "id": "br_itz_sport",
+  "slug": "br_itz_sport",
+  "name": "ITZ Sport",
+  "shortName": "ITZ",
+  "colors": [
+    "#0B8A3E",
+    "#000000"
+  ],
+  "code": "ITZ",
+  "country": "Brazil",
+  "venue": {
+    "name": "Frei Epifânio D'Abadia",
+    "city": "Imperatriz",
+    "capacity": 10000,
+    "surface": "grass"
+  },
+  "coach": {
+    "id": "br_itz_sport_coach",
+    "name": "W. Warleson",
+    "age": 40,
+    "nationality": "Brazil",
+    "points": 0
+  },
+  "players": [
+    {
+      "id": "br_itz_sport_p1",
+      "name": "M. Caetano",
+      "fullName": "M. Caetano",
+      "age": 25,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.5,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.8,
+        "flair": 0.1,
+        "anticipation": 0.9
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p2",
+      "name": "E. Mikael",
+      "fullName": "E. Mikael",
+      "age": 18,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0.1,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.7,
+        "jump": 1.4,
+        "decisions": 0.1,
+        "composure": 0,
+        "flair": 0.2,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p3",
+      "name": "M. Modesto",
+      "fullName": "M. Modesto",
+      "age": 32,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0.8,
+        "jump": 0.7,
+        "decisions": 0.2,
+        "composure": 0.3,
+        "flair": 0,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "GK",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p4",
+      "name": "D. Pedro",
+      "fullName": "D. Pedro",
+      "age": 22,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 1.3,
+        "finishing": 0.3,
+        "dribbling": 0.1,
+        "speed": 0.9,
+        "acceleration": 1,
+        "tackling": 2.1,
+        "pressing": 1.2,
+        "stamina": 1.3,
+        "heading": 1.4,
+        "strength": 1,
+        "reflex": 0.2,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 0.8,
+        "flair": 0.8,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p5",
+      "name": "J. Denilson",
+      "fullName": "J. Denilson",
+      "age": 34,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.3,
+        "acceleration": 0,
+        "tackling": 0.6,
+        "pressing": 1.9,
+        "stamina": 0,
+        "heading": 1,
+        "strength": 0.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 2.4,
+        "composure": 1.5,
+        "flair": 0.4,
+        "anticipation": 2.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p6",
+      "name": "T. Caike",
+      "fullName": "T. Caike",
+      "age": 30,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 0.3,
+        "acceleration": 1.5,
+        "tackling": 1,
+        "pressing": 1.5,
+        "stamina": 1.2,
+        "heading": 1,
+        "strength": 1.6,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.7,
+        "composure": 1.6,
+        "flair": 1.1,
+        "anticipation": 2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p7",
+      "name": "J. Morelli",
+      "fullName": "J. Morelli",
+      "age": 23,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0,
+        "acceleration": 1.8,
+        "tackling": 1.9,
+        "pressing": 0.4,
+        "stamina": 0,
+        "heading": 0.9,
+        "strength": 0.4,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 0.4,
+        "composure": 1.2,
+        "flair": 0.2,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p8",
+      "name": "E. Sobral",
+      "fullName": "E. Sobral",
+      "age": 26,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.5,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0.4,
+        "speed": 1.3,
+        "acceleration": 0.9,
+        "tackling": 0.7,
+        "pressing": 0.4,
+        "stamina": 0.6,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.2,
+        "flair": 0.9,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p9",
+      "name": "A. Giva",
+      "fullName": "A. Giva",
+      "age": 30,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.4,
+        "vision": 0.1,
+        "finishing": 0,
+        "dribbling": 1,
+        "speed": 0.6,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.9,
+        "composure": 1.5,
+        "flair": 1.2,
+        "anticipation": 1.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p10",
+      "name": "M. Carlao",
+      "fullName": "M. Carlao",
+      "age": 25,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 1.1,
+        "speed": 1.3,
+        "acceleration": 1.4,
+        "tackling": 1.1,
+        "pressing": 1.6,
+        "stamina": 0.8,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 1,
+        "composure": 1.5,
+        "flair": 1.2,
+        "anticipation": 1.5
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p11",
+      "name": "N. Tchê",
+      "fullName": "N. Tchê",
+      "age": 29,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "left",
+      "positions": [
+        "Defender"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 0.6,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 0.8,
+        "acceleration": 0.4,
+        "tackling": 0.5,
+        "pressing": 1,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.7,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RB",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p12",
+      "name": "E. Welinton",
+      "fullName": "E. Welinton",
+      "age": 18,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 1,
+        "finishing": 0,
+        "dribbling": 0.5,
+        "speed": 0.1,
+        "acceleration": 0.3,
+        "tackling": 1.3,
+        "pressing": 2.1,
+        "stamina": 1.1,
+        "heading": 0.9,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.7,
+        "composure": 0.4,
+        "flair": 0.3,
+        "anticipation": 1.1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p13",
+      "name": "S. Boza",
+      "fullName": "S. Boza",
+      "age": 22,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 0.2,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 0.3,
+        "acceleration": 0,
+        "tackling": 0.4,
+        "pressing": 0.4,
+        "stamina": 0.7,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.5,
+        "composure": 0.9,
+        "flair": 0.6,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CDM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p14",
+      "name": "M. Mota",
+      "fullName": "M. Mota",
+      "age": 22,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 2.1,
+        "vision": 1.3,
+        "finishing": 1,
+        "dribbling": 1.6,
+        "speed": 1.5,
+        "acceleration": 1.8,
+        "tackling": 1.9,
+        "pressing": 1.1,
+        "stamina": 1.8,
+        "heading": 1.6,
+        "strength": 2,
+        "reflex": 0.4,
+        "jump": 0.5,
+        "decisions": 1.2,
+        "composure": 1.7,
+        "flair": 1.7,
+        "anticipation": 1.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p15",
+      "name": "W. Mantuan",
+      "fullName": "W. Mantuan",
+      "age": 23,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.7,
+        "vision": 0.6,
+        "finishing": 0,
+        "dribbling": 0,
+        "speed": 1.3,
+        "acceleration": 0.7,
+        "tackling": 1.2,
+        "pressing": 0.9,
+        "stamina": 1.3,
+        "heading": 0.5,
+        "strength": 0.9,
+        "reflex": 0,
+        "jump": 0.1,
+        "decisions": 2.1,
+        "composure": 0.3,
+        "flair": 0.5,
+        "anticipation": 1.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p16",
+      "name": "Y. Japa",
+      "fullName": "Y. Japa",
+      "age": 18,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1.1,
+        "vision": 0.8,
+        "finishing": 0,
+        "dribbling": 0.2,
+        "speed": 0.7,
+        "acceleration": 1,
+        "tackling": 0.1,
+        "pressing": 0,
+        "stamina": 0.9,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.4,
+        "composure": 0.1,
+        "flair": 0,
+        "anticipation": 0.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p17",
+      "name": "A. Aquino",
+      "fullName": "A. Aquino",
+      "age": 18,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.6,
+        "vision": 1.5,
+        "finishing": 0.3,
+        "dribbling": 1.5,
+        "speed": 0,
+        "acceleration": 0.1,
+        "tackling": 0.2,
+        "pressing": 0,
+        "stamina": 0.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 0.3,
+        "flair": 0.5,
+        "anticipation": 0
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "CAM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p18",
+      "name": "A. Chú",
+      "fullName": "A. Chú",
+      "age": 31,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.5,
+        "finishing": 0.6,
+        "dribbling": 0.4,
+        "speed": 1.3,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 1.6,
+        "heading": 0,
+        "strength": 0.5,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 2.1,
+        "flair": 1.4,
+        "anticipation": 0.6
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p19",
+      "name": "K. Thyere",
+      "fullName": "K. Thyere",
+      "age": 24,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "left",
+      "positions": [
+        "Midfielder"
+      ],
+      "stats": {
+        "passing": 1,
+        "vision": 0.9,
+        "finishing": 1.5,
+        "dribbling": 1,
+        "speed": 1.7,
+        "acceleration": 1.5,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 1.2,
+        "heading": 0,
+        "strength": 0.8,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.1,
+        "composure": 1.3,
+        "flair": 1,
+        "anticipation": 0.7
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RM",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p20",
+      "name": "R. Reynaldo",
+      "fullName": "R. Reynaldo",
+      "age": 33,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 1,
+        "dribbling": 0.4,
+        "speed": 0,
+        "acceleration": 0.2,
+        "tackling": 0,
+        "pressing": 0.5,
+        "stamina": 0,
+        "heading": 1.1,
+        "strength": 0.9,
+        "reflex": 0.1,
+        "jump": 0,
+        "decisions": 1,
+        "composure": 1.9,
+        "flair": 0,
+        "anticipation": 1
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p21",
+      "name": "S. Mattara",
+      "fullName": "S. Mattara",
+      "age": 22,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.7,
+        "vision": 0,
+        "finishing": 1.6,
+        "dribbling": 0.5,
+        "speed": 1.8,
+        "acceleration": 1.2,
+        "tackling": 0,
+        "pressing": 0.2,
+        "stamina": 1.3,
+        "heading": 2,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0.8,
+        "composure": 1.3,
+        "flair": 0.1,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p22",
+      "name": "D. Romarinho",
+      "fullName": "D. Romarinho",
+      "age": 23,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.1,
+        "vision": 0,
+        "finishing": 0.7,
+        "dribbling": 0,
+        "speed": 0.7,
+        "acceleration": 0.3,
+        "tackling": 0,
+        "pressing": 0.4,
+        "stamina": 0,
+        "heading": 0.4,
+        "strength": 1.1,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 0,
+        "composure": 1,
+        "flair": 0,
+        "anticipation": 0.2
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "ST",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p23",
+      "name": "W. Fernandes",
+      "fullName": "W. Fernandes",
+      "age": 30,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "left",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0,
+        "vision": 1,
+        "finishing": 0.4,
+        "dribbling": 0.3,
+        "speed": 0,
+        "acceleration": 0.6,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 1.1,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.5,
+        "flair": 0.5,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p24",
+      "name": "J. Natã",
+      "fullName": "J. Natã",
+      "age": 29,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.8,
+        "vision": 0.3,
+        "finishing": 0.3,
+        "dribbling": 0.1,
+        "speed": 0.4,
+        "acceleration": 1,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.4,
+        "composure": 0.9,
+        "flair": 0.1,
+        "anticipation": 1.4
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "LW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p25",
+      "name": "L. Indio",
+      "fullName": "L. Indio",
+      "age": 33,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.3,
+        "speed": 0.7,
+        "acceleration": 0,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0.2,
+        "heading": 0,
+        "strength": 0.2,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.2,
+        "composure": 1.8,
+        "flair": 0.3,
+        "anticipation": 1.3
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    },
+    {
+      "id": "br_itz_sport_p26",
+      "name": "N. Cesco",
+      "fullName": "N. Cesco",
+      "age": 34,
+      "squadId": "br_itz_sport",
+      "preferredFoot": "right",
+      "positions": [
+        "Forward"
+      ],
+      "stats": {
+        "passing": 0.2,
+        "vision": 0,
+        "finishing": 0,
+        "dribbling": 0.9,
+        "speed": 1.3,
+        "acceleration": 0.7,
+        "tackling": 0,
+        "pressing": 0,
+        "stamina": 0,
+        "heading": 0,
+        "strength": 0,
+        "reflex": 0,
+        "jump": 0,
+        "decisions": 1.8,
+        "composure": 0.9,
+        "flair": 0,
+        "anticipation": 0.8
+      },
+      "profile": {
+        "summary": "",
+        "archetype": ""
+      },
+      "naturalPosition": "RW",
+      "nationality": "Brazil"
+    }
+  ],
+  "finances": {
+    "score": 0.0892,
+    "broadcasting": 85005,
+    "commercial": 48600,
+    "total": 133605,
+    "budget": 112331,
+    "followers": 76312
+  }
+}

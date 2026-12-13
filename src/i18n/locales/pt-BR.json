@@ -3182,6 +3182,28 @@
       "final": "Final"
     }
   },
+  "estaduais": {
+    "tab": "Estadual",
+    "state": "Estado",
+    "champion": "Campeão",
+    "firstPhase": "Primeira fase",
+    "group": "Grupo {{name}}",
+    "qualifyLeague": "Os {{count}} primeiros vão à semifinal",
+    "qualifyGroups": "Os {{count}} primeiros de cada grupo vão à semifinal",
+    "notDrawn": "Ainda não sorteada",
+    "none": "Este estado não tem estadual nesta temporada",
+    "noneAtAll": "Nenhum estadual nesta temporada",
+    "loading": "Carregando…",
+    "rescheduled": "Jogos remarcados",
+    "round": "Estadual · rodada {{round}}",
+    "leg1": "Ida",
+    "leg2": "Volta",
+    "stage": {
+      "first": "Estadual",
+      "sf": "Semifinal",
+      "final": "Final"
+    }
+  },
   "continental": {
     "tab": "Continental",
     "groupRound": "Grupo {{group}} · rodada {{round}}",
