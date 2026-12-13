@@ -152,6 +152,13 @@ describe("finance ledger — continental home gate", () => {
       expect(matchDate).toBeTruthy();
     }
 
+    // Members (12.55) pay a discounted ticket: no members here, so the gate is the plain attendance × price.
+    {
+      const own = await saveService.getSquad(saveId, meta.leagueSlug, meta.clubId);
+      await saveService.saveSquad(saveId, meta.leagueSlug, meta.clubId, {
+        ...own!, members: { count: 0, fee: 0, discount: 0.5, lastMonth: matchDate.slice(0, 7) },
+      });
+    }
     await saveService.updateMeta(saveId, { currentDate: matchDate });
     const outcome = await advanceOneDay(saveService, saveId);
     expect(outcome.ok).toBe(true);
