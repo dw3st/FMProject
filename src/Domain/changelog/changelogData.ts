@@ -31,6 +31,15 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.63.1",
+    date: "2026-12-13",
+    time: "01:40",
+    items: [],
+    fixes: [
+      { tab: "leagues", pt: "O Porto-BA ganhou o escudo.", en: "Porto-BA now has its crest." },
+    ],
+  },
+  {
     version: "12.63",
     date: "2026-12-12",
     time: "20:13",

@@ -5095,7 +5095,7 @@
       },
       "role": {
         "key": "Key player",
-        "starter": "Starter",
+        "starter": "First-choice player",
         "rotation": "Rotation",
         "backup": "Backup",
         "youth": "Youngster"
@@ -5399,7 +5399,7 @@
     "statusAuto": "Auto ({{status}})",
     "status": {
       "key": "Key player",
-      "starter": "Starter",
+      "starter": "First-choice player",
       "rotation": "Rotation",
       "backup": "Backup",
       "youth": "Prospect"
