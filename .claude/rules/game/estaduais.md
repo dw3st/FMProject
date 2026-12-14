@@ -100,3 +100,7 @@ Temporada inteira: `bun scripts/serie-d-season.ts` (~37 min).
   real).
 - Um estado com menos de 4 clubes não tem estadual; os clubes dele ficam ordenados pelo nível na troca com a Série D.
 - Os clubes da liga de apoio sem escudo no TheSportsDB usam o brasão de cores.
+
+## Remarcação (12.63.2)
+
+Um jogo do estadual colado num jogo continental do clube muda de data dentro da janela da fase; um jogo de liga colado no estadual cede. Ver `rescheduling.md`.

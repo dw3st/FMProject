@@ -31,6 +31,15 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.63.2",
+    date: "2026-12-14",
+    time: "14:00",
+    items: [],
+    fixes: [
+      { tab: "leagues", pt: "Os jogos do estadual também são remarcados quando ficam colados num jogo da Libertadores ou da Sul-Americana: nada de três jogos em três dias.", en: "State championship games are now moved too when they sit next to a Libertadores or Sudamericana game: no more three games in three days." },
+    ],
+  },
+  {
     version: "12.63.1",
     date: "2026-12-13",
     time: "01:40",

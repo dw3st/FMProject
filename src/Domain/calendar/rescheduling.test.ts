@@ -137,6 +137,22 @@ describe("resolveFixtureConflicts", () => {
     expect(r.unresolved).toEqual([]);
   });
 
+  test("a cup tie that found no date is retried after a league game frees one (Libertadores, estadual, Série A)", () => {
+    const tie = fx("est_sp", "2039-03-02", "A", "B", 10);
+    const entries = [
+      cont(fx("lib", "2039-03-01", "A", "X", 1)),
+      cup(tie),
+      league(fx("lg", "2039-03-03", "A", "C", 5)),
+      league(fx("lg", "2039-02-27", "B", "D", 4)),
+      league(fx("lg", "2039-03-05", "B", "E", 6)),
+    ];
+    const cupWindows = { est_sp: { 10: { start: "2039-01-10", end: "2039-03-04" } } };
+    const r = resolveFixtureConflicts({ entries, windows: { lg: { start: "2039-01-27", end: "2039-12-01" } }, minDate: "2039-02-27", cupWindows });
+    expect(countConflicts(r.entries).adjacentPairs).toBe(0);
+    expect(r.unresolved).toEqual([]);
+    expect(r.entries.find((e) => e.fixture.id === tie.id)!.fixture.date).not.toBe("2039-03-02");
+  });
+
   test("a cup tie stays inside its stage window, and a league game still gives way before a cup tie", () => {
     const tight = cup(fx("cup_x", "2031-04-23", "A", "B", 6));
     const noRoom = resolveFixtureConflicts({

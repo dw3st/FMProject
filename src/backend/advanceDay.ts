@@ -1405,6 +1405,15 @@ export async function advanceOneDay(
         const league = index.byId(id)?.leagueSlug;
         if (league) scope.add(league);
       }
+      // Estadual semifinals / finals just drawn: the leagues of the clubs in them.
+      for (const ch of estadualChanges) {
+        if (ch.drawn.length === 0) continue;
+        const st = ch.meta.state;
+        for (const id of [...(st?.semifinalists ?? []), ...(st?.finalists ?? [])]) {
+          const league = index.byId(id)?.leagueSlug;
+          if (league) scope.add(league);
+        }
+      }
       if (scope.size > 0) {
         const r = await rescheduleFixtureConflicts({
           service: saveService, saveId, minDate: addOneDay(currentDate), catalog: await getLeagueData(), scope,
@@ -3473,6 +3482,7 @@ export async function advanceOneDay(
     // Copa do Brasil exists (created on its final, a few days after the rollover), whose dates they avoid. From
     // 1 January on they are created even without the new cup. Before their first date only. Checked every day of
     // December and January (not only on a rollover day), fail-fast like the cups. ──
+    let estaduaisCreated = false;
     if (estaduaisCreationWindow(currentDate)) {
       const countryOfEst = countryByLeague(await getLeagueData());
       const brazilYears = updatedActiveLeagues
@@ -3487,6 +3497,7 @@ export async function advanceOneDay(
           await createEstaduais({
             service: saveService, saveId, year: estYear, index, catalog: await getLeagueData(), pyramids: await getPyramids(),
           });
+          estaduaisCreated = true;
         }
       }
     }
@@ -3578,8 +3589,8 @@ export async function advanceOneDay(
         service: saveService, saveId, minDate: addOneDay(currentDate), catalog: await getLeagueData(),
       });
       rescheduleMoves.push(...r.moves);
-    } else if (brazilCupDue) {
-      // The next Copa do Brasil is created on the final day, after the Brazil rollover (no world pass today): the
+    } else if (brazilCupDue || estaduaisCreated) {
+      // The next Copa do Brasil (or the year's estaduais) is created on the final day, after the Brazil rollover (no world pass today): the
       // new year's Brazil league games next to its dates give way. Scope = Brazil's leagues (and so cup_brazil).
       const catalog = await getLeagueData();
       const countryOfLeague = countryByLeague(catalog);

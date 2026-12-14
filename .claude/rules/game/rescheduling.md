@@ -104,3 +104,7 @@ torneio de seleções do país. Ver `.claude/rules/game/national-teams.md`.
 ## Copa × continental (8.6.4)
 
 Report de tester (Barcelona: semifinal da copa na quarta, volta da Liga Europa na quinta). Toda copa joga na quarta e a Liga Europa e a Sul-Americana na quinta, a Libertadores e a Champions na terça, então o par em dias seguidos era comum e nada se movia. Agora o jogo da copa cede pela mesma regra de busca, dentro de `cupTieWindows` (`cupDates.ts`): do início da copa até 2 dias antes da fase seguinte, a final até o fim da copa. A data da fase (`stage.date`) não muda: a chave mostra "Remarcado de" no confronto, e a fase seguinte só é sorteada quando o último jogo da fase termina, como já era. Os dias de descanso semeados seguem só os jogos de liga; a data nova de um jogo de copa só deixa de ser descanso.
+
+## Estaduais e nova tentativa (12.63.2)
+
+Os estaduais (`est_*`) entram na remarcação como copas (cedem ao jogo continental; a liga cede a eles), com janelas por fase (`estadualWindows`, `reschedulingWorld.ts`). Rodam no passo do Brasil no dia em que os estaduais são criados e no dia de sorteio de semifinal e final. Um jogo que não achou data numa passada é tentado de novo na seguinte (antes ficava de fora até o fim): uma liga que sai de um dia pode abrir lugar para ele.
