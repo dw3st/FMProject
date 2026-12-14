@@ -14,7 +14,7 @@ import { generateEstadual } from "@/Domain/estaduais/generate";
 import { advanceEstadual } from "@/Domain/estaduais/progress";
 import { estadualFinalOrder } from "@/Domain/estaduais/finalOrder";
 import { poolFinalOrder } from "@/Domain/estaduais/poolOrder";
-import { estadualSlugOf, isEstadualSlug } from "@/Domain/estaduais/ids";
+import { estadualSlugOf, estadualStateOf, isEstadualSlug } from "@/Domain/estaduais/ids";
 import { STATE_NAMES } from "@/Domain/estaduais/names";
 import { cupSlugOf } from "@/Domain/cups/cupIds";
 import { buildKnockoutSeasonArchive } from "@/Domain/cups/cupRollover";
@@ -179,18 +179,9 @@ export async function advanceEstaduaisStages(
   return out;
 }
 
-/** Champion's prize: PRIZE_SHARE of the Série D clubs' median TV money (0 without a Série D). */
-export async function estadualPrize(service: SaveService, saveId: string, index: SquadIndex): Promise<number> {
-  const tv: number[] = [];
-  for (const t of index.inLeague(ESTADUAIS.SERIE_D_SLUG)) {
-    const s = await service.getSquadById(saveId, t.squadId);
-    if (s?.finances?.broadcasting !== undefined) tv.push(s.finances.broadcasting);
-  }
-  if (tv.length === 0) return 0;
-  tv.sort((x, y) => x - y);
-  const mid = Math.floor(tv.length / 2);
-  const median = tv.length % 2 ? tv[mid]! : (tv[mid - 1]! + tv[mid]!) / 2;
-  return Math.round(median * ESTADUAIS.PRIZE_SHARE);
+/** Champion's prize in EUR: the fixed figure of the state (`ESTADUAIS.PRIZE`), else `PRIZE_DEFAULT`. */
+export function estadualPrize(slug: string): number {
+  return ESTADUAIS.PRIZE[estadualStateOf(slug)] ?? ESTADUAIS.PRIZE_DEFAULT;
 }
 
 /**

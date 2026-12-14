@@ -24,7 +24,7 @@ D, `serie-d.md`; 2: calendário da CBF, 12.62). Sem mecânica nova de partida: n
   resto pela primeira fase.
 - **Simulação:** quickSim, salvo o jogo de um clube com assento (motor completo, `resolveSimMode`).
 - **Campeão:** título `cup:est_<uf>` nos títulos pendentes (histórico na próxima virada), 20 pontos de técnico × o peso
-  do país (`MANAGERS.POINTS.STATE`), diretoria +4 e torcida +6 no clube humano, prêmio de 10% da TV mediana da Série D
+  do país (`MANAGERS.POINTS.STATE`), diretoria +4 e torcida +6 no clube humano, prêmio fixo por estado (`ESTADUAIS.PRIZE`: SP €806 mil, RJ €323 mil, MG €242 mil, RS €161 mil, PR €129 mil, BA, PE, CE, GO e SC €81 mil, os outros €32 mil; até a 12.63.2 era 10% da TV mediana da Série D, ~€27 mil)
   (`estadualPrize`). Não conta como campanha na copa nacional do relatório de fim de temporada.
 - **Nasce:** com a carreira (`createSave`) e, depois, entre dezembro e janeiro (`estaduaisCreationWindow`), quando as
   ligas do Brasil viraram e a Copa do Brasil nova existe (a partir de 1º de janeiro, mesmo sem ela). A edição anterior

@@ -1611,7 +1611,7 @@ export async function advanceOneDay(
       });
       const label = competitionName(change.slug, (await getLeagueData()) as unknown as LeagueData[], "en");
       const paid = await awardClubPrize(
-        winnerId, await estadualPrize(saveService, saveId, index), `${label} · champion`,
+        winnerId, estadualPrize(change.slug), `${label} · champion`,
         { competition: change.slug, stage: "final" },
       );
       const ds = seatOf.get(winnerId);

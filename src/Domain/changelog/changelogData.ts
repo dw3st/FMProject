@@ -31,6 +31,15 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "12.63.3",
+    date: "2026-12-14",
+    time: "15:30",
+    items: [],
+    fixes: [
+      { tab: "finances", pt: "O campeão estadual recebe o prêmio do estado: €806 mil no Paulista, €323 mil no Carioca, €129 mil no Paranaense, de €32 mil a €242 mil nos outros.", en: "State champions get their state's prize: €806K in São Paulo, €323K in Rio, €129K in Paraná, €32K to €242K elsewhere." },
+    ],
+  },
+  {
     version: "12.63.2",
     date: "2026-12-14",
     time: "14:00",

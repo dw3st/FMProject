@@ -21,6 +21,10 @@ export const ESTADUAIS = {
   TITLE_POINTS: 20,
   BOARD_TITLE: 4,
   FANS_TITLE: 6,
-  /** Prize to the champion: share of the Série D median TV. */
-  PRIZE_SHARE: 0.1,
+  /**
+   * Prize to the champion in EUR by state (2025 federation figures where known, R$ at 6.2 per euro; the others are
+   * estimates by the strength of the state). A state missing here gets PRIZE_DEFAULT.
+   */
+  PRIZE: { SP: 806_000, RJ: 323_000, MG: 242_000, RS: 161_000, PR: 129_000, BA: 81_000, PE: 81_000, CE: 81_000, GO: 81_000, SC: 81_000 } as Record<string, number>,
+  PRIZE_DEFAULT: 32_000,
 } as const;
